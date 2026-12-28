@@ -146,7 +146,8 @@ L.on_frame(function(n)
     elseif jumped and u32(SCRIPT_HEADER) == 0x4D4A4353
         and u32(SCRIPT_HEADER + 12) - u32(SCRIPT_HEADER - 4) == row[3]
         and u32(SCRIPT_HEADER + 16) - u32(SCRIPT_HEADER - 4) == row[4]
-        and (u32(SCRIPT_HEADER + 4) == row[2] or u32(SCRIPT_HEADER + 4) == EXPECT_SIZE) then
+        -- ANY_SIZE (the English disc): the code offsets above identify the script
+        and (ANY_SIZE or u32(SCRIPT_HEADER + 4) == row[2] or u32(SCRIPT_HEADER + 4) == EXPECT_SIZE) then
       proven = true
     end
   end

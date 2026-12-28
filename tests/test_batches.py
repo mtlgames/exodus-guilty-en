@@ -39,7 +39,8 @@ def test_a_string_that_goes_on_in_the_next_one_keeps_its_space():
 def test_menus_and_answers():
     assert problems("決定{lf}", "Confirm{lf}", "password_menu", "EXE_03138") == []
     assert problems("さかな", "FISH", "answer") == []
-    assert problems("さかな", "MOUNTAIN", "answer") != []
+    assert problems("やま", "MOUNTAIN", "answer") == []  # the build raises the entry limit to 8
+    assert problems("さかな", "MOUNTAINS", "answer") != []
 
 
 def test_scene_order():

@@ -86,6 +86,9 @@ class Picture:
         self.old = np.asarray(tim.image((self.at, self.bpp, clut, self.w, self.h, self.px)), float)
         self.rgb = self.old.copy()
         self.used = None  # palette entries new pixels may take; None = every entry the image uses
+        # A colour word of 0 is see-through on the PlayStation: solid=True keeps black ink from becoming it.
+        self.solid = False
+        self.clear = np.array([c & 0xFFFF == 0 for c in clut[0]]) if clut else None
 
     def index(self):
         raw = np.frombuffer(self.px, np.uint8)
@@ -96,6 +99,8 @@ class Picture:
     def quantized(self, rgb, mask):
         idx = self.index()
         used = np.array(sorted(self.used)) if self.used is not None else np.unique(idx)
+        if self.solid:
+            used = used[~self.clear[used]]
         ys, xs = np.nonzero(mask)
         for lo in range(0, len(ys), 4096):
             p = rgb[ys[lo:lo + 4096], xs[lo:lo + 4096]]
@@ -109,7 +114,10 @@ class Picture:
         if self.bpp == 16:
             px = np.frombuffer(self.px, "<u2").reshape(self.h, self.w).copy()
             c = (rgb[mask] / 8).round().astype(np.uint16)
-            px[mask] = c[:, 0] | c[:, 1] << 5 | c[:, 2] << 10 | px[mask] & 0x8000
+            new = c[:, 0] | c[:, 1] << 5 | c[:, 2] << 10 | px[mask] & 0x8000
+            if self.solid:
+                new[new == 0] = 0x0421  # the darkest solid grey
+            px[mask] = new
             px = px.tobytes()
         else:
             px = pack(self.quantized(rgb, mask), self.bpp)
@@ -283,6 +291,7 @@ def letters():
 def board(name, data, lines):
     """KANABASE: the board. Kana cells become the Latin letters, the title is redrawn."""
     p = Picture(data)
+    p.solid = True
     dark = p.old.max(2) < 170
     area = np.zeros((p.h, p.w), bool)
     area[69:192, 30:612] = True
@@ -315,6 +324,7 @@ def keys(name, data, lines):
 def typed(name, data, lines):
     """KANAFONT: what appears in the answer field. Cell = (second byte + 0x61) % 256, 7 to a row of 34x17."""
     p = Picture(data)
+    p.solid = True
     exe = cdimg.EXE.read_bytes()
     ground = p.old[p.h - 1, p.w - 1]
     p.rgb[:] = ground
@@ -349,6 +359,7 @@ def logo(name, data, lines):
 def glow(name, data, lines):
     """The Abel card: black slanted letters in a white glow on red smoke."""
     p = Picture(data)
+    p.solid = True
     x, y, w, h = {"FLOGO.BGG": (110, 6, 306, 48), "FBGLOGO.BGG": (170, 30, 306, 48), "FBGURL.BGG": (170, 30, 306, 48)}[name]
     plain = member("FBG.BGG")
     base = Picture(plain).old
@@ -402,7 +413,7 @@ def captions_by_movie():
     """{movie: [(start, end, Japanese, [English rows])]}; ValueError on a caption that is empty, late or overlaps the last."""
     movies = {}
     for line in (ROOT / "gfx/movies.tsv").read_text(encoding="utf-8").splitlines()[1:]:
-        name, start, end, japanese, english = line.split("\t")
+        name, start, end, japanese, english = line.split("\t")[:5]  # speaker and box: tools/movie.py
         rows, before = movies.setdefault(name, []), movies[name][-1][1] if movies.get(name) else 0
         if not before <= float(start) < float(end) or not english.strip():
             raise ValueError(f"bad caption: {line!r}")
@@ -432,8 +443,10 @@ def check():
         if not text.strip():
             problems.append(f"{name}: no text or reason")
     survey = (ROOT / "docs/re/graphics.md").read_text(encoding="utf-8").split("## Burned into movies")[1]
+    import movie
     captions = captions_by_movie()
-    problems += [f"{m}: no captions in gfx/movies.tsv" for m in re.findall(r"^\| `(MOV\w+)` \|", survey, re.M) if m not in captions]
+    problems += movie.problems()
+    problems +=[f"{m}: no captions in gfx/movies.tsv" for m in re.findall(r"^\| `(MOV\w+)` \|", survey, re.M) if m not in captions]
     kept = sum(kind == "keep" for kind, _ in spec().values())
     print("\n".join(problems) or f"graphics: {len(spec()) - kept} images redrawn, {kept} kept as they are, "
                                  f"{sum(map(len, captions.values()))} captions for {len(captions)} movies")

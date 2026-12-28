@@ -14,3 +14,6 @@
 - translation.md (Review): a finding parser that only knows one script id per line silently dropped findings about graphics, movies and "id, id" pairs. List every line it can't read as open (`tools/review_fixes.py`, `tools/polish.py`).
 - translation.md (Review): one character translated by different agents drifted between eras (Kasumi: 3 dropped g's in 3,766 Present pages, 65 in 416 Future pages). Counting contractions and dropped g's per speaker and era finds it at once; line reviews did not.
 - translation.md (Story pass): a verdict script that only looked for findings turned "issue - I could only read 30 of 118 entries" into `ok`, because the report listed none. Read the assessment itself, demand a fixed opening ("ok - all N entries read"), and treat anything else as no review, in the dispatcher and in the gate (`review.fault()` in `tools/review.py`).
+- platform-ps1.md: a CLUT word of 0 is see-through. Black lettering redrawn on a paletted image came out as holes until the redraw skipped those entries.
+- platform-ps1.md: an English build can move the script size the warp tool checks; identify scripts by their code, not their file size.
+- pipeline.md (Insert): relocating only the strings that grew fragmented the EXE text blocks and ran out of room. Lay every string out again, then repoint.

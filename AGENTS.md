@@ -5,13 +5,14 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 ## Commands (run from repo root)
 `tools/skillrun.py NAME.py ...` runs any skill script from any shell.
 - Setup:    `python -X utf8 tools/doctor_check.py` (phase-0 check: doctor, guard, smoke of the original disc)
-- Build:    `python -X utf8 tools/build.py` -> build/exodus_en.bin + .cue (currently Japanese). `--identity` checks the complete unedited rebuild against the verified dump.
+- Build:    `python -X utf8 tools/build.py` -> build/exodus_en.bin + .cue (English; `tools/insert.py`, `tools/movie.py`, `tools/asm/`). `--identity` checks the unedited rebuild against the dump.
+- Insert:   `python -X utf8 tools/insert_check.py` (phase 7: build, compare with the original, check, polish, graphics, smoke); `tools/screens.py` (menu shots), `tools/debug/movies.py` (caption shots)
 - Markers:  `python -X utf8 tools/marker_check.py` builds with `--markers`, boots and measures all groups (`docs/boxes.tsv`, `work/qa/boxes/`).
 - Extract:  `python -X utf8 tools/extract.py --check` verifies script/ against the original disc. Use `--out work/redump` without `--check` for a fresh copy.
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/skillrun.py emu.py build/exodus_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (ends on the title menu; original disc: `"rom/Exodus Guilty (Japan).cue"`)
 - Warp:     `python -X utf8 tools/skillrun.py emu.py build/exodus_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --debugger --frames 12000` (+ `--var STRING=<n>`: string viewer; never ask the user to play to a scene)
-- Scenes:   `python -X utf8 tools/debug/regen.py [--rom build/exodus_en.cue] [--resume]` (all 277 states + proof shots, `work/states/scenes/`)
+- Scenes:   `python -X utf8 tools/debug/regen.py [--resume]` (all 277 states + proof shots, `work/states/scenes/`); English disc: add `--rom build/exodus_en.cue --var ANY_SIZE=true --out work/qa/regen-en`
 - Release:  `python -X utf8 tools/release.py --version X.Y` (not written yet: phase 9; never publish without the user)
 - Unpack:   from `work/disc/`: `../../tools/mkpsxiso/*/dumpsxiso.exe -x tree -s layout.xml "../../rom/Exodus Guilty (Japan).cue"` (relative `-x`, or the rebuild packs the wrong tree)
 

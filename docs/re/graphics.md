@@ -50,13 +50,10 @@ Title menu, Option screen, save/load screen, item screen header, map view header
 `MOV00` is a "Movie #00" placeholder. No Japanese seen in the other movies or `FLY.STR`.
 
 Every caption with its start and end time and its English is in `gfx/movies.tsv` (`|` = new row).
-Plan for English captions at runtime so the patch need not contain re-encoded movie footage.
-The overlay remains to be implemented. The phase 5 local audio scan (`tools/probes/movie_voice.py`,
-output in `work/voice/` and `work/voice.log`) decoded 29 mixed STRs. FLY, MOV00, MOV16, MOV32A and
-MOV36 are data-only. Japanese Whisper small with VAD off produced no reliable dialogue transcript.
-Some guesses ran past EOF or thanked the viewer for watching. This does not establish silence.
-Listen to the XA clips when preparing subtitles, including the movies without visible captions.
-The six known captioned movies above remain in scope.
+The captions are drawn at run time (`docs/re/insert.md`), so the patch contains no movie footage.
+`tools/probes/movie_voice.py` decoded the 29 XA tracks. Voice detection (`tools/probes/movie_speech.py`) and
+Whisper medium found no intelligible speech in any of them (only its stock "thanks for watching"). Nobody has
+listened to them, so speech under music is not ruled out.
 
 ## Scenery
 Background art has no Japanese signs seen at thumbnail size.

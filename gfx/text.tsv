@@ -21,9 +21,9 @@ TITOP64K.64K	logo	subtitle removed
 LOAD64K.64K	logo	subtitle removed
 SAVE64K.64K	logo	subtitle removed
 OPT64K.64K	logo	subtitle removed
-FBGLOGO.BGG	glow	Produced by
-FBGURL.BGG	glow	Produced by
-FLOGO.BGG	glow	Produced by
+FBGLOGO.BGG	glow	Production & Copyright
+FBGURL.BGG	glow	Production & Copyright
+FLOGO.BGG	glow	Production & Copyright
 G0001.EVC	keep	developer's alpha note, only START.SBN (unused debug menu) shows it
 G0001B.EVC	keep	developer's alpha note, only START.SBN (unused debug menu) shows it
 G0001C.EVC	keep	developer's alpha note, only START.SBN (unused debug menu) shows it

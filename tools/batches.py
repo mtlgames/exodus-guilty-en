@@ -184,7 +184,7 @@ def width_problems(entry, en):
     """Over the box, a wrong [Speaker] label, or a page whose text needs far more boxes than the Japanese."""
     box, out = entry["box"], []
     if box == "answer":
-        return [] if re.fullmatch(r"[A-Z]{1,6}", en) else ["an answer is 1-6 capital letters"]
+        return [] if re.fullmatch(r"[A-Z]{1,8}", en) else ["an answer is 1-8 capital letters"]
     if "\\" in TOKEN.sub("", en):
         out.append("unknown backslash code")
     if (n := limit(entry)) and max(width(line, entry) for line in lines(en)) > n:
@@ -229,11 +229,20 @@ def story(synopsis):
         elif heading and line.lower().startswith("scripts:"):
             out.append((heading, []))
             for g in line.split(":", 1)[1].split():
+                # "C080.json[0077-9999,0000-0076]": the pool's records in the order the story visits them
+                g, _, ranges = g.partition("[") if g.endswith("]") else (g, "", "")
                 paths = sorted(SCRIPT.glob(g), key=scene_order)
                 if not paths:
                     sys.exit(f"{synopsis}: {g} matches no script")
                 for path in paths:
-                    out[-1][1].extend(loaded[path])
+                    entries = loaded[path]
+                    if ranges:
+                        spans = [tuple(map(int, r.split("-"))) for r in ranges.rstrip("]").split(",")]
+                        picked = [e for a, b in spans for e in entries if a <= int(e["id"][-4:]) <= b]
+                        if len(picked) != len(entries) or len({e["id"] for e in picked}) != len(entries):
+                            sys.exit(f"{synopsis}: {g} ranges must name every record once")
+                        entries = picked
+                    out[-1][1].extend(entries)
     return out
 
 
@@ -575,7 +584,11 @@ def chapters(synopsis, out):
         slug = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "chapter"
         path = out / f"{n:02d}_{slug}.txt"
         rows = [f">> {entry_key(e)} | {e.get('speaker', '')} | {e['jp']}\n   {e.get('en', '')}\n" for e in entries if e.get("jp")]
-        path.write_text("".join(rows) + f"## END - {len(rows)} entries\n", encoding="utf-8", newline="\n")
+        # "note ID: text" lines of the synopsis (branches, jumps in time) stand before that entry
+        notes = dict(re.findall(r"^note (\S+): (.+)$", synopsis.read_text(encoding="utf-8"), re.M))
+        keys = [entry_key(e) for e in entries if e.get("jp")]
+        text = "".join(f"## note: {notes[k]}\n{row}" if k in notes else row for k, row in zip(keys, rows))
+        path.write_text(text + f"## END - {len(rows)} entries\n", encoding="utf-8", newline="\n")
         placed |= {entry_key(e) for e in entries}
         written.add(path.name)
     lost = [k for k, e in index().items() if e.get("jp") and k not in placed]

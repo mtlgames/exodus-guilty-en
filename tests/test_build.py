@@ -13,7 +13,7 @@ import sdlz
 def test_identity_build():
     if not build.SOURCE.is_file():
         pytest.skip("no original disc in rom/")
-    build.build()
+    build.build(identity=True)
 
 
 @pytest.mark.parametrize("raw, tokens", [

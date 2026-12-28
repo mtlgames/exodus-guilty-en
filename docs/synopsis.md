@@ -122,7 +122,13 @@ scripts: C_START.json C005.json C010.json
 scripts: C0[2-7]*.json
 
 ## Future 3: City Guild massacre
-scripts: C080.json
+scripts: C080.json[0077-9999,0000-0076]
+note C080_0077: the watchtower rescue (Kasumi's party, then Sui's) comes first in story order
+note C080_0083: another branch of the meeting in C080_0077-0082
+note C080_0101: another branch of C080_0091
+note C080_0110: further visits by Kasumi's party after the rescue; near-identical entries are alternative branches
+note C080_0142: later visits to the castle view; each entry is a separate visit or branch
+note C080_0045: much later visits (the demon is under the castle); each entry is a separate visit or branch
 
 ## Future 4: The cathedral and Town Guild
 scripts: C09*.json C1[0-7]*.json
