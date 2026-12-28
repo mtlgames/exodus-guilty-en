@@ -1,0 +1,24 @@
+#group	wrap	line_max	shot	note
+dialogue	self	50	work/qa/boxes/talk/f004460.png	3 lines per page including inline speaker. 10 px advance at x66, y162/180/198. No extra break after column 50.
+book	self	50	work/qa/boxes/book/final.png	10 lines at x66 y32..194. Maximum 240 glyphs total per page, including spaces. Split with \c.
+log	self	50	work/qa/boxes/log/final.png	Replay at x64, 540 px and 20 px row pitch. Retain the source window's 50 columns.
+choice	none	34	work/qa/boxes/choice/final.png	One row per visible option. Width follows longest entry. Keep the visible total within 240.
+gear	none	24	work/qa/boxes/gear/final.png	B050 105-120. 9 visible rows, include equipment indicator and item.
+parent	none	18	work/qa/boxes/submenu/f004250.png	B050 149-151. Three rows remain allocated under submenu.
+submenu	none	22	work/qa/boxes/submenu/final.png	B050 152-167. Up to seven rows plus parent. Include item.
+location	none	22	work/qa/boxes/place/final.png	One right-aligned label. Even byte count, identical to save lookup. See fixed copies.
+era_status	none	24	work/qa/boxes/status/final.png	Same field. Fixed copies of 14 and 24 bytes. Card title can show only first 22.
+option	self	50	work/qa/boxes/option/final.png	Help at x66. Three lines maximum.
+inventory	self	50	work/qa/boxes/inventory/final.png	Empty inventory message, standard three-line area.
+map	self	50	work/qa/boxes/map/final.png	Missing map message, standard three-line area.
+item	none	20	work/qa/boxes/items/final.png	One centred line at y180. Limit includes use in equipment choices. Also see log shot for item 20.
+description	none	48	work/qa/boxes/items/final.png	One line at x85 y198. 50 characters clipped in the test.
+card	self	50	work/qa/boxes/save/f007950.png	Card prompts at x66. Three lines. Wrap the long free-space error.
+save_format	none	58	work/qa/boxes/save/f008370.png	Card metadata, 58 bytes after substitution. Debug preview wraps at 50. Actual title checked in card.
+save_name	none	8	work/qa/boxes/save/f008370.png	Fixed 8 bytes within generated title. Pad to width.
+save_era	none	6	work/qa/boxes/save/f008370.png	Fixed 6 bytes within generated title. Pad to width.
+slot	stored	22	work/qa/boxes/save/f007350.png	2 rows, LF after each.
+system_menu	stored	12	work/qa/boxes/save/f006960.png	5 rows, LF after each. Highlight tracks longest label.
+era_menu	stored	16	work/qa/boxes/save/f002990.png	2 rows, LF after each.
+confirm	stored	10	work/qa/boxes/confirm/final.png	Number puzzle confirmation in common list printer. 2 rows, LF after each.
+retry	stored	16	work/qa/boxes/retry/final.png	Number puzzle retry in common list printer. 2 rows, LF after each.

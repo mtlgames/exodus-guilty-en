@@ -1,4 +1,4 @@
-"""Build a PS1 disc from a verified dump. Until text insertion, the default is the identity test."""
+"""Build a PS1 disc from a verified dump. Use --markers for the engine and width test."""
 import argparse
 import hashlib
 import subprocess
@@ -23,7 +23,7 @@ def run_tool(stage, name, *args):
         raise SystemExit(f"{name} failed ({result.returncode})\n{result.stdout.decode(errors='replace')}")
 
 
-def members(exe, img):
+def members(exe, img, markers=None):
     compressed = 0
     for _, name, sector, size in cdimg.entries(exe):
         img.seek(sector * cdimg.SECTOR)
@@ -31,28 +31,38 @@ def members(exe, img):
         if len(data) != size:
             raise ValueError(f"{name}: short read from CD.IMG")
         if data.startswith(sdlz.MAGIC):
-            rebuilt = sdlz.compress(sdlz.decompress(data))
-            if rebuilt != data:
+            raw = sdlz.decompress(data)
+            edit = markers and name.upper().endswith(".SBN")
+            if edit:
+                raw = markers.script(name[:-4], raw)
+            rebuilt = sdlz.compress(raw)
+            if edit and sdlz.decompress(rebuilt) != raw:
+                raise ValueError(f"{name}: marker compression failed")
+            if not edit and rebuilt != data:
                 raise ValueError(f"{name}: !SD! round trip changed compressed bytes")
             data = rebuilt
             compressed += 1
         yield name, data
     if compressed != 310:
         raise ValueError(f"expected 310 !SD! streams, found {compressed}")
-    print(f"Recompressed {compressed} !SD! streams exactly.", flush=True)
+    print(f"Recompressed {compressed} !SD! streams.", flush=True)
 
 
-def rebuild_archive(tree):
+def rebuild_archive(tree, markers=None):
     exe_path = tree / cdimg.EXE.name
     img_path = tree / cdimg.IMG.name
     exe = bytearray(exe_path.read_bytes())
+    if markers:
+        markers.original = bytes(exe)
     count = len(cdimg.entries(exe))
     if count != 2087:
         raise ValueError(f"expected 2087 CD.IMG entries, found {count}")
     tmp = img_path.with_suffix(".new")
     with img_path.open("rb") as src, tmp.open("wb") as dst:
-        cdimg.pack(exe, dst, members(exe, src))
+        cdimg.pack(exe, dst, members(exe, src, markers))
     tmp.replace(img_path)
+    if markers:
+        markers.executable(exe)
     exe_path.write_bytes(exe)
     print(f"Rebuilt {count} CD.IMG members and the EXE index.", flush=True)
 
@@ -74,7 +84,7 @@ def verify_image(original, rebuilt):
     return digest.hexdigest()
 
 
-def build():
+def build(markers=None):
     check_rom.check()
     work = ROOT / "work"
     work.mkdir(exist_ok=True)
@@ -83,22 +93,33 @@ def build():
         stage = Path(folder)
         print("Unpacking verified disc...", flush=True)
         run_tool(stage, "dumpsxiso", "-x", "tree", "-s", "layout.xml", SOURCE.with_suffix(".cue"))
-        rebuild_archive(stage / "tree")
+        rebuild_archive(stage / "tree", markers)
         image = stage / OUTPUT.name
         cue = image.with_suffix(".cue")
         run_tool(stage, "mkpsxiso", "-y", "-o", image.name, "-c", cue.name, "layout.xml")
         expected = [f'FILE "{image.name}" BINARY', "TRACK 01 MODE2/2352", "INDEX 01 00:00:00"]
         if [line.strip() for line in cue.read_text(encoding="ascii").splitlines()] != expected:
             raise ValueError("unexpected output cue sheet")
-        digest = verify_image(SOURCE, image)
+        if markers:
+            with image.open("rb") as stream:
+                digest = hashlib.file_digest(stream, "sha1").hexdigest()
+            markers.export()
+        else:
+            digest = verify_image(SOURCE, image)
         OUTPUT.parent.mkdir(exist_ok=True)
         image.replace(OUTPUT)
         cue.replace(OUTPUT.with_suffix(".cue"))
-        print(f"{OUTPUT.relative_to(ROOT)}: byte-identical ({OUTPUT.stat().st_size} bytes, SHA-1 {digest})")
+        label = "markers" if markers else "byte-identical"
+        print(f"{OUTPUT.relative_to(ROOT)}: {label} ({OUTPUT.stat().st_size} bytes, SHA-1 {digest})")
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--identity", action="store_true", help="unpack, repack and compare all bytes (default)")
-    parser.parse_args()
-    build()
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--identity", action="store_true", help="unpack, repack and compare all bytes (default)")
+    mode.add_argument("--markers", action="store_true", help="mark every display slot for width QA")
+    if parser.parse_args().markers:
+        from markers import Markers
+        build(Markers())
+    else:
+        build()

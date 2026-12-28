@@ -35,5 +35,13 @@ Longest zero runs, RAM addresses: 0x8008F9F1 (4203 bytes), 0x8000F87B (1925), 0x
 `lui` pairs that point into it (`references/platform-ps1.md`).
 
 ## Load buffers
-Largest decompressed script: 71,709 bytes. The script buffer size is unknown: find it before English grows the
-files (phase 5).
+0x8002895C reads the compressed file into a heap allocation. At 0x800289B4 it loads the !SD!
+output size and allocates that many bytes at 0x80016840, decompresses into this second buffer,
+then frees the compressed copy. The allocator at 0x80016550 rounds to four bytes and adds a
+16-byte header. Both copies must fit simultaneously. No fixed 64 KiB load limit.
+
+The largest original script, B050, occupies 71,709 bytes. Phase 5 grows its 61,176-byte pool
+to 128,313 bytes in a 138,846-byte script. The marker gate checks that the pool more than
+doubles, then loads the script and draws from it on a cold boot. This establishes a working
+size in the tested scene. Heap pressure can change with other resources. Retest the largest
+actual English loads and keep the 16-bit per-string length (including NUL).

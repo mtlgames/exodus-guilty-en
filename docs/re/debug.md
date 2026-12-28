@@ -32,4 +32,19 @@ complement; current script name at 0xFF0, background names at 0xFFC (**guess**);
 - A hotspot script's proof shot shows `a010`'s background, not its own area.
 - The part's other resources (0x8003D508, 0x8002EBD4) are only loaded by the story dispatcher, not by the warp
   (**guess** that no screen needs them; compare B/C scenes against a real playthrough if something looks off).
-- No scene yet for the password puzzle (phase 5 needs it for the Latin keyboard) or item lists with items in them.
+
+## Marker tour
+
+`python -X utf8 tools/marker_check.py` builds, cold-boots the title and runs the probes
+in `tools/marker_check.py` against the marker disc. Outputs go in `work/qa/boxes/`.
+The marker disc has different SCJM sizes. Pass `--var EXPECT_SIZE=N` from
+`work/markers/sizes.json` when using warp.lua manually. The code end and text start
+still have to match the original. HOLD suppresses automatic presses after the jump.
+
+The A010 opening talk can occur under a fade. The tour uses it to reach a lit field, then
+copies whole instructions to the destination script after its location command. This exercises
+the game handlers and text pools without solving the story. The probe also sets inventory bits,
+can present a particular location or list in its normal printer, and can select keyboard cells.
+The save title preview copies the formatted card bytes into the standard box after saving.
+The actual save list uses images. Reloading the card checks the three region indices independently.
+These Lua hooks exist only in the emulator. None is inserted into the EXE.

@@ -143,8 +143,10 @@ L.on_frame(function(n)
     if menu or field then
       if n > 2100 and L.route_done() then proven = true end
     -- the header copy's words 3 and 4 are RAM pointers (load address + offset): only their difference is fixed
-    elseif jumped and u32(SCRIPT_HEADER) == 0x4D4A4353 and u32(SCRIPT_HEADER + 4) == row[2]
-        and u32(SCRIPT_HEADER + 16) - u32(SCRIPT_HEADER + 12) == row[4] - row[3] then
+    elseif jumped and u32(SCRIPT_HEADER) == 0x4D4A4353
+        and u32(SCRIPT_HEADER + 12) - u32(SCRIPT_HEADER - 4) == row[3]
+        and u32(SCRIPT_HEADER + 16) - u32(SCRIPT_HEADER - 4) == row[4]
+        and (u32(SCRIPT_HEADER + 4) == row[2] or u32(SCRIPT_HEADER + 4) == EXPECT_SIZE) then
       proven = true
     end
   end
@@ -154,7 +156,7 @@ L.on_frame(function(n)
   end
   if field then
     if proven and flagged then L.stop() end
-  elseif redirected and L.route_done() then
+  elseif redirected and L.route_done() and not (HOLD and jumped) then
     -- Press on through intro movies and fades until a box is on a visible screen; then end the run there.
     -- NEXT=1 (viewer) keeps pressing, one box after another, to the end of --frames.
     if n % 90 == 0 then

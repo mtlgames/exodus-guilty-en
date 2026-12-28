@@ -91,4 +91,28 @@ KANABASE.TIO shows 「私とはなに？」. KANA.TIO and KANAFONT.GTZ supply cu
 The 102 two-byte cells at EXE offset 0x68400 include kana, blanks (`xx`) and action cells (`de`, `fx`).
 The address pair is at 0x32BE0 and 0x32BE4. B010 has an example 0x86 list at 0x38C with indices
 23 and 24 (ようがん and まぐま). Coordinate the ten answer keys with the four riddles and the
-Latin keyboard. Test acceptance and rejection in the emulator before relying on the inferred comparison.
+Latin keyboard. Phase 5 tested both outcomes.
+
+### Phase 5 keyboard and save findings
+
+0x800423D4 reads two bytes at grid index 17*y+x. 0x800430B0 caps input at 12 bytes.
+0x80042AE8 draws entered tiles by kana index, and 0x8004330C compares the bytes. Keep the two-byte
+tokens and redraw their corresponding cells. `tools/markers.py` defines CELLS (A–Z, zero-based,
+row-major) and ANSWERS. The English labels are still pending. Retain the action cells, skip or
+disable unused positions in the final board and update the result glyphs as well as the cursor.
+The gate selects L,A,V,A,End and A,A,A,A,A,A,End in B010. The normal lookup and comparison
+return 1 and 0 respectively. The provisional answers for the mountain riddle use MOUNT and RANGE
+because only six keys fit. Revisit the riddle wording and accepted synonyms during translation.
+
+0x80048428 compares saved names with the 59 pointers at EXE offset 0x68910 to choose a
+SAVEREGN sprite. Index zero is also the fallback. Identical location/status names across
+scripts and EXE must have identical bytes. This is why those fields use a shared ID on the
+marker disc. Keep the terminator within the 11, 15 and 25 byte copies from 0x29C8, 0xC14
+and 0xC24. Old Japanese cards need a compatibility check before release.
+
+0x8003A324 builds the memory card title. It pads the location to 22 bytes and copies it in
+pairs. Use even byte counts. Keep 6 bytes for era, 8 for name, 10 for time. 0x8003A4FC
+overwrites bytes 6–7 with a full-width digit. The proof shot is a debug preview of this
+metadata, and the gate checks the bytes in the generated card too. The BIOS browser itself
+has not been tested. The two lists at 0x3138/0x314C belong to the number puzzle. The
+legacy extraction group name password_menu covers both.

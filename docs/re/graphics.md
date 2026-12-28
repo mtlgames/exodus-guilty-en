@@ -44,10 +44,13 @@ Title menu, Option screen, save/load screen, item screen header, map view header
 
 `MOV00` is a "Movie #00" placeholder. No Japanese seen in the other movies or `FLY.STR`.
 
-Redrawing means re-encoding frames (`references/platform-ps1.md` FMV notes); a re-encoded movie inside the patch
-carries the game's footage, which `patchaudit.py` limits. Cheaper: draw the English over the movie at run time.
-Decide in phase 5. Voice: the movies carry XA audio; not yet transcribed, so spoken lines without a burned-in
-caption are **not surveyed** (listen in phase 5 and subtitle per `references/translation.md` §Voiced FMV).
+Plan for English captions at runtime so the patch need not contain re-encoded movie footage.
+The overlay remains to be implemented. The phase 5 local audio scan (`tools/probes/movie_voice.py`,
+output in `work/voice/` and `work/voice.log`) decoded 29 mixed STRs. FLY, MOV00, MOV16, MOV32A and
+MOV36 are data-only. Japanese Whisper small with VAD off produced no reliable dialogue transcript.
+Some guesses ran past EOF or thanked the viewer for watching. This does not establish silence.
+Listen to the XA clips when preparing subtitles, including the movies without visible captions.
+The six known captioned movies above remain in scope.
 
 ## Scenery
 Background art has no Japanese signs seen at thumbnail size.

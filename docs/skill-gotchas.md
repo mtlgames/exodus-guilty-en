@@ -6,3 +6,7 @@
 - platform-ps1.md: `takeScreenShot()` 16-bit pixels can have bit 15 set on a black screen, so a raw byte-brightness test calls black "lit"; mask it.
 - emulator-qa.md: `scene_states.py --sav-cases` runs the warp script with SCENE_FLAG and no SCENE; a warp.lua that returns early without SCENE never logs SCENE_OK.
 - pipeline.md (Extract): an SCJM walker reached EOF while misreading inline choices and answers as opcodes. Checking every branch destination and requiring a reference for every pool index exposed the missing lists and four hidden dialogue calls.
+- pipeline.md (Marker): changing equal place names to independent IDs broke a string comparison and selected the first save graphic everywhere. Preserve the comparison aliases and reload the card.
+- platform-ps1.md: 544 text tile slots still lost letters after about 270 glyphs. The renderer draws from a shared pool of 280 sprites.
+- emulator-qa.md: the opening script printed under a black fade. Probe a loaded field after the first jump. KEYS is reserved by emu.py.
+- translation.md (Voiced FMV): faster-whisper with the installed PyAV rejected metadata_errors. Feed decoded mono 16 kHz float samples directly.
