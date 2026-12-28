@@ -1,15 +1,17 @@
-# Reverse-engineering notes
+# RE notes
 
-One file per subsystem (text engine, pointers, compression, font, graphics). Mark every finding with how far it is
-proven, so a later session doesn't build on a guess:
+Each finding is marked **verified** (how) or **guess** (why). Check of the whole: `python -X utf8 tools/recon_check.py`.
 
-- **verified** - and how: a decoded known string, a corrupt-and-boot test, a breakpoint hit on the drawing path, a
-  passing roundtrip test. Name the test or savestate.
-- **guess** - and why it seems likely (byte pattern, another game, an earlier patch's notes). Promote it to verified
-  before code depends on it.
+- [container.md](container.md): disc files, the `CD.IMG` index, `!SD!` compression, `TISP`/TIM images, free space
+- [script.md](script.md): `SCJM` scripts, string pools, encoding, control codes, text volume, other text in the EXE
+- [text-renderer.md](text-renderer.md): BIOS kanji font, glyph lookup, blitter
+- [graphics.md](graphics.md): every Japanese element drawn as a picture or burned into a movie
 
-Addresses are for the dump in `rom.sha1` unless a note says otherwise.
+## Prior work
+No fan patch or English release found (one web search, 2026-12-28; **guess** that none exists). Official English
+spellings come from the game itself: the character cards and save screen (Ales, Kasumi, Sui) and the EXE's own
+English item list (the Option screen's "Item: English / Japanese").
 
-| File | Covers | State |
-|---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+## Tools
+`tools/cdimg.py` (list/extract), `tools/sdlz.py` (decompress), `tools/scjm.py` (script parser), `tools/tim.py`
+(images to PNG), `tools/gallery.py` (thumbnail sheets), `tools/probes/krom.lua` (font lookups).

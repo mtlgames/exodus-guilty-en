@@ -14,6 +14,9 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 ## Characters
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
+| アーレス | Ales | | official (character card, save screen) | Ares, Alies |
+| カスミ | Kasumi | | official (save screen) | |
+| スィー | Sui | | official (save screen) | Swee, Sii |
 
 ## Places
 | JP | EN | max | notes | Avoid |
