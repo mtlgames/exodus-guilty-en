@@ -1,2 +1,12 @@
 # Strings no tour can show, for tools/qa_check.py: id, reason.
 EXE_02208	Unreachable: the pointer at 0x80092278 (gp+0xD34) has no reader in the program; an empty save slot shows the picture -NO DATA- instead.
+B010_0023	Never displayed: a password the game compares with the typed word. tools/pictures.py answers types it and the game accepts it.
+B010_0024	Never displayed: a password the game compares with the typed word. tools/pictures.py answers types it and the game accepts it.
+C005_0017	Never displayed: a password the game compares with the typed word. tools/pictures.py answers types it and the game accepts it.
+C005_0018	Never displayed: a password the game compares with the typed word. tools/pictures.py answers types it and the game accepts it.
+C005_0019	Never displayed: a password the game compares with the typed word. tools/pictures.py answers types it and the game accepts it.
+C005_0020	Never displayed: a password the game compares with the typed word. tools/pictures.py answers types it and the game accepts it.
+C005_0029	Never displayed: a password the game compares with the typed word. tools/pictures.py answers types it and the game accepts it.
+C005_0030	Never displayed: a password the game compares with the typed word. tools/pictures.py answers types it and the game accepts it.
+C005_0039	Never displayed: a password the game compares with the typed word. tools/pictures.py answers types it and the game accepts it.
+C005_0040	Never displayed: a password the game compares with the typed word. tools/pictures.py answers types it and the game accepts it.

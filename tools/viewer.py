@@ -12,6 +12,7 @@ import functools
 import hashlib
 import re
 import shutil
+import struct
 import subprocess
 import sys
 
@@ -134,7 +135,7 @@ class Scene:
                     first.setdefault(a[1], pos)
         todo = [i for i in own if self.box[i] in ("dialogue", "book", "choice") and self.text[i] != "" or self.box[i] == "choice"]
         opened = [i for i in todo if self.box[i] != "choice" and not self.closed(i)]
-        seen, out = set(), []
+        seen, out, menus = set(), [], []
         for i in opened + todo:
             pos = first[i]
             if pos in seen:
@@ -145,9 +146,11 @@ class Scene:
                 raw = self.script.data[pos:following].hex()
                 seen.add(pos)
                 if op == CHOICE:
-                    run.append((args[0][1], raw, "menu", pos))
+                    (version, texts), *more = menu_passes(bytes.fromhex(raw))
+                    run.append((texts[0], version.hex(), "menu", pos))
                     if len(run) > 1:  # a choice leaves the open page on screen
                         run.append((None, *WAIT, 0))
+                    menus += [[(t[0], v.hex(), "menu", pos)] for v, t in more]
                     break
                 index = args[0][1]
                 run.append((index, raw, "text", pos))
@@ -157,6 +160,7 @@ class Scene:
             else:
                 run.append((None, *WAIT, 0))
             out.append(run)
+        out += menus
         for i in own:  # the script's own place labels, last: 0x8F brings the hidden label back
             if self.box[i] == "location" and i in self.labels:
                 out.append([(None, "8f00", "show", 0), (i, self.labels[i], "label", 0), (None, "5d022800", "pause", 0)])
@@ -166,6 +170,47 @@ class Scene:
         page = Pages()
         page.print(self.text[index], [""] * 40)
         return not page.cells and (page.row, page.col) == (0, 0)
+
+
+def menu_passes(raw):
+    """[(instruction, [text indices on screen])]: a choice instruction (bytes) in the versions that together show every answer.
+
+    It holds a counted list of answers, then one more counted list per answer, its submenu. An answer is four u16: text
+    index, then 0x24, a flag and the value the flag needs, or three zeros when it is always there. Answers with opposite
+    values never meet in the game, so there is a pass per value; the viewer opens the submenu of the first answer on
+    screen only, so there is a pass per submenu, without the answers above its own."""
+    words = list(struct.unpack(f"<{len(raw) // 2}H", raw))
+    at, lists = 1, []
+
+    def read():
+        nonlocal at
+        count, at = words[at], at + 1
+        lists.append([tuple(words[at + 4 * i:at + 4 * i + 4]) for i in range(count)])
+        at += 4 * count
+    read()
+    for _ in lists[0]:
+        read()
+    if at != len(words):
+        raise ValueError(f"not a choice list: {raw.hex()}")
+    values = sorted({a[3] for x in lists for a in x if a[1]}) or [0]
+    openers = [k for k, sub in enumerate(lists[1:]) if sub]
+    out = []
+    for value in values:
+        for first in sorted({0, *openers}):
+            new, shown = [words[0]], []
+            for n, answers in enumerate(lists):
+                new.append(len(answers))
+                for k, (text, kind, flag, need) in enumerate(answers):
+                    there = (not kind or need == value) and (n > 0 or k >= first)
+                    new += [text, 0, 0, 0] if there else [text, 0x24, flag or 0x2001, 1]  # the warp's flags are all 0
+                    if there:
+                        shown.append((n, k, text))
+            top = min((k for n, k, _ in shown if n == 0), default=None)
+            texts = [t for n, k, t in shown if n in (0, top + 1)] if top is not None else []
+            version = struct.pack(f"<{len(new)}H", *new)
+            if texts and version not in [v for v, _ in out]:
+                out.append((version, texts))
+    return out
 
 
 def font(exe):
@@ -322,13 +367,13 @@ def play(scene, programs, folder):
     if code:
         print(f"{scene.name}: emulator exit {code}: {(folder / 'emu.log').read_text('utf8', 'replace')[-300:]}")
         return code
-    # menus: the list's own numbers for every entry a menu holds
+    # menus: the list's own numbers for every answer that was on screen
     with (folder / "log.txt").open("a", encoding="utf8") as log:
         for p in programs:
-            for index, _, kind, pos in p:
+            for _, raw, kind, pos in p:
                 if kind == "menu":
-                    for a in scene.code[pos][2]:
-                        log.write(f"TEXT {count[owners[a[1]]]:x}\n")
+                    for text in dict(menu_passes(scene.script.data[pos:scene.code[pos][3]]))[bytes.fromhex(raw)]:
+                        log.write(f"TEXT {count[owners[text]]:x}\n")
     return 0
 
 

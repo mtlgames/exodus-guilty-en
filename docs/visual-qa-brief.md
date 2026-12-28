@@ -27,6 +27,8 @@ Standing non-bugs, `ok`:
   does that. Speaker and picture never match;
 - `scene/` sheets: each tile is the first moment of a scene the debug warp jumped to. The same stone gate stays behind when
   the scene has not drawn its own picture yet, and a scene that starts without talk shows no text box;
+- `scene/` sheets, dark screens with "ADV:NOT FOUND IDO", "FILE NOT FOUND:CHAR00.CHG" or "RET_STACK UNDER FLOW": helper scripts that
+  play never starts by themselves. The Japanese disc shows the same messages (compared, all seven);
 - a page that ends mid-sentence with "..." or "--" and goes on in the next tile, and pages split at a clause because the
   sentence is longer than three rows;
 - the same line shown twice in a row on a `text/` sheet: the page waits for a button and then more text joins it, or two
@@ -42,6 +44,9 @@ Standing non-bugs, `ok`:
 - spoken style, settled in the text phases: comma splices ("Never mind that, we have to go"), "There's" with a plural,
   sentence fragments, French words without accents (Reina; the font is ASCII), commas and periods outside a closing quote,
   "*Sigh*", `!?` for a shouted question;
+- as in the Japanese: longer rows of dots ("......", the growing dots in `text/b465`), "SOMEDAY..", "co! op! er! A! tion!", an empty
+  page in `text/b_start`, "ancient pact" beside "covenant" (two Japanese words); "let's us" (Titi's speech), "Kyuu..." (`text/c320`), "Sui... san..." (a pause, `text/c750`), Watts's "great big cell phone" (Kasumi
+  explains on the next page that it is a radio);
 - "water priest" said of Aqua by people who have not met her (she is revealed later); "black door"; "Uu-shama" (Ii's lisp);
   "Laily" said by Tatsuta or Ina (others remark on it); "milkmaid" and "four-eyed frog" (nicknames);
 - `text/b050` weights such as "0 kg" or "0.0 kg": a variable, 0 in the viewer; `text/select`: a developer's test menu;

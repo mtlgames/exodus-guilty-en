@@ -26,6 +26,14 @@ def test_cursor_carries_between_records_until_a_clear():
     assert walk("3b02 0000 3b02 0100", first + rb"\n", second) == {}
 
 
+def test_a_choice_does_not_clear_the_page():
+    assert walk("3b02 0000 6700 0000 3b02 0100", rb"one\ntwo\nthree\n", rb"four\c") == {1: {"below the box"}}
+
+
+def test_japanese_counts_two_cells_a_character():
+    assert insert_check.half_cells("あa\\i12\\c") == "##a\\i12\\c"
+
+
 def test_every_branch_is_carried():
     # conditional jump over record 1: only the path through it overflows the third row
     code = "3b02 0000 0502 0600 3b02 0100 3b02 0200"

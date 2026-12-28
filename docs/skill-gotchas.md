@@ -26,3 +26,6 @@
 - emulator-qa.md (Visual QA): a translucent caption panel looked clean on the sheet but left the Japanese readable; look once with the contrast raised five times.
 - emulator-qa.md: PCSX-Redux with --debugger crawls during memory card checks; give save screens several times the frames.
 - emulator-qa.md: other projects can fill the disk for some minutes; a run that failed then says nothing about the build, so re-run it.
+- emulator-qa.md (Text coverage): a string viewer that logs every answer of a menu counts answers hidden by a story flag as shown; set the condition in the played copy and log only the answers on screen.
+- emulator-qa.md (Text coverage): passwords the player types are strings no screen shows; type each one and check that the game accepts it, then waive it with that reason.
+- pipeline.md (Checks): when a fit check gets stricter, run it on the Japanese too: a developers' menu there overflowed its box already.

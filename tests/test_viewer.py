@@ -1,4 +1,5 @@
 """tools/viewer.py: the page model and the pixel check, on a drawn page."""
+import struct
 import sys
 from pathlib import Path
 
@@ -34,7 +35,19 @@ def test_pages_split_and_items():
     assert "".join(c for c, _ in second.values()) == "Torch!"
 
 
-@pytest.mark.parametrize("shown, ok", [("Ul Arc", True), ("Ul Ar", False), ("Ul Arch", False), (None, False)])
+def test_menu_passes_show_every_answer():
+    def answer(text, need=None):
+        return struct.pack("<4H", text, *((0, 0, 0) if need is None else (0x24, 0x2001, need)))
+    lists = [[answer(1), answer(2)], [answer(3, 0), answer(4, 1)], [answer(5)]]  # answers, then a submenu for each
+    raw = struct.pack("<H", 0x67) + b"".join(struct.pack("<H", len(x)) + b"".join(x) for x in lists)
+    passes = viewer.menu_passes(raw)
+    assert [texts for _, texts in passes] == [[1, 2, 3], [2, 5], [1, 2, 4], [2, 5]]
+    assert all(len(version) == len(raw) for version, _ in passes)
+    with pytest.raises(ValueError):
+        viewer.menu_passes(raw + b"\0\0")
+
+
+@pytest.mark.parametrize("shown, ok", [("Ul Arc", True),("Ul Ar", False), ("Ul Arch", False), (None, False)])
 def test_place_label(tmp_path, shown, ok):
     path = tmp_path / "label.png"
     if shown is not None:

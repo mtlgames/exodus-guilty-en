@@ -15,6 +15,7 @@ import struct
 import subprocess
 import sys
 import tempfile
+import unicodedata
 from pathlib import Path
 
 import audit
@@ -64,6 +65,11 @@ def members(tree, exe):
             yield name, img.read(size)
 
 
+def half_cells(japanese):
+    """Japanese text for fit.walk: two letters for each full-width character, control codes kept."""
+    return fit.TOKEN.sub(lambda m: m[0] if m[1] or unicodedata.east_asian_width(m[2]) not in "WFA" else "##", japanese)
+
+
 def script_problems(name, original, built, english):
     """original, built: one decompressed script. name: "C580.SBN"."""
     want = english.script(name[:-4], original)
@@ -81,8 +87,12 @@ def script_problems(name, original, built, english):
     elif built != want:
         problems.append(f"{name}: not byte for byte the expected script")
     else:
-        for index, bad in fit.walk(y, [text.decode("cp932") for text in got]).items():
-            problems.append(f"{name[:-4]}_{index:04d}: {', '.join(sorted(bad))}")
+        found = fit.walk(y, [text.decode("cp932") for text in got])
+        # SELECT, the developers' test menu, never clears its pages: the Japanese runs out of the box at the same records
+        original_too = {i for i, bad in fit.walk(x, [half_cells(t.decode("cp932")) for _, t in x.texts()]).items()
+                        if "below the box" in bad} if found else set()
+        for index in sorted(found.keys() - original_too):
+            problems.append(f"{name[:-4]}_{index:04d}: {', '.join(sorted(found[index]))}")
     return problems
 
 

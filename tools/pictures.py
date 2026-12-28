@@ -16,6 +16,7 @@ from PIL import Image
 
 import cdimg
 import insert
+import markers
 import scjm
 import viewer
 import wrap
@@ -106,6 +107,19 @@ def log_rows():
     return path.relative_to(ROOT).as_posix()
 
 
+def answers():
+    """[(password instruction, word)] of C005, which asks every riddle: each word its instruction accepts, once."""
+    rows, out = insert.read("C005"), {}
+    texts = {r["id"]: r.get("en") for n in ("B010", "C005") for r in insert.read(n)}
+    sbn = script("C005")
+    for pos, (op, _, args, following) in sbn.code():
+        if op == 0x86:
+            for a in args:
+                row = rows[a[1]]
+                out.setdefault(texts[row.get("ref", row["id"])], sbn.data[pos:following].hex())
+    return [(op, word) for word, op in out.items()]
+
+
 def cases(disc):
     """{case: (scene, script or None, list rows or a native range, extra emulator arguments)}"""
     out = {f"card_{p.lower()}": (n.lower(), script(n), card(n, p), []) for n, p in CARDS.items()}
@@ -118,6 +132,9 @@ def cases(disc):
     if not JP:  # MOUNTAIN, the longest answer: C005_0029
         out["password"] = ("c005", script("C005"), [("860002001d001e00", 0, 0, "")], [
             "--script", "tools/debug/password.lua", "--var", "BOARD={14,16,23,15,21,0,9,15,100}"])
+        out["answers"] = ("c005", script("C005"), [(op, 0, 0, "") for op, _ in answers()], [
+            "--script", "tools/debug/password.lua", "--var", "BOARD={%s}" % ",".join(
+                ",".join(map(str, [markers.CELLS[ord(c) - 65] for c in word] + [100])) for _, word in answers())])
     for column in (0, 1):
         for part, owned, count in (("a", "0,1", 16), ("b", "2,4", 24)):
             out[f"items{column}{part}"] = ("menu_items", None, [], [
@@ -181,6 +198,8 @@ def report(name, folder, rows, want):
         problems.append("the sprites ran out: letters are missing")
     if name == "password" and not re.search(r"^\d+ answer 1$", text, re.M):
         problems.append("MOUNTAIN was not accepted")
+    if name == "answers" and (got := re.findall(r"^\d+ answer (\d)$", text, re.M)) != ["1"] * len(answers()):
+        problems.append(f"typed {[w for _, w in answers()]}, accepted {got}")
     if want and "STILLS done" not in text and name != "sumpuzzle":
         problems.append("the list did not finish")
     if not JP:
