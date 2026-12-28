@@ -2,12 +2,13 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate: script translated, reviews and story pass running. Check: `python -X utf8 tools/translate_check.py`.
-- **Done:** English for the 273 scripts and the EXE (in `script/`, checked by `tools/batches.py lint`), glossary, synopsis, scene notes
-  (`docs/story/`), 103 redrawn images (`tools/gfx.py`, `gfx/text.tsv`), 24 movie captions (`gfx/movies.tsv`).
-- **How phase 6 works:** `batches.py pairs` files are in `work/review/pNN.txt`; `tools/review.py batch|story` runs codex; read the
-  report, `tools/review_fixes.py REPORT --out F.tsv`, delete rows you reject (reason in `docs/review-waived.tsv`), `tools/repl.py F.tsv`.
-  Then `batches.py chapters`, `qa_gate.py init`, `review.py story`, `qa_gate.py verdict` per chapter, fixes the same way.
+- **Phase:** 7. Insert, fit, check: not started. Phase 6 passed (`python -X utf8 tools/translate_check.py`).
+- **Done in phase 6:** English for the 273 scripts and the EXE (in `script/`, checked by `tools/batches.py lint`), glossary, synopsis, scene
+  notes (`docs/story/`), 103 redrawn images (`tools/gfx.py`, `gfx/text.tsv`), 24 movie captions (`gfx/movies.tsv`), all 27 line reviews and
+  the 36-chapter story pass by codex, with every fix applied or ruled in `docs/review-waived.tsv`.
+- **Changing English from here on:** `tools/repl.py F.tsv` (id, old, new), then `tools/consistency.py`. The story gate goes stale for the
+  chapter you touched: rebuild with `batches.py chapters` and `qa_gate.py init`, reread the chapter's changed lines, then add its verdict to
+  `work/qa/story/verdicts/`. More reviews: `tools/review.py`, `tools/review_fixes.py REPORT --show --out F.tsv`.
 - **Earlier:** phases 0–5 passed. See `docs/re/README.md`, `docs/re/debug.md`, `docs/re/script.md`, `docs/re/text-renderer.md`.
 - **Next (phase 7):** put the English into the build. Notes gathered while translating:
   - `wrap.encode(en, box)` makes a slot's bytes; `gfx.edit(name, data)` makes an image's bytes. Neither is called by `tools/build.py` yet.

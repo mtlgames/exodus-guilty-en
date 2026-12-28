@@ -533,7 +533,7 @@
    3026
   ],
   "jp": "【ウィル】私も、ご一緒させて下さい。\\c【アーレス】ウィル‥‥君を危険にさらすわけにはいかない。\\c【ウィル】いえ。アーレスさまと一緒に行くことは、私の運命を切り開くことになるかもしれないのです。\\c【アーレス】‥‥‥‥。\\c【ウィル】私は神にそむき、もはや生きる望みがありません。\\c【アーレス】そんなことはない。おれが、そんなことはさせない。\\c【ウィル】お願いです。一緒に行かせてくれませんか。\\c【アーレス】‥‥‥‥。\\c【クエイク】いいんじゃねぇか。\\c",
-  "en": "[Will] Please let me go with you, too.\\c[Ales] Will... I can't put you in danger.\\c[Will] No. If I go with you, Ales-sama, I may yet be able to shape my own destiny.\\c[Ales] ...\\c[Will] I have turned against God, and I no longer have any hope of living.\\c[Ales] That's not true. I won't let that happen.\\c[Will] I beg you. Will you not let me go with you?\\c[Ales] ...\\c[Quake] Why not let her?\\c",
+  "en": "[Will] Please let me go with you, too.\\c[Ales] Will... I can't put you in danger.\\c[Will] No. If I go with you, Ales-sama, I may yet be able to carve out my own destiny.\\c[Ales] ...\\c[Will] I have turned against God, and I no longer have any hope of living.\\c[Ales] That's not true. I won't let that happen.\\c[Will] I beg you. Will you not let me go with you?\\c[Ales] ...\\c[Quake] Why not let her?\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -690,7 +690,7 @@
    3318
   ],
   "jp": "\\b1【クエイク】《たぶん、おめぇ、殺されるぜ。》\\b0\\c\\b1【フレア】《ざれごとを。》\\b0\\c\\b1【クエイク】《そうかい。おれはいちおう、忠告したぜ‥‥。》\\b0\\c",
-  "en": "\\b1[Quake] <I reckon you're gonna get yourself killed.>\\b0\\c\\b1[Flare] <Nonsense.>\\b0\\c\\b1[Quake] <That so? Well, don't say I didn't warn ya...>\\b0\\c",
+  "en": "\\b1[Quake] <Odds are you're gonna get yourself killed.>\\b0\\c\\b1[Flare] <Nonsense.>\\b0\\c\\b1[Quake] <That so? Well, I warned ya...>\\b0\\c",
   "max": null,
   "status": "done",
   "notes": ""
