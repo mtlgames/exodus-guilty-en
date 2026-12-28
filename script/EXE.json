@@ -8,9 +8,9 @@
   ],
   "size": 100,
   "jp": "ゲーム中に登場するアイテムを、\\n日本語表記（Japanese)、\\n英語表記(English)のどちらかに設定します。",
-  "en": "",
+  "en": "Choose how item names are written: as in this translation (Japanese) or as the original game's own English names (English).",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -22,9 +22,9 @@
   ],
   "size": 80,
   "jp": "メッセージの表示スピードを設定します。\\n３で最速、１でゆっくりと表示します。",
-  "en": "",
+  "en": "Set the speed at which messages appear.\\n3 is the fastest and 1 is the slowest.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -36,9 +36,9 @@
   ],
   "size": 116,
   "jp": "ゲーム中に鳴る効果音（ＳＥ）の有無を設定します。\\nＯＮで効果音がなります。\\nＯＦＦでは一切の効果音がなりません。",
-  "en": "",
+  "en": "Turn the game's sound effects (SE) on or off.\\nON plays them. OFF silences all of them.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,9 +50,9 @@
   ],
   "size": 84,
   "jp": "音楽を、ＳＴＥＲＥＯ（ステレオ）、\\nＭＯＮＯ（モノラル）のどちらかに設定します。",
-  "en": "",
+  "en": "Set the music to STEREO or MONO.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -64,9 +64,9 @@
   ],
   "size": 68,
   "jp": "ＢＧＭのボリュームを設定します。\\n３で最大、１で最小になります。",
-  "en": "",
+  "en": "Set the volume of the background music.\\n3 is the loudest and 1 is the quietest.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,9 +80,9 @@
   ],
   "size": 16,
   "jp": "プロローグ終了",
-  "en": "",
+  "en": "Prologue Clear",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,9 +94,9 @@
   ],
   "size": 28,
   "jp": "Ｃａｎ’ｔ　ｓｅｌｅｃｔ",
-  "en": "",
+  "en": "Can't select",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,9 +123,9 @@
   ],
   "size": 12,
   "jp": "水声の書",
-  "en": "",
+  "en": "Book of Waters",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_013E4"
  },
@@ -153,9 +153,9 @@
   ],
   "size": 12,
   "jp": "砂塵の書",
-  "en": "",
+  "en": "Book of Sands",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_01404"
  },
@@ -183,9 +183,9 @@
   ],
   "size": 12,
   "jp": "征嵐の書",
-  "en": "",
+  "en": "Book of Storms",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_01420"
  },
@@ -213,9 +213,9 @@
   ],
   "size": 12,
   "jp": "紫の短剣",
-  "en": "",
+  "en": "Violet Dagger",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_01438"
  },
@@ -243,9 +243,9 @@
   ],
   "size": 12,
   "jp": "漆黒の短剣",
-  "en": "",
+  "en": "Ebony Dagger",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_01454"
  },
@@ -273,9 +273,9 @@
   ],
   "size": 12,
   "jp": "褐色の短剣",
-  "en": "",
+  "en": "Umber Dagger",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_01470"
  },
@@ -303,9 +303,9 @@
   ],
   "size": 16,
   "jp": "エクソダスの書",
-  "en": "",
+  "en": "Book of Exodus",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_0148C"
  },
@@ -333,9 +333,9 @@
   ],
   "size": 12,
   "jp": "獅子の紋章",
-  "en": "",
+  "en": "Lion Crest",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_014AC"
  },
@@ -363,9 +363,9 @@
   ],
   "size": 12,
   "jp": "虎の紋章",
-  "en": "",
+  "en": "Tiger Crest",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_014C4"
  },
@@ -393,9 +393,9 @@
   ],
   "size": 12,
   "jp": "ウィルの鍵",
-  "en": "",
+  "en": "Key of Will",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_014DC"
  },
@@ -423,9 +423,9 @@
   ],
   "size": 12,
   "jp": "世界地図",
-  "en": "",
+  "en": "World Map",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_014F4"
  },
@@ -453,9 +453,9 @@
   ],
   "size": 20,
   "jp": "壊れたメダリオン",
-  "en": "",
+  "en": "Broken Medallion",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_0150C"
  },
@@ -483,9 +483,9 @@
   ],
   "size": 12,
   "jp": "火炎の書",
-  "en": "",
+  "en": "Book of Flames",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_01534"
  },
@@ -513,9 +513,9 @@
   ],
   "size": 12,
   "jp": "悪魔の杖",
-  "en": "",
+  "en": "Staff of the Devil",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_01550"
  },
@@ -558,9 +558,9 @@
   ],
   "size": 20,
   "jp": "スルーファウンド",
-  "en": "",
+  "en": "Through-Found",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_01574"
  },
@@ -588,9 +588,9 @@
   ],
   "size": 16,
   "jp": "ナイトビジョン",
-  "en": "",
+  "en": "Night Vision",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_01598"
  },
@@ -618,9 +618,9 @@
   ],
   "size": 16,
   "jp": "チタンワイヤー",
-  "en": "",
+  "en": "Titanium Wire",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_015B4"
  },
@@ -648,9 +648,9 @@
   ],
   "size": 16,
   "jp": "アクアラング",
-  "en": "",
+  "en": "Aqualung",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_015D0"
  },
@@ -678,9 +678,9 @@
   ],
   "size": 24,
   "jp": "ウォーターグライダー",
-  "en": "",
+  "en": "Water Glider",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_015EC"
  },
@@ -708,9 +708,9 @@
   ],
   "size": 16,
   "jp": "ハンドライト",
-  "en": "",
+  "en": "Hand Light",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_01614"
  },
@@ -738,9 +738,9 @@
   ],
   "size": 16,
   "jp": "セブンファイブ",
-  "en": "",
+  "en": "Seven-Five",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_01630"
  },
@@ -768,9 +768,9 @@
   ],
   "size": 12,
   "jp": "縮小地図",
-  "en": "",
+  "en": "Reduced Map",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_01650"
  },
@@ -783,9 +783,9 @@
   ],
   "size": 12,
   "jp": "たいまつ",
-  "en": "",
+  "en": "Torch",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_8207C"
  },
@@ -813,9 +813,9 @@
   ],
   "size": 12,
   "jp": "海辺の石",
-  "en": "",
+  "en": "Beach Stone",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_01678"
  },
@@ -843,9 +843,9 @@
   ],
   "size": 16,
   "jp": "紋章のことわり",
-  "en": "",
+  "en": "Truth of the Emblem",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_01690"
  },
@@ -873,9 +873,9 @@
   ],
   "size": 24,
   "jp": "かしの木のつぼ（炎）",
-  "en": "",
+  "en": "Oak Pot (Flame)",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_016B0"
  },
@@ -903,9 +903,9 @@
   ],
   "size": 16,
   "jp": "かしの木のつぼ",
-  "en": "",
+  "en": "Oak Pot",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_016D8"
  },
@@ -948,9 +948,9 @@
   ],
   "size": 20,
   "jp": "妖鳥のメダリオン",
-  "en": "",
+  "en": "Demon Bird Medallion",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_01704"
  },
@@ -978,9 +978,9 @@
   ],
   "size": 20,
   "jp": "降魔剣エクソシズム",
-  "en": "",
+  "en": "Demon Blade Exorcism",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_01728"
  },
@@ -1008,9 +1008,9 @@
   ],
   "size": 12,
   "jp": "月の輝き",
-  "en": "",
+  "en": "Light of the Moon",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_01750"
  },
@@ -1038,9 +1038,9 @@
   ],
   "size": 12,
   "jp": "太陽の炎",
-  "en": "",
+  "en": "Flame of the Sun",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_0176C"
  },
@@ -1068,9 +1068,9 @@
   ],
   "size": 12,
   "jp": "６番ダミー",
-  "en": "",
+  "en": "Dummy No. 6",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_01788"
  },
@@ -1113,9 +1113,9 @@
   ],
   "size": 20,
   "jp": "サラマンダーリング",
-  "en": "",
+  "en": "Salamander Ring",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_017AC"
  },
@@ -1143,9 +1143,9 @@
   ],
   "size": 20,
   "jp": "天空のアミュレット",
-  "en": "",
+  "en": "Amulet of the Sky",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_017D0"
  },
@@ -1173,9 +1173,9 @@
   ],
   "size": 16,
   "jp": "巨人のハンマー",
-  "en": "",
+  "en": "Giant's Hammer",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_017F0"
  },
@@ -1203,9 +1203,9 @@
   ],
   "size": 20,
   "jp": "ブルーダイアモンド",
-  "en": "",
+  "en": "Blue Diamond",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_01810"
  },
@@ -1233,9 +1233,9 @@
   ],
   "size": 20,
   "jp": "アブラームの絵日記",
-  "en": "",
+  "en": "Abrahm's Diary",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_01834"
  },
@@ -1248,9 +1248,9 @@
   ],
   "size": 12,
   "jp": "　スィー",
-  "en": "",
+  "en": "  Sui",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1262,9 +1262,9 @@
   ],
   "size": 12,
   "jp": "　カスミ",
-  "en": "",
+  "en": " Kasumi",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1276,9 +1276,9 @@
   ],
   "size": 12,
   "jp": "アーレス",
-  "en": "",
+  "en": "Ales",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1290,9 +1290,9 @@
   ],
   "size": 60,
   "jp": "－－　－－－－－－－　－－－－－－－－－－－　－－：－－",
-  "en": "",
+  "en": "--  -------  -----------  --:--",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1304,9 +1304,9 @@
   ],
   "size": 28,
   "jp": "ＥＧ（０）　%s%s　%s　%s　",
-  "en": "",
+  "en": "E.G. (00) %s%s %s %s ",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1318,9 +1318,9 @@
   ],
   "size": 96,
   "jp": "メモリーカードがセットされていません\\nメモリーカードを\\nメモリーカード差込口にいれてください",
-  "en": "",
+  "en": "No Memory Card is inserted. Please insert a Memory Card into a Memory Card slot.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1332,9 +1332,9 @@
   ],
   "size": 52,
   "jp": "メモリーカードが壊れています。\\n交換してください",
-  "en": "",
+  "en": "This Memory Card is damaged. Please use a different one.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1346,9 +1346,9 @@
   ],
   "size": 80,
   "jp": "メモリーカードが初期化されていません\\n他のメモリーカードをセットしてください",
-  "en": "",
+  "en": "This Memory Card is not formatted. Please insert a different Memory Card.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1360,9 +1360,9 @@
   ],
   "size": 132,
   "jp": "メモリーカードが初期化されていません\\n初期化する時はスタートボタンを押してください\\n初期化したくない時は×ボタンを押してください",
-  "en": "",
+  "en": "This Memory Card is not formatted.\\nPress the START button to format it.\\nPress the X button if you do not want to.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1374,9 +1374,9 @@
   ],
   "size": 72,
   "jp": "メモリーカードを初期化しています\\nメモリーカードを抜かないでください",
-  "en": "",
+  "en": "Formatting the Memory Card.\\nDo not remove the Memory Card.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1388,9 +1388,9 @@
   ],
   "size": 48,
   "jp": "メモリーカードの初期化が\\n正常に終了しました",
-  "en": "",
+  "en": "The Memory Card was formatted successfully.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1402,9 +1402,9 @@
   ],
   "size": 40,
   "jp": "メモリーカードの初期化に\\n失敗しました",
-  "en": "",
+  "en": "Failed to format the Memory Card.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1416,9 +1416,9 @@
   ],
   "size": 28,
   "jp": "メモリーカードがありません",
-  "en": "",
+  "en": "There is no Memory Card.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1430,9 +1430,9 @@
   ],
   "size": 48,
   "jp": "メモリーカードの初期化に\\n失敗しました（未知）",
-  "en": "",
+  "en": "Failed to format the Memory Card (unknown).",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1444,9 +1444,9 @@
   ],
   "size": 116,
   "jp": "空きブロックが足りません\\n別のメモリーカードをセットするか、\\nメモリーカード管理画面で不要データを消してください",
-  "en": "",
+  "en": "Not enough free blocks. Insert a different Memory Card, or delete data you do not need on the Memory Card screen.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1458,9 +1458,9 @@
   ],
   "size": 36,
   "jp": "メモリーカードを調べています・・・",
-  "en": "",
+  "en": "Checking the Memory Card...",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1472,9 +1472,9 @@
   ],
   "size": 68,
   "jp": "エラーが発生しました\\nもう一度、メモリーカードを調べています・・・",
-  "en": "",
+  "en": "An error occurred.\\nChecking the Memory Card again...",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1486,9 +1486,9 @@
   ],
   "size": 72,
   "jp": "メモリーカードにセーブしています\\nメモリーカードを抜かないでください",
-  "en": "",
+  "en": "Saving to the Memory Card.\\nDo not remove the Memory Card.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1500,9 +1500,9 @@
   ],
   "size": 72,
   "jp": "メモリーカードからロードしています\\nメモリーカードを抜かないでください",
-  "en": "",
+  "en": "Loading from the Memory Card.\\nDo not remove the Memory Card.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1514,9 +1514,9 @@
   ],
   "size": 76,
   "jp": "メモリーカードからデータを消しています\\nメモリーカードを抜かないでください",
-  "en": "",
+  "en": "Deleting data from the Memory Card.\\nDo not remove the Memory Card.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1528,9 +1528,9 @@
   ],
   "size": 36,
   "jp": "正常にデータセーブが終了しました",
-  "en": "",
+  "en": "The data was saved successfully.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1542,9 +1542,9 @@
   ],
   "size": 28,
   "jp": "データセーブに失敗しました",
-  "en": "",
+  "en": "Failed to save the data.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1556,9 +1556,9 @@
   ],
   "size": 36,
   "jp": "正常にデータロードが終了しました",
-  "en": "",
+  "en": "The data was loaded successfully.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1570,9 +1570,9 @@
   ],
   "size": 28,
   "jp": "データロードに失敗しました",
-  "en": "",
+  "en": "Failed to load the data.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1584,9 +1584,9 @@
   ],
   "size": 52,
   "jp": "データロードに失敗しました\\nデータが壊れています",
-  "en": "",
+  "en": "Failed to load the data.\\nThe data is corrupted.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1598,9 +1598,9 @@
   ],
   "size": 44,
   "jp": "メモリーカードがフォーマットされていません",
-  "en": "",
+  "en": "This Memory Card is not formatted.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1612,9 +1612,9 @@
   ],
   "size": 28,
   "jp": "すでにファイルが存在します",
-  "en": "",
+  "en": "The file already exists.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1626,9 +1626,9 @@
   ],
   "size": 136,
   "jp": "空きブロックが不足しています。セーブできません\\n別のメモリーカードをセットするか\\nメモリーカード管理画面で不要なデータを消してください",
-  "en": "",
+  "en": "Not enough free blocks to save. Insert a different Memory Card, or delete data you do not need on the Memory Card screen.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1640,9 +1640,9 @@
   ],
   "size": 40,
   "jp": "新しいメモリーカードが見つかりました",
-  "en": "",
+  "en": "A new Memory Card was found.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1654,9 +1654,9 @@
   ],
   "size": 28,
   "jp": "ファイルがみつかりません",
-  "en": "",
+  "en": "The file was not found.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1668,9 +1668,9 @@
   ],
   "size": 16,
   "jp": "未知のエラー",
-  "en": "",
+  "en": "Unknown error",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1683,9 +1683,9 @@
   ],
   "size": 48,
   "jp": "メモリーカード差込口１{lf}メモリーカード差込口２{lf}",
-  "en": "",
+  "en": "Memory Card slot 1{lf}Memory Card slot 2{lf}",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1698,9 +1698,9 @@
   ],
   "size": 36,
   "jp": "メモリーカードを調べています・・",
-  "en": "",
+  "en": "Checking the Memory Card...",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1712,9 +1712,9 @@
   ],
   "size": 20,
   "jp": "書き込み中・・・",
-  "en": "",
+  "en": "Writing...",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1726,9 +1726,9 @@
   ],
   "size": 16,
   "jp": "書き込み終了",
-  "en": "",
+  "en": "Writing finished",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1740,9 +1740,9 @@
   ],
   "size": 24,
   "jp": "ファイルがありません",
-  "en": "",
+  "en": "There is no file.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1754,9 +1754,9 @@
   ],
   "size": 20,
   "jp": "読み込み中・・・",
-  "en": "",
+  "en": "Reading...",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1768,9 +1768,9 @@
   ],
   "size": 16,
   "jp": "読み込み終了",
-  "en": "",
+  "en": "Reading finished",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1784,9 +1784,9 @@
   ],
   "size": 12,
   "jp": "プロローグ",
-  "en": "",
+  "en": "Prologue",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "Three fixed 11-byte copies including NUL. Check code before expanding."
  },
  {
@@ -1798,9 +1798,9 @@
   ],
   "size": 20,
   "jp": "マップがありません",
-  "en": "",
+  "en": "You do not have a map.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1812,9 +1812,9 @@
   ],
   "size": 48,
   "jp": "青い表紙に、水をあらわす紋章が記された預言書。",
-  "en": "",
+  "en": "A prophecy, blue-bound, with the crest of water.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1826,9 +1826,9 @@
   ],
   "size": 48,
   "jp": "黄色がかった表紙に、砂の紋章が記された預言書。",
-  "en": "",
+  "en": "A prophecy, yellowish, with the crest of sand.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1840,9 +1840,9 @@
   ],
   "size": 48,
   "jp": "緑の表紙に、風をあらわす紋章が記された預言書。",
-  "en": "",
+  "en": "A prophecy, green-bound, with the crest of wind.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1854,9 +1854,9 @@
   ],
   "size": 48,
   "jp": "王家の紋章が彫られた短剣。紫の扉を開けられる。",
-  "en": "",
+  "en": "Bears the royal crest. Opens violet doors.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1868,9 +1868,9 @@
   ],
   "size": 52,
   "jp": "王家の紋章が彫られた短剣。漆黒の扉を開けられる。",
-  "en": "",
+  "en": "Bears the royal crest. Opens ebony doors.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1882,9 +1882,9 @@
   ],
   "size": 52,
   "jp": "王家の紋章が彫られた短剣。褐色の扉を開けられる。",
-  "en": "",
+  "en": "Bears the royal crest. Opens umber doors.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1896,9 +1896,9 @@
   ],
   "size": 48,
   "jp": "獅子が彫られた六角形の紋章。ある場所を開く鍵。",
-  "en": "",
+  "en": "A hexagonal lion crest. A key to a certain spot.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1910,9 +1910,9 @@
   ],
   "size": 52,
   "jp": "虎が彫られた六角形をした紋章。ある場所を開く鍵。",
-  "en": "",
+  "en": "A hexagonal tiger crest. A key to some place.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1924,9 +1924,9 @@
   ],
   "size": 48,
   "jp": "伝説の女神の像が彫られた鍵。知識の扉を開く。",
-  "en": "",
+  "en": "Goddess-carved key to the Door of Knowledge.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1938,9 +1938,9 @@
   ],
   "size": 52,
   "jp": "人類が僅かに生き残っている地域をあらわした地図。",
-  "en": "",
+  "en": "Shows the few lands where humanity survives.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1952,9 +1952,9 @@
   ],
   "size": 36,
   "jp": "風化して、ボロボロのメダリオン。",
-  "en": "",
+  "en": "A weathered, crumbling medallion.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1966,9 +1966,9 @@
   ],
   "size": 48,
   "jp": "紅い表紙に、炎をあらわす紋章が記された預言書。",
-  "en": "",
+  "en": "A prophecy, red-bound, with the crest of fire.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1980,9 +1980,9 @@
   ],
   "size": 12,
   "jp": "悪魔の杖。",
-  "en": "",
+  "en": "The staff of the devil.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1994,9 +1994,9 @@
   ],
   "size": 12,
   "jp": "神の杖。",
-  "en": "",
+  "en": "The staff of God.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2008,9 +2008,9 @@
   ],
   "size": 44,
   "jp": "地中やカベの中を分析できる装置。１億円。",
-  "en": "",
+  "en": "Scans ground and walls. 100 million yen.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2022,9 +2022,9 @@
   ],
   "size": 44,
   "jp": "暗い場所でも見られる暗視装置。通信機能付。",
-  "en": "",
+  "en": "Lets you see in the dark. Has a built-in radio.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2036,9 +2036,9 @@
   ],
   "size": 48,
   "jp": "チタン合金が格子状に配列された強力なワイヤー。",
-  "en": "",
+  "en": "Powerful wire of latticed titanium alloy.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2050,9 +2050,9 @@
   ],
   "size": 52,
   "jp": "水中眼鏡、軽量ボンベ、足ヒレからなる３点セット。",
-  "en": "",
+  "en": "A set of goggles, light air tanks and flippers.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2064,9 +2064,9 @@
   ],
   "size": 52,
   "jp": "嵐がきても沈まない。水辺の必需品の携帯用ボート。",
-  "en": "",
+  "en": "A portable boat no storm can sink.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2078,9 +2078,9 @@
   ],
   "size": 48,
   "jp": "指向性が高く、通常のサーチライトの５倍の明度。",
-  "en": "",
+  "en": "A narrow beam, five times a usual searchlight.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2092,9 +2092,9 @@
   ],
   "size": 44,
   "jp": "貫通力の高い弾丸を発射できる強力な拳銃。",
-  "en": "",
+  "en": "A powerful pistol with armor-piercing rounds.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2106,9 +2106,9 @@
   ],
   "size": 40,
   "jp": "メルカトル図法にもとづく精巧な地図。",
-  "en": "",
+  "en": "A detailed map in Mercator projection.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2120,9 +2120,9 @@
   ],
   "size": 48,
   "jp": "火をつけられる。暗いところへ行くときの必需品。",
-  "en": "",
+  "en": "Can be lit. A must for going into dark places.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2134,9 +2134,9 @@
   ],
   "size": 28,
   "jp": "墓石の材料となる石。重い。",
-  "en": "",
+  "en": "Stone for making gravestones. Heavy.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2148,9 +2148,9 @@
   ],
   "size": 44,
   "jp": "この世が支配される４つの元素に関する記述。",
-  "en": "",
+  "en": "On the four elements that rule this world.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2162,9 +2162,9 @@
   ],
   "size": 36,
   "jp": "つぼの中に、熔岩がつまっている。",
-  "en": "",
+  "en": "The pot is filled with lava.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2176,9 +2176,9 @@
   ],
   "size": 40,
   "jp": "かしの木でできたつぼ。中は意外に広い。",
-  "en": "",
+  "en": "A pot made of oak. Surprisingly roomy.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2190,9 +2190,9 @@
   ],
   "size": 52,
   "jp": "これをかかげればどのようなめくらましも見破れる。",
-  "en": "",
+  "en": "Raised high, it sees through any illusion.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2204,9 +2204,9 @@
   ],
   "size": 48,
   "jp": "聖獣が彫られたメダリオン。これを使うと‥‥。",
-  "en": "",
+  "en": "Engraved with a sacred beast. When used...",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2218,9 +2218,9 @@
   ],
   "size": 48,
   "jp": "神よりさずけられる、美しくも魔性をおびた剣。",
-  "en": "",
+  "en": "A beautiful but bewitched blade, granted by God.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2232,9 +2232,9 @@
   ],
   "size": 48,
   "jp": "月の模様が彫られた石。何かを開ける鍵となる。",
-  "en": "",
+  "en": "A stone carved with the moon. Unlocks something.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2246,9 +2246,9 @@
   ],
   "size": 48,
   "jp": "太陽の模様が彫られた石。何かを開ける鍵となる。",
-  "en": "",
+  "en": "A stone carved with the sun. Unlocks something.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2260,9 +2260,9 @@
   ],
   "size": 48,
   "jp": "蛇が絡み合った彫刻の鍵。ある場所で使うと‥‥。",
-  "en": "",
+  "en": "A key of entwined snakes. Used in one place...",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2274,9 +2274,9 @@
   ],
   "size": 48,
   "jp": "炎をまとう聖獣、サラマンダーの形をした指輪。",
-  "en": "",
+  "en": "A ring shaped like the fiery beast Salamander.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2288,9 +2288,9 @@
   ],
   "size": 40,
   "jp": "風の力をしたがえる、レリーフ調の護符。",
-  "en": "",
+  "en": "A charm in relief that commands the wind.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2302,9 +2302,9 @@
   ],
   "size": 48,
   "jp": "大地の力を操る、巨人の骨を加工したハンマー。",
-  "en": "",
+  "en": "Made of giant's bone, it wields the earth.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2316,9 +2316,9 @@
   ],
   "size": 48,
   "jp": "青白い輝きをはなつ宝石。アクアの助言が聞ける。",
-  "en": "",
+  "en": "A pale blue gem. Lets you hear Aqua's advice.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2330,9 +2330,9 @@
   ],
   "size": 48,
   "jp": "亡き英雄アブラームの絵日記。正確な縮小地図。",
-  "en": "",
+  "en": "The late hero Abrahm's diary. An accurate map.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2344,9 +2344,9 @@
   ],
   "size": 40,
   "jp": "使用できるアイテムはひとつもありません",
-  "en": "",
+  "en": "You have no items that can be used.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2358,9 +2358,9 @@
   ],
   "size": 60,
   "jp": " キャンセル{lf} 主人公変更{lf} 　セーブ{lf} 　ロード{lf}ＯＰＴＩＯＮ{lf}",
-  "en": "",
+  "en": "  Cancel{lf}Change Hero{lf}   Save{lf}   Load{lf}  Options{lf}",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2373,9 +2373,9 @@
   ],
   "size": 20,
   "jp": "   決定{lf}キャンセル{lf}",
-  "en": "",
+  "en": " Confirm{lf} Cancel{lf}",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2388,9 +2388,9 @@
   ],
   "size": 36,
   "jp": "入力をあきらめる{lf}　もう一度入力{lf}",
-  "en": "",
+  "en": " Give up{lf}Try again{lf}",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2402,9 +2402,9 @@
   ],
   "size": 32,
   "jp": "この時代を始める{lf}   キャンセル{lf}",
-  "en": "",
+  "en": "Begin this era{lf}    Cancel{lf}",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2416,9 +2416,9 @@
   ],
   "size": 28,
   "jp": "Ｃａｎ’ｔ　ｓｅｌｅｃｔ",
-  "en": "",
+  "en": "Can't select",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2430,9 +2430,9 @@
   ],
   "size": 16,
   "jp": "プロローグ終了",
-  "en": "",
+  "en": "Prologue Clear",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2444,9 +2444,9 @@
   ],
   "size": 12,
   "jp": "プロローグ",
-  "en": "",
+  "en": "Prologue",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2458,9 +2458,9 @@
   ],
   "size": 12,
   "jp": "迷いの森",
-  "en": "",
+  "en": "Wandering Woods",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2472,9 +2472,9 @@
   ],
   "size": 16,
   "jp": "墓地・地下通路",
-  "en": "",
+  "en": "Underground Cemetery",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2486,9 +2486,9 @@
   ],
   "size": 12,
   "jp": "風の聖地",
-  "en": "",
+  "en": "Holy Land of Wind",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2500,9 +2500,9 @@
   ],
   "size": 12,
   "jp": "風のほこら",
-  "en": "",
+  "en": "Shrine of Wind",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2514,9 +2514,9 @@
   ],
   "size": 12,
   "jp": "飛行場付近",
-  "en": "",
+  "en": "Near the Airfield",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2528,9 +2528,9 @@
   ],
   "size": 16,
   "jp": "聖地ラ・ムー",
-  "en": "",
+  "en": "Sanctuary of La Mu",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2542,9 +2542,9 @@
   ],
   "size": 12,
   "jp": "聖者の墓地",
-  "en": "",
+  "en": "Cemetery of the Saints",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2556,9 +2556,9 @@
   ],
   "size": 12,
   "jp": "水の聖地",
-  "en": "",
+  "en": "Holy Land of Water",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2570,9 +2570,9 @@
   ],
   "size": 12,
   "jp": "神の聖地",
-  "en": "",
+  "en": "Holy Land of God",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2584,9 +2584,9 @@
   ],
   "size": 12,
   "jp": "砂の聖地",
-  "en": "",
+  "en": "Holy Land of Sand",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2598,9 +2598,9 @@
   ],
   "size": 12,
   "jp": "砂の神殿",
-  "en": "",
+  "en": "Temple of Sand",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2612,9 +2612,9 @@
   ],
   "size": 12,
   "jp": "居住エリア",
-  "en": "",
+  "en": "Living Quarters",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2626,9 +2626,9 @@
   ],
   "size": 16,
   "jp": "旧首都・ザール",
-  "en": "",
+  "en": "Old Capital Saar",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2640,9 +2640,9 @@
   ],
   "size": 12,
   "jp": "外国人墓地",
-  "en": "",
+  "en": "Foreigners' Cemetery",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2654,9 +2654,9 @@
   ],
   "size": 12,
   "jp": "火の聖地",
-  "en": "",
+  "en": "Holy Land of Fire",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2668,9 +2668,9 @@
   ],
   "size": 12,
   "jp": "遺跡付近",
-  "en": "",
+  "en": "Near the Ruins",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2682,9 +2682,9 @@
   ],
   "size": 16,
   "jp": "ヴィレッジ地方",
-  "en": "",
+  "en": "Village Region",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2696,9 +2696,9 @@
   ],
   "size": 20,
   "jp": "ヴィレッジ・ギルド",
-  "en": "",
+  "en": "Village Guild",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2710,9 +2710,9 @@
   ],
   "size": 20,
   "jp": "メイルストローム",
-  "en": "",
+  "en": "Maelstrom",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2724,9 +2724,9 @@
   ],
   "size": 16,
   "jp": "マリーン湖付近",
-  "en": "",
+  "en": "Near Lake Marine",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2738,9 +2738,9 @@
   ],
   "size": 12,
   "jp": "マリーン湖",
-  "en": "",
+  "en": "Lake Marine",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2752,9 +2752,9 @@
   ],
   "size": 12,
   "jp": "プレン地方",
-  "en": "",
+  "en": "Plen Region",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2766,9 +2766,9 @@
   ],
   "size": 16,
   "jp": "プレン・アーク",
-  "en": "",
+  "en": "Plen Arc",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2780,9 +2780,9 @@
   ],
   "size": 16,
   "jp": "プレイン地方",
-  "en": "",
+  "en": "Plein Region",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2794,9 +2794,9 @@
   ],
   "size": 24,
   "jp": "プレイン・ヴィレッジ",
-  "en": "",
+  "en": "Plein Village",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2808,9 +2808,9 @@
   ],
   "size": 16,
   "jp": "フレイム＝タン",
-  "en": "",
+  "en": "Flame Tongue",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2822,9 +2822,9 @@
   ],
   "size": 16,
   "jp": "ティティ研究所",
-  "en": "",
+  "en": "Titi's Laboratory",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2836,9 +2836,9 @@
   ],
   "size": 12,
   "jp": "タツタの家",
-  "en": "",
+  "en": "Tatsuta's House",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2850,9 +2850,9 @@
   ],
   "size": 12,
   "jp": "タウン地方",
-  "en": "",
+  "en": "Town Region",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2864,9 +2864,9 @@
   ],
   "size": 16,
   "jp": "タウン・ギルド",
-  "en": "",
+  "en": "Town Guild",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2878,9 +2878,9 @@
   ],
   "size": 24,
   "jp": "セント・ジーナイー教会",
-  "en": "",
+  "en": "St. Gina Ii Church",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2892,9 +2892,9 @@
   ],
   "size": 16,
   "jp": "ジブラール山",
-  "en": "",
+  "en": "Mount Gibral",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2906,9 +2906,9 @@
   ],
   "size": 16,
   "jp": "ジブラール坑道",
-  "en": "",
+  "en": "Gibral Mine",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2920,9 +2920,9 @@
   ],
   "size": 12,
   "jp": "ジジの家",
-  "en": "",
+  "en": "Jiji's House",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2934,9 +2934,9 @@
   ],
   "size": 20,
   "jp": "ジーナ＝イー付近",
-  "en": "",
+  "en": "Near Gina Ii",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2948,9 +2948,9 @@
   ],
   "size": 20,
   "jp": "ジーナ＝イー城付近",
-  "en": "",
+  "en": "Near Gina Ii Castle",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2962,9 +2962,9 @@
   ],
   "size": 16,
   "jp": "ジーナ＝イー城",
-  "en": "",
+  "en": "Gina Ii Castle",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2976,9 +2976,9 @@
   ],
   "size": 16,
   "jp": "ジーナ＝イー",
-  "en": "",
+  "en": "Gina Ii",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2990,9 +2990,9 @@
   ],
   "size": 12,
   "jp": "シティ地方",
-  "en": "",
+  "en": "City Region",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3004,9 +3004,9 @@
   ],
   "size": 16,
   "jp": "シティ・ギルド",
-  "en": "",
+  "en": "City Guild",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3018,9 +3018,9 @@
   ],
   "size": 12,
   "jp": "シー地方",
-  "en": "",
+  "en": "Sea Region",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3032,9 +3032,9 @@
   ],
   "size": 20,
   "jp": "シームゥート地方",
-  "en": "",
+  "en": "Seamoot Region",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3046,9 +3046,9 @@
   ],
   "size": 16,
   "jp": "シー・アーク",
-  "en": "",
+  "en": "Sea Arc",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3060,9 +3060,9 @@
   ],
   "size": 12,
   "jp": "ザール地方",
-  "en": "",
+  "en": "Saar Region",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3074,9 +3074,9 @@
   ],
   "size": 12,
   "jp": "ウル地方",
-  "en": "",
+  "en": "Ul Region",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3088,9 +3088,9 @@
   ],
   "size": 16,
   "jp": "ウル・アーク",
-  "en": "",
+  "en": "Ul Arc",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3102,9 +3102,9 @@
   ],
   "size": 12,
   "jp": "ウーの聖地",
-  "en": "",
+  "en": "Sanctuary of Uu",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3116,9 +3116,9 @@
   ],
   "size": 12,
   "jp": "ウーの神殿",
-  "en": "",
+  "en": "Temple of Uu",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3130,9 +3130,9 @@
   ],
   "size": 16,
   "jp": "アクアマリン",
-  "en": "",
+  "en": "Aquamarine",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3144,9 +3144,9 @@
   ],
   "size": 8,
   "jp": "虎牢関",
-  "en": "",
+  "en": "Tiger Gate",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3158,9 +3158,9 @@
   ],
   "size": 8,
   "jp": "神の杖",
-  "en": "",
+  "en": "Staff of God",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_01568"
  },
@@ -3188,9 +3188,9 @@
   ],
   "size": 8,
   "jp": "光の盾",
-  "en": "",
+  "en": "Shield of Light",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_016F4"
  },
@@ -3203,9 +3203,9 @@
   ],
   "size": 8,
   "jp": "門の鍵",
-  "en": "",
+  "en": "Gate Key",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "pair": "EXE_017A0"
  },
@@ -3218,9 +3218,9 @@
   ],
   "size": 8,
   "jp": "未来編",
-  "en": "",
+  "en": "Future",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3232,9 +3232,9 @@
   ],
   "size": 8,
   "jp": "現代編",
-  "en": "",
+  "en": "Present",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3246,9 +3246,9 @@
   ],
   "size": 8,
   "jp": "過去編",
-  "en": "",
+  "en": "Past",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3260,9 +3260,9 @@
   ],
   "size": 8,
   "jp": "飛行場",
-  "en": "",
+  "en": "Airfield",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3274,9 +3274,9 @@
   ],
   "size": 8,
   "jp": "大聖堂",
-  "en": "",
+  "en": "Cathedral",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3288,9 +3288,9 @@
   ],
   "size": 8,
   "jp": "聖地",
-  "en": "",
+  "en": "Holy Land",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3302,9 +3302,9 @@
   ],
   "size": 8,
   "jp": "死海",
-  "en": "",
+  "en": "Dead Sea",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3316,9 +3316,9 @@
   ],
   "size": 8,
   "jp": "虎牢関",
-  "en": "",
+  "en": "Tiger Gate",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3330,9 +3330,9 @@
   ],
   "size": 8,
   "jp": "監視塔",
-  "en": "",
+  "en": "Watchtower",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3344,9 +3344,9 @@
   ],
   "size": 8,
   "jp": "遺跡内",
-  "en": "",
+  "en": "In the Ruins",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

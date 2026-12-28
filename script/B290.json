@@ -304,9 +304,9 @@
    1288
   ],
   "jp": "【アイ】うん‥‥ちょ、ちょっと、そんなフチに腰かけて、危ないわよ！\\c【カスミ】入水はこうするもんなの。万が一はねぇと思うが、３０分たって戻らなかったら、人を呼びに行け。\\c【アイ】なによそれ。そんな危険なこと‥‥。\\c【カスミ】そうじゃねぇ。オレが探検にせいをだしすぎて、おまえを忘れ去ったときのことだ。\\c【アイ】なによっ。\\c【カスミ】じゃあな。\\c",
-  "en": "",
+  "en": "[Ai] Okay... H-hey, don't sit right on the edge like that! It's dangerous!\\c[Kasumi] This is how you enter the water. It ain't gonna happen, but if I'm not back in thirty minutes, go get somebody.\\c[Ai] What's that supposed to mean? If it's that dangerous...\\c[Kasumi] That's not it. I mean in case I get so wrapped up in exploring that I forget you exist.\\c[Ai] Oh, you...!\\c[Kasumi] See ya.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,9 +317,9 @@
    1316
   ],
   "jp": "【アイ】もう、勝手なヤツ‥‥。\\c【アイ】そりゃ、気になるけど‥‥男の子って、みんなこうなのかしら。\\c【アイ】カスミはちょっと違う‥‥同年代の男の子より、ずっと大きく見えるというか。\\c【アイ】もう‥‥早く帰ってきてよ‥‥。\\c",
-  "en": "",
+  "en": "[Ai] Honestly, he just does whatever he wants...\\c[Ai] I mean, sure, I'm curious too... Are all boys like this?\\c[Ai] Kasumi's a little different, though... He seems so much bigger than the other boys our age.\\c[Ai] Oh... Just hurry up and come back...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,9 +330,9 @@
    1358
   ],
   "jp": "【カスミ】（幸いだったな‥‥水はまったくにごってない。）\\c【カスミ】（こりゃ、いけるとこまで、いくっきゃねぇな。）\\c",
-  "en": "",
+  "en": "[Kasumi] (Lucky me... The water's not cloudy at all.)\\c[Kasumi] (Guess there's nothing for it but to go as far as I can.)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

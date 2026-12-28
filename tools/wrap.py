@@ -1,0 +1,167 @@
+"""Fit authored English to the game's text boxes (docs/re/text-renderer.md, docs/boxes.tsv).
+
+script/*.json holds paragraphs: pages separated by \\c exactly as in the Japanese, no line breaks except before a second
+speaker on the same page. fit() makes the lines the printer needs, and splits a page that is too long into several,
+repeating the [Speaker] label and the highlight state. The build calls encode() on the result.
+
+    python -X utf8 tools/wrap.py "[Ales] text\\c"      show the boxes a line makes
+"""
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+CODE = r"\\(?:b[01]|i\d{1,2}|w\d{2}|\$\d{1,3}|[cnsh])"
+TOKEN = re.compile(CODE + r"|\{lf\}")
+LABEL = re.compile(r"((?:\\b[01])*)\[([^\]\\]+)\] ?")
+COLUMNS = 49  # the printer wraps by itself after column 50, so a line break there would skip a row
+ROWS = {"dialogue": 3, "book": 10, "option": 3, "card": 3, "inventory": 3, "map": 3}
+BOOK_GLYPHS = 240  # sprites the book screen has left; spaces count
+VARIABLE = 4  # \$N draws full-width digits, two cells each
+ITEM_TABLE = 0x63438  # EXE offset, 8 bytes per item number: translated name, official English name
+SPLIT_MIN = 60  # don't end a page early at a sentence shorter than this
+
+_items = None
+
+
+def item_widths():
+    """{item number: cells of the longer of its two names}: the option screen picks the column."""
+    global _items
+    if _items is None:
+        rows = {r["id"]: r for r in json.loads((ROOT / "script/EXE.json").read_text(encoding="utf-8"))}
+        _items = {}
+        for r in rows.values():
+            if r["box"] == "item":
+                slot = next(int(p, 16) for p in r["ptr"] if "+" not in p and int(p, 16) >= ITEM_TABLE)
+                _items[(slot - ITEM_TABLE) // 8] = max(len(r.get("en") or "") or 20, len(rows[r["pair"]]["jp"]))
+        if sorted(_items) != list(range(40)):
+            raise ValueError("item name table")
+    return _items
+
+
+def shown(text):
+    """text as cells on screen: item names and numbers as M, other codes gone."""
+    def cells(m):
+        code = m[0]
+        if code.startswith("\\i"):
+            return "M" * item_widths().get(int(code[2:]), 20)
+        return "M" * VARIABLE if code.startswith("\\$") else ""
+    return TOKEN.sub(cells, text)
+
+
+def rows_of(text, columns=COLUMNS):
+    """One hard line of text as wrapped rows."""
+    rows, cur = [], ""
+    for word in text.split(" "):
+        new = f"{cur} {word}" if cur else word
+        if cur and len(shown(new)) > columns:
+            rows.append(cur)
+            new = word
+        cur = new
+    return rows + [cur]
+
+
+def layout(text, columns=COLUMNS):
+    return [r for line in text.split("\\n") for r in rows_of(line, columns)]
+
+
+def fits(text, box):
+    rows = layout(text)
+    return len(rows) <= ROWS[box] and (box != "book" or len(shown("".join(rows))) <= BOOK_GLYPHS)
+
+
+def cut(words, box, head):
+    """How many words the next page takes: all it can hold, back to a sentence or clause end when that costs no page."""
+    n = 1
+    while n < len(words) and fits(head + " ".join(words[:n + 1]), box):
+        n += 1
+    if n == len(words):
+        return n
+    for ends in (".!?", ",;:-"):
+        for k in range(n, 0, -1):
+            tail = shown(words[k - 1]).rstrip("\"')")
+            if (tail[-1:] in ends if tail else False) and len(shown(" ".join(words[:k]))) >= SPLIT_MIN \
+                    and pages_needed(words[k:], box, head) <= pages_needed(words[n:], box, head):
+                return k
+    return n
+
+
+def pages_needed(words, box, head):
+    count = 0
+    while words:
+        n = 1
+        while n < len(words) and fits(head + " ".join(words[:n + 1]), box):
+            n += 1
+        words = words[n:]
+        count += 1
+    return count
+
+
+def split_page(page, box):
+    """[page, ..] that each fit the box. A page with two speakers is split between them first."""
+    if fits(page, box):
+        return [page]
+    if "\\n" in page:
+        done, cur = [], ""
+        for line in page.split("\\n"):
+            new = f"{cur}\\n{line}" if cur else line
+            if cur and not fits(new, box):
+                done += split_page(cur, box)
+                new = line
+            cur = new
+        return done + split_page(cur, box)
+    m = LABEL.match(page)
+    head = f"[{m[2]}] " if m else ""
+    first, body = (m[1], page[m.end():]) if m else ("", page)
+    words, out = body.split(" "), []
+    while words:
+        n = cut(words, box, head)
+        out.append(" ".join(words[:n]))
+        words = words[n:]
+    # carry the highlight over the breaks made here
+    state, done = "\\b1" if first.endswith("b1") else "", []
+    for i, part in enumerate(out):
+        opened = (first if i == 0 else state) + head + part
+        for code in re.findall(r"\\b([01])", part):
+            state = "\\b1" if code == "1" else ""
+        done.append(opened + ("\\b0" if state and i + 1 < len(out) else ""))
+    return done
+
+
+def fit(text, box):
+    """The authored paragraph text as the printer needs it: \\n at each row end, \\c at each page end."""
+    if box not in ROWS:
+        return text
+    parts = text.split("\\c")
+    out = []
+    for part in parts:
+        split = split_page(part.strip(" "), box) if part else [""]
+        out.append("\\c".join("\\n".join(layout(p)) for p in split))
+    # no \c at the end: the game prints another string on the same page, right after this one
+    joined = " " if parts[-1].endswith(" ") else ""
+    return "\\c".join(out) + joined
+
+
+def pages(text, box):
+    return [p.split("\\n") for p in fit(text, box).split("\\c") if p]
+
+
+def digits(text):
+    """A digit right after \\b0/\\b1/\\iN/\\$N would join the code's number: move the space or break before it past it."""
+    text = re.sub(r"( |\\n)(\\b[01])(?=\d)", r"\2\1", text)
+    if m := re.search(r"\\(?:b[01]|i\d{1,2}+|w\d{2})\d", text):
+        raise ValueError(f"digit right after a code, put a space before the code: {text[max(0, m.start() - 20):m.end() + 9]!r}")
+    return text
+
+
+def encode(text, box):
+    """Bytes for the text pool."""
+    return digits(fit(text, box)).replace("{lf}", "\n").encode("ascii")
+
+
+if __name__ == "__main__":
+    for number, page in enumerate(pages(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else "dialogue"), 1):
+        print(f"--- page {number}")
+        for row in page:
+            print(f"{len(shown(row)):3} {row}")

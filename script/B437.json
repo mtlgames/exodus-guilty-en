@@ -252,9 +252,9 @@
    1168
   ],
   "jp": "【カスミ】（表面は‥‥なんだこれ、やわらかいぜ。）\\c【カスミ】（石じゃねぇぞ‥‥。）\\c",
-  "en": "",
+  "en": "[Kasumi] (The surface is... What is this? It's soft.)\\c[Kasumi] (This ain't stone...)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,9 +265,9 @@
    1190
   ],
   "jp": "【カスミ】（と、扉が開いちまった‥‥\\sうおっ！）\\c【カスミ】（しまった！　中に‥‥吸い込まれる！！）\\c【カスミ】（ダメだ‥‥く、くそぉぉぉ！）\\c",
-  "en": "",
+  "en": "[Kasumi] (Th-the door just opened...\\s Whoa!)\\c[Kasumi] (Oh, no! It's... sucking me in!!)\\c[Kasumi] (It's no use... D-damn iiit!)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -278,9 +278,9 @@
    1210
   ],
   "jp": "【カスミ】（マズった！　まさか、中に引き込まれるなんて‥‥。）\\c【カスミ】（くそっ‥‥二流をやっちまったぜ。）\\c【カスミ】（くっ‥‥アイ！）\\c",
-  "en": "",
+  "en": "[Kasumi] (I messed up! I never thought it'd drag me inside...)\\c[Kasumi] (Damn it... I pulled a real second-rater's move.)\\c[Kasumi] (Ngh... Ai!)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -291,9 +291,9 @@
    1232
   ],
   "jp": "【カスミ】うわぁぁぁぁぁっ！！\\c",
-  "en": "",
+  "en": "[Kasumi] Uwaaaaaaaagh!!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

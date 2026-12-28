@@ -244,9 +244,9 @@
    1146
   ],
   "jp": "プレイン・ヴィレッジ",
-  "en": "",
+  "en": "Plein Village",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,9 +257,9 @@
    1186
   ],
   "jp": "【カスミ】ありゃりゃ、行き過ぎちまったらしい‥‥。\\c【カスミ】オレの行くべき場所は、もう少し手前だぜ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Whoops, looks like I went too far...\\c[Kasumi] The place I want is back a little ways...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,9 +270,9 @@
    1226
   ],
   "jp": "【カスミ】音は、家の横からだな‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] The sound's coming from the side of the house...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -283,9 +283,9 @@
    1280
   ],
   "jp": "【アイ】どこよ‥‥。\\c【カスミ】シッ‥‥。\\c【アイ】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Ai] Where...?\\c[Kasumi] Shh...\\c[Ai] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -296,9 +296,9 @@
    1288
   ],
   "jp": "【カスミ】‥‥きこえないか？\\c【アイ】‥‥きこえた。\\c【カスミ】もう少し、耳をすませてみよう‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] ...Hear that?\\c[Ai] ...I heard it.\\c[Kasumi] Let's listen a little longer...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -309,9 +309,9 @@
    1296
   ],
   "jp": "【アイ】あっ、また‥‥。\\c【カスミ】どうやら、家の横からだな‥‥どうだ、机上の空論じゃなかったろ。\\c【アイ】ウソみたい‥‥何でわかったの？\\c【カスミ】持ってる情報をよく考察し、結論をロジカルにみちびく‥‥これだけだ。\\c【アイ】フン。\\c【カスミ】馬糞がおちてっからな、気を付けろよ。\\c【アイ】きゃぁぁっ。\\c【カスミ】さすが田舎だぜ。フンと言うとフンにあたる。\\c",
-  "en": "",
+  "en": "[Ai] Oh, there it is again...\\c[Kasumi] Sounds like it's from the side of the house... See? It wasn't just armchair theory, was it?\\c[Ai] I can't believe it... How did you know?\\c[Kasumi] I take the information I've got, study it carefully, and follow the logic to a conclusion... That's all there is to it.\\c[Ai] Oh, what a load of...\\c[Kasumi] Horse manure. There's some on the ground, so watch your step.\\c[Ai] Eeeeeek!\\c[Kasumi] That's the countryside for you. Say \"what a load\" and you step right in one.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

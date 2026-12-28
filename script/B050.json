@@ -1234,9 +1234,9 @@
    3306
   ],
   "jp": "　\\i18を装備",
-  "en": "",
+  "en": "  Equip \\i18",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1247,9 +1247,9 @@
    3314
   ],
   "jp": "◆\\i18を装備",
-  "en": "",
+  "en": "* Equip \\i18",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1260,9 +1260,9 @@
    3322
   ],
   "jp": "　\\i19を装備",
-  "en": "",
+  "en": "  Equip \\i19",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1273,9 +1273,9 @@
    3330
   ],
   "jp": "◆\\i19を装備",
-  "en": "",
+  "en": "* Equip \\i19",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1286,9 +1286,9 @@
    3338
   ],
   "jp": "　\\i20を装備",
-  "en": "",
+  "en": "  Equip \\i20",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1299,9 +1299,9 @@
    3346
   ],
   "jp": "◆\\i20を装備",
-  "en": "",
+  "en": "* Equip \\i20",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1312,9 +1312,9 @@
    3354
   ],
   "jp": "　\\i21を装備",
-  "en": "",
+  "en": "  Equip \\i21",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1325,9 +1325,9 @@
    3362
   ],
   "jp": "◆\\i21を装備",
-  "en": "",
+  "en": "* Equip \\i21",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1338,9 +1338,9 @@
    3370
   ],
   "jp": "　\\i22を装備",
-  "en": "",
+  "en": "  Equip \\i22",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1351,9 +1351,9 @@
    3378
   ],
   "jp": "◆\\i22を装備",
-  "en": "",
+  "en": "* Equip \\i22",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1364,9 +1364,9 @@
    3386
   ],
   "jp": "　\\i23を装備",
-  "en": "",
+  "en": "  Equip \\i23",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1377,9 +1377,9 @@
    3394
   ],
   "jp": "◆\\i23を装備",
-  "en": "",
+  "en": "* Equip \\i23",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1390,9 +1390,9 @@
    3402
   ],
   "jp": "　\\i24を装備",
-  "en": "",
+  "en": "  Equip \\i24",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1403,9 +1403,9 @@
    3410
   ],
   "jp": "◆\\i24を装備",
-  "en": "",
+  "en": "* Equip \\i24",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1881,9 +1881,9 @@
    8192
   ],
   "jp": "　\\i18",
-  "en": "",
+  "en": "  \\i18",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1895,9 +1895,9 @@
    8200
   ],
   "jp": "◆\\i18",
-  "en": "",
+  "en": "* \\i18",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1909,9 +1909,9 @@
    8208
   ],
   "jp": "　\\i19",
-  "en": "",
+  "en": "  \\i19",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1923,9 +1923,9 @@
    8216
   ],
   "jp": "◆\\i19",
-  "en": "",
+  "en": "* \\i19",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1937,9 +1937,9 @@
    8224
   ],
   "jp": "　\\i20",
-  "en": "",
+  "en": "  \\i20",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1951,9 +1951,9 @@
    8232
   ],
   "jp": "◆\\i20",
-  "en": "",
+  "en": "* \\i20",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1965,9 +1965,9 @@
    8240
   ],
   "jp": "　\\i21",
-  "en": "",
+  "en": "  \\i21",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1979,9 +1979,9 @@
    8248
   ],
   "jp": "◆\\i21",
-  "en": "",
+  "en": "* \\i21",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1993,9 +1993,9 @@
    8256
   ],
   "jp": "　\\i22",
-  "en": "",
+  "en": "  \\i22",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2007,9 +2007,9 @@
    8264
   ],
   "jp": "◆\\i22",
-  "en": "",
+  "en": "* \\i22",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2021,9 +2021,9 @@
    8272
   ],
   "jp": "　\\i23",
-  "en": "",
+  "en": "  \\i23",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2035,9 +2035,9 @@
    8280
   ],
   "jp": "◆\\i23",
-  "en": "",
+  "en": "* \\i23",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2049,9 +2049,9 @@
    8288
   ],
   "jp": "　\\i24",
-  "en": "",
+  "en": "  \\i24",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2063,9 +2063,9 @@
    8296
   ],
   "jp": "◆\\i24",
-  "en": "",
+  "en": "* \\i24",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

@@ -1191,9 +1191,9 @@
    5656
   ],
   "jp": "【カスミ】いよ、もういいのかい。\\c【リリーヌ】どうすればいいの、私は。\\c【カスミ】そうだな、オレたちはこの土地に明るくない。詳しい者の案内が必要だ。\\c【リリーヌ】‥‥しばらくのあいだだけ、案内してあげる。借りは返すわ。\\c【カスミ】そいつはありがたい。\\c【リリーヌ】ただし、お城の中と、虎牢関の中は行けないわよ。\\c【カスミ】行ったとたん、また斬られるかもしれねぇからな。\\c【リリーヌ】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Yo. You okay to be up already?\\c[Lilean] What do you want me to do?\\c[Kasumi] Well, we don't know our way around these parts. We need a guide who does.\\c[Lilean] ...I'll guide you, but only for a little while. I pay my debts.\\c[Kasumi] Much obliged.\\c[Lilean] But I can't take you inside the castle, or inside Tiger Gate.\\c[Kasumi] Yeah, set foot in there and you might get cut down all over again.\\c[Lilean] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1204,9 +1204,9 @@
    5672
   ],
   "jp": "\\b1リリーヌ\\b0が仲間に加わった。\\c【カスミ】さしあたって、どこへ行くか‥‥。\\c【リリーヌ】‥‥まかせるわ。\\c",
-  "en": "",
+  "en": "\\b1Lilean\\b0 joined the party.\\c[Kasumi] So, where to first...?\\c[Lilean] ...I'll leave that to you.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1217,9 +1217,9 @@
    5764
   ],
   "jp": "【ティティ】どこへ行きよったとですか、お２人は。\\c【スィー】探すだけヤボってことに、ならなきゃいいけどね。\\c",
-  "en": "",
+  "en": "[Titi] Now where'd those two get off to?\\c[Sui] I just hope we're not spoiling the mood by looking for them.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1230,9 +1230,9 @@
    5772
   ],
   "jp": "【レイルル】クンー‥‥。\\c",
-  "en": "",
+  "en": "[Reilulu] Kyuu...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1243,9 +1243,9 @@
    5854
   ],
   "jp": "【スィー】何だか、想像を絶する集落ね‥‥。\\c【ティティ】どこ行きようてもこんなもんです。人間らしい暮らしができようんは、シティくらいですけん。\\c【スィー】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Sui] This village is... beyond anything I imagined...\\c[Titi] It's like this wherever y'all go. The City's 'bout the only place folks can live like folks.\\c[Sui] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

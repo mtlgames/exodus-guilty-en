@@ -308,9 +308,9 @@
    1026
   ],
   "jp": "ようがん",
-  "en": "",
+  "en": "LAVA",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "Password comparison key. Coordinate with the Latin keyboard and riddle."
  },
  {
@@ -322,9 +322,9 @@
    1028
   ],
   "jp": "まぐま",
-  "en": "",
+  "en": "MAGMA",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "Password comparison key. Coordinate with the Latin keyboard and riddle."
  },
  {
@@ -390,9 +390,9 @@
    3228
   ],
   "jp": "飛行場",
-  "en": "",
+  "en": "Airfield",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

@@ -7,9 +7,9 @@
    274
   ],
   "jp": "【アーレス】‥‥なんだ、急にあたりが、見やすくなってきた。\\c【ディー】おい、アーレス、おまえの持っていた盾が‥‥。\\c【アーレス】消えた‥‥。\\c",
-  "en": "",
+  "en": "[Ales] ...What's this? Suddenly I can see everything around us.\\c[Di] Hey, Ales, that shield ya had...\\c[Ales] It's gone...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -20,9 +20,9 @@
    286
   ],
   "jp": "アーレスは「\\b1\\i11\\b0」を失った。\\c【ディー】おい、もしかしたら、結界がとけたんじゃねぇのか？\\c【アーレス】‥‥‥‥。\\c",
-  "en": "",
+  "en": "Ales lost the \\b1\\i11\\b0.\\c[Di] Hey, ya don't suppose that barrier's come down, do ya?\\c[Ales] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,9 +33,9 @@
    542
   ],
   "jp": "【ディー】‥‥何も起きねぇな。\\c【アーレス】失敗か‥‥。\\c",
-  "en": "",
+  "en": "[Di] ...Ain't nothin' happening.\\c[Ales] It didn't work...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,9 +46,9 @@
    598
   ],
   "jp": "アーレスは\\b1\\i1\\b0を、彫像にかけた。\\c",
-  "en": "",
+  "en": "Ales hung the \\b1\\i1\\b0 on the statue.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,9 +59,9 @@
    606
   ],
   "jp": "\\b1\\i1\\b0が失くなりました。\\c",
-  "en": "",
+  "en": "The \\b1\\i1\\b0 is gone.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,9 +72,9 @@
    734
   ],
   "jp": "【アクア】‥‥アーレス、我が心もまたおぬしとともにあること、忘れないでくれよ。\\c【アーレス】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Aqua] ...Ales, my heart is with you too, my boy. Don't you forget it.\\c[Ales] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,9 +85,9 @@
    784
   ],
   "jp": "【アクア】アーレス、おぬしならきっとこの苦難を乗り越えられる。\\c【アクア】期待しておるぞ‥‥。\\c",
-  "en": "",
+  "en": "[Aqua] Ales, if anyone can get through this ordeal, it's you, my boy.\\c[Aqua] I'm expecting great things...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,9 +98,9 @@
    840
   ],
   "jp": "【アクア】‥‥‥‥。\\c【アーレス】ずいぶん声が遠く聞こえる‥‥。\\c【アクア】‥‥アーレス、我が心もまたおぬしとともにあること、忘れないでくれよ。\\c【アーレス】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Aqua] ...\\c[Ales] Her voice sounds so far away...\\c[Aqua] ...Ales, my heart is with you too, my boy. Don't you forget it.\\c[Ales] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,9 +111,9 @@
    890
   ],
   "jp": "【アクア】ジジは母なる心の‥‥‥。\\c【アーレス】‥‥‥‥。\\c【アーレス】急に声が遠くなったようだ‥‥。\\c",
-  "en": "",
+  "en": "[Aqua] Jiji is the Mother Heart's...\\c[Ales] ...\\c[Ales] Her voice went faint all of a sudden...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,9 +124,9 @@
    960
   ],
   "jp": "【アクア】今はウィンディに会い、４つの聖なる道具の、最後の１つを手に入れるのじゃ。\\c",
-  "en": "",
+  "en": "[Aqua] For now, go and see Windy, my boy, and get the last of the four holy tools.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,9 +139,9 @@
    1614
   ],
   "jp": "【アクア】‥‥‥‥。\\c【アーレス】\\b1アクアの心\\b0は沈黙をまもっている‥‥。\\c",
-  "en": "",
+  "en": "[Aqua] ...\\c[Ales] \\b1Aqua's Heart\\b0 is keeping silent...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,9 +152,9 @@
    1072
   ],
   "jp": "【アーレス】‥‥‥‥。\\c【アーレス】‥‥フレア、痛い。\\c【フレア】‥‥‥‥。\\c【アーレス】やめておこう。\\c",
-  "en": "",
+  "en": "[Ales] ...\\c[Ales] ...Flare, that hurts.\\c[Flare] ...\\c[Ales] I'd better not.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -165,9 +165,9 @@
    1134
   ],
   "jp": "【アクア】アーレスよ、やはり我が心に安らぎを求めるか。\\c【アーレス】‥‥フレア、腕をつねらないでくれ。かなり痛い。\\c",
-  "en": "",
+  "en": "[Aqua] So, Ales, you come to my heart for peace of mind after all, eh?\\c[Ales] ...Flare, please don't pinch my arm. It hurts quite a lot.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -178,9 +178,9 @@
    1196
   ],
   "jp": "【アクア】アーレス、不安ならこの水の精霊アクアの心に、存分に触れるがよいぞ。\\c【アーレス】‥‥‥‥。\\c【アーレス】‥‥フレア、腕をつねらないでくれ。痛い。\\c【アクア】あのフレアが妬いておるのか。アーレス、よくぞフレアの心を‥‥。\\c【フレア】な、なな、何を言うか、母なる心を裏切った分際で！\\c【アクア】照れるなフレア。\\c【アーレス】‥‥二人とも、やめてくれないか‥‥。\\c",
-  "en": "",
+  "en": "[Aqua] If you're uneasy, Ales, lean on the heart of Aqua, Spirit of Water, as much as you like.\\c[Ales] ...\\c[Ales] ...Flare, please don't pinch my arm. It hurts.\\c[Aqua] Goodness me, is that Flare being jealous? Well done, Ales. To think you've won Flare's heart...\\c[Flare] Wh-wh-what are you saying!? You, who betrayed the Mother Heart!\\c[Aqua] Now, now, Flare, don't be shy.\\c[Ales] ...Would you both please stop...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -191,9 +191,9 @@
    1258
   ],
   "jp": "【アクア】メイルストロームでは、ウィンディが手ぐすね引いて待っておるぞ。\\c【アクア】油断するな。相手は強敵じゃぞ。\\c",
-  "en": "",
+  "en": "[Aqua] Windy is waiting for you at Maelstrom, my boy, and she's itching for a fight.\\c[Aqua] Don't you let your guard down. This one's no pushover.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,9 +204,9 @@
    1308
   ],
   "jp": "【アクア】わしはいま、クエイクとともにメイルストローム付近におる‥‥。\\c【アクア】ウィンディが手ぐすね引いて待っておるぞ。\\c【アクア】油断するな。相手は強敵じゃぞ。\\c",
-  "en": "",
+  "en": "[Aqua] I'm near Maelstrom just now, together with Quake...\\c[Aqua] Windy is waiting for you, my boy, and she's itching for a fight.\\c[Aqua] Don't you let your guard down. This one's no pushover.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,9 +217,9 @@
    1358
   ],
   "jp": "【アクア】盾の謎を解くには‥‥１万年以上先の、はるか未来での情報が必要かもしれん。\\c【アクア】はるか未来の、そこと同じ場所に、なにか情報があるかもしれんな‥‥。\\c",
-  "en": "",
+  "en": "[Aqua] To solve the riddle of the shield... you may need knowledge from the far future, more than ten thousand years from now.\\c[Aqua] In that far future, in the very same place, there may be a clue of some kind, eh...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -230,9 +230,9 @@
    1394
   ],
   "jp": "【アクア】盾の謎を解くには‥‥１万年以上先の、はるか未来での情報が必要かもしれん。\\c【アクア】はるか未来の、そこと同じ場所に、なにか情報があるかもしれんな‥‥。\\c【アクア】アーレス、がんばるのじゃ。\\c【アクア】あきらめねば、きっと活路を見いだすことができよう。\\c",
-  "en": "",
+  "en": "[Aqua] To solve the riddle of the shield... you may need knowledge from the far future, more than ten thousand years from now.\\c[Aqua] In that far future, in the very same place, there may be a clue of some kind, eh...?\\c[Aqua] Chin up, Ales, my boy.\\c[Aqua] Don't give up, and you're sure to find a way out.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -243,9 +243,9 @@
    1438
   ],
   "jp": "【アクア】アーレス、がんばるのじゃ。\\c【アクア】あきらめねば、きっと活路を見いだすことができよう。\\c",
-  "en": "",
+  "en": "[Aqua] Chin up, Ales, my boy.\\c[Aqua] Don't give up, and you're sure to find a way out.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -256,9 +256,9 @@
    1474
   ],
   "jp": "【アクア】アーレス‥‥おぬしのいる場所は迷いの森じゃ。\\c【アクア】いくらおぬしでも、そこから抜け出すことはかなわぬ。\\c【アクア】あの\\b1\\i11\\b0がなくてはな‥‥。\\c【アクア】がんばるのじゃ、アーレス。あきらめねば、きっと活路を見いだすことができよう。\\c",
-  "en": "",
+  "en": "[Aqua] Ales... The place you're in is the Wandering Woods.\\c[Aqua] Not even you can get out of there, my boy.\\c[Aqua] Not without that \\b1\\i11\\b0...\\c[Aqua] Chin up, Ales, my boy. Don't give up, and you're sure to find a way out.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,9 +269,9 @@
    1562
   ],
   "jp": "【アクア】これ、わしがそばにいるじゃろう。\\c【アクア】むやみに使うのではないぞ。\\c",
-  "en": "",
+  "en": "[Aqua] Now, now, I'm standing right beside you, aren't I?\\c[Aqua] Don't go using that for nothing.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,9 +282,9 @@
    1570
   ],
   "jp": "【アーレス】‥‥むやみに使うのはよそう。\\c",
-  "en": "",
+  "en": "[Ales] ...I shouldn't use this for nothing.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -295,9 +295,9 @@
    1650
   ],
   "jp": "【アクア】‥‥\\b1\\i1\\b0を何に使うのかは、未来編で明らかになるじゃろう。\\c",
-  "en": "",
+  "en": "[Aqua] ...What the \\b1\\i1\\b0 is for will be revealed in the Future chapter, my boy.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -308,9 +308,9 @@
    1686
   ],
   "jp": "【アクア】‥‥\\b1\\i1\\b0を何に使うのかは、未来編で明らかになるじゃろう。\\c【アクア】なに、何のことか意味がわからんだと？\\c【アクア】わしは、おぬしの心に言い聞かせておるのだ‥‥今はわからずともよい。\\c",
-  "en": "",
+  "en": "[Aqua] ...What the \\b1\\i1\\b0 is for will be revealed in the Future chapter, my boy.\\c[Aqua] What's that? You've no idea what I'm talking about?\\c[Aqua] I'm speaking to your heart... You needn't understand it yet.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -321,9 +321,9 @@
    1730
   ],
   "jp": "【アクア】‥‥‥‥。\\c【アーレス】\\b1アクアの心\\b0は沈黙をまもっている‥‥。\\c【アーレス】おれは困難に直面していないということか‥‥。\\c【アクア】そう言っておろうが。\\c",
-  "en": "",
+  "en": "[Aqua] ...\\c[Ales] \\b1Aqua's Heart\\b0 is keeping silent...\\c[Ales] I suppose that means I'm not in any trouble...\\c[Aqua] That's what I keep telling you!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -334,9 +334,9 @@
    1774
   ],
   "jp": "【アクア】おぬし、わざとやっておろう。\\c【アクア】もう、知らん。\\c",
-  "en": "",
+  "en": "[Aqua] You're doing this on purpose, aren't you, my boy?\\c[Aqua] That's it. I wash my hands of you.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -347,9 +347,9 @@
    1830
   ],
   "jp": "【アクア】なんじゃ、チューでもしてほしいのか。\\c【アクア】これ、そっぽを向くでない！\\c",
-  "en": "",
+  "en": "[Aqua] What is it now? Do you want a pat on the head?\\c[Aqua] Here, don't you turn your back on me!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -360,9 +360,9 @@
    1886
   ],
   "jp": "【アクア】これ、しつこいぞ。\\c【アクア】青い性のなやみなら、このアクアが聞いてやろう‥‥そっぽを向くでない！\\c",
-  "en": "",
+  "en": "[Aqua] Goodness me, you don't give up, do you?\\c[Aqua] If you're feeling homesick, Aqua here will lend you an ear... Don't you turn your back on me!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -373,9 +373,9 @@
    1942
   ],
   "jp": "【アクア】これ、\\i1を使わずとも、わしがそばにおるじゃろう。\\c【アクア】それにおぬしはいま、謎に悩んでいるわけではないぞ。まったく‥‥。\\c",
-  "en": "",
+  "en": "[Aqua] Now, now, you don't need the \\i1. I'm right here beside you, aren't I?\\c[Aqua] And you've no riddle to puzzle over just now, either. Honestly...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -389,9 +389,9 @@
    2680
   ],
   "jp": "【アクア】‥‥‥‥。\\c【アーレス】\\b1アクアの心\\b0は沈黙をまもっている‥‥。\\c【アーレス】おれは困難に直面していないということか‥‥。\\c",
-  "en": "",
+  "en": "[Aqua] ...\\c[Ales] \\b1Aqua's Heart\\b0 is keeping silent...\\c[Ales] I suppose that means I'm not in any trouble...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -402,9 +402,9 @@
    2088
   ],
   "jp": "【アクア】商人を探しだせば、おのずと道はひらけよう‥‥。\\c【アクア】がんばるのじゃぞ、アーレス。\\c",
-  "en": "",
+  "en": "[Aqua] Find the merchant, and the way will open by itself...\\c[Aqua] Do your best, Ales, my boy.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -415,9 +415,9 @@
    2144
   ],
   "jp": "【アクア】暗きところをてらすは光。\\c【アクア】光は、商人がもっておる‥‥。\\c【アクア】商人を探しだせば、おのずと道はひらけよう‥‥。\\c【アクア】がんばるのじゃぞ、アーレス。\\c",
-  "en": "",
+  "en": "[Aqua] What brightens a dark place is light.\\c[Aqua] And it's a merchant who has the light...\\c[Aqua] Find the merchant, and the way will open by itself...\\c[Aqua] Do your best, Ales, my boy.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -428,9 +428,9 @@
    2224
   ],
   "jp": "【アクア】これ、むやみやたらに使うでない。\\c【アクア】困難に直面したときのみ、これを使うのじゃ‥‥。\\c",
-  "en": "",
+  "en": "[Aqua] Now, now, don't go using this for every little thing.\\c[Aqua] Use it only when you're truly in trouble, my boy...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -441,9 +441,9 @@
    2268
   ],
   "jp": "【アクア】よいぞアーレス。スッポンのように追いかけるのじゃ。\\c【アクア】いまクエイクのやつは‥‥\\s‥‥\\s‥‥わかった！\\c【アクア】あやつは今‥‥",
-  "en": "",
+  "en": "[Aqua] That's the way, Ales. Hang on to him like a snapping turtle.\\c[Aqua] Right now, that Quake is...\\s...\\s... Got it!\\c[Aqua] He's--",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -455,9 +455,9 @@
    2500
   ],
   "jp": "なんと、プレン・アークの中におるぞ。\\c【アクア】よくもまあ、そこまで逃げたものじゃ。\\c",
-  "en": "",
+  "en": "why, right inside Plen Arc!\\c[Aqua] Goodness me, he's run a long way this time.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -469,9 +469,9 @@
    2522
   ],
   "jp": "プレン・アーク西の小川の近くにおる。\\c",
-  "en": "",
+  "en": "near the stream west of Plen Arc.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -483,9 +483,9 @@
    2544
   ],
   "jp": "なんと、アクアマリンの近くにおるぞ。\\c",
-  "en": "",
+  "en": "why, near Aquamarine, of all places!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -497,9 +497,9 @@
    2566
   ],
   "jp": "砂漠の入口近くの、わかれ道におる。\\c",
-  "en": "",
+  "en": "at the fork by the desert entrance.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -511,9 +511,9 @@
    2588
   ],
   "jp": "墓地の近くにおる。\\c",
-  "en": "",
+  "en": "near the cemetery.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -525,9 +525,9 @@
    2610
   ],
   "jp": "シー・アークにおる。\\c",
-  "en": "",
+  "en": "in Sea Arc.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -539,9 +539,9 @@
    2632
   ],
   "jp": "砂漠の入口におる。\\c",
-  "en": "",
+  "en": "at the desert entrance.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -553,9 +553,9 @@
    2636
   ],
   "jp": "【アクア】がんばれよ、アーレス。\\c",
-  "en": "",
+  "en": "[Aqua] Good luck, Ales, my boy.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -566,9 +566,9 @@
    2482
   ],
   "jp": "【アクア】アーレス、おぬしは\\b1\\i7\\b0をさがしておるのだな‥‥。\\c【アクア】クエイクの意地悪者め‥‥どうどうめぐりを、おぬしに提示したのじゃろう。\\c【アクア】いいかアーレス。クエイクを見つけたら、どこまでも追っていくのじゃ。\\c【アクア】あやつは、しつこいスッポンが苦手でな‥‥何度も追いかければ、きっとネをあげる。\\c【アクア】いいか、スッポンのように追いかけるのじゃぞ。\\c【アクア】いまクエイクのやつは‥‥\\s‥‥\\s‥‥わかった！\\c【アクア】あやつは今‥‥",
-  "en": "",
+  "en": "[Aqua] Ales, you're looking for the \\b1\\i7\\b0, aren't you...?\\c[Aqua] That Quake and his mean streak... I expect he gave you a riddle that just keeps going in circles.\\c[Aqua] Now listen, Ales. When you find Quake, chase him, wherever he goes.\\c[Aqua] He can't stand a stubborn snapping turtle... Keep after him, again and again, and he's sure to cry uncle.\\c[Aqua] Remember, my boy: hang on to him like a snapping turtle.\\c[Aqua] Right now, that Quake is...\\s...\\s... Got it!\\c[Aqua] He's--",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -579,9 +579,9 @@
    2712
   ],
   "jp": "【アクア】こら、むやみやたらに使うなと言ったであろう。\\c【アクア】困難に直面したときに、使うのじゃ。いいな‥‥。\\c",
-  "en": "",
+  "en": "[Aqua] Here, didn't I tell you not to use this for every little thing?\\c[Aqua] Use it when you're truly in trouble. Understood, my boy...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -592,9 +592,9 @@
    2744
   ],
   "jp": "【アーレス】英雄の絵日記だ‥‥。\\c【アーレス】絵地図を見ることが出来る‥‥。\\c",
-  "en": "",
+  "en": "[Ales] The hero's picture diary...\\c[Ales] I can look at the maps he drew...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -606,9 +606,9 @@
    2826
   ],
   "jp": "いだいなる原初の神に備わりし力、純粋にして、絶対なるもの。　あらゆる命、この世のすべて、永遠の時、幸福のうちに統治する。\\nされど、時のはざまにありて、己の力、己の生を欲する者あり。　かの者、神にあらずして、いだいなる力ふるうことかなわず、ただ、これを望む。　慈悲深き神、いだいなる力を分かち、四の元素としてこれを与うる。\\cはげしき力のあらわれは、ゆらめく紅蓮の炎にて、怒れる神の意志にあり。　その身にまとい、滅びゆく者ありてこそ、紅蓮の姿をあらわそう。　その姿、気流のうちにうごめいて、ひとつ定まることはなし。\\n\\n天空よりは慈愛の涙、地に広がりて大海となる。　地に舞い降りて、あらゆる命に恵みを与え、紅き怒りも沈めよう。\\c護りの力広がりて、命はぐくむ大地となろう。　神の愛なき地にありて、はげしき力おさえれば、熱砂ひろがり我らをはばむ。\\n\\nあらゆる生と共にあり、力運ぶは気流の流れ。　その姿、始まりも終わりも見えぬ神の御心、さばきにて、あらゆる力を従えん。\\c分かたれし力、なおいだいにして、たやすく扱いうるものならず。　これを欲する者すべて、力あふれてその身滅ぼす。　神はなげき悲しみて、力ある者をつどう。　力ある者、神官なりて力をおさめ、神に代わりて世を統治する。\\c四の神官、四の元素に現れし神の意志をつたえ、厳にしてこれを世にあらわす。　神の怒りあらわせるは激しき炎、慈愛示すは優しき水、穏やかなる護りの力は砂にありて、すべてを従え、力あらわす風のもとに、つつしみて神命を果たす。\\c",
-  "en": "",
+  "en": "Pure and absolute is the power that dwells in the great primal God. In bliss it governs all life, all things of this world, and time everlasting. Yet in the rifts of time there are those who crave a power of their own, a life of their own. Not being God, they cannot wield the great power. They can only long for it. God, in mercy, divided the great power and granted it to them as the four elements.\\cThe fierce power appears as wavering crimson flame, in the will of a wrathful God. Only when one who is to perish is cloaked in it does it show its crimson form. That form writhes upon the currents of air and never keeps one shape. From the heavens fall tears of compassion, which spread across the land and become the great sea. They descend upon the earth, bless all life, and calm even the crimson wrath.\\cThe power of protection spreads and becomes the earth that nurtures life. But in a land without God's love, where it holds the fierce power down, burning sands spread and bar our way. The flow of the air is with all that lives, and carries power. Its form is the heart of God, with no beginning and no end in sight. By its judgment, it shall make all powers obey.\\cThough divided, the power is still great, and not easily wielded. All who crave it overflow with power, and are destroyed. God grieves, and gathers those who have strength. Those who have strength become priests, master the power, and govern the world in God's stead.\\cThe Four Priests convey the will of God that appears in the four elements, and sternly reveal it to the world. Fierce flame shows the wrath of God. Gentle water shows compassion. The calm power of protection lies in the sand. And under the wind, which commands all and reveals the power, they humbly fulfill God's command.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,9 +619,9 @@
    2808
   ],
   "jp": "【アーレス】なんだ‥‥中には何も入ってないじゃないか。\\c【アーレス】‥‥ん？\\c",
-  "en": "",
+  "en": "[Ales] What...? There's nothing inside.\\c[Ales] ...Hm?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,9 +632,9 @@
    2822
   ],
   "jp": "【アーレス】中から‥‥何か出てきた。\\c【アーレス】文字が書いてあるぞ‥‥‥。\\c",
-  "en": "",
+  "en": "[Ales] Something... came out of it.\\c[Ales] There's writing on it...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -645,9 +645,9 @@
    2830
   ],
   "jp": "【アーレス】マーサに、いつも聞かされていたものだ‥‥。\\c【アーレス】紋章のことわりか‥‥いまや、４神官が人間を弾圧しようとしている。\\c【アーレス】いったい、どうなってしまうんだ‥‥この世界は。\\c",
-  "en": "",
+  "en": "[Ales] Masa used to recite this to me all the time...\\c[Ales] The Truth of the Emblem... And now the Four Priests are out to crush us humans.\\c[Ales] What's going to become of this world...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -658,9 +658,9 @@
    2846
   ],
   "jp": "アーレスは「\\b1\\i14\\b0」を手に入れた。\\w60\\c",
-  "en": "",
+  "en": "Ales obtained the \\b1\\i14\\b0.\\w60\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -671,9 +671,9 @@
    2870
   ],
   "jp": "ウル・アーク",
-  "en": "",
+  "en": "Ul Arc",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -684,9 +684,9 @@
    2954
   ],
   "jp": "【アーレス】ウィルの身体は、だいぶ良くなったようだ‥‥。\\c【アーレス】石化するのがどういう感じなのかはわからないが‥‥。\\c【アーレス】身体にいいとはとても思えんからな‥‥ゆっくりとなおしていってもらいたい。\\c【アーレス】くんできた井戸の水で、彼女は具合がよくなってきている‥‥。\\c【アーレス】‥‥‥‥。\\c【アーレス】そういえば、マーサをこうして手当していたこともあった‥‥。\\c【アーレス】もう１０年も昔のことのようだ‥‥。\\c【アーレス】ウィルはマーサの家に寝ている‥‥さっ、早く水を持っていってやろう。\\c",
-  "en": "",
+  "en": "[Ales] Will seems to be doing a lot better...\\c[Ales] I don't know what being turned to stone feels like...\\c[Ales] But it can't be good for you... I want her to take her time and heal.\\c[Ales] The well water I've been bringing her is helping...\\c[Ales] ...\\c[Ales] Come to think of it, I used to look after Masa like this, too...\\c[Ales] It already feels like ten years ago...\\c[Ales] Will's resting at Masa's house... Right. Better get this water to her.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -697,9 +697,9 @@
    3180
   ],
   "jp": "【男】アーレス‥‥大変なことになってしまった。\\c【アーレス】マーサは！？\\c【男】もう、処刑されてしまう‥‥。\\c【アーレス】なにっ！？　あんたら、それを黙って‥‥。\\c【男】どうしろというのだ。あの炎の神官に、立ち向かって行けというのか。\\c【アーレス】‥‥‥‥。\\c【男】もう、どうしようもないのだよ‥‥悲しいことだが。\\c",
-  "en": "",
+  "en": "[Man] Ales... Something terrible has happened.\\c[Ales] Where's Masa!?\\c[Man] They're about to execute her...\\c[Ales] What!? And you people just stood there and...\\c[Man] What would you have us do? March up and fight that fire priestess?\\c[Ales] ...\\c[Man] There's nothing to be done anymore... Sad as it is.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -710,9 +710,9 @@
    3188
   ],
   "jp": "【アーレス】おれはあきらめない。マーサは必ず助ける。\\c",
-  "en": "",
+  "en": "[Ales] I'm not giving up. I will save Masa.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -723,9 +723,9 @@
    3280
   ],
   "jp": "【女性】あぁ、アーレス‥‥プレン・アークは恐ろしいことだったわ。\\c【女性】あれのおかげで、このウルに残る人はもうわずかになってしまった‥‥。\\c【女性】大丈夫よ‥‥ギリギリまで、マーサは面倒をみてあげる。\\c【女性】マーサには、私もずいぶんとお世話になったもの‥‥。\\c【女性】でも、川は急流でわたれないし‥‥炎の神殿は生き物すらすめないしゃく熱地獄。\\c【女性】どうしたら、西にあるシー・アークへ行けるのかしらね‥‥ふう。\\c【女性】えっ、眼帯の男を見なかったかって？\\c【女性】眼帯‥‥どこかで見たことがあるような‥‥。\\c【女性】ううん、気のせいね。そんな不気味な人は、このウルにはいないわ‥‥。\\c【女性】アーレスが生まれる前とかだったら、いたかもしれないけど‥‥。\\c",
-  "en": "",
+  "en": "[Woman] Oh, Ales... What happened to Plen Arc is just dreadful.\\c[Woman] Because of it, there's hardly anyone left here in Ul...\\c[Woman] Don't you worry... I'll look after Masa until the very last minute.\\c[Woman] She's done so much for me, too, over the years...\\c[Woman] But the river's too swift to cross... and the fire temple is a scorching hell no living thing can get through.\\c[Woman] How is anyone supposed to reach Sea Arc, off in the west...? *Sigh*\\c[Woman] Hm? Have I seen a man with an eyepatch?\\c[Woman] An eyepatch... I feel like I've seen one somewhere...\\c[Woman] No, I must be imagining it. There's nobody that creepy here in Ul...\\c[Woman] Maybe before you were born, Ales, but...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -736,9 +736,9 @@
    3376
   ],
   "jp": "【女性】アーレス、話はおわった？\\c【女性】そう‥‥もう、ここへは戻ってくるなと言われたのね。\\c【女性】マーサの、最後の愛だと思うことよ。\\c【女性】マーサもつらいと思うわ。過分な責務をせおってしまって。\\c【女性】私はこの子のために、生きのびるつもり。ずっと西に、まだ平和な集落があると聞いたわ。\\c【女性】たしか、海のそばの\\b1シー・アーク\\b0。そこは、村人が平和に生活をいとなんでいるというわ。\\c【女性】この子の未来だけは、なくしたくないもの‥‥。\\c【女性】アーレス、がんばって。\\c",
-  "en": "",
+  "en": "[Woman] Ales, have you finished talking?\\c[Woman] I see... So she told you not to come back here.\\c[Woman] Think of it as the last of Masa's love for you.\\c[Woman] It must be hard on her, too, with a duty that heavy on her shoulders.\\c[Woman] I mean to survive, for this little one's sake. They say there's a village far to the west that's still at peace.\\c[Woman] \\b1Sea Arc\\b0, I think it was, down by the sea. I hear the people there live quiet, peaceful lives.\\c[Woman] Whatever else I lose, I won't lose this child's future...\\c[Woman] Good luck, Ales.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -749,9 +749,9 @@
    3464
   ],
   "jp": "【アーレス】マーサの傷はいまだいえない‥‥。\\c【アーレス】あの女‥‥神官フレアの放った炎が、彼女の身体に少しふれただけだというのに。\\c【アーレス】くんできた井戸の水では、彼女をいやすことはできないのだろうか‥‥。\\c",
-  "en": "",
+  "en": "[Ales] Masa's wounds still haven't healed...\\c[Ales] That woman... The priestess Flare. Her fire barely even touched Masa.\\c[Ales] Maybe the water I draw from the well can't heal her...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,9 +762,9 @@
    3482
   ],
   "jp": "【右の門番】よう、アーレス。マーサさまの傷の具合はどうだい？\\c【右の門番】いやしかし、あんときおまえがフレアって神官に斬りかかろうとしたときは、キモを冷やしたよ‥‥。\\c【右の門番】もっとも、気持ちはわからないでもないがな‥‥。\\c【右の門番】育ての親を殺されそうになったんだもんな、アーレスは‥‥。\\c【右の門番】ヤツらは神官というが、おれたち民を苦しめてばかりじゃないか‥‥。\\c【右の門番】本当に神さまは‥‥うわさのように、おれたち人間を滅ぼそうとしてるんだろうか‥‥。\\c【右の門番】最近、そんなことを考えることが多いんだよ‥‥。\\c【右の門番】おっと、マーサさまには内緒だぜ。こんな不吉なことを言ったら、彼女の傷がなおらないよな‥‥ははは。\\c【右の門番】ところでおまえ、マーサさまの家はこっちじゃないぞ。\\c【右の門番】ったく、考え事もいいが、おまえがしっかりしなきゃならないんだぜ。\\c",
-  "en": "",
+  "en": "[Right Gatekeeper] Hey there, Ales. How are Masa-sama's wounds?\\c[Right Gatekeeper] Boy, when you went to take a swing at that priestess Flare, my blood ran cold...\\c[Right Gatekeeper] Not that I don't know how you felt...\\c[Right Gatekeeper] I mean, she nearly killed the woman who raised you...\\c[Right Gatekeeper] They call themselves priests, but all they ever do is make us common folk suffer...\\c[Right Gatekeeper] You think it's true, what they say...? That God really wants to wipe us humans out...?\\c[Right Gatekeeper] I catch myself thinking about that a lot these days...\\c[Right Gatekeeper] Whoops, not a word to Masa-sama, okay? Gloomy talk like that won't help her wounds heal... Ha ha ha.\\c[Right Gatekeeper] By the way, Masa-sama's house isn't this way, you know.\\c[Right Gatekeeper] Sheesh. Think all you want, but you're the one who's got to keep it together.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

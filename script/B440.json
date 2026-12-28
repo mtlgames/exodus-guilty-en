@@ -252,9 +252,9 @@
    1314
   ],
   "jp": "【男】うぐっ‥‥。\\c【カスミ】だ、大丈夫か。\\c【男】口から、内臓がでちまったよ‥‥。\\c【カスミ】‥‥‥‥。\\c【男】へっ、冗談だ‥‥だが、そんな気持ちだな。気持ち悪い。\\c【カスミ】もうすぐおまえの故郷だ。プレイン・ヴィレッジは目の前だぞ。\\c【男】家に帰ってあのばあさんがいたら、こう言ってやってくれ。\\c【カスミ】‥‥聞こう。\\c【男】ウィルさまの旅立ちに、我々はこの身をもって送り出そう‥‥それがプレイン・ヴィレッジの者のさだめなのだ。\\c【カスミ】‥‥そう伝えればいいんだな？　わかった。\\c【男】少し、疲れたようだ‥‥寝るぞ。\\c【カスミ】ああ。ついたら起こしてやる。\\c",
-  "en": "",
+  "en": "[Man] Urgh...\\c[Kasumi] H-hey, you okay?\\c[Man] My guts just came out of my mouth...\\c[Kasumi] ...\\c[Man] Heh, I'm joking... But that's how it feels. I'm sick to my stomach.\\c[Kasumi] We're almost to your home. Plein Village is right up ahead.\\c[Man] If you get me home and that old woman of mine is there, tell her this.\\c[Kasumi] ...I'm listening.\\c[Man] At Will-sama's departure, let us give our very lives to see her off... Such is the fate of the people of Plein Village.\\c[Kasumi] ...That's all I have to tell her? Got it.\\c[Man] I'm a little tired... I'm going to sleep.\\c[Kasumi] Sure. I'll wake you when we get there.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,9 +265,9 @@
    1434
   ],
   "jp": "【男】何だ、おまえたちはっ。\\c【カスミ】人間だが‥‥モゴモゴ！\\c【アイ】すみません、私たち道に迷ってしまって。\\c【男】ここは\\b1セント・ジーナ＝イー教会\\b0だ。おまえたちのようなヨソ者が来るところじゃない。\\c【カスミ】その割には、サビれた教会‥‥モゴモゴ！\\c【アイ】私たち、リヒテル調査団の人間です。道に迷ってしまったんです。\\c【男】発掘してる連中か‥‥？\\c【アイ】はい。迷ってしまったんです。発掘現場へ戻るには、どうしたらいいんでしょう。\\c【男】帰る道は３つほどあるがな。\\c【カスミ】もったいつけてんじゃねぇ‥‥モゴモゴ！\\c【アイ】はい。どうぞ。\\c【男】１つは西にある絶壁をのぼっていくルート。\\c【アイ】ぜ、絶壁をのぼる‥‥。\\c【男】もう１つは道ならぬ道へわけいり、マリーン湖まで歩いていく。\\c【アイ】は、はあ‥‥。\\c【男】３つ目の方法は、海をわたって飛行場まで行く。\\c【アイ】‥‥‥‥。\\c【男】現実的なのは３番目じゃな。\\c【アイ】えっ、う、海ですか。\\c【男】リヒテル調査団に連絡をいれて、むかえにきてもらえばよい。\\c【アイ】ありがとうございますっ。\\c【男】ついてこい‥‥。\\c",
-  "en": "",
+  "en": "[Man] What the devil are you two!?\\c[Kasumi] Human, last I checked... Mmph!\\c[Ai] I'm so sorry, we've lost our way.\\c[Man] This is \\b1St. Gina Ii Church\\b0. It's no place for outsiders like you.\\c[Kasumi] Pretty run-down for such an exclusive... Mmph!\\c[Ai] We're with the Richter expedition. We got lost.\\c[Man] That bunch doing the digging...?\\c[Ai] Yes. We're lost. How do we get back to the excavation site?\\c[Man] There are about three ways back.\\c[Kasumi] Quit dragging it out, you old... Mmph!\\c[Ai] Yes, please go on.\\c[Man] One is the route up the sheer cliff to the west.\\c[Ai] C-climb a sheer cliff...\\c[Man] Another is to push through where there isn't any path, and walk all the way to Lake Marine.\\c[Ai] I... I see...\\c[Man] The third way is to cross the sea to the airfield.\\c[Ai] ...\\c[Man] The third one's the realistic one.\\c[Ai] Huh? Th-the sea?\\c[Man] I contact the Richter expedition, and they come and pick you up.\\c[Ai] Oh, thank you so much!\\c[Man] Follow me...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -278,9 +278,9 @@
    1442
   ],
   "jp": "【カスミ】けっ、もったいつけやがって。人助けと言えば聞こえはいいが、結局電話代を出すだけじゃねぇか。\\c",
-  "en": "",
+  "en": "[Kasumi] Tch, all that big buildup. He calls it helping people, but all he's really doing is paying for a phone call.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -291,9 +291,9 @@
    1458
   ],
   "jp": "【アイ】ちょっと、何てこと言うのよ。\\c【カスミ】リヒテルの調査団ときいて、目の色変えたぜ、あいつ。\\c【アイ】えっ‥‥。\\c【カスミ】何か、かくしてそうな感じだな‥‥。\\c【アイ】何かって‥‥なに。\\c【カスミ】わからねぇよ。\\c【アイ】なによ、根拠もなく人を非難しないの。\\c【カスミ】根拠はねぇが、オレの勘はそうささやいてる。\\c【アイ】‥‥‥‥。\\c【カスミ】こっちの方には確か、集落が１つあったはずだな‥‥確か、プレイン・ヴィレッジとかいう。\\c【アイ】そうなんだ。\\c【カスミ】ああ。しかも独自に土着の信仰をしてる連中だ。人数は多くないが‥‥一度行ってみようと思っていた。\\c【アイ】あの人が、そこの集落の人ってこと？\\c【カスミ】それはわからねぇ。だが、可能性は高い。\\c【アイ】ふぅん‥‥。\\c【カスミ】ついてくのも、一つの手だな。\\c【アイ】うん‥‥わかった。\\c",
-  "en": "",
+  "en": "[Ai] Hey, that's a terrible thing to say!\\c[Kasumi] The look in his eyes changed the second he heard \"Richter expedition\".\\c[Ai] Huh...?\\c[Kasumi] I get the feeling he's hiding something...\\c[Ai] Something... like what?\\c[Kasumi] How should I know?\\c[Ai] Oh, honestly. Don't go accusing people with no proof.\\c[Kasumi] I've got no proof, but that's what my gut's whispering.\\c[Ai] ...\\c[Kasumi] There should be a settlement out this way... Plein Village, I think it's called.\\c[Ai] Oh, really?\\c[Kasumi] Yeah. And they've got their own local religion. There's not many of them, but... I've been meaning to pay a visit.\\c[Ai] So you think that man's from the settlement?\\c[Kasumi] Can't say for sure. But odds are good.\\c[Ai] Hmm...\\c[Kasumi] Following him might be one way to go.\\c[Ai] Yeah... Okay.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -304,9 +304,9 @@
    1470
   ],
   "jp": "【アイ】左の方に行ったみたいよ。\\c",
-  "en": "",
+  "en": "[Ai] It looks like he went off to the left.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,9 +317,9 @@
    1576
   ],
   "jp": "【カスミ】いったいどこだここは‥‥教会ってのはわかるが。\\c",
-  "en": "",
+  "en": "[Kasumi] Where the heck are we...? I mean, I can see it's a church.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,9 +330,9 @@
    1592
   ],
   "jp": "【アイ】ねぇ、アレってなに？\\c【カスミ】アレ？　おめぇ、１８にもなってまだなの？\\c【アイ】何の話よっ！　あなたとアルゲリーチさんが、アレがここにあるとか言っていた、アレよ！\\c【カスミ】‥‥‥‥。\\c【アイ】生意気に、企業秘密ってわ・け？\\c【カスミ】そのうち、教えてやるよ‥‥おまえが理解できるならな。\\c【アイ】バカにして！　アルゲリーチさんだって‥‥。\\c【カスミ】もうその話はしまいだ。彼女の名前をオレの前で言うんじゃねぇ。\\c【アイ】わ、わかったわよ‥‥そんな恐い声出さなくても、いいじゃない。\\c【カスミ】‥‥‥‥。\\c【アイ】ここは確か、発掘現場からずっと東の教会よ。\\c【カスミ】発掘現場からずっと東か‥‥ところで、何でついてくるんだよ。\\c【アイ】だって、気になる。\\c【カスミ】オレがねらってる宝をか？\\c【アイ】カスミが気になるのよ‥‥だから、ついてくのっ。\\c【カスミ】オレ？　なぜ？\\c【アイ】バカ鈍感。\\c",
-  "en": "",
+  "en": "[Ai] Hey, what's \"it\"?\\c[Kasumi] \"It\"? You're eighteen, and you still don't know?\\c[Ai] What are you TALKING about!? You and Argerich-san said \"it\" was here! THAT \"it\"!\\c[Kasumi] ...\\c[Ai] Oh, so it's a trade secret, is THAT it? Aren't we important!\\c[Kasumi] I'll tell you one of these days... If you're able to understand it.\\c[Ai] Don't you make fun of me! Even Argerich-san...\\c[Kasumi] We're done talking about that. Don't say her name in front of me.\\c[Ai] O-okay... You don't have to use such a scary voice.\\c[Kasumi] ...\\c[Ai] I'm pretty sure this is the church way east of the excavation site.\\c[Kasumi] Way east of the excavation site, huh... By the way, why are you following me?\\c[Ai] Because I'm curious.\\c[Kasumi] About the treasure I'm after?\\c[Ai] About YOU, Kasumi... So I'm coming with you!\\c[Kasumi] Me? Why?\\c[Ai] You're so dense, you idiot.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,9 +343,9 @@
    1604
   ],
   "jp": "【カスミ】ちぇっ、勝手にしろ‥‥ったく。\\c",
-  "en": "",
+  "en": "[Kasumi] Tch, suit yourself... Sheesh.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

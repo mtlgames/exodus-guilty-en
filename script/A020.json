@@ -429,9 +429,9 @@
    3174
   ],
   "jp": "【門番】アーレス‥‥ディーから聞いたよ。\\c【門番】とうとう、神に会いに行くつもりなんだな‥‥。\\c【門番】やっぱすげぇよ、アーレスは‥‥おまえならできる、何となくそう思う。\\c【門番】おれにも、おまえほどの腕と勇気があったらな‥‥。\\c【門番】マーサさまは本当に気の毒だった‥‥おれは何のための門番だったんだろうな。\\c【門番】もう、ここを出るつもりだよ‥‥。\\c【門番】最後に、アーレスと話がしたくてな‥‥。\\c【門番】また、どこかで会えるといいな‥‥じゃあな。\\c",
-  "en": "",
+  "en": "[Gatekeeper] Ales... Di told me everything.\\c[Gatekeeper] So you're really going to go and meet God...\\c[Gatekeeper] You're something else, Ales... If anyone can do it, you can. I just have a feeling.\\c[Gatekeeper] If only I had your skill, and your guts...\\c[Gatekeeper] It's a crying shame about Masa-sama... What kind of gatekeeper was I, anyway?\\c[Gatekeeper] I'm going to be leaving this place...\\c[Gatekeeper] I just wanted to talk to you one last time, Ales...\\c[Gatekeeper] Hope we meet again somewhere... So long.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
    3238
   ],
   "jp": "【門番】何ウロウロしてるんだよ、アーレス。\\c【門番】はやく、マーサさまを！\\c",
-  "en": "",
+  "en": "[Gatekeeper] What are you wandering around for, Ales?\\c[Gatekeeper] Hurry! Get to Masa-sama!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -455,9 +455,9 @@
    3284
   ],
   "jp": "【門番】たたたた、大変だアーレス！\\c【門番】あいつが‥‥あいつが、あいつが！！\\c【門番】わわわ、わかってる。おおおお、落ちついて話さなくちゃ。\\c【門番】ふ、フレアって神官が‥‥炎の神官が、マーサさまを！\\c【門番】おおお、おれ、足がすくんじゃって‥‥アーレス、早くマーサさまを！\\c",
-  "en": "",
+  "en": "[Gatekeeper] I-I-I-It's terrible, Ales!\\c[Gatekeeper] She's... She's... She's here!!\\c[Gatekeeper] I-I-I know, I know. C-C-Calm down and tell it properly.\\c[Gatekeeper] Th-That priestess, Flare... The fire priestess, she's got Masa-sama!\\c[Gatekeeper] M-M-My legs just froze up on me... Ales, hurry! Help Masa-sama!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -468,9 +468,9 @@
    3338
   ],
   "jp": "【門番】あのディーが戻ってきてたとはな‥‥。\\c【門番】彼は神官ににらまれてるんだ。良くないことが起きなきゃいいが‥‥。\\c",
-  "en": "",
+  "en": "[Gatekeeper] So Di, of all people, has come back...\\c[Gatekeeper] The priests have got their eye on him. I just hope nothing bad comes of it...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -481,9 +481,9 @@
    3384
   ],
   "jp": "【門番】どうしたんだよ、アーレス‥‥落ち込んだ顔をして。\\c【門番】マーサさまは‥‥？　そ、そうか。まだ大丈夫か。\\c【門番】えっ、眼帯男がディーだって？\\c【門番】英雄アブラームの従者‥‥あいつが、あのディーだっていうのか。\\c【門番】だが、ディーは各地で神をぼうとくするかのような言動をしてきた男だ。\\c【門番】神のやることを、盲信してはいけない、とかな。\\c【門番】神官に、かなりにらまれているって話だぜ‥‥。\\c【門番】噂だが、神への生けにえを拒否するようウィルに言ったのは、あのディーって話だからな。\\c【門番】ディーが、ウルへやってきたということは‥‥‥‥。\\c【門番】悪いことが起きなければよいのだが‥‥。\\c",
-  "en": "",
+  "en": "[Gatekeeper] What's wrong, Ales...? You look so down.\\c[Gatekeeper] Is Masa-sama...? O-Oh, I see. She's still hanging on.\\c[Gatekeeper] Huh? The eyepatch man is Di?\\c[Gatekeeper] The hero Abrahm's attendant... You're telling me that was THE Di?\\c[Gatekeeper] But Di's a man who's gone all over the land saying things that sound like blasphemy.\\c[Gatekeeper] Things like, \"Don't put blind faith in what God does.\"\\c[Gatekeeper] Word is, the priests have really got it in for him...\\c[Gatekeeper] It's only a rumor, but they say Di's the one who told Will to refuse to be God's sacrifice.\\c[Gatekeeper] And if Di has come to Ul, that means...\\c[Gatekeeper] I just hope nothing bad comes of it...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -494,9 +494,9 @@
    3438
   ],
   "jp": "【門番】あの眼帯男が‥‥マーサさまのお知り合いとは。\\c【門番】おれはマーサさまの容態が気がかりだ‥‥。\\c",
-  "en": "",
+  "en": "[Gatekeeper] Who'd have thought that eyepatch man was a friend of Masa-sama's...?\\c[Gatekeeper] I'm worried about how Masa-sama's doing...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -507,9 +507,9 @@
    3496
   ],
   "jp": "【門番】大変だ、アーレス！\\c【門番】お、おまえの言っていた‥‥あの例の、あいつ‥‥。\\c【門番】ふう、ちょっと落ちついて話そう‥‥ふう‥‥ふう。\\c【門番】例のあいつ、眼帯男だ！\\c【門番】あいつが、き、来たんだよ！　本当だ！！\\c【門番】おれは刺客かと思って、中へ入れさせるつもりは無かったんだ‥‥。\\c【門番】だが、おどろくことにマーサさまが‥‥あの人が、眼帯男を中に入れてもよいと。\\c【門番】こう言うんだよ‥‥おれにはもう何がなんだか。\\c【門番】しかも、やつの話を聞いたマーサさまの容態が‥‥\\sうわっ！\\c【門番】あ、アーレス、落ちついてくれよ‥‥そんな恐い顔でおれを見ないでくれ。\\c【門番】マーサさまの容態が急変したらしいんだ‥‥かなり、ショックだったらしい。\\c【門番】アーレス、あいつはマーサさまのお知り合いのようだぞ。\\c【門番】いったいどうなってるんだ‥‥？\\c",
-  "en": "",
+  "en": "[Gatekeeper] Big trouble, Ales!\\c[Gatekeeper] Th-The one you told me about... You know, him...\\c[Gatekeeper] Whew, let me calm down and start over... Whew... Whew.\\c[Gatekeeper] You know, him! The eyepatch man!\\c[Gatekeeper] He c-came here! It's true!!\\c[Gatekeeper] I figured he was an assassin, so I had no intention of letting him in...\\c[Gatekeeper] But then, to my surprise, Masa-sama herself... She said I could let the eyepatch man in.\\c[Gatekeeper] Those were her words... I can't make heads or tails of it anymore.\\c[Gatekeeper] And then, when she heard what he had to say, Masa-sama's condition...\\s Yikes!\\c[Gatekeeper] A-Ales, calm down, will you...? Don't look at me with that scary face.\\c[Gatekeeper] It sounds like Masa-sama took a sudden turn for the worse... It must've been quite a shock.\\c[Gatekeeper] Ales, it looks like he's a friend of Masa-sama's.\\c[Gatekeeper] What in the world is going on...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -520,9 +520,9 @@
    3554
   ],
   "jp": "【門番】アーレス‥‥気をつけてくれよ。\\c【門番】眼帯男ってのには、とくにな。\\c",
-  "en": "",
+  "en": "[Gatekeeper] Ales... You be careful out there.\\c[Gatekeeper] Especially of that eyepatch man.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -533,9 +533,9 @@
    3600
   ],
   "jp": "【門番】なんだって？　眼帯男がマーサさまを知ってるって？\\c【門番】アーレス、もしかしたらそいつは、神官がはなった刺客かもしれないぞ。\\c【門番】今後はもう少し注意した方がいいかもな‥‥。\\c【門番】がんばってくれ、アーレス。\\c",
-  "en": "",
+  "en": "[Gatekeeper] What's that? The eyepatch man knows Masa-sama?\\c[Gatekeeper] Ales, he could be an assassin sent by the priests.\\c[Gatekeeper] You might want to be a bit more careful from now on...\\c[Gatekeeper] Good luck, Ales.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -546,9 +546,9 @@
    3654
   ],
   "jp": "【門番】アーレス、がんばってくれよ。\\c【門番】眼帯男がいたら、かならずフン捕まえておいてやるからな。\\c",
-  "en": "",
+  "en": "[Gatekeeper] Good luck out there, Ales.\\c[Gatekeeper] If that eyepatch man shows up, I'll nab him for you, you can count on it.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -559,9 +559,9 @@
    3700
   ],
   "jp": "【門番】おかえり、アーレス。\\c【門番】え、眼帯の男を見なかったかって？\\c【門番】知らないなぁ‥‥眼帯の男なんて。\\c【門番】いや待てよ‥‥うーん、覚えがあるんだが、思い出せない。\\c【門番】ところで、眼帯の男がどうかしたのかい？\\c【門番】怪しいヤツだったら、おれがエイッて捕まえてやるさ。ははは‥‥。\\c【門番】がんばって、アブラームの意志をついでくれ。アーレス。\\c【門番】集落のみんなが応援してるんだ。\\c【門番】‥‥といっても、もうほとんどいなくなっちまったけどな。\\c",
-  "en": "",
+  "en": "[Gatekeeper] Welcome back, Ales.\\c[Gatekeeper] Huh? Have I seen a man with an eyepatch?\\c[Gatekeeper] Can't say I have... Not a man with an eyepatch.\\c[Gatekeeper] No, hang on... Hmm, it rings a bell, but I can't place it.\\c[Gatekeeper] So what's the story with this eyepatch man?\\c[Gatekeeper] If he's some shady type, I'll grab him for you. Hi-yah! Just like that. Ha ha ha...\\c[Gatekeeper] Good luck carrying on Abrahm's mission, Ales.\\c[Gatekeeper] The whole village is rooting for you.\\c[Gatekeeper] ...Not that there's much of a village left.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -572,9 +572,9 @@
    3754
   ],
   "jp": "【門番】プレン・アークは崩壊したが、ウルはまだ残っている。\\c【門番】アーレス、がんばってくれよ。\\c",
-  "en": "",
+  "en": "[Gatekeeper] Plen Arc may have fallen, but Ul is still standing.\\c[Gatekeeper] Good luck out there, Ales.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -585,9 +585,9 @@
    3800
   ],
   "jp": "【門番】逃げてきた女性から聞いたよ‥‥プレン・アークのくわしい状況を。\\c【門番】炎と風の神官らしいな‥‥直接手をくだしたのは。\\c【門番】本当にあいつらは、神の使いなんだろうか‥‥おれたち人間をいじめてるだけじゃないか。\\c【門番】神に直接会うことができればなぁ‥‥英雄アブラームも、それを夢見て旅だったんだが‥‥。\\c【門番】結果は知ってのとおりさ。英雄もこころざし半ばで‥‥‥‥。\\c【門番】‥‥‥‥。\\c【門番】でも、神官は４人いたはずだよな。しかしプレン・アークを滅ぼしたのは炎と風‥‥。\\c【門番】水と砂はどうしたんだろう？\\c【門番】ま、４人がかりの必要が無かったのかもしれないがね‥‥。\\c【門番】アーレス、とにかくがんばってくれよ。\\c",
-  "en": "",
+  "en": "[Gatekeeper] A woman who got away told me... about what really happened at Plen Arc.\\c[Gatekeeper] Sounds like it was the priests of fire and wind... who actually did the deed.\\c[Gatekeeper] Are they really God's messengers...? All they do is pick on us humans.\\c[Gatekeeper] If only we could meet God face to face... That was the hero Abrahm's dream, too, when he set out on his journey...\\c[Gatekeeper] And you know how that ended. Hero or not, he fell before he got there...\\c[Gatekeeper] ...\\c[Gatekeeper] But there are supposed to be four priests, right? And it was fire and wind that destroyed Plen Arc...\\c[Gatekeeper] So what were water and sand doing?\\c[Gatekeeper] Well, maybe it just didn't take all four of them...\\c[Gatekeeper] Anyway, good luck out there, Ales.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -598,9 +598,9 @@
    3854
   ],
   "jp": "【門番】プレン・アークが崩壊‥‥。\\c【門番】アーレス、がんばってくれよ。\\c",
-  "en": "",
+  "en": "[Gatekeeper] Plen Arc, fallen...\\c[Gatekeeper] Good luck out there, Ales.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -611,9 +611,9 @@
    3900
   ],
   "jp": "【門番】アーレスか、おかえり‥‥\\sん、どうしたんだ？　うかない顔をして。\\c【門番】えっ、プレン・アークが‥‥崩壊したって？\\c【門番】そんなバカな‥‥おれは一度行ったことがある。緑に囲まれた美しい集落だったのに。\\c【門番】まさか、神のさばきってやつなのか‥‥。\\c【門番】恐ろしい‥‥なぜ神はそんなことをなさるのだ。\\c【門番】だがしかし、私は最後までこの門を守ってみせるぞ。\\c【門番】アーレス‥‥おまえもがんばってくれ。\\c",
-  "en": "",
+  "en": "[Gatekeeper] Ales? Welcome back...\\s Hm, what's wrong? Why the long face?\\c[Gatekeeper] What? Plen Arc has... fallen?\\c[Gatekeeper] That can't be... I went there once. It was a beautiful village, with green all around it.\\c[Gatekeeper] Don't tell me this is that God's Judgment...\\c[Gatekeeper] How horrible... Why would God do such a thing?\\c[Gatekeeper] Even so, I shall guard this gate to the very end.\\c[Gatekeeper] Ales... You do your best, too.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -624,9 +624,9 @@
    3954
   ],
   "jp": "【門番】アーレス、がんばってくれよ‥‥。\\c【門番】おまえだけが頼りなんだ。\\c",
-  "en": "",
+  "en": "[Gatekeeper] Good luck out there, Ales...\\c[Gatekeeper] You're the only one we can count on.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -637,9 +637,9 @@
    4000
   ],
   "jp": "【門番】アーレス、おかえり。\\c【門番】プレン・アークの方はどうだった？\\c【門番】えっ、まだ行ってない‥‥？\\c【門番】がんばってくれよ‥‥おまえだけが頼りなんだ。\\c【門番】ウィルという女の子を、早く見つけだしてくれ。\\c",
-  "en": "",
+  "en": "[Gatekeeper] Welcome back, Ales.\\c[Gatekeeper] How were things at Plen Arc?\\c[Gatekeeper] Huh? You haven't gone yet...?\\c[Gatekeeper] Do your best, will you...? You're the only one we can count on.\\c[Gatekeeper] Hurry and find that girl, Will.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -650,9 +650,9 @@
    4050
   ],
   "jp": "【門番】アーレス。なんでも、南の集落プレン・アークへ行くそうだな。\\c【門番】亡き英雄アブラームの意志をつぐときいたぜ。すごいことだ。\\c【門番】おれたち人間を、さだめの地へみちびいてくれ‥‥。\\c【門番】ん、おれかい？\\c【門番】おれはマーサさまをのぞく村人が全員退去したあとで、ここを去るつもりさ。\\c【門番】いわゆる、しんがりってヤツさ。ははは、格好つけすぎかい？\\c【門番】マーサさまは、本当に残念だったと‥‥\\sあっ、マーサさま。\\c",
-  "en": "",
+  "en": "[Gatekeeper] Ales. I hear you're headed for Plen Arc, the village to the south.\\c[Gatekeeper] They say you're carrying on the mission of our late hero, Abrahm. That's really something.\\c[Gatekeeper] Lead us humans to the Promised Land...\\c[Gatekeeper] Hm? What about me?\\c[Gatekeeper] I plan to leave once all the villagers are out, all but Masa-sama.\\c[Gatekeeper] I'm what you call the rear guard. Ha ha ha, am I laying it on too thick?\\c[Gatekeeper] It's such a terrible shame about Masa-sama...\\s Ah! Masa-sama!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -663,9 +663,9 @@
    4062
   ],
   "jp": "【アーレス】マーサ‥‥だ、大丈夫なのか、身体は。\\c【マーサ】ええ。愛するあなたの目に、まだ元気な私のすがたを焼きつけておきたかった。\\c【アーレス】（包帯まではずして‥‥大丈夫なわけが。）\\c【マーサ】私の身体は大丈夫。心配しないで。ね？\\c【アーレス】マーサ‥‥。\\c【アーレス】（大丈夫なわけがない。だがおれにはどうすることもできない‥‥。）\\c【アーレス】（神にしか、マーサを助けられないというのか‥‥。）\\c【マーサ】そんな顔をしないで。まるで今にも私が死んでしまいそう。\\c【アーレス】‥‥‥‥。\\c【マーサ】あなたに、いいものを渡しておくわ。\\c【アーレス】‥‥おれに？\\c【マーサ】これよ。\\c",
-  "en": "",
+  "en": "[Ales] Masa... A-Are you all right? Should you be up?\\c[Masa] Yes. I wanted to burn the sight of me, while I am still well, into the eyes of the one I love.\\c[Ales] (She even took off her bandages... There's no way she's all right.)\\c[Masa] I am all right. Don't worry about me. Please?\\c[Ales] Masa...\\c[Ales] (There's no way she's all right. But there's nothing I can do...)\\c[Ales] (Is God the only one who can save Masa...?)\\c[Masa] Don't make that face. Anyone would think I was about to die.\\c[Ales] ...\\c[Masa] I have something good to give you.\\c[Ales] ...Me?\\c[Masa] Here it is.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -676,9 +676,9 @@
    4074
   ],
   "jp": "【アーレス】‥‥これは？\\c【マーサ】アブラームの最後の絵日記。詳しい地図が、ここに記されている。\\c【マーサ】アブラームの従者が、私にくれたものよ。あなたの旅に、きっと役立つわ。\\c【アーレス】‥‥わかった、もらっておく。\\c",
-  "en": "",
+  "en": "[Ales] ...What's this?\\c[Masa] Abrahm's last picture diary. There is a detailed map inside.\\c[Masa] Abrahm's attendant gave it to me. I am sure it will help you on your journey.\\c[Ales] ...All right. I'll take it.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -689,9 +689,9 @@
    4086
   ],
   "jp": "アーレスは「\\b1\\i0\\b0」を手に入れた。\\w60\\s\\h",
-  "en": "",
+  "en": "Ales obtained \\b1\\i0\\b0.\\w60\\s\\h",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -702,9 +702,9 @@
    4106
   ],
   "jp": "【マーサ】アーレス‥‥その目に、私を焼きつけて。そして、必ずウィルに伝えて。\\c",
-  "en": "",
+  "en": "[Masa] Ales... Burn the sight of me into your eyes. And promise me you will give Will my message.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -715,9 +715,9 @@
    4126
   ],
   "jp": "【アーレス】ああ。さっさと用事をすませて、すぐに帰ってくる。\\c【マーサ】ええ。私の可愛い息子‥‥行ってらっしゃい。\\c",
-  "en": "",
+  "en": "[Ales] I will. I'll get this over with and come straight back.\\c[Masa] Yes. My darling son... Safe travels.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -728,9 +728,9 @@
    4140
   ],
   "jp": "【アーレス】（母上、さらば。）\\c【マーサ】待っているわ‥‥。\\c",
-  "en": "",
+  "en": "[Ales] (Farewell, Mother.)\\c[Masa] I'll be waiting...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
