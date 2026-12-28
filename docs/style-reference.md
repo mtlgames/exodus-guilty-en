@@ -18,7 +18,7 @@ aloud: short sentences, contractions, real jokes. Never stiff, never a gloss.
 | Jiji | ふぇ、ふぇ, おまえさん, ～かえ | Cackling crone: "Heh, heh", "dearie" now and then |
 | Tredian | あたしゃ, ～だねぇ, あんた | Brassy market woman with patter: "honey", "a steal!" |
 | De-Us | bold, soft, abstract | Motherly, even, abstract. No contractions |
-| Kasumi | オレ, ～ねぇ, ～ぜ, ちーとばかし | Cocky wise guy: "ain't", "gonna", "Yeah, yeah." Goes short and cold when serious. Fake-polite schoolboy to adults. Thoughts in (parentheses) are blunt |
+| Kasumi | オレ, ～ねぇ, ～ぜ, ちーとばかし | Cocky wise guy: "ain't", "gonna", "Yeah, yeah." Keeps his g's ("chasing", not "chasin'") in every era. Goes short and cold when serious. Fake-polite schoolboy to adults. Thoughts in (parentheses) are blunt |
 | Ai | わ・け, なの・よっ, あによ | Quick, jealous, funny. Split syllables become a stressed word in capitals or stretched: "Oh, is THAT so?", "I. Said. No." |
 | Reina | katakana English, ワ, ネ, ノ | Bubbly, showy: "Ooh la la!", "Super!", "Surprise, surprise!", stretched words, stray French or Spanish. The tic vanishes when she is scared, hurt or in love: then plain warm English |
 | Watts | ボク, カスミ君, stammer | Mild, eager, polite: "Um", "Gosh", "Kasumi-kun" |

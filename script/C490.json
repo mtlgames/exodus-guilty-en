@@ -1609,7 +1609,7 @@
    7068
   ],
   "jp": "に何かあったら、ただじゃ‥‥もがもが！\\c【スィー】ちょっと頭が弱いんです、ウチの弟。なに言ってるんでしょうね。\\c【兵士】何者だ、おまえたち。\\c【スィー】私たちは‥‥花屋です。奇麗な花を兵隊さんにお渡しして、つかの間の平和をあたえます。\\c【兵士】フン、こんなところまで行商か。ま、女ばかりのようだからな、問題はないだろうが‥‥。\\c【タツタ】オイラは男でい‥‥もがもが！\\c【兵士】今度、虎牢関に花でもとどけてもらおうか。わしはインテリアに興味あるのだ。\\c【タツタ】インテリアって顔かよ‥‥もがもがっ！\\c【スィー】ええ、オシャレでダンディーな雰囲気が、あなたさまからただよってきますわ。オホホホ。\\c【兵士】うむ。では今度頼もうか。\\c【タツタ】なーに言ってやんでぃ‥‥もがもがっ！\\c【兵士】今は非常態勢だからな、今度だ。\\c",
-  "en": " better be okay, or I'll... Mmph, mmph!\\c[Sui] He's not quite right in the head, my little brother. I can't imagine what he's talking about.\\c[Soldier] Who are you people?\\c[Sui] We're... florists. We hand out pretty flowers to the soldiers, to give them a fleeting moment of peace.\\c[Soldier] Hmph. Peddling your wares all the way out here? Well, you're nothing but a bunch of women, so I don't suppose there's any harm...\\c[Tatsuta] I'm a man, dang it... Mmph, mmph!\\c[Soldier] Perhaps I'll have you deliver some flowers to Tiger Gate one of these days. I take an interest in interior decorating, you see.\\c[Tatsuta] With a mug like that...? Mmph, mmph!\\c[Sui] Oh, yes, you simply radiate style and sophistication, sir. Oh, ho, ho, ho.\\c[Soldier] Mm-hm. Then I'll place an order one of these days.\\c[Tatsuta] Aw, what a load of... Mmph, mmph!\\c[Soldier] We're on emergency footing now. So, another time.\\c",
+  "en": "'d better be okay, or I'll... Mmph, mmph!\\c[Sui] He's not quite right in the head, my little brother. I can't imagine what he's talking about.\\c[Soldier] Who are you people?\\c[Sui] We're... florists. We hand out pretty flowers to the soldiers, to give them a fleeting moment of peace.\\c[Soldier] Hmph. Peddling your wares all the way out here? Well, you're nothing but a bunch of women, so I don't suppose there's any harm...\\c[Tatsuta] I'm a man, dang it... Mmph, mmph!\\c[Soldier] Perhaps I'll have you deliver some flowers to Tiger Gate one of these days. I take an interest in interior decorating, you see.\\c[Tatsuta] With a mug like that...? Mmph, mmph!\\c[Sui] Oh, yes, you simply radiate style and sophistication, sir. Oh, ho, ho, ho.\\c[Soldier] Mm-hm. Then I'll place an order one of these days.\\c[Tatsuta] Aw, what a load of... Mmph, mmph!\\c[Soldier] We're on emergency footing now. So, another time.\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1648,7 +1648,7 @@
    7108
   ],
   "jp": "【タツタ】",
-  "en": "[Tatsuta]",
+  "en": "[Tatsuta] ",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1661,7 +1661,7 @@
    7152
   ],
   "jp": "が見つかっちまったんだよ。\\c",
-  "en": " musta got spotted.\\c",
+  "en": "'s been spotted, I bet.\\c",
   "max": null,
   "status": "done",
   "notes": ""

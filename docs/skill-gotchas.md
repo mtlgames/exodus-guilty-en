@@ -10,3 +10,5 @@
 - platform-ps1.md: 544 text tile slots still lost letters after about 270 glyphs. The renderer draws from a shared pool of 280 sprites.
 - emulator-qa.md: the opening script printed under a black fade. Probe a loaded field after the first jump. KEYS is reserved by emu.py.
 - translation.md (Voiced FMV): faster-whisper with the installed PyAV rejected metadata_errors. Feed decoded mono 16 kHz float samples directly.
+- translation.md (Story pass): `qa_gate.py` dates a verdict file by its content, so rewriting the same "ok" for a changed chapter leaves it stale. `tools/story_verdicts.py` puts the chapter's hash in the note.
+- translation.md (Review): one character translated by different agents drifted between eras (Kasumi: 3 dropped g's in 3,766 Present pages, 65 in 416 Future pages). Counting contractions and dropped g's per speaker and era finds it at once; line reviews did not.
