@@ -1,0 +1,508 @@
+[
+ {
+  "id": "EXE_68400",
+  "box": "keyboard",
+  "status": "data",
+  "offset": 427008,
+  "size": 204,
+  "jp": "あいうえおxxはひふへほxxがぎぐげごかきくけこxxまみむめもxxざじずぜぞさしすせそxxやxxゆxxよxxだぢづでどたちつてとxxらりるれろxxばびぶべぼなにぬねのxxわxxをxxんxxぱぴぷぺぽゃxxゅxxょxxっxxーxxxxxxdedefxfxfx"
+ },
+ {
+  "id": "EXE_7AA80",
+  "box": "punctuation",
+  "status": "data",
+  "offset": 502400,
+  "size": 66,
+  "jp": "　！”＃＄％＆’（）＊＋，－．／：；〈＝〉？＠［￥］＾＿‘｛｜｝￣"
+ },
+ {
+  "id": "A030_L0FBA",
+  "box": "symbol",
+  "status": "data",
+  "target": 4022,
+  "jp": "end1"
+ },
+ {
+  "id": "A040_L14A4",
+  "box": "symbol",
+  "status": "data",
+  "target": 5280,
+  "jp": "end1"
+ },
+ {
+  "id": "A040_L14AD",
+  "box": "symbol",
+  "status": "data",
+  "target": 4302,
+  "jp": "プロローグ、マーサとアーレスの話し合い"
+ },
+ {
+  "id": "A040_L14D8",
+  "box": "symbol",
+  "status": "data",
+  "target": 3844,
+  "jp": "アーレスとディーの話し合い（ａ０４０）"
+ },
+ {
+  "id": "A040_L1503",
+  "box": "symbol",
+  "status": "data",
+  "target": 3778,
+  "jp": "アーレスとディーの話し合い（ａ０４０）その２"
+ },
+ {
+  "id": "A050_L0D18",
+  "box": "symbol",
+  "status": "data",
+  "target": 3348,
+  "jp": "end1"
+ },
+ {
+  "id": "A150_L0F46",
+  "box": "symbol",
+  "status": "data",
+  "target": 3906,
+  "jp": "end1"
+ },
+ {
+  "id": "A150_L0F4F",
+  "box": "symbol",
+  "status": "data",
+  "target": 3708,
+  "jp": "壺をもらうか否か"
+ },
+ {
+  "id": "A197_L0E24",
+  "box": "symbol",
+  "status": "data",
+  "target": 3616,
+  "jp": "end1"
+ },
+ {
+  "id": "A197_L0E2D",
+  "box": "symbol",
+  "status": "data",
+  "target": 2940,
+  "jp": "アクアと神殿で話すイベント"
+ },
+ {
+  "id": "A200_L0B6C",
+  "box": "symbol",
+  "status": "data",
+  "target": 2920,
+  "jp": "end1"
+ },
+ {
+  "id": "A290_L0E1A",
+  "box": "symbol",
+  "status": "data",
+  "target": 3606,
+  "jp": "end1"
+ },
+ {
+  "id": "A290_L0E23",
+  "box": "symbol",
+  "status": "data",
+  "target": 3008,
+  "jp": "ジジとの問答"
+ },
+ {
+  "id": "A330_L1130",
+  "box": "symbol",
+  "status": "data",
+  "target": 4396,
+  "jp": "end1"
+ },
+ {
+  "id": "A330_L1139",
+  "box": "symbol",
+  "status": "data",
+  "target": 4074,
+  "jp": "クエイクと対談"
+ },
+ {
+  "id": "B050_L2750",
+  "box": "symbol",
+  "status": "data",
+  "target": 10060,
+  "jp": "スクリプトの終わり"
+ },
+ {
+  "id": "B050_L2767",
+  "box": "symbol",
+  "status": "data",
+  "target": 8078,
+  "jp": "アイテム確認"
+ },
+ {
+  "id": "B050_L2778",
+  "box": "symbol",
+  "status": "data",
+  "target": 7912,
+  "jp": "アイテム確認・補助選択肢"
+ },
+ {
+  "id": "B050_L2795",
+  "box": "symbol",
+  "status": "data",
+  "target": 5442,
+  "jp": "アイテム確認・汎用"
+ },
+ {
+  "id": "B050_L27AC",
+  "box": "symbol",
+  "status": "data",
+  "target": 3182,
+  "jp": "アイテム装備"
+ },
+ {
+  "id": "B053_L0A1C",
+  "box": "symbol",
+  "status": "data",
+  "target": 2584,
+  "jp": "end1"
+ },
+ {
+  "id": "B053_L0A25",
+  "box": "symbol",
+  "status": "data",
+  "target": 1544,
+  "jp": "カスミ考察"
+ },
+ {
+  "id": "B053_L0A34",
+  "box": "symbol",
+  "status": "data",
+  "target": 1500,
+  "jp": "アルゲリーチから連絡"
+ },
+ {
+  "id": "B469_L07D6",
+  "box": "symbol",
+  "status": "data",
+  "target": 2002,
+  "jp": "end1"
+ },
+ {
+  "id": "B469_L07DF",
+  "box": "symbol",
+  "status": "data",
+  "target": 1672,
+  "jp": "数字会わせをプレイするか否か"
+ },
+ {
+  "id": "B469_L0800",
+  "box": "symbol",
+  "status": "data",
+  "target": 1462,
+  "jp": "アイテムのどちらかを選ぶ"
+ },
+ {
+  "id": "B469_L081D",
+  "box": "symbol",
+  "status": "data",
+  "target": 1242,
+  "jp": "アイテムを選んだあとアルゲリーチと話す"
+ },
+ {
+  "id": "C010_L0B86",
+  "box": "symbol",
+  "status": "data",
+  "target": 2946,
+  "jp": "スクリプトの終わり"
+ },
+ {
+  "id": "C010_L0B9D",
+  "box": "symbol",
+  "status": "data",
+  "target": 2338,
+  "jp": "プロローグ、ラーライラとお話"
+ },
+ {
+  "id": "C010_L0BBE",
+  "box": "symbol",
+  "status": "data",
+  "target": 2312,
+  "jp": "ラーライラと一緒に寝て、次の日"
+ },
+ {
+  "id": "C090_L1956",
+  "box": "symbol",
+  "status": "data",
+  "target": 6482,
+  "jp": "end1"
+ },
+ {
+  "id": "C090_L195F",
+  "box": "symbol",
+  "status": "data",
+  "target": 6072,
+  "jp": "マップと褐色の短剣交換するか"
+ },
+ {
+  "id": "C125_L1712",
+  "box": "symbol",
+  "status": "data",
+  "target": 5902,
+  "jp": "end1"
+ },
+ {
+  "id": "C125_L171B",
+  "box": "symbol",
+  "status": "data",
+  "target": 5744,
+  "jp": "転移の扉を使うか否か"
+ },
+ {
+  "id": "C210_L1FDE",
+  "box": "symbol",
+  "status": "data",
+  "target": 8154,
+  "jp": "end1"
+ },
+ {
+  "id": "C210_L1FE7",
+  "box": "symbol",
+  "status": "data",
+  "target": 7706,
+  "jp": "ティティに質問"
+ },
+ {
+  "id": "C210_L1FFA",
+  "box": "symbol",
+  "status": "data",
+  "target": 7596,
+  "jp": "ティティへ質問が終わった"
+ },
+ {
+  "id": "C330_L1F42",
+  "box": "symbol",
+  "status": "data",
+  "target": 7998,
+  "jp": "end1"
+ },
+ {
+  "id": "C330_L1F4B",
+  "box": "symbol",
+  "status": "data",
+  "target": 7998,
+  "jp": "スクリプトの終わり"
+ },
+ {
+  "id": "C330_L1F62",
+  "box": "symbol",
+  "status": "data",
+  "target": 7698,
+  "jp": "仲間選択モード"
+ },
+ {
+  "id": "C330_L1F75",
+  "box": "symbol",
+  "status": "data",
+  "target": 7434,
+  "jp": "選択後のイベント"
+ },
+ {
+  "id": "C697_L1BDC",
+  "box": "symbol",
+  "status": "data",
+  "target": 7128,
+  "jp": "end1"
+ },
+ {
+  "id": "C697_L1BE5",
+  "box": "symbol",
+  "status": "data",
+  "target": 6744,
+  "jp": "解除するか否か"
+ },
+ {
+  "id": "C697_L1BF8",
+  "box": "symbol",
+  "status": "data",
+  "target": 6722,
+  "jp": "選択終わった"
+ },
+ {
+  "id": "C850_L1C5E",
+  "box": "symbol",
+  "status": "data",
+  "target": 7258,
+  "jp": "end1"
+ },
+ {
+  "id": "C850_L1C67",
+  "box": "symbol",
+  "status": "data",
+  "target": 7182,
+  "jp": "メモ帳を読むか否か"
+ },
+ {
+  "id": "C900_L1A0A",
+  "box": "symbol",
+  "status": "data",
+  "target": 6662,
+  "jp": "end1"
+ },
+ {
+  "id": "C900_L1A13",
+  "box": "symbol",
+  "status": "data",
+  "target": 6300,
+  "jp": "ウーと話し合い"
+ },
+ {
+  "id": "C900_L1A26",
+  "box": "symbol",
+  "status": "data",
+  "target": 6042,
+  "jp": "ウーの説明"
+ },
+ {
+  "id": "C900_L1A35",
+  "box": "symbol",
+  "status": "data",
+  "target": 5828,
+  "jp": "転移の扉を使うか否か"
+ },
+ {
+  "id": "C900_L1A4E",
+  "box": "symbol",
+  "status": "data",
+  "target": 5756,
+  "jp": "一方その頃ザザン"
+ },
+ {
+  "id": "II_L12FA",
+  "box": "symbol",
+  "status": "data",
+  "target": 4854,
+  "jp": "end1"
+ },
+ {
+  "id": "II_L1303",
+  "box": "symbol",
+  "status": "data",
+  "target": 3578,
+  "jp": "食料と短剣を交換するか"
+ },
+ {
+  "id": "II_L131E",
+  "box": "symbol",
+  "status": "data",
+  "target": 3540,
+  "jp": "スィーみんなに警告"
+ },
+ {
+  "id": "II_L1335",
+  "box": "symbol",
+  "status": "data",
+  "target": 3520,
+  "jp": "戻る"
+ },
+ {
+  "id": "II2_L0E26",
+  "box": "symbol",
+  "status": "data",
+  "target": 3618,
+  "jp": "end1"
+ },
+ {
+  "id": "II2_L0E2F",
+  "box": "symbol",
+  "status": "data",
+  "target": 3616,
+  "jp": "戻る"
+ },
+ {
+  "id": "SELECT_L0586",
+  "box": "symbol",
+  "status": "data",
+  "target": 1278,
+  "jp": "未来編本編再開"
+ },
+ {
+  "id": "SELECT_L0599",
+  "box": "symbol",
+  "status": "data",
+  "target": 1180,
+  "jp": "未来編プロローグ再開"
+ },
+ {
+  "id": "SELECT_L05B2",
+  "box": "symbol",
+  "status": "data",
+  "target": 1082,
+  "jp": "現代編本編２再開"
+ },
+ {
+  "id": "SELECT_L05C7",
+  "box": "symbol",
+  "status": "data",
+  "target": 984,
+  "jp": "現代編本編再開"
+ },
+ {
+  "id": "SELECT_L05DA",
+  "box": "symbol",
+  "status": "data",
+  "target": 886,
+  "jp": "現代編プロローグ再開"
+ },
+ {
+  "id": "SELECT_L05F3",
+  "box": "symbol",
+  "status": "data",
+  "target": 788,
+  "jp": "過去編本編再開"
+ },
+ {
+  "id": "SELECT_L0606",
+  "box": "symbol",
+  "status": "data",
+  "target": 690,
+  "jp": "過去編プロローグ再開"
+ },
+ {
+  "id": "SELECT_L061F",
+  "box": "symbol",
+  "status": "data",
+  "target": 32,
+  "jp": "top"
+ },
+ {
+  "id": "TREDIAN_L12C8",
+  "box": "symbol",
+  "status": "data",
+  "target": 4798,
+  "jp": "end1"
+ },
+ {
+  "id": "TREDIAN_L12D1",
+  "box": "symbol",
+  "status": "data",
+  "target": 4696,
+  "jp": "なぞなぞをするか否か"
+ },
+ {
+  "id": "TREDIAN_L12EA",
+  "box": "symbol",
+  "status": "data",
+  "target": 4464,
+  "jp": "第１問"
+ },
+ {
+  "id": "TREDIAN_L12F5",
+  "box": "symbol",
+  "status": "data",
+  "target": 4232,
+  "jp": "第２問"
+ },
+ {
+  "id": "TREDIAN_L1300",
+  "box": "symbol",
+  "status": "data",
+  "target": 3952,
+  "jp": "第３問"
+ }
+]

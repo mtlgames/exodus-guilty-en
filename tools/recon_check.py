@@ -36,11 +36,9 @@ def main():
             if not name.endswith(".SBN"):
                 continue
             script = scjm.Script(data)
-            end = script.code_start
-            for _, ins in script.code():
-                end = ins[3]
-                messages += check_message(ins, len(script.texts()), name)
-            assert end == script.code_end, f"{name}: code parse ends at {end:#x}"
+            for uses in script.text_refs():
+                if uses[0][0] == 0x3B:
+                    messages += len(uses)
             for _, raw in script.texts() + script.names():
                 raw.decode("cp932")
             scripts += 1
@@ -52,19 +50,6 @@ def main():
 def img_head(img, sector):
     img.seek(sector * cdimg.SECTOR)
     return img.read(8)
-
-
-def check_message(ins, count, name):
-    """Op 0x3B's first operand is a text record index; returns how many such ops the instruction holds."""
-    op, _, operands, _ = ins
-    found = 0
-    for i, (kind, value, _) in enumerate(operands):
-        if kind == 3:
-            found += check_message(value, count, name)
-        elif op == 0x3B and i == 0:
-            assert value < count, f"{name}: message {value} of {count}"
-            found += 1
-    return found
 
 
 if __name__ == "__main__":

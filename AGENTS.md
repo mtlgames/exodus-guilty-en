@@ -6,6 +6,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 `tools/skillrun.py NAME.py ...` runs any skill script from any shell.
 - Setup:    `python -X utf8 tools/doctor_check.py` (phase-0 check: doctor, guard, smoke of the original disc)
 - Build:    `python -X utf8 tools/build.py` -> build/exodus_en.bin + .cue (currently Japanese). `--identity` checks the complete unedited rebuild against the verified dump.
+- Extract:  `python -X utf8 tools/extract.py --check` verifies script/ against the original disc. Use `--out work/redump` without `--check` for a fresh copy.
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/skillrun.py emu.py build/exodus_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (ends on the title menu; original disc: `"rom/Exodus Guilty (Japan).cue"`)
 - Warp:     `python -X utf8 tools/skillrun.py emu.py build/exodus_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --debugger --frames 12000` (+ `--var STRING=<n>`: string viewer; never ask the user to play to a scene)

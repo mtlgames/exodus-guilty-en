@@ -1,0 +1,596 @@
+[
+ {
+  "id": "SELECT_0000",
+  "box": "dialogue",
+  "offset": 1579,
+  "ptr": [
+   120
+  ],
+  "jp": "プロローグのどれか一つが終了していない\\c",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0001",
+  "box": "dialogue",
+  "offset": 1622,
+  "ptr": [
+   138
+  ],
+  "jp": "過去編プロローグは終了している\\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0002",
+  "box": "dialogue",
+  "offset": 1657,
+  "ptr": [
+   150
+  ],
+  "jp": "過去編プロローグは終了していない\\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0003",
+  "box": "dialogue",
+  "offset": 1694,
+  "ptr": [
+   172
+  ],
+  "jp": "現代編プロローグは終了している\\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0004",
+  "box": "dialogue",
+  "offset": 1729,
+  "ptr": [
+   184
+  ],
+  "jp": "現代編プロローグは終了していない\\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0005",
+  "box": "dialogue",
+  "offset": 1766,
+  "ptr": [
+   206
+  ],
+  "jp": "未来編プロローグは終了している\\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0006",
+  "box": "dialogue",
+  "offset": 1801,
+  "ptr": [
+   218
+  ],
+  "jp": "未来編プロローグは終了していない\\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0007",
+  "ref": "B050_0094",
+  "offset": 1838,
+  "ptr": [
+   226,
+   442
+  ]
+ },
+ {
+  "id": "SELECT_0008",
+  "box": "dialogue",
+  "offset": 1843,
+  "ptr": [
+   298
+  ],
+  "jp": "過去編本編は終了\\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0009",
+  "box": "dialogue",
+  "offset": 1864,
+  "ptr": [
+   310
+  ],
+  "jp": "過去編本編は未終了\\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0010",
+  "box": "dialogue",
+  "offset": 1887,
+  "ptr": [
+   332
+  ],
+  "jp": "現代編本編は終了　",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0011",
+  "box": "dialogue",
+  "offset": 1908,
+  "ptr": [
+   354
+  ],
+  "jp": "本編２は終了\\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0012",
+  "box": "dialogue",
+  "offset": 1925,
+  "ptr": [
+   366
+  ],
+  "jp": "本編２は未終了\\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0013",
+  "box": "dialogue",
+  "offset": 1944,
+  "ptr": [
+   400
+  ],
+  "jp": "現代編本編は未終了　",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0014",
+  "box": "dialogue",
+  "offset": 1967,
+  "ptr": [
+   422
+  ],
+  "jp": "未来編本編は終了\\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0015",
+  "box": "dialogue",
+  "offset": 1988,
+  "ptr": [
+   434
+  ],
+  "jp": "未来編本編は未終了\\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0016",
+  "box": "dialogue",
+  "offset": 2011,
+  "ptr": [
+   458
+  ],
+  "jp": "ゲーム終了\\c",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0017",
+  "box": "dialogue",
+  "offset": 2026,
+  "ptr": [
+   718
+  ],
+  "jp": "過去編プロローグを最初から実行\\c",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0018",
+  "box": "dialogue",
+  "offset": 2061,
+  "ptr": [
+   726
+  ],
+  "jp": "過去編プロローグを再開\\c",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0019",
+  "box": "choice",
+  "offset": 2088,
+  "ptr": [
+   732
+  ],
+  "jp": "過去編プロローグを終了します。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0020",
+  "box": "choice",
+  "offset": 2121,
+  "ptr": [
+   740
+  ],
+  "jp": "過去編プロローグを続けます。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0021",
+  "box": "dialogue",
+  "offset": 2152,
+  "ptr": [
+   816
+  ],
+  "jp": "過去編本編を最初から実行\\c",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0022",
+  "box": "dialogue",
+  "offset": 2181,
+  "ptr": [
+   824
+  ],
+  "jp": "過去編本編を再開\\c",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0023",
+  "box": "choice",
+  "offset": 2202,
+  "ptr": [
+   830
+  ],
+  "jp": "過去編本編を終了します。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0024",
+  "box": "choice",
+  "offset": 2229,
+  "ptr": [
+   838
+  ],
+  "jp": "過去編本編を続けます。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0025",
+  "box": "dialogue",
+  "offset": 2254,
+  "ptr": [
+   914
+  ],
+  "jp": "現代編プロローグを最初から実行\\c",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0026",
+  "box": "dialogue",
+  "offset": 2289,
+  "ptr": [
+   922
+  ],
+  "jp": "現代編プロローグを再開\\c",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0027",
+  "box": "choice",
+  "offset": 2316,
+  "ptr": [
+   928
+  ],
+  "jp": "現代編プロローグを終了します。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0028",
+  "box": "choice",
+  "offset": 2349,
+  "ptr": [
+   936
+  ],
+  "jp": "現代編プロローグを続けます",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0029",
+  "box": "dialogue",
+  "offset": 2378,
+  "ptr": [
+   1012
+  ],
+  "jp": "現代編本編を最初から実行\\c",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0030",
+  "box": "dialogue",
+  "offset": 2407,
+  "ptr": [
+   1020
+  ],
+  "jp": "現代編本編を再開\\c",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0031",
+  "box": "choice",
+  "offset": 2428,
+  "ptr": [
+   1026
+  ],
+  "jp": "現代編本編を終了します。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0032",
+  "box": "choice",
+  "offset": 2455,
+  "ptr": [
+   1034
+  ],
+  "jp": "現代編本編を続けます",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0033",
+  "box": "dialogue",
+  "offset": 2478,
+  "ptr": [
+   1110
+  ],
+  "jp": "現代編本編２を最初から実行\\c",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0034",
+  "box": "dialogue",
+  "offset": 2509,
+  "ptr": [
+   1118
+  ],
+  "jp": "現代編本編２を再開\\c",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0035",
+  "box": "choice",
+  "offset": 2532,
+  "ptr": [
+   1124
+  ],
+  "jp": "現代編本編２を終了する",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0036",
+  "box": "choice",
+  "offset": 2557,
+  "ptr": [
+   1132
+  ],
+  "jp": "現代編本編２を続ける",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0037",
+  "box": "dialogue",
+  "offset": 2580,
+  "ptr": [
+   1208
+  ],
+  "jp": "未来編プロローグを最初から実行\\c",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0038",
+  "box": "dialogue",
+  "offset": 2615,
+  "ptr": [
+   1216
+  ],
+  "jp": "未来編プロローグを再開",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0039",
+  "box": "choice",
+  "offset": 2640,
+  "ptr": [
+   1222
+  ],
+  "jp": "未来編プロローグを終了します",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0040",
+  "box": "choice",
+  "offset": 2671,
+  "ptr": [
+   1230
+  ],
+  "jp": "未来編プロローグを続けます",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0041",
+  "box": "dialogue",
+  "offset": 2700,
+  "ptr": [
+   1306
+  ],
+  "jp": "未来編本編を最初から実行します\\c",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0042",
+  "box": "dialogue",
+  "offset": 2735,
+  "ptr": [
+   1314
+  ],
+  "jp": "未来編本編を再開\\c",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0043",
+  "box": "choice",
+  "offset": 2756,
+  "ptr": [
+   1320
+  ],
+  "jp": "未来編本編を終了します",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0044",
+  "box": "choice",
+  "offset": 2781,
+  "ptr": [
+   1328
+  ],
+  "jp": "未来編本編を続けます",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SELECT_0045",
+  "box": "choice",
+  "offset": 2804,
+  "ptr": [
+   1336
+  ],
+  "jp": "現代編２を開始します",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "START_0000",
+  "box": "dialogue",
+  "offset": 464,
+  "ptr": [
+   44
+  ],
+  "jp": "むーびーもーど。\\c",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "START_0001",
+  "box": "choice",
+  "offset": 485,
+  "ptr": [
+   260
+  ],
+  "jp": "過去編",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "START_0002",
+  "box": "choice",
+  "offset": 494,
+  "ptr": [
+   268
+  ],
+  "jp": "現代編",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "START_0003",
+  "box": "choice",
+  "offset": 503,
+  "ptr": [
+   276
+  ],
+  "jp": "未来編",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "START_0004",
+  "box": "choice",
+  "offset": 512,
+  "ptr": [
+   284
+  ],
+  "jp": "α版解説",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ }
+]

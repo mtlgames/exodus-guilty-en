@@ -1,0 +1,3352 @@
+[
+ {
+  "id": "EXE_0081C",
+  "box": "option",
+  "offset": 2076,
+  "ptr": [
+   "566D8"
+  ],
+  "size": 100,
+  "jp": "ゲーム中に登場するアイテムを、\\n日本語表記（Japanese)、\\n英語表記(English)のどちらかに設定します。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_00880",
+  "box": "option",
+  "offset": 2176,
+  "ptr": [
+   "566D4"
+  ],
+  "size": 80,
+  "jp": "メッセージの表示スピードを設定します。\\n３で最速、１でゆっくりと表示します。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_008D0",
+  "box": "option",
+  "offset": 2256,
+  "ptr": [
+   "566D0"
+  ],
+  "size": 116,
+  "jp": "ゲーム中に鳴る効果音（ＳＥ）の有無を設定します。\\nＯＮで効果音がなります。\\nＯＦＦでは一切の効果音がなりません。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_00944",
+  "box": "option",
+  "offset": 2372,
+  "ptr": [
+   "566CC"
+  ],
+  "size": 84,
+  "jp": "音楽を、ＳＴＥＲＥＯ（ステレオ）、\\nＭＯＮＯ（モノラル）のどちらかに設定します。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_00998",
+  "box": "option",
+  "offset": 2456,
+  "ptr": [
+   "566C8"
+  ],
+  "size": 68,
+  "jp": "ＢＧＭのボリュームを設定します。\\n３で最大、１で最小になります。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_00C14",
+  "box": "era_status",
+  "offset": 3092,
+  "ptr": [
+   "13318+1331C",
+   "133B0+133B4",
+   "13448+1344C"
+  ],
+  "size": 16,
+  "jp": "プロローグ終了",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_00C24",
+  "box": "era_status",
+  "offset": 3108,
+  "ptr": [
+   "13580+13584"
+  ],
+  "size": 28,
+  "jp": "Ｃａｎ’ｔ　ｓｅｌｅｃｔ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_013E4",
+  "box": "official",
+  "offset": 5092,
+  "ptr": [
+   "63574"
+  ],
+  "size": 20,
+  "jp": "BOOK of Aquamarine",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_013F8"
+ },
+ {
+  "id": "EXE_013F8",
+  "box": "item",
+  "offset": 5112,
+  "ptr": [
+   "63570"
+  ],
+  "size": 12,
+  "jp": "水声の書",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_013E4"
+ },
+ {
+  "id": "EXE_01404",
+  "box": "official",
+  "offset": 5124,
+  "ptr": [
+   "6356C"
+  ],
+  "size": 16,
+  "jp": "BOOK of Earth",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_01414"
+ },
+ {
+  "id": "EXE_01414",
+  "box": "item",
+  "offset": 5140,
+  "ptr": [
+   "63568"
+  ],
+  "size": 12,
+  "jp": "砂塵の書",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_01404"
+ },
+ {
+  "id": "EXE_01420",
+  "box": "official",
+  "offset": 5152,
+  "ptr": [
+   "63564"
+  ],
+  "size": 12,
+  "jp": "BOOK of Air",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_0142C"
+ },
+ {
+  "id": "EXE_0142C",
+  "box": "item",
+  "offset": 5164,
+  "ptr": [
+   "63560"
+  ],
+  "size": 12,
+  "jp": "征嵐の書",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_01420"
+ },
+ {
+  "id": "EXE_01438",
+  "box": "official",
+  "offset": 5176,
+  "ptr": [
+   "6355C"
+  ],
+  "size": 16,
+  "jp": "Violet DAGGER",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_01448"
+ },
+ {
+  "id": "EXE_01448",
+  "box": "item",
+  "offset": 5192,
+  "ptr": [
+   "63558"
+  ],
+  "size": 12,
+  "jp": "紫の短剣",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_01438"
+ },
+ {
+  "id": "EXE_01454",
+  "box": "official",
+  "offset": 5204,
+  "ptr": [
+   "63554"
+  ],
+  "size": 16,
+  "jp": "Ebony DAGGER",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_01464"
+ },
+ {
+  "id": "EXE_01464",
+  "box": "item",
+  "offset": 5220,
+  "ptr": [
+   "63550"
+  ],
+  "size": 12,
+  "jp": "漆黒の短剣",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_01454"
+ },
+ {
+  "id": "EXE_01470",
+  "box": "official",
+  "offset": 5232,
+  "ptr": [
+   "6354C"
+  ],
+  "size": 16,
+  "jp": "Umber DAGGER",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_01480"
+ },
+ {
+  "id": "EXE_01480",
+  "box": "item",
+  "offset": 5248,
+  "ptr": [
+   "63548"
+  ],
+  "size": 12,
+  "jp": "褐色の短剣",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_01470"
+ },
+ {
+  "id": "EXE_0148C",
+  "box": "official",
+  "offset": 5260,
+  "ptr": [
+   "63544"
+  ],
+  "size": 16,
+  "jp": "BOOK of EXODUS",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_0149C"
+ },
+ {
+  "id": "EXE_0149C",
+  "box": "item",
+  "offset": 5276,
+  "ptr": [
+   "63540"
+  ],
+  "size": 16,
+  "jp": "エクソダスの書",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_0148C"
+ },
+ {
+  "id": "EXE_014AC",
+  "box": "official",
+  "offset": 5292,
+  "ptr": [
+   "6353C"
+  ],
+  "size": 12,
+  "jp": "Lion CREST",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_014B8"
+ },
+ {
+  "id": "EXE_014B8",
+  "box": "item",
+  "offset": 5304,
+  "ptr": [
+   "63538"
+  ],
+  "size": 12,
+  "jp": "獅子の紋章",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_014AC"
+ },
+ {
+  "id": "EXE_014C4",
+  "box": "official",
+  "offset": 5316,
+  "ptr": [
+   "63534"
+  ],
+  "size": 12,
+  "jp": "Tiger CREST",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_014D0"
+ },
+ {
+  "id": "EXE_014D0",
+  "box": "item",
+  "offset": 5328,
+  "ptr": [
+   "63530"
+  ],
+  "size": 12,
+  "jp": "虎の紋章",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_014C4"
+ },
+ {
+  "id": "EXE_014DC",
+  "box": "official",
+  "offset": 5340,
+  "ptr": [
+   "6352C"
+  ],
+  "size": 12,
+  "jp": "KEY of Will",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_014E8"
+ },
+ {
+  "id": "EXE_014E8",
+  "box": "item",
+  "offset": 5352,
+  "ptr": [
+   "63528"
+  ],
+  "size": 12,
+  "jp": "ウィルの鍵",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_014DC"
+ },
+ {
+  "id": "EXE_014F4",
+  "box": "official",
+  "offset": 5364,
+  "ptr": [
+   "63524"
+  ],
+  "size": 12,
+  "jp": "World MAP",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_01500"
+ },
+ {
+  "id": "EXE_01500",
+  "box": "item",
+  "offset": 5376,
+  "ptr": [
+   "63520"
+  ],
+  "size": 12,
+  "jp": "世界地図",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_014F4"
+ },
+ {
+  "id": "EXE_0150C",
+  "box": "official",
+  "offset": 5388,
+  "ptr": [
+   "6351C"
+  ],
+  "size": 20,
+  "jp": "Broken MEDALLION",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_01520"
+ },
+ {
+  "id": "EXE_01520",
+  "box": "item",
+  "offset": 5408,
+  "ptr": [
+   "63518"
+  ],
+  "size": 20,
+  "jp": "壊れたメダリオン",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_0150C"
+ },
+ {
+  "id": "EXE_01534",
+  "box": "official",
+  "offset": 5428,
+  "ptr": [
+   "63514"
+  ],
+  "size": 16,
+  "jp": "BOOK of Fire",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_01544"
+ },
+ {
+  "id": "EXE_01544",
+  "box": "item",
+  "offset": 5444,
+  "ptr": [
+   "63510"
+  ],
+  "size": 12,
+  "jp": "火炎の書",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_01534"
+ },
+ {
+  "id": "EXE_01550",
+  "box": "official",
+  "offset": 5456,
+  "ptr": [
+   "6350C"
+  ],
+  "size": 12,
+  "jp": "Demonic ROD",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_0155C"
+ },
+ {
+  "id": "EXE_0155C",
+  "box": "item",
+  "offset": 5468,
+  "ptr": [
+   "63508"
+  ],
+  "size": 12,
+  "jp": "悪魔の杖",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_01550"
+ },
+ {
+  "id": "EXE_01568",
+  "box": "official",
+  "offset": 5480,
+  "ptr": [
+   "63504"
+  ],
+  "size": 12,
+  "jp": "Holy WAND",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_82074"
+ },
+ {
+  "id": "EXE_01574",
+  "box": "official",
+  "offset": 5492,
+  "ptr": [
+   "634FC"
+  ],
+  "size": 16,
+  "jp": "Trough Found",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_01584"
+ },
+ {
+  "id": "EXE_01584",
+  "box": "item",
+  "offset": 5508,
+  "ptr": [
+   "634F8"
+  ],
+  "size": 20,
+  "jp": "スルーファウンド",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_01574"
+ },
+ {
+  "id": "EXE_01598",
+  "box": "official",
+  "offset": 5528,
+  "ptr": [
+   "634F4"
+  ],
+  "size": 12,
+  "jp": "NIGHTVISION",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_015A4"
+ },
+ {
+  "id": "EXE_015A4",
+  "box": "item",
+  "offset": 5540,
+  "ptr": [
+   "634F0"
+  ],
+  "size": 16,
+  "jp": "ナイトビジョン",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_01598"
+ },
+ {
+  "id": "EXE_015B4",
+  "box": "official",
+  "offset": 5556,
+  "ptr": [
+   "634EC"
+  ],
+  "size": 12,
+  "jp": "Titan WIRE",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_015C0"
+ },
+ {
+  "id": "EXE_015C0",
+  "box": "item",
+  "offset": 5568,
+  "ptr": [
+   "634E8"
+  ],
+  "size": 16,
+  "jp": "チタンワイヤー",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_015B4"
+ },
+ {
+  "id": "EXE_015D0",
+  "box": "official",
+  "offset": 5584,
+  "ptr": [
+   "634E4"
+  ],
+  "size": 12,
+  "jp": "AQUALUNG",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_015DC"
+ },
+ {
+  "id": "EXE_015DC",
+  "box": "item",
+  "offset": 5596,
+  "ptr": [
+   "634E0"
+  ],
+  "size": 16,
+  "jp": "アクアラング",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_015D0"
+ },
+ {
+  "id": "EXE_015EC",
+  "box": "official",
+  "offset": 5612,
+  "ptr": [
+   "634DC"
+  ],
+  "size": 16,
+  "jp": "Water GRIDER",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_015FC"
+ },
+ {
+  "id": "EXE_015FC",
+  "box": "item",
+  "offset": 5628,
+  "ptr": [
+   "634D8"
+  ],
+  "size": 24,
+  "jp": "ウォーターグライダー",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_015EC"
+ },
+ {
+  "id": "EXE_01614",
+  "box": "official",
+  "offset": 5652,
+  "ptr": [
+   "634D4"
+  ],
+  "size": 12,
+  "jp": "Hand LIGHT",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_01620"
+ },
+ {
+  "id": "EXE_01620",
+  "box": "item",
+  "offset": 5664,
+  "ptr": [
+   "634D0"
+  ],
+  "size": 16,
+  "jp": "ハンドライト",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_01614"
+ },
+ {
+  "id": "EXE_01630",
+  "box": "official",
+  "offset": 5680,
+  "ptr": [
+   "634CC"
+  ],
+  "size": 16,
+  "jp": "SEVEN - FIVE",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_01640"
+ },
+ {
+  "id": "EXE_01640",
+  "box": "item",
+  "offset": 5696,
+  "ptr": [
+   "634C8"
+  ],
+  "size": 16,
+  "jp": "セブンファイブ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_01630"
+ },
+ {
+  "id": "EXE_01650",
+  "box": "official",
+  "offset": 5712,
+  "ptr": [
+   "634C4"
+  ],
+  "size": 16,
+  "jp": "Mercatored MAP",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_01660"
+ },
+ {
+  "id": "EXE_01660",
+  "box": "item",
+  "offset": 5728,
+  "ptr": [
+   "634C0"
+  ],
+  "size": 12,
+  "jp": "縮小地図",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_01650"
+ },
+ {
+  "id": "EXE_0166C",
+  "box": "item",
+  "offset": 5740,
+  "ptr": [
+   "634B8"
+  ],
+  "size": 12,
+  "jp": "たいまつ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_8207C"
+ },
+ {
+  "id": "EXE_01678",
+  "box": "official",
+  "offset": 5752,
+  "ptr": [
+   "634B4"
+  ],
+  "size": 12,
+  "jp": "Beach STONE",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_01684"
+ },
+ {
+  "id": "EXE_01684",
+  "box": "item",
+  "offset": 5764,
+  "ptr": [
+   "634B0"
+  ],
+  "size": 12,
+  "jp": "海辺の石",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_01678"
+ },
+ {
+  "id": "EXE_01690",
+  "box": "official",
+  "offset": 5776,
+  "ptr": [
+   "634AC"
+  ],
+  "size": 16,
+  "jp": "Truth of EMBLEM",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_016A0"
+ },
+ {
+  "id": "EXE_016A0",
+  "box": "item",
+  "offset": 5792,
+  "ptr": [
+   "634A8"
+  ],
+  "size": 16,
+  "jp": "紋章のことわり",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_01690"
+ },
+ {
+  "id": "EXE_016B0",
+  "box": "official",
+  "offset": 5808,
+  "ptr": [
+   "634A4"
+  ],
+  "size": 16,
+  "jp": "Flame in POT",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_016C0"
+ },
+ {
+  "id": "EXE_016C0",
+  "box": "item",
+  "offset": 5824,
+  "ptr": [
+   "634A0"
+  ],
+  "size": 24,
+  "jp": "かしの木のつぼ（炎）",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_016B0"
+ },
+ {
+  "id": "EXE_016D8",
+  "box": "official",
+  "offset": 5848,
+  "ptr": [
+   "6349C"
+  ],
+  "size": 12,
+  "jp": "POT of Oak",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_016E4"
+ },
+ {
+  "id": "EXE_016E4",
+  "box": "item",
+  "offset": 5860,
+  "ptr": [
+   "63498"
+  ],
+  "size": 16,
+  "jp": "かしの木のつぼ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_016D8"
+ },
+ {
+  "id": "EXE_016F4",
+  "box": "official",
+  "offset": 5876,
+  "ptr": [
+   "63494"
+  ],
+  "size": 16,
+  "jp": "SHIELD of Light",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_82084"
+ },
+ {
+  "id": "EXE_01704",
+  "box": "official",
+  "offset": 5892,
+  "ptr": [
+   "6348C"
+  ],
+  "size": 16,
+  "jp": "Weird MEDALLION",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_01714"
+ },
+ {
+  "id": "EXE_01714",
+  "box": "item",
+  "offset": 5908,
+  "ptr": [
+   "63488"
+  ],
+  "size": 20,
+  "jp": "妖鳥のメダリオン",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_01704"
+ },
+ {
+  "id": "EXE_01728",
+  "box": "official",
+  "offset": 5928,
+  "ptr": [
+   "63484"
+  ],
+  "size": 20,
+  "jp": "Evil SWORD EXORCISM",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_0173C"
+ },
+ {
+  "id": "EXE_0173C",
+  "box": "item",
+  "offset": 5948,
+  "ptr": [
+   "63480"
+  ],
+  "size": 20,
+  "jp": "降魔剣エクソシズム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_01728"
+ },
+ {
+  "id": "EXE_01750",
+  "box": "official",
+  "offset": 5968,
+  "ptr": [
+   "6347C"
+  ],
+  "size": 16,
+  "jp": "LIGHT of MOON",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_01760"
+ },
+ {
+  "id": "EXE_01760",
+  "box": "item",
+  "offset": 5984,
+  "ptr": [
+   "63478"
+  ],
+  "size": 12,
+  "jp": "月の輝き",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_01750"
+ },
+ {
+  "id": "EXE_0176C",
+  "box": "official",
+  "offset": 5996,
+  "ptr": [
+   "63474"
+  ],
+  "size": 16,
+  "jp": "FLAME of SUN",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_0177C"
+ },
+ {
+  "id": "EXE_0177C",
+  "box": "item",
+  "offset": 6012,
+  "ptr": [
+   "63470"
+  ],
+  "size": 12,
+  "jp": "太陽の炎",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_0176C"
+ },
+ {
+  "id": "EXE_01788",
+  "box": "official",
+  "offset": 6024,
+  "ptr": [
+   "6346C"
+  ],
+  "size": 12,
+  "jp": "DUMMY No6",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_01794"
+ },
+ {
+  "id": "EXE_01794",
+  "box": "item",
+  "offset": 6036,
+  "ptr": [
+   "63468"
+  ],
+  "size": 12,
+  "jp": "６番ダミー",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_01788"
+ },
+ {
+  "id": "EXE_017A0",
+  "box": "official",
+  "offset": 6048,
+  "ptr": [
+   "63464"
+  ],
+  "size": 12,
+  "jp": "Gate KEY",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_8208C"
+ },
+ {
+  "id": "EXE_017AC",
+  "box": "official",
+  "offset": 6060,
+  "ptr": [
+   "6345C"
+  ],
+  "size": 16,
+  "jp": "Salamander RING",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_017BC"
+ },
+ {
+  "id": "EXE_017BC",
+  "box": "item",
+  "offset": 6076,
+  "ptr": [
+   "63458"
+  ],
+  "size": 20,
+  "jp": "サラマンダーリング",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_017AC"
+ },
+ {
+  "id": "EXE_017D0",
+  "box": "official",
+  "offset": 6096,
+  "ptr": [
+   "63454"
+  ],
+  "size": 12,
+  "jp": "Air AMULET",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_017DC"
+ },
+ {
+  "id": "EXE_017DC",
+  "box": "item",
+  "offset": 6108,
+  "ptr": [
+   "63450"
+  ],
+  "size": 20,
+  "jp": "天空のアミュレット",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_017D0"
+ },
+ {
+  "id": "EXE_017F0",
+  "box": "official",
+  "offset": 6128,
+  "ptr": [
+   "6344C"
+  ],
+  "size": 16,
+  "jp": "Giant's HAMMER",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_01800"
+ },
+ {
+  "id": "EXE_01800",
+  "box": "item",
+  "offset": 6144,
+  "ptr": [
+   "63448"
+  ],
+  "size": 16,
+  "jp": "巨人のハンマー",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_017F0"
+ },
+ {
+  "id": "EXE_01810",
+  "box": "official",
+  "offset": 6160,
+  "ptr": [
+   "63444"
+  ],
+  "size": 16,
+  "jp": "Blue DIAMOND",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_01820"
+ },
+ {
+  "id": "EXE_01820",
+  "box": "item",
+  "offset": 6176,
+  "ptr": [
+   "63440"
+  ],
+  "size": 20,
+  "jp": "ブルーダイアモンド",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_01810"
+ },
+ {
+  "id": "EXE_01834",
+  "box": "official",
+  "offset": 6196,
+  "ptr": [
+   "6343C"
+  ],
+  "size": 16,
+  "jp": "Arabic DIARY",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_01844"
+ },
+ {
+  "id": "EXE_01844",
+  "box": "item",
+  "offset": 6212,
+  "ptr": [
+   "63438"
+  ],
+  "size": 20,
+  "jp": "アブラームの絵日記",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_01834"
+ },
+ {
+  "id": "EXE_021E4",
+  "box": "save_name",
+  "offset": 8676,
+  "ptr": [
+   "65B1C"
+  ],
+  "size": 12,
+  "jp": "　スィー",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_021F0",
+  "box": "save_name",
+  "offset": 8688,
+  "ptr": [
+   "65B18"
+  ],
+  "size": 12,
+  "jp": "　カスミ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_021FC",
+  "box": "save_name",
+  "offset": 8700,
+  "ptr": [
+   "65B14"
+  ],
+  "size": 12,
+  "jp": "アーレス",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02208",
+  "box": "save_format",
+  "offset": 8712,
+  "ptr": [
+   "82A78"
+  ],
+  "size": 60,
+  "jp": "－－　－－－－－－－　－－－－－－－－－－－　－－：－－",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02244",
+  "box": "save_format",
+  "offset": 8772,
+  "ptr": [
+   "82A7C"
+  ],
+  "size": 28,
+  "jp": "ＥＧ（０）　%s%s　%s　%s　",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02260",
+  "box": "card",
+  "offset": 8800,
+  "ptr": [
+   "82A88"
+  ],
+  "size": 96,
+  "jp": "メモリーカードがセットされていません\\nメモリーカードを\\nメモリーカード差込口にいれてください",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_022C0",
+  "box": "card",
+  "offset": 8896,
+  "ptr": [
+   "82A8C"
+  ],
+  "size": 52,
+  "jp": "メモリーカードが壊れています。\\n交換してください",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_022F4",
+  "box": "card",
+  "offset": 8948,
+  "ptr": [
+   "82A90"
+  ],
+  "size": 80,
+  "jp": "メモリーカードが初期化されていません\\n他のメモリーカードをセットしてください",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02344",
+  "box": "card",
+  "offset": 9028,
+  "ptr": [
+   "82A94"
+  ],
+  "size": 132,
+  "jp": "メモリーカードが初期化されていません\\n初期化する時はスタートボタンを押してください\\n初期化したくない時は×ボタンを押してください",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_023C8",
+  "box": "card",
+  "offset": 9160,
+  "ptr": [
+   "82A98"
+  ],
+  "size": 72,
+  "jp": "メモリーカードを初期化しています\\nメモリーカードを抜かないでください",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02410",
+  "box": "card",
+  "offset": 9232,
+  "ptr": [
+   "82A9C"
+  ],
+  "size": 48,
+  "jp": "メモリーカードの初期化が\\n正常に終了しました",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02440",
+  "box": "card",
+  "offset": 9280,
+  "ptr": [
+   "82AA0"
+  ],
+  "size": 40,
+  "jp": "メモリーカードの初期化に\\n失敗しました",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02468",
+  "box": "card",
+  "offset": 9320,
+  "ptr": [
+   "82AA4"
+  ],
+  "size": 28,
+  "jp": "メモリーカードがありません",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02484",
+  "box": "card",
+  "offset": 9348,
+  "ptr": [
+   "82AA8"
+  ],
+  "size": 48,
+  "jp": "メモリーカードの初期化に\\n失敗しました（未知）",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_024B4",
+  "box": "card",
+  "offset": 9396,
+  "ptr": [
+   "82AAC"
+  ],
+  "size": 116,
+  "jp": "空きブロックが足りません\\n別のメモリーカードをセットするか、\\nメモリーカード管理画面で不要データを消してください",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02528",
+  "box": "card",
+  "offset": 9512,
+  "ptr": [
+   "82AB0"
+  ],
+  "size": 36,
+  "jp": "メモリーカードを調べています・・・",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_0254C",
+  "box": "card",
+  "offset": 9548,
+  "ptr": [
+   "82AB4"
+  ],
+  "size": 68,
+  "jp": "エラーが発生しました\\nもう一度、メモリーカードを調べています・・・",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02590",
+  "box": "card",
+  "offset": 9616,
+  "ptr": [
+   "82AB8"
+  ],
+  "size": 72,
+  "jp": "メモリーカードにセーブしています\\nメモリーカードを抜かないでください",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_025D8",
+  "box": "card",
+  "offset": 9688,
+  "ptr": [
+   "82ABC"
+  ],
+  "size": 72,
+  "jp": "メモリーカードからロードしています\\nメモリーカードを抜かないでください",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02620",
+  "box": "card",
+  "offset": 9760,
+  "ptr": [
+   "82AC0"
+  ],
+  "size": 76,
+  "jp": "メモリーカードからデータを消しています\\nメモリーカードを抜かないでください",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_0266C",
+  "box": "card",
+  "offset": 9836,
+  "ptr": [
+   "82AC4"
+  ],
+  "size": 36,
+  "jp": "正常にデータセーブが終了しました",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02690",
+  "box": "card",
+  "offset": 9872,
+  "ptr": [
+   "82AC8"
+  ],
+  "size": 28,
+  "jp": "データセーブに失敗しました",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_026AC",
+  "box": "card",
+  "offset": 9900,
+  "ptr": [
+   "82ACC"
+  ],
+  "size": 36,
+  "jp": "正常にデータロードが終了しました",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_026D0",
+  "box": "card",
+  "offset": 9936,
+  "ptr": [
+   "82AD0"
+  ],
+  "size": 28,
+  "jp": "データロードに失敗しました",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_026EC",
+  "box": "card",
+  "offset": 9964,
+  "ptr": [
+   "82AD4"
+  ],
+  "size": 52,
+  "jp": "データロードに失敗しました\\nデータが壊れています",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02720",
+  "box": "card",
+  "offset": 10016,
+  "ptr": [
+   "82AE8"
+  ],
+  "size": 44,
+  "jp": "メモリーカードがフォーマットされていません",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_0274C",
+  "box": "card",
+  "offset": 10060,
+  "ptr": [
+   "82AEC"
+  ],
+  "size": 28,
+  "jp": "すでにファイルが存在します",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02768",
+  "box": "card",
+  "offset": 10088,
+  "ptr": [
+   "82AF0"
+  ],
+  "size": 136,
+  "jp": "空きブロックが不足しています。セーブできません\\n別のメモリーカードをセットするか\\nメモリーカード管理画面で不要なデータを消してください",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_027F0",
+  "box": "card",
+  "offset": 10224,
+  "ptr": [
+   "82AF4"
+  ],
+  "size": 40,
+  "jp": "新しいメモリーカードが見つかりました",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02818",
+  "box": "card",
+  "offset": 10264,
+  "ptr": [
+   "82AF8"
+  ],
+  "size": 28,
+  "jp": "ファイルがみつかりません",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02834",
+  "box": "card",
+  "offset": 10292,
+  "ptr": [
+   "2B9E8+2B9EC"
+  ],
+  "size": 16,
+  "jp": "未知のエラー",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02844",
+  "box": "card",
+  "offset": 10308,
+  "ptr": [
+   "2BA54+2BA5C",
+   "2BF74+2BF7C"
+  ],
+  "size": 48,
+  "jp": "メモリーカード差込口１{lf}メモリーカード差込口２{lf}",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02874",
+  "box": "card",
+  "offset": 10356,
+  "ptr": [
+   "2BAB4+2BABC",
+   "2C028+2C030"
+  ],
+  "size": 36,
+  "jp": "メモリーカードを調べています・・",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02898",
+  "box": "card",
+  "offset": 10392,
+  "ptr": [
+   "2BD7C+2BD80"
+  ],
+  "size": 20,
+  "jp": "書き込み中・・・",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_028AC",
+  "box": "card",
+  "offset": 10412,
+  "ptr": [
+   "2BDB0+2BDB8"
+  ],
+  "size": 16,
+  "jp": "書き込み終了",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_028BC",
+  "box": "card",
+  "offset": 10428,
+  "ptr": [
+   "2C164+2C16C"
+  ],
+  "size": 24,
+  "jp": "ファイルがありません",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_028D4",
+  "box": "card",
+  "offset": 10452,
+  "ptr": [
+   "2C1A4+2C1A8"
+  ],
+  "size": 20,
+  "jp": "読み込み中・・・",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_028E8",
+  "box": "card",
+  "offset": 10472,
+  "ptr": [
+   "2C264+2C26C"
+  ],
+  "size": 16,
+  "jp": "読み込み終了",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_029C8",
+  "box": "location",
+  "offset": 10696,
+  "ptr": [
+   "2FF48+2FF4C",
+   "2FF48+2FF74",
+   "2FF48+2FF9C"
+  ],
+  "size": 12,
+  "jp": "プロローグ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "Three fixed 11-byte copies including NUL. Check code before expanding."
+ },
+ {
+  "id": "EXE_029D4",
+  "box": "map",
+  "offset": 10708,
+  "ptr": [
+   "3117C+31184"
+  ],
+  "size": 20,
+  "jp": "マップがありません",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_029E8",
+  "box": "description",
+  "offset": 10728,
+  "ptr": [
+   "683FC"
+  ],
+  "size": 48,
+  "jp": "青い表紙に、水をあらわす紋章が記された預言書。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02A18",
+  "box": "description",
+  "offset": 10776,
+  "ptr": [
+   "683F8"
+  ],
+  "size": 48,
+  "jp": "黄色がかった表紙に、砂の紋章が記された預言書。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02A48",
+  "box": "description",
+  "offset": 10824,
+  "ptr": [
+   "683F4"
+  ],
+  "size": 48,
+  "jp": "緑の表紙に、風をあらわす紋章が記された預言書。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02A78",
+  "box": "description",
+  "offset": 10872,
+  "ptr": [
+   "683F0"
+  ],
+  "size": 48,
+  "jp": "王家の紋章が彫られた短剣。紫の扉を開けられる。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02AA8",
+  "box": "description",
+  "offset": 10920,
+  "ptr": [
+   "683EC"
+  ],
+  "size": 52,
+  "jp": "王家の紋章が彫られた短剣。漆黒の扉を開けられる。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02ADC",
+  "box": "description",
+  "offset": 10972,
+  "ptr": [
+   "683E8"
+  ],
+  "size": 52,
+  "jp": "王家の紋章が彫られた短剣。褐色の扉を開けられる。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02B10",
+  "box": "description",
+  "offset": 11024,
+  "ptr": [
+   "683E0"
+  ],
+  "size": 48,
+  "jp": "獅子が彫られた六角形の紋章。ある場所を開く鍵。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02B40",
+  "box": "description",
+  "offset": 11072,
+  "ptr": [
+   "683DC"
+  ],
+  "size": 52,
+  "jp": "虎が彫られた六角形をした紋章。ある場所を開く鍵。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02B74",
+  "box": "description",
+  "offset": 11124,
+  "ptr": [
+   "683D8"
+  ],
+  "size": 48,
+  "jp": "伝説の女神の像が彫られた鍵。知識の扉を開く。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02BA4",
+  "box": "description",
+  "offset": 11172,
+  "ptr": [
+   "683D4"
+  ],
+  "size": 52,
+  "jp": "人類が僅かに生き残っている地域をあらわした地図。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02BD8",
+  "box": "description",
+  "offset": 11224,
+  "ptr": [
+   "683D0"
+  ],
+  "size": 36,
+  "jp": "風化して、ボロボロのメダリオン。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02BFC",
+  "box": "description",
+  "offset": 11260,
+  "ptr": [
+   "683CC"
+  ],
+  "size": 48,
+  "jp": "紅い表紙に、炎をあらわす紋章が記された預言書。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02C2C",
+  "box": "description",
+  "offset": 11308,
+  "ptr": [
+   "683C8"
+  ],
+  "size": 12,
+  "jp": "悪魔の杖。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02C38",
+  "box": "description",
+  "offset": 11320,
+  "ptr": [
+   "683C4"
+  ],
+  "size": 12,
+  "jp": "神の杖。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02C44",
+  "box": "description",
+  "offset": 11332,
+  "ptr": [
+   "683C0"
+  ],
+  "size": 44,
+  "jp": "地中やカベの中を分析できる装置。１億円。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02C70",
+  "box": "description",
+  "offset": 11376,
+  "ptr": [
+   "683BC"
+  ],
+  "size": 44,
+  "jp": "暗い場所でも見られる暗視装置。通信機能付。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02C9C",
+  "box": "description",
+  "offset": 11420,
+  "ptr": [
+   "683B8"
+  ],
+  "size": 48,
+  "jp": "チタン合金が格子状に配列された強力なワイヤー。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02CCC",
+  "box": "description",
+  "offset": 11468,
+  "ptr": [
+   "683B4"
+  ],
+  "size": 52,
+  "jp": "水中眼鏡、軽量ボンベ、足ヒレからなる３点セット。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02D00",
+  "box": "description",
+  "offset": 11520,
+  "ptr": [
+   "683B0"
+  ],
+  "size": 52,
+  "jp": "嵐がきても沈まない。水辺の必需品の携帯用ボート。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02D34",
+  "box": "description",
+  "offset": 11572,
+  "ptr": [
+   "683AC"
+  ],
+  "size": 48,
+  "jp": "指向性が高く、通常のサーチライトの５倍の明度。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02D64",
+  "box": "description",
+  "offset": 11620,
+  "ptr": [
+   "683A8"
+  ],
+  "size": 44,
+  "jp": "貫通力の高い弾丸を発射できる強力な拳銃。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02D90",
+  "box": "description",
+  "offset": 11664,
+  "ptr": [
+   "683A4"
+  ],
+  "size": 40,
+  "jp": "メルカトル図法にもとづく精巧な地図。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02DB8",
+  "box": "description",
+  "offset": 11704,
+  "ptr": [
+   "683A0"
+  ],
+  "size": 48,
+  "jp": "火をつけられる。暗いところへ行くときの必需品。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02DE8",
+  "box": "description",
+  "offset": 11752,
+  "ptr": [
+   "6839C"
+  ],
+  "size": 28,
+  "jp": "墓石の材料となる石。重い。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02E04",
+  "box": "description",
+  "offset": 11780,
+  "ptr": [
+   "68398"
+  ],
+  "size": 44,
+  "jp": "この世が支配される４つの元素に関する記述。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02E30",
+  "box": "description",
+  "offset": 11824,
+  "ptr": [
+   "68394"
+  ],
+  "size": 36,
+  "jp": "つぼの中に、熔岩がつまっている。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02E54",
+  "box": "description",
+  "offset": 11860,
+  "ptr": [
+   "68390"
+  ],
+  "size": 40,
+  "jp": "かしの木でできたつぼ。中は意外に広い。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02E7C",
+  "box": "description",
+  "offset": 11900,
+  "ptr": [
+   "6838C"
+  ],
+  "size": 52,
+  "jp": "これをかかげればどのようなめくらましも見破れる。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02EB0",
+  "box": "description",
+  "offset": 11952,
+  "ptr": [
+   "68388"
+  ],
+  "size": 48,
+  "jp": "聖獣が彫られたメダリオン。これを使うと‥‥。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02EE0",
+  "box": "description",
+  "offset": 12000,
+  "ptr": [
+   "68384"
+  ],
+  "size": 48,
+  "jp": "神よりさずけられる、美しくも魔性をおびた剣。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02F10",
+  "box": "description",
+  "offset": 12048,
+  "ptr": [
+   "68380"
+  ],
+  "size": 48,
+  "jp": "月の模様が彫られた石。何かを開ける鍵となる。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02F40",
+  "box": "description",
+  "offset": 12096,
+  "ptr": [
+   "6837C"
+  ],
+  "size": 48,
+  "jp": "太陽の模様が彫られた石。何かを開ける鍵となる。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02F70",
+  "box": "description",
+  "offset": 12144,
+  "ptr": [
+   "68374"
+  ],
+  "size": 48,
+  "jp": "蛇が絡み合った彫刻の鍵。ある場所で使うと‥‥。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02FA0",
+  "box": "description",
+  "offset": 12192,
+  "ptr": [
+   "68370"
+  ],
+  "size": 48,
+  "jp": "炎をまとう聖獣、サラマンダーの形をした指輪。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02FD0",
+  "box": "description",
+  "offset": 12240,
+  "ptr": [
+   "6836C"
+  ],
+  "size": 40,
+  "jp": "風の力をしたがえる、レリーフ調の護符。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_02FF8",
+  "box": "description",
+  "offset": 12280,
+  "ptr": [
+   "68368"
+  ],
+  "size": 48,
+  "jp": "大地の力を操る、巨人の骨を加工したハンマー。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_03028",
+  "box": "description",
+  "offset": 12328,
+  "ptr": [
+   "68364"
+  ],
+  "size": 48,
+  "jp": "青白い輝きをはなつ宝石。アクアの助言が聞ける。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_03058",
+  "box": "description",
+  "offset": 12376,
+  "ptr": [
+   "68360"
+  ],
+  "size": 48,
+  "jp": "亡き英雄アブラームの絵日記。正確な縮小地図。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_03094",
+  "box": "inventory",
+  "offset": 12436,
+  "ptr": [
+   "32448+32450"
+  ],
+  "size": 40,
+  "jp": "使用できるアイテムはひとつもありません",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_030BC",
+  "box": "system_menu",
+  "offset": 12476,
+  "ptr": [
+   "32874+32884"
+  ],
+  "size": 60,
+  "jp": " キャンセル{lf} 主人公変更{lf} 　セーブ{lf} 　ロード{lf}ＯＰＴＩＯＮ{lf}",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_03138",
+  "box": "password_menu",
+  "offset": 12600,
+  "ptr": [
+   "360B4+360BC",
+   "36CE4+36CEC"
+  ],
+  "size": 20,
+  "jp": "   決定{lf}キャンセル{lf}",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_0314C",
+  "box": "password_menu",
+  "offset": 12620,
+  "ptr": [
+   "36194+3619C",
+   "36D70+36D78"
+  ],
+  "size": 36,
+  "jp": "入力をあきらめる{lf}　もう一度入力{lf}",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_03198",
+  "box": "era_menu",
+  "offset": 12696,
+  "ptr": [
+   "3806C+38074"
+  ],
+  "size": 32,
+  "jp": "この時代を始める{lf}   キャンセル{lf}",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_031B8",
+  "box": "era_status",
+  "offset": 12728,
+  "ptr": [
+   "689F8"
+  ],
+  "size": 28,
+  "jp": "Ｃａｎ’ｔ　ｓｅｌｅｃｔ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_031D4",
+  "box": "era_status",
+  "offset": 12756,
+  "ptr": [
+   "689F4"
+  ],
+  "size": 16,
+  "jp": "プロローグ終了",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_031E4",
+  "box": "location",
+  "offset": 12772,
+  "ptr": [
+   "689F0"
+  ],
+  "size": 12,
+  "jp": "プロローグ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_031F0",
+  "box": "location",
+  "offset": 12784,
+  "ptr": [
+   "689EC"
+  ],
+  "size": 12,
+  "jp": "迷いの森",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_031FC",
+  "box": "location",
+  "offset": 12796,
+  "ptr": [
+   "689E8"
+  ],
+  "size": 16,
+  "jp": "墓地・地下通路",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_0320C",
+  "box": "location",
+  "offset": 12812,
+  "ptr": [
+   "689E4"
+  ],
+  "size": 12,
+  "jp": "風の聖地",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_03218",
+  "box": "location",
+  "offset": 12824,
+  "ptr": [
+   "689E0"
+  ],
+  "size": 12,
+  "jp": "風のほこら",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_03224",
+  "box": "location",
+  "offset": 12836,
+  "ptr": [
+   "689DC"
+  ],
+  "size": 12,
+  "jp": "飛行場付近",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_03230",
+  "box": "location",
+  "offset": 12848,
+  "ptr": [
+   "689D0"
+  ],
+  "size": 16,
+  "jp": "聖地ラ・ムー",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_03240",
+  "box": "location",
+  "offset": 12864,
+  "ptr": [
+   "689C8"
+  ],
+  "size": 12,
+  "jp": "聖者の墓地",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_0324C",
+  "box": "location",
+  "offset": 12876,
+  "ptr": [
+   "689C4"
+  ],
+  "size": 12,
+  "jp": "水の聖地",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_03258",
+  "box": "location",
+  "offset": 12888,
+  "ptr": [
+   "689C0"
+  ],
+  "size": 12,
+  "jp": "神の聖地",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_03264",
+  "box": "location",
+  "offset": 12900,
+  "ptr": [
+   "689B8"
+  ],
+  "size": 12,
+  "jp": "砂の聖地",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_03270",
+  "box": "location",
+  "offset": 12912,
+  "ptr": [
+   "689B4"
+  ],
+  "size": 12,
+  "jp": "砂の神殿",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_0327C",
+  "box": "location",
+  "offset": 12924,
+  "ptr": [
+   "689AC"
+  ],
+  "size": 12,
+  "jp": "居住エリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_03288",
+  "box": "location",
+  "offset": 12936,
+  "ptr": [
+   "689A8"
+  ],
+  "size": 16,
+  "jp": "旧首都・ザール",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_03298",
+  "box": "location",
+  "offset": 12952,
+  "ptr": [
+   "689A0"
+  ],
+  "size": 12,
+  "jp": "外国人墓地",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_032A4",
+  "box": "location",
+  "offset": 12964,
+  "ptr": [
+   "6899C"
+  ],
+  "size": 12,
+  "jp": "火の聖地",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_032B0",
+  "box": "location",
+  "offset": 12976,
+  "ptr": [
+   "68998"
+  ],
+  "size": 12,
+  "jp": "遺跡付近",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_032BC",
+  "box": "location",
+  "offset": 12988,
+  "ptr": [
+   "68990"
+  ],
+  "size": 16,
+  "jp": "ヴィレッジ地方",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_032CC",
+  "box": "location",
+  "offset": 13004,
+  "ptr": [
+   "6898C"
+  ],
+  "size": 20,
+  "jp": "ヴィレッジ・ギルド",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_032E0",
+  "box": "location",
+  "offset": 13024,
+  "ptr": [
+   "68988"
+  ],
+  "size": 20,
+  "jp": "メイルストローム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_032F4",
+  "box": "location",
+  "offset": 13044,
+  "ptr": [
+   "68984"
+  ],
+  "size": 16,
+  "jp": "マリーン湖付近",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_03304",
+  "box": "location",
+  "offset": 13060,
+  "ptr": [
+   "68980"
+  ],
+  "size": 12,
+  "jp": "マリーン湖",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_03310",
+  "box": "location",
+  "offset": 13072,
+  "ptr": [
+   "6897C"
+  ],
+  "size": 12,
+  "jp": "プレン地方",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_0331C",
+  "box": "location",
+  "offset": 13084,
+  "ptr": [
+   "68978"
+  ],
+  "size": 16,
+  "jp": "プレン・アーク",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_0332C",
+  "box": "location",
+  "offset": 13100,
+  "ptr": [
+   "68974"
+  ],
+  "size": 16,
+  "jp": "プレイン地方",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_0333C",
+  "box": "location",
+  "offset": 13116,
+  "ptr": [
+   "68970"
+  ],
+  "size": 24,
+  "jp": "プレイン・ヴィレッジ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_03354",
+  "box": "location",
+  "offset": 13140,
+  "ptr": [
+   "6896C"
+  ],
+  "size": 16,
+  "jp": "フレイム＝タン",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_03364",
+  "box": "location",
+  "offset": 13156,
+  "ptr": [
+   "68968"
+  ],
+  "size": 16,
+  "jp": "ティティ研究所",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_03374",
+  "box": "location",
+  "offset": 13172,
+  "ptr": [
+   "68964"
+  ],
+  "size": 12,
+  "jp": "タツタの家",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_03380",
+  "box": "location",
+  "offset": 13184,
+  "ptr": [
+   "68960"
+  ],
+  "size": 12,
+  "jp": "タウン地方",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_0338C",
+  "box": "location",
+  "offset": 13196,
+  "ptr": [
+   "6895C"
+  ],
+  "size": 16,
+  "jp": "タウン・ギルド",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_0339C",
+  "box": "location",
+  "offset": 13212,
+  "ptr": [
+   "68958"
+  ],
+  "size": 24,
+  "jp": "セント・ジーナイー教会",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_033B4",
+  "box": "location",
+  "offset": 13236,
+  "ptr": [
+   "68954"
+  ],
+  "size": 16,
+  "jp": "ジブラール山",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_033C4",
+  "box": "location",
+  "offset": 13252,
+  "ptr": [
+   "68950"
+  ],
+  "size": 16,
+  "jp": "ジブラール坑道",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_033D4",
+  "box": "location",
+  "offset": 13268,
+  "ptr": [
+   "6894C"
+  ],
+  "size": 12,
+  "jp": "ジジの家",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_033E0",
+  "box": "location",
+  "offset": 13280,
+  "ptr": [
+   "68948"
+  ],
+  "size": 20,
+  "jp": "ジーナ＝イー付近",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_033F4",
+  "box": "location",
+  "offset": 13300,
+  "ptr": [
+   "68944"
+  ],
+  "size": 20,
+  "jp": "ジーナ＝イー城付近",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_03408",
+  "box": "location",
+  "offset": 13320,
+  "ptr": [
+   "68940"
+  ],
+  "size": 16,
+  "jp": "ジーナ＝イー城",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_03418",
+  "box": "location",
+  "offset": 13336,
+  "ptr": [
+   "6893C"
+  ],
+  "size": 16,
+  "jp": "ジーナ＝イー",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_03428",
+  "box": "location",
+  "offset": 13352,
+  "ptr": [
+   "68938"
+  ],
+  "size": 12,
+  "jp": "シティ地方",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_03434",
+  "box": "location",
+  "offset": 13364,
+  "ptr": [
+   "68934"
+  ],
+  "size": 16,
+  "jp": "シティ・ギルド",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_03444",
+  "box": "location",
+  "offset": 13380,
+  "ptr": [
+   "68930"
+  ],
+  "size": 12,
+  "jp": "シー地方",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_03450",
+  "box": "location",
+  "offset": 13392,
+  "ptr": [
+   "6892C"
+  ],
+  "size": 20,
+  "jp": "シームゥート地方",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_03464",
+  "box": "location",
+  "offset": 13412,
+  "ptr": [
+   "68928"
+  ],
+  "size": 16,
+  "jp": "シー・アーク",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_03474",
+  "box": "location",
+  "offset": 13428,
+  "ptr": [
+   "68924"
+  ],
+  "size": 12,
+  "jp": "ザール地方",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_03480",
+  "box": "location",
+  "offset": 13440,
+  "ptr": [
+   "68920"
+  ],
+  "size": 12,
+  "jp": "ウル地方",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_0348C",
+  "box": "location",
+  "offset": 13452,
+  "ptr": [
+   "6891C"
+  ],
+  "size": 16,
+  "jp": "ウル・アーク",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_0349C",
+  "box": "location",
+  "offset": 13468,
+  "ptr": [
+   "68918"
+  ],
+  "size": 12,
+  "jp": "ウーの聖地",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_034A8",
+  "box": "location",
+  "offset": 13480,
+  "ptr": [
+   "68914"
+  ],
+  "size": 12,
+  "jp": "ウーの神殿",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_034B4",
+  "box": "location",
+  "offset": 13492,
+  "ptr": [
+   "68910"
+  ],
+  "size": 16,
+  "jp": "アクアマリン",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_81F3C",
+  "box": "location",
+  "offset": 532284,
+  "ptr": [
+   "136A4+136A8"
+  ],
+  "size": 8,
+  "jp": "虎牢関",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_82074",
+  "box": "item",
+  "offset": 532596,
+  "ptr": [
+   "63500"
+  ],
+  "size": 8,
+  "jp": "神の杖",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_01568"
+ },
+ {
+  "id": "EXE_8207C",
+  "box": "official",
+  "offset": 532604,
+  "ptr": [
+   "634BC"
+  ],
+  "size": 8,
+  "jp": "Torch",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "Original English item name.",
+  "pair": "EXE_0166C"
+ },
+ {
+  "id": "EXE_82084",
+  "box": "item",
+  "offset": 532612,
+  "ptr": [
+   "63490"
+  ],
+  "size": 8,
+  "jp": "光の盾",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_016F4"
+ },
+ {
+  "id": "EXE_8208C",
+  "box": "item",
+  "offset": 532620,
+  "ptr": [
+   "63460"
+  ],
+  "size": 8,
+  "jp": "門の鍵",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "pair": "EXE_017A0"
+ },
+ {
+  "id": "EXE_82A60",
+  "box": "save_era",
+  "offset": 535136,
+  "ptr": [
+   "65B28"
+  ],
+  "size": 8,
+  "jp": "未来編",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_82A68",
+  "box": "save_era",
+  "offset": 535144,
+  "ptr": [
+   "65B24"
+  ],
+  "size": 8,
+  "jp": "現代編",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_82A70",
+  "box": "save_era",
+  "offset": 535152,
+  "ptr": [
+   "65B20"
+  ],
+  "size": 8,
+  "jp": "過去編",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_82C20",
+  "box": "location",
+  "offset": 535584,
+  "ptr": [
+   "689D8"
+  ],
+  "size": 8,
+  "jp": "飛行場",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_82C28",
+  "box": "location",
+  "offset": 535592,
+  "ptr": [
+   "689D4"
+  ],
+  "size": 8,
+  "jp": "大聖堂",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_82C30",
+  "box": "location",
+  "offset": 535600,
+  "ptr": [
+   "689CC"
+  ],
+  "size": 8,
+  "jp": "聖地",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_82C38",
+  "box": "location",
+  "offset": 535608,
+  "ptr": [
+   "689BC"
+  ],
+  "size": 8,
+  "jp": "死海",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_82C40",
+  "box": "location",
+  "offset": 535616,
+  "ptr": [
+   "689B0"
+  ],
+  "size": 8,
+  "jp": "虎牢関",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_82C48",
+  "box": "location",
+  "offset": 535624,
+  "ptr": [
+   "689A4"
+  ],
+  "size": 8,
+  "jp": "監視塔",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "EXE_82C50",
+  "box": "location",
+  "offset": 535632,
+  "ptr": [
+   "68994"
+  ],
+  "size": 8,
+  "jp": "遺跡内",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ }
+]
