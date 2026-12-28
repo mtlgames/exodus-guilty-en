@@ -33,4 +33,6 @@ line-by-line review can't see. Read-only: no edits, no git, no subagents. Return
 Each one line: `id - JP gist - problem - "exact old English phrase" => "new English phrase"`, the old phrase copied letter for letter.
 One id per finding, or `id, id` when the same phrase is in both; no bullets, no notes between the headings but findings or `None.`
 ### Assessment
-`ok` (no Critical/Important) | `issue` - one sentence why.
+`ok - all N entries read. One sentence why.` (no Critical/Important) or `issue - all N entries read. One sentence why.` (at least one listed
+above). N is the number in the chapter's last line. A script reads this line, so start it exactly so, and only when you have read them all:
+if you couldn't, write `issue - read n of N entries` and the review is run again.

@@ -1,19 +1,24 @@
+import subprocess
+
 import pytest
 
 import polish
 import review
 import review_fixes
 import story_verdicts
+import translate_check
 
 CHAPTER = ">> C080_0049 |  | 何を言ってるのかわからねぇな。\n   I got no clue what you're saying.\n## END - 1 entries\n"
-CLEAN = "### Issues\n#### Critical\nNone.\n### Assessment\n`ok` - Read all 1 entries.\n"
-ISSUE = '#### Important\nC080_0049 - gist - flat - "I got no clue" => "Beats me"\n### Assessment\nissue - 1 entries.\n'
+CLEAN = "### Issues\n#### Critical\nNone.\n### Assessment\n`ok` - All 1 entries read.\n"
+ISSUE = '#### Important\nC080_0049 - gist - flat - "I got no clue" => "Beats me"\n### Assessment\nissue - all 1 entries read.\n'
 
 
 @pytest.fixture
 def story(tmp_path, monkeypatch):
     """A repo with one chapter, and a reviewer that writes `story.says`."""
     monkeypatch.setattr(review, "ROOT", tmp_path)
+    monkeypatch.setattr(translate_check, "ROOT", tmp_path)
+    monkeypatch.setattr(story_verdicts, "STORY", tmp_path / "work/qa/story")
     chapter, report = (tmp_path / f"work/qa/story/{p}" for p in ("chapters/c.txt", "reports/c.md"))
     chapter.parent.mkdir(parents=True)
     chapter.write_text(CHAPTER, encoding="utf-8", newline="\n")
@@ -33,7 +38,15 @@ def story(tmp_path, monkeypatch):
     it = Story()
     it.chapter, it.report = chapter, report
 
-    def agent(command, input, **_):
+    real = subprocess.run
+
+    def agent(command, input=None, **how):
+        if any("qa_gate.py" in str(c) for c in command):
+            return real(command, **how)
+        if "tools/story_verdicts.py" in command:
+            return type("Done", (), {"returncode": story_verdicts.main([]), "stdout": ""})
+        if not any("review_agent.py" in str(c) for c in command):  # the steps of the phase check this file doesn't test
+            return type("Done", (), {"returncode": 0, "stdout": ""})
         it.calls, it.prompt = it.calls + 1, input
         with open(command[command.index("--out") + 1], "w", encoding="utf-8") as f:
             f.write(it.says)
@@ -72,8 +85,31 @@ def test_a_report_without_the_hash_or_the_whole_chapter_does_not_count(story):
     story.report.parent.mkdir()
     story.report.write_text(CLEAN, encoding="utf-8")
     assert story.verdict() == "issue"
-    story.says = CLEAN.replace("all 1 ", "some ")
+    story.says = CLEAN.replace("All 1 ", "Some ")
     assert story.review()[1] == 1 and story.verdict() == "issue"
+
+
+NOT_A_REVIEW = {
+    "read a part": "issue - I could only read 0 of 1 entries. Review incomplete.",
+    "read a part, says ok": "ok - I read 0 of 1 entries.",
+    "issue without a finding": "issue - All 1 entries read, but it feels off.",
+    "another outcome": "Inconclusive - all 1 entries read.",
+    "no outcome": "",
+}
+
+
+@pytest.mark.parametrize("said", NOT_A_REVIEW.values(), ids=NOT_A_REVIEW)
+def test_the_phase_check_fails_until_a_complete_review_arrives(story, said):
+    partial = f"### Issues\n#### Critical\nNone.\n#### Important\nNone.\n### Assessment\n{said}\n"
+    story.says = partial
+    assert story.review()[1] == 1 and not story.report.exists()
+    assert translate_check.main() == 1
+    # one that an older dispatcher did keep, with the right hash
+    story.report.write_text(f"<!-- read c.txt sha1 {review.digest(story.chapter)} -->\n{partial}", encoding="utf-8")
+    assert translate_check.main() == 1
+    story.says = CLEAN
+    assert story.review()[1] == 0 and story.calls == 2  # asked again though the chapter is the same
+    assert translate_check.main() == 0
 
 
 def report(tmp_path, *lines):

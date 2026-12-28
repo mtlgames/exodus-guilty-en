@@ -10,7 +10,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Changing English from here on:** `tools/repl.py F.tsv` (id, old, new), then `tools/consistency.py`. The phase-6 check then fails for
   the chapter you touched, because a story report counts only for the exact text it read: `tools/batches.py chapters`, `tools/review.py story`
   (reads only the changed chapters), `tools/polish.py`, then `tools/translate_check.py`. Collect edits first, so each chapter is read
-  once. Findings to a fix list: `tools/review_fixes.py REPORT --show --out F.tsv`.
+  once. An answer whose Assessment doesn't open with `ok - all N entries` or `issue - all N entries` is no review: `review.py` exits 1
+  and asks again on the next run. Findings to a fix list: `tools/review_fixes.py REPORT --show --out F.tsv`.
 - **Earlier:** phases 0–5 passed. See `docs/re/README.md`, `docs/re/debug.md`, `docs/re/script.md`, `docs/re/text-renderer.md`.
 - **Next (phase 7):** put the English into the build. Notes gathered while translating:
   - `wrap.encode` drops a leading space: in sentences printed in pieces, the space belongs at the end of the piece before.

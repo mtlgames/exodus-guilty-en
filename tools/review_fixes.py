@@ -48,6 +48,11 @@ def issues(path):
             yield severity, key, note, old, new
 
 
+def blocking(path):
+    """The issues that keep a report from passing: Critical, Important, and any this parser can't read."""
+    return [i for i in issues(path) if i[0] != "Minor" or not i[1]]
+
+
 def texts():
     """{id: English} of everything reviewed: the script, the images (gfx/text.tsv) and the movie captions."""
     out = {batches.entry_key(e): e.get("en") or "" for _, _, es in batches.docs() for e in es}

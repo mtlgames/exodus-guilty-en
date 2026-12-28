@@ -5,9 +5,10 @@ Usage (repo root):
   python -X utf8 tools/review.py story [CHAPTER ..]    work/qa/story/chapters/<c>.txt -> work/qa/story/reports/<c>.md
                                                        (default: every chapter; run `tools/batches.py chapters` first)
 Options: --jobs N (default 4), --spec agent[:model[:effort]] (default codex, docs/decisions.md D8).
-The first line of a report is the hash of the file the reviewer read (stamp()). A review is skipped only while its report has
-the hash of the file as it is now; when the file changed, the old report moves to an `archive` folder beside it (its Minor
-findings stay in tools/polish.py's reach) and the review runs again.
+The first line of a report is the hash of the file the reviewer read. A review is skipped only while its report has the hash
+of the file as it is now and is a finished one (fault()); else the old report moves to an `archive` folder beside it (its Minor
+findings stay in tools/polish.py's reach) and the review runs again. An unfinished answer is never kept as a report: it stays
+in `<report>.draft` to look at, and the next run asks again.
 """
 import argparse
 import concurrent.futures
@@ -18,6 +19,7 @@ import subprocess
 import sys
 import time
 
+import review_fixes
 from skill import SKILL
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -27,6 +29,8 @@ KINDS = {
 }
 STAMP = re.compile(r"<!-- read \S+ sha1 (\w{40}) -->\n")
 END = re.compile(r"^## END - (\d+) entries", re.M)
+ASSESSMENT = re.compile(r"^#+[ \t]*Assessment\b.*\n", re.M)
+SAID = re.compile(r"[\s`*]*(ok|approved|issue|needs fixes)\b[\s`*]*[-–—.:]*\s*(.*)", re.I)  # as the skill's qa_gate.py verdict reads it
 
 
 def digest(path):
@@ -42,6 +46,26 @@ def read_hash(report):
 def current(source, report):
     """The report's reviewer read this very text."""
     return source.exists() and read_hash(report) == digest(source)
+
+
+def fault(kind, source, report):
+    """Why the report is not a finished review of the whole source file, or "" if it is one. A story report must open its one
+    Assessment with `ok` or `issue` and "all N entries" (docs/story-reviewer-brief.md), and an `issue` must list what it is:
+    anything else is a reviewer who stopped early or said nothing usable, not a verdict."""
+    if not report.exists():
+        return "no report"
+    parts = ASSESSMENT.split(report.read_text(encoding="utf-8"))
+    said = SAID.match(parts[1]) if len(parts) == 2 else None
+    if not said:
+        return "no single Assessment that starts with its outcome"
+    entries = END.findall(source.read_text(encoding="utf-8"))[-1]
+    if kind == "batch":
+        return "" if entries in re.findall(r"\d+", "".join(parts)) else f"doesn't say it read all {entries} entries"
+    if not re.match(rf"all {entries} entries\b", said[2], re.I):
+        return f'Assessment doesn\'t start with "all {entries} entries": {said[0].strip()[:120]}'
+    if said[1].lower() not in ("ok", "approved") and not review_fixes.blocking(report):
+        return f"an issue, but no Critical or Important finding: {said[2][:120]}"
+    return ""
 
 
 def archive(report):
@@ -71,7 +95,7 @@ def run(kind, name, spec):
     source, report = ROOT / source.format(name), ROOT / report.format(name)
     if not source.exists():
         return name, 1, f"no {source}"
-    if current(source, report):
+    if current(source, report) and not fault(kind, source, report):
         return name, 0, "already done for this text"
     where = source.relative_to(ROOT).as_posix()
     prompt = (f"Read {brief} in this repository and follow it for the {what} {where}. "
@@ -79,7 +103,7 @@ def run(kind, name, spec):
     if kind == "story" and (keys := edited(source)):
         prompt += ("\n\nThese entries were edited after their line-by-line review. For them also check every page against the "
                    f"Japanese (meaning, speaker, omissions): {' '.join(keys)}")
-    before, entries = digest(source), END.findall(source.read_text(encoding="utf-8"))[-1]
+    before = digest(source)
     draft = report.with_name(report.name + ".draft")
     report.parent.mkdir(parents=True, exist_ok=True)
     start = time.time()
@@ -88,13 +112,12 @@ def run(kind, name, spec):
     took = f"{time.time() - start:.0f} s"
     if done.returncode:
         return name, 1, f"{took} {done.stderr[-300:]}"
-    text = draft.read_text(encoding="utf-8")
     if digest(source) != before:
         return name, 1, f"{took} {where} changed during the review: run it again"
-    if not re.search(r"^#+\s*Assessment", text, re.M) or entries not in re.findall(r"\d+", text.replace(",", "")):
-        return name, 1, f"{took} unfinished: no Assessment, or not all {entries} entries read ({draft})"
+    if why := fault(kind, source, draft):
+        return name, 1, f"{took} unfinished, run it again: {why} ({draft})"
     archive(report)
-    report.write_text(f"<!-- read {where} sha1 {before} -->\n{text}", encoding="utf-8", newline="\n")
+    report.write_text(f"<!-- read {where} sha1 {before} -->\n{draft.read_text(encoding='utf-8')}", encoding="utf-8", newline="\n")
     draft.unlink()
     return name, 0, took
 
