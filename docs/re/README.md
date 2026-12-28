@@ -7,6 +7,8 @@ Each finding is marked **verified** (how) or **guess** (why). Check of the whole
 - [text-renderer.md](text-renderer.md): BIOS kanji font, glyph lookup, blitter
 - [graphics.md](graphics.md): every Japanese element drawn as a picture or burned into a movie
 
+- [debug.md](debug.md): how the scene warp and string viewer hook the game
+
 ## Prior work
 No fan patch or English release found (one web search, 2026-12-28; **guess** that none exists). Official English
 spellings come from the game itself: the character cards and save screen (Ales, Kasumi, Sui) and the EXE's own

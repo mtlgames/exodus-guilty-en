@@ -1,0 +1,12 @@
+# Cold boot -> New Game -> Ales card -> start this era -> skip movie.
+2100 -
+6 down
+30 -
+6 circle
+700 -
+6 circle
+200 -
+6 circle
+300 -
+6 start
+600 -
