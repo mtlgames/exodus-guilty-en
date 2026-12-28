@@ -7,9 +7,9 @@
    72
   ],
   "jp": "【声】私は‥‥。\\c【声】ザザンさまの、忠実なるしもべ‥‥。\\c【声】あの方の期待にこたえられなかった私は‥‥。\\c【声】処断されても、しかたがない‥‥。\\c【声】あぁ、ザザンさま‥‥。\\c【声】私めを、大いなる愛で、罰して下さいませ‥‥。\\c【声】私は、あなたのためなら‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Voice] I am...\\c[Voice] Zazan-sama's faithful servant...\\c[Voice] I could not live up to his expectations...\\c[Voice] If he puts me to death for it, so be it...\\c[Voice] Ahh, Zazan-sama...\\c[Voice] Punish me, I beg you, with your great love...\\c[Voice] For you, I would...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -20,9 +20,9 @@
    100
   ],
   "jp": "【リリーヌ】生きて‥‥いる‥‥。\\c【リリーヌ】私は、確かにザザンさまの剣で‥‥。\\c【リリーヌ】なぜ‥‥‥‥。\\c【リリーヌ】なぜ、私は生きているの‥‥‥‥。\\c【リリーヌ】ザザンさま‥‥なぜ私を‥‥‥‥。\\c【リリーヌ】私は、生きていいのですか‥‥。\\c【リリーヌ】あなたの、ために‥‥‥‥。\\c【リリーヌ】それとも‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Lilean] I'm... alive...\\c[Lilean] Zazan-sama's sword... I know it struck me...\\c[Lilean] Why...?\\c[Lilean] Why am I alive...?\\c[Lilean] Zazan-sama... Why did you...?\\c[Lilean] Is it all right for me to live...?\\c[Lilean] For your... sake...\\c[Lilean] Or is it...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,9 +33,9 @@
    108
   ],
   "jp": "【声】いよっ、どうしたんだよ。\\c",
-  "en": "",
+  "en": "[Voice] Yo, what's the matter?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,9 +46,9 @@
    130
   ],
   "jp": "【声】やけにシケた顔してるじゃねぇか。恋人にでもフラれたって顔だぜ。\\c【リリーヌ】だれ‥‥？\\c",
-  "en": "",
+  "en": "[Voice] That's one gloomy face you've got on. You look like you just got dumped.\\c[Lilean] Who...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,9 +59,9 @@
    152
   ],
   "jp": "【カスミ】通りすがりの、宝探し屋さ。\\c【ウィル】ウィルともうします。\\c【アイ】トレジャーハンター・アイと、その仲間たちよっ。\\c【カスミ】なんだそりゃ。\\c【アイ】あによっ。\\c【カスミ】なぁ、彼女。\\c【リリーヌ】‥‥わ、私のことか。\\c【カスミ】ここは\\b1さだめの地\\b0なんだろう？　お宝は、どこさ。\\c【リリーヌ】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Just a treasure hunter passing through.\\c[Will] My name is Will.\\c[Ai] Treasure hunter Ai and her merry band!\\c[Kasumi] Since when?\\c[Ai] You got a problem with that?\\c[Kasumi] Say, lady.\\c[Lilean] ...Y-You mean me?\\c[Kasumi] This is the \\b1Promised Land\\b0, right? So where's the treasure?\\c[Lilean] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -520,7 +520,7 @@
    3124
   ],
   "jp": "\\b1【ウィル】彼女の心はかわき、他人を信じられぬ可哀相なひと‥‥。\\b0\\c\\b1【ウィル】心に深い深い傷をおっているために、他人を憎むことしかできない哀れなひと‥‥。\\b0\\c【アーレス】《やめろ‥‥こんなのを思い出すんじゃない！》\\c\\b1【ウィル】でも、彼女の心の奥底では、自分を理解し、愛してくれるひとを追い求めています‥‥。\\b0\\c\\b1【ウィル】私がたとえ滅ぼされても‥‥かたきなどと考えないで下さい。\\b0\\c",
-  "en": "\\b1[Will] Her heart has run dry. She is a poor, sad person who cannot trust others...\\b0\\c\\b1[Will] She carries such a deep, deep wound in her heart that all she can do is hate others. She is to be pitied...\\b0\\c[Ales] <Stop... Don't remember this now!>\\c\\b1[Will] But deep down in her heart, she is searching for someone who will understand her and love her...\\b0\\c\\b1[Will] Even if I am destroyed... please do not think of revenge.\\b0\\c",
+  "en": "\\b1[Will] Her heart has run dry. She is a poor, sad person who cannot trust others...\\b0\\c\\b1[Will] She carries such a deep, deep wound in her heart that all she can do is hate others. She is to be pitied...\\b0\\c[Ales] <Stop... Get out of my head!>\\c\\b1[Will] But deep down in her heart, she is searching for someone who will understand her and love her...\\b0\\c\\b1[Will] Even if I am destroyed... please do not think of revenge.\\b0\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -533,7 +533,7 @@
    3132
   ],
   "jp": "【アーレス】《こんなときに、思い出すなって言ってるんだ！》\\c",
-  "en": "[Ales] <I said don't remember it, not at a time like this!>\\c",
+  "en": "[Ales] <I said get out of my head! Not now!>\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -546,7 +546,7 @@
    3162
   ],
   "jp": "【フレア】‥‥‥‥。\\c【アーレス】‥‥‥‥。\\c【フレア】‥‥なぜ、手をさしのべた。\\c【アーレス】知らん。身体が勝手に動いた。\\c【フレア】はなせ！\\c【アーレス】ああ、できたらそうしたい。だが、身体がはなさん。\\c【フレア】恩を売ろうなどと思わぬことだな。きさまのその慢心が‥‥。\\c【アーレス】少し‥‥黙っててくれないか。手が、抜け落ちそうだ。\\c【フレア】‥‥‥‥。\\c【アーレス】フレア‥‥おれはきさまを殺したいほど憎んでいる。\\c【フレア】ならば、手をはなすがいい。\\c【アーレス】それができんから苦労してる。おまえも少しは手伝え。\\c【フレア】哀れみか！　私の心が傷ついてるから、同情心を出したというわけか。\\c【アーレス】‥‥‥‥。\\c【フレア】フン、人間どもに受ける哀れみなど、ありはしない。\\c【アーレス】‥‥夕べ、おれたちの話を聞いていたんだな。フレア。\\c【フレア】‥‥‥‥。\\c【アーレス】なぜ、その場でおれを殺さなかった。\\c【フレア】わ、私の目的は‥‥ウィルだからだ。きさまなど、殺す価値もない。\\c【アーレス】言ってることが、ずいぶん変わったな。\\c【フレア】‥‥‥‥。\\c【アーレス】くそっ‥‥おい、もう少ししっかりおれの手をつかめ。\\c【フレア】手が‥‥しびれてきて。\\c【アーレス】神官なんだろう。何とかしろ。\\c",
-  "en": "[Flare] ...\\c[Ales] ...\\c[Flare] ...Why did you reach out your hand?\\c[Ales] Don't know. My body moved on its own.\\c[Flare] Let go of me!\\c[Ales] Yeah, I'd like to. But my body won't let go.\\c[Flare] Do not imagine this puts me in your debt. That conceit of yours...\\c[Ales] Could you... be quiet for a bit? My arm's about to come off.\\c[Flare] ...\\c[Ales] Flare... I hate you enough to kill you.\\c[Flare] Then let go of my hand.\\c[Ales] I can't. That's the trouble. Help me out a little here.\\c[Flare] Is this pity!? My heart is wounded, so you felt sorry for me. Is that it?\\c[Ales] ...\\c[Flare] Hmph. I have no use for the pity of humans.\\c[Ales] ...You were listening to us last night, weren't you, Flare?\\c[Flare] ...\\c[Ales] Why didn't you kill me then and there?\\c[Flare] B-Because my target... was Will. You are not even worth killing.\\c[Ales] That's not what you were saying before.\\c[Flare] ...\\c[Ales] Damn... Hey, get a better grip on my hand.\\c[Flare] My hand... is going numb.\\c[Ales] You're a priestess, aren't you? Do something.\\c",
+  "en": "[Flare] ...\\c[Ales] ...\\c[Flare] ...Why did you reach out your hand?\\c[Ales] Don't know. My body moved on its own.\\c[Flare] Let go of me!\\c[Ales] Yeah, I'd like to. But my body won't let go.\\c[Flare] Do not imagine this puts me in your debt. That conceit of yours...\\c[Ales] Could you... be quiet for a bit? I'm losing my grip.\\c[Flare] ...\\c[Ales] Flare... I hate you enough to kill you.\\c[Flare] Then let go of my hand.\\c[Ales] I can't. That's the trouble. Help me out a little here.\\c[Flare] Is this pity!? My heart is wounded, so you felt sorry for me. Is that it?\\c[Ales] ...\\c[Flare] Hmph. I have no use for the pity of humans.\\c[Ales] ...You were listening to us last night, weren't you, Flare?\\c[Flare] ...\\c[Ales] Why didn't you kill me then and there?\\c[Flare] B-Because my target... was Will. You are not even worth killing.\\c[Ales] That's not what you were saying before.\\c[Flare] ...\\c[Ales] Damn... Hey, get a better grip on my hand.\\c[Flare] My hand... is going numb.\\c[Ales] You're a priestess, aren't you? Do something.\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -572,7 +572,7 @@
    3178
   ],
   "jp": "【フレア】はなせ。おまえを殺せなかったのは残念だがな‥‥哀れみを受けて死ぬよりは、覚悟の死をえらぶ。\\c【アーレス】フレア、きさまにはまだ言いたいことが山ほどある。簡単に死なせてたまるかっ。\\c【フレア】おまえも、落ちる。落ちれば、死ぬぞ！\\c【アーレス】本望だろう？\\c【フレア】ばっ‥‥。\\c【アーレス】もう‥‥手がもたん。フレア、最後に１つだけ教えてくれ。\\c【フレア】な、なんだ。\\c【アーレス】正直に答えてくれ。死ぬ前に１つくらい、本当のことを言ってもバチはあたらん。\\c【フレア】‥‥言え。\\c【アーレス】フレア。きさまの心はかわき、自分を理解し、愛してくれる者を追い求めているのか‥‥？\\c【フレア】な、何をバカな‥‥。\\c【アーレス】そのために、他人を憎むことしかできぬのか？\\c【フレア】‥‥‥‥。\\c【アーレス】答えろ。正直に。\\c【フレア】‥‥‥‥。\\c【アーレス】フレア。\\c【フレア】‥‥そうだ。\\c【アーレス】わかった‥‥おれがはなすのは、反対の手だ。\\c【フレア】なぜだ！　なぜ人間が私を助ける！！\\c",
-  "en": "[Flare] Let go. It is a shame I could not kill you... but I would sooner choose the death I was ready for than die an object of pity.\\c[Ales] Flare, I've still got a mountain of things to say to you. You don't get to die that easily.\\c[Flare] You will fall, too. And if you fall, you die!\\c[Ales] Isn't that what you want?\\c[Flare] You foo...\\c[Ales] My hand... won't hold much longer. Flare, tell me just one last thing.\\c[Flare] Wh-What is it?\\c[Ales] Answer me honestly. God won't punish you for telling one truth before you die.\\c[Flare] ...Ask.\\c[Ales] Flare. Has your heart run dry? Are you searching for someone who'll understand you and love you...?\\c[Flare] Wh-What nonsense...\\c[Ales] Is that why all you can do is hate others?\\c[Flare] ...\\c[Ales] Answer me. Honestly.\\c[Flare] ...\\c[Ales] Flare.\\c[Flare] ...Yes.\\c[Ales] All right... Then it's my other hand that's letting go.\\c[Flare] Why!? Why would a human save me!?\\c",
+  "en": "[Flare] Let go. It is a shame I could not kill you... but I would sooner choose the death I was ready for than die an object of pity.\\c[Ales] Flare, I've still got a mountain of things to say to you. You don't get to die that easily.\\c[Flare] You will fall, too. And if you fall, you die!\\c[Ales] Isn't that what you want?\\c[Flare] You idi...\\c[Ales] My hand... won't hold much longer. Flare, tell me just one last thing.\\c[Flare] Wh-What is it?\\c[Ales] Answer me honestly. God won't punish you for telling one truth before you die.\\c[Flare] ...Ask.\\c[Ales] Flare. Has your heart run dry? Are you searching for someone who'll understand you and love you...?\\c[Flare] Wh-What nonsense...\\c[Ales] Is that why all you can do is hate others?\\c[Flare] ...\\c[Ales] Answer me. Honestly.\\c[Flare] ...\\c[Ales] Flare.\\c[Flare] ...Yes.\\c[Ales] All right... I'll let go with my other hand.\\c[Flare] Why!? Why would a human save me!?\\c",
   "max": null,
   "status": "done",
   "notes": ""

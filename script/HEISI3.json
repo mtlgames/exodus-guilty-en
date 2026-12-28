@@ -7,9 +7,9 @@
    82
   ],
   "jp": "【兵士】どわぁぁっ、またおまえたちかっ。\\c",
-  "en": "",
+  "en": "[Soldier] Gwaaah! You people AGAIN!?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -20,9 +20,9 @@
    104
   ],
   "jp": "【兵士】どわぁぁぁっ、な、何だおまえらはっ。\\c",
-  "en": "",
+  "en": "[Soldier] Gwaaah! Wh-Who the heck are you people!?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,9 +33,9 @@
    108
   ],
   "jp": "【兵士】リリーヌどのと同じ格好をするとは、不届きなやつめ。\\c【兵士】だが重要な任務があるからな‥‥こいつを隠さなくちゃな。\\c【兵士】妙な小動物にあとをつけられるわ‥‥ったく。\\c【兵士】リリーヌどのに教えてもらった、あの場所へ隠れるかな‥‥。\\c【兵士】大聖堂のことに決まってるだろ‥‥へっへっへ。\\c",
-  "en": "",
+  "en": "[Soldier] Dressing up just like Lilean-dono! What a disgrace.\\c[Soldier] But I've got an important mission... I need to get this thing hidden.\\c[Soldier] First some weird little animal tails me, and now this... Sheesh.\\c[Soldier] Maybe I'll go hide in that place Lilean-dono told me about...\\c[Soldier] I mean the cathedral, of course... Heh heh heh.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,9 +46,9 @@
    150
   ],
   "jp": "【兵士】どわぁぁぁっ、な、何だおまえらはっ。\\c【兵士】んーーー、なんだ、おまえたち、変な格好をしているヤツらだ。\\c【兵士】オレはここに隠れているんだ。ジャマをしないで‥‥んん？\\c【兵士】何だか、リリーヌどのに似ているような‥‥いやそんな。\\c【兵士】リリーヌどのはザザンさまに斬り殺されたという‥‥。\\c【兵士】ここに立っていたら、幽霊というわけだな‥‥はっはっは。\\c【兵士】隠れてるジャマをしないでもらおう。\\c【兵士】ったく、こんなもんを隠すために、オレまで隠れなくちゃなんないとは。\\c",
-  "en": "",
+  "en": "[Soldier] Gwaaah! Wh-Who the heck are you people!?\\c[Soldier] Hmmm. What's with you lot? You're dressed awful funny.\\c[Soldier] I'm hiding here. So quit bothering me and... Hmm?\\c[Soldier] You kind of look like Lilean-dono... No, no, couldn't be.\\c[Soldier] They say Zazan-sama cut Lilean-dono down...\\c[Soldier] If she were standing here, that'd make her a ghost... Ha ha ha.\\c[Soldier] Now kindly quit bothering me while I'm hiding.\\c[Soldier] Sheesh. Why do I have to go into hiding, too, just to hide a thing like this?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

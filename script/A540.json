@@ -638,7 +638,7 @@
    3320
   ],
   "jp": "【クエイク】くそっ。だが‥‥。\\c【アクア】うむ。\\c【クエイク】ウィンディの動きも単調だぜ。\\c【アクア】防御を考える必要がないからな‥‥逆にそこに活路を見いださねば、アーレスは死ぬ。\\c",
-  "en": "[Quake] Dang it. But...\\c[Aqua] Mm.\\c[Quake] Windy's movin' the same way every time, too.\\c[Aqua] She has no need to think about defense... If Ales can't find his way out through that, he'll die.\\c",
+  "en": "[Quake] Dang it. But...\\c[Aqua] Mm.\\c[Quake] Windy's movin' the same way every time, too.\\c[Aqua] She has no need to think about defense... If Ales can't turn that to his advantage, he'll die.\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -690,7 +690,7 @@
    3374
   ],
   "jp": "【ウィンディ】どうしたの、フレア。\\c【フレア】‥‥‥‥。\\c【ウィンディ】フッ、まるで自分のことのようにつらそうね。\\c【フレア】そんなことは‥‥ない。\\c【ウィンディ】見ておきなさい。あの男の死にざまを。\\c【フレア】‥‥‥‥。\\c【ウィンディ】まさか、情が移った、などということは、無論ないわよね。\\c【フレア】あ、ああ‥‥私は神官フレアだ。炎の豹だ。人間ごときに情が移るなど‥‥。\\c",
-  "en": "[Windy] What is wrong, Flare?\\c[Flare] ...\\c[Windy] Hah, you look as pained as if it were happening to you.\\c[Flare] That is... not so.\\c[Windy] Watch closely. Watch how that man dies.\\c[Flare] ...\\c[Windy] Surely you have not grown fond of him. You haven't, of course?\\c[Flare] N-No... I am Flare, the priestess. The Leopard of Flame. I would never grow fond of a mere human...\\c",
+  "en": "[Windy] What is wrong, Flare?\\c[Flare] ...\\c[Windy] Hah, you look as pained as if it were happening to you.\\c[Flare] That is... not so.\\c[Windy] Watch closely. Watch how that man dies.\\c[Flare] ...\\c[Windy] You have not grown fond of him, have you?\\c[Flare] N-No... I am Flare, the priestess. The Leopard of Flame. I would never grow fond of a mere human...\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -768,7 +768,7 @@
    3558
   ],
   "jp": "【アーレス】人間ごときに負けたようだな。\\c【ウィンディ】そんな奇襲など、わ、私はみとめないわ‥‥。\\c【アーレス】フッ、やり直しを要求するか？\\c【ウィンディ】くっ‥‥。\\c【アーレス】認めようが認めまいが、おまえの生き死にはおれの手中にある。おれの勝ちだな。\\c【ウィンディ】‥‥殺しなさい。敵に情けなど受けないわ。\\c【アーレス】おまえはさっき言ったな。人間ごときに負ける女など、神官ではない‥‥もはや人間にすぎないと。\\c【ウィンディ】くっ‥‥殺しなさい！　いますぐ！\\c",
-  "en": "[Ales] Looks like you lost to a mere human.\\c[Windy] I-I do not accept this. Not a surprise attack like that...\\c[Ales] Heh, want to ask for a rematch?\\c[Windy] Ngh...\\c[Ales] Accept it or not, whether you live or die is up to me. I win.\\c[Windy] ...Kill me. I will take no mercy from an enemy.\\c[Ales] You said it yourself. A woman who loses to a mere human is no priestess... She's nothing more than a human now.\\c[Windy] Ngh... Kill me! Now!\\c",
+  "en": "[Ales] Looks like you lost to a mere human.\\c[Windy] I-I do not accept this. Not a surprise attack like that...\\c[Ales] Heh, want to ask for a rematch?\\c[Windy] Ngh...\\c[Ales] Accept it or not, whether you live or die is up to me. I win.\\c[Windy] ...Kill me. I will accept no mercy from an enemy.\\c[Ales] You said it yourself. A woman who loses to a mere human is no priestess... She's nothing more than a human now.\\c[Windy] Ngh... Kill me! Now!\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -781,7 +781,7 @@
    3576
   ],
   "jp": "【ウィンディ】‥‥なんのまね。情けをかける気？\\c【アーレス】おれは人間ならざる者なら斬るが、人間は斬らん。おまえは人間だ。だから斬らん。情けではない。\\c【ウィンディ】私がこのあと、あなたを殺すとは思わないの？\\c【アーレス】わからん。だが、人間は斬らん。\\c【ウィンディ】後悔するわよ、ボウヤ。\\c【アーレス】神に会うと決めたときから、後悔してる。\\c【ウィンディ】‥‥‥‥。\\c【アーレス】そうだ‥‥フレア！\\c",
-  "en": "[Windy] ...What is the meaning of this? Are you showing me mercy?\\c[Ales] I'll cut down something that isn't human, but I don't cut down humans. You're human. So I won't cut you down. It's not mercy.\\c[Windy] Does it not occur to you that I might kill you after this?\\c[Ales] I don't know. But I don't cut down humans.\\c[Windy] You will regret this, little boy.\\c[Ales] I've been regretting it ever since I decided to meet God.\\c[Windy] ...\\c[Ales] That's right... Flare!\\c",
+  "en": "[Windy] ...What is the meaning of this? Are you showing me mercy?\\c[Ales] I'll cut down something that isn't human, but I don't cut down humans. You're human. So I won't cut you down. It's not mercy.\\c[Windy] How do you know I will not kill you after this?\\c[Ales] I don't know. But I don't cut down humans.\\c[Windy] You will regret this, little boy.\\c[Ales] I've been regretting it ever since I decided to meet God.\\c[Windy] ...\\c[Ales] That's right... Flare!\\c",
   "max": null,
   "status": "done",
   "notes": ""

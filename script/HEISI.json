@@ -7,9 +7,9 @@
    58
   ],
   "jp": "【兵士の声】何をやっとるのかぁぁっ！\\c【兵士の声】はっ、すみませーーん！\\c",
-  "en": "",
+  "en": "[Soldier's Voice] What do you think you're DOING!?\\c[Soldier's Voice] Sir! Sorry, siiir!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -20,9 +20,9 @@
    80
   ],
   "jp": "【兵士の声】リリーヌさまが、もうすぐ到着されるというのに！\\c【兵士の声】早くガキを捕まえろ！\\c",
-  "en": "",
+  "en": "[Soldier's Voice] Lilean-sama will be here any minute now!\\c[Soldier's Voice] Hurry up and catch that brat!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,9 +33,9 @@
    102
   ],
   "jp": "【兵士の声】あのガキは、タウン・ギルドの詰め所に押し入ったガキらしいぞ！\\c【兵士の声】おれはあそこに勤めていて、大幅な減給をくらったんだ！\\c【兵士の声】今こそうらみをはらしてやろう！\\c",
-  "en": "",
+  "en": "[Soldier's Voice] They say that brat's the one who broke into the guardhouse at Town Guild!\\c[Soldier's Voice] I was stationed there! They slashed my pay for that!\\c[Soldier's Voice] Now's my chance to get even!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,9 +46,9 @@
    124
   ],
   "jp": "【兵士の声】イイナさまが、監視塔からこちらへ来られるらしいぞ！\\c【兵士の声】虎牢関に、将軍たちがあつまるというのかっ！？\\c",
-  "en": "",
+  "en": "[Soldier's Voice] I hear Ina-sama's on his way here from the watchtower!\\c[Soldier's Voice] You mean the generals are all gathering at Tiger Gate!?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,9 +59,9 @@
    146
   ],
   "jp": "【兵士の声】ガキは、ギャーギャーさわぎながら、走り回っているだと！？\\c【兵士の声】なんでも、",
-  "en": "",
+  "en": "[Soldier's Voice] The brat's running all over the place, making a racket!?\\c[Soldier's Voice] They say he's yelling\\n",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,9 +72,9 @@
    164
   ],
   "jp": "ラーライ‥‥何とかなど",
-  "en": "",
+  "en": "for \"Lalai-something\"\\n",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,9 +85,9 @@
    186
   ],
   "jp": "テテだか、チチだか",
-  "en": "",
+  "en": "for some \"Tete\" or \"Toto\"\\n",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,9 +98,9 @@
    190
   ],
   "jp": "叫んでいるらしいぞ！\\c【兵士の声】いったい、何なんだ！？\\c",
-  "en": "",
+  "en": "at the top of his lungs!\\c[Soldier's Voice] What in the world is going on!?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,9 +111,9 @@
    212
   ],
   "jp": "【兵士の声】ガキはまだ見つからないのかっ！\\c【兵士の声】すばしっこいヤツで‥‥くそっ、チョロチョロと！\\c",
-  "en": "",
+  "en": "[Soldier's Voice] Haven't you found that brat yet!?\\c[Soldier's Voice] He's a quick one... Damn it, always scurrying around!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,9 +124,9 @@
    234
   ],
   "jp": "【兵士の声】リリーヌさまは、大軍を虎牢関前に召集するつもりだ！\\c【兵士の声】戦争でもおっぱじめるつもりか！？\\c",
-  "en": "",
+  "en": "[Soldier's Voice] Lilean-sama means to muster a huge army in front of Tiger Gate!\\c[Soldier's Voice] Is she trying to start a war!?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,9 +137,9 @@
    256
   ],
   "jp": "【兵士の声】何だと、ザザンさまがジーナ＝イー城をたたれただと！？\\c【兵士の声】リリーヌさまだけではないらしい。\\c【兵士の声】なんてこった！？\\c",
-  "en": "",
+  "en": "[Soldier's Voice] What? Zazan-sama has left Gina Ii Castle!?\\c[Soldier's Voice] So it's not just Lilean-sama.\\c[Soldier's Voice] What a mess!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,9 +150,9 @@
    278
   ],
   "jp": "【兵士の声】\\i31は、あの場所に移しておいたかっ。\\c【兵士の声】大丈夫であります！　あの機構に気づくモノは、まずいないはずです！\\c",
-  "en": "",
+  "en": "[Soldier's Voice] Did you move the \\i31 to that place?\\c[Soldier's Voice] All taken care of, sir! It's most unlikely that anyone will notice that mechanism!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,9 +163,9 @@
    300
   ],
   "jp": "【兵士の声】本当に、虎牢関は開門しないのか！\\c【兵士の声】まず大丈夫だ！　王家の短剣など、もはや誰も持っていないはずだからな！\\c",
-  "en": "",
+  "en": "[Soldier's Voice] Are you sure Tiger Gate won't open!?\\c[Soldier's Voice] It should be fine! Nobody's supposed to have the royal daggers anymore!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,9 +176,9 @@
    322
   ],
   "jp": "【兵士の声】虎牢関の開門は、何としてもさけるのだ！\\c【兵士の声】リリーヌさまに、みな殺されてしまうぞ！\\c",
-  "en": "",
+  "en": "[Soldier's Voice] Tiger Gate must not be opened, no matter what!\\c[Soldier's Voice] Lilean-sama will have us all killed!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -189,9 +189,9 @@
    344
   ],
   "jp": "【兵士の声】防御フィールドに誰かふれただと！\\c【兵士の声】例のガキか！？　黒こげになったか！？\\c【兵士の声】いや、ネズミらしい‥‥人間じゃない！\\c",
-  "en": "",
+  "en": "[Soldier's Voice] Somebody touched the defense field!?\\c[Soldier's Voice] Is it that brat!? Is he burnt to a crisp!?\\c[Soldier's Voice] No, it looks like a rat... It isn't human!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,9 +202,9 @@
    366
   ],
   "jp": "【兵士の声】防御フィールドは稼働中か？\\c【兵士の声】もちろん大丈夫だ。あの解除をするにはリモートコントローラと、記録室しかない！\\c【兵士の声】しかも記録室は、開かずの扉だ！\\c",
-  "en": "",
+  "en": "[Soldier's Voice] Is the defense field up and running?\\c[Soldier's Voice] Of course it is. The only ways to shut it off are the remote control and the record room!\\c[Soldier's Voice] And the record room door never opens!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,9 +215,9 @@
    388
   ],
   "jp": "【兵士の声】２階へ行ったぞ！\\c【兵士の声】くそっ、なんてすばしっこいヤツだ！\\c",
-  "en": "",
+  "en": "[Soldier's Voice] He's gone up to the second floor!\\c[Soldier's Voice] Damn it, he's a quick one!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -228,9 +228,9 @@
    410
   ],
   "jp": "【兵士の声】リリーヌさまが視察に来ておるのだぞ！\\c【兵士の声】ガキ１人捕まえられんでどうするか！\\c",
-  "en": "",
+  "en": "[Soldier's Voice] Lilean-sama is here on inspection!\\c[Soldier's Voice] What good are you if you can't even catch one brat!?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -241,9 +241,9 @@
    432
   ],
   "jp": "【兵士の声】‥‥よく探せ。ゴミ箱の中もだ！\\c【兵士の声】わかりました！\\c",
-  "en": "",
+  "en": "[Soldier's Voice] ...Search everywhere. Check the trash cans, too!\\c[Soldier's Voice] Yes, sir!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

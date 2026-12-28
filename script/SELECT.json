@@ -7,9 +7,9 @@
    120
   ],
   "jp": "プロローグのどれか一つが終了していない\\c",
-  "en": "",
+  "en": "One of the prologues is not finished.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -20,9 +20,9 @@
    138
   ],
   "jp": "過去編プロローグは終了している\\n",
-  "en": "",
+  "en": "The Past prologue is finished.\\n",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,9 +33,9 @@
    150
   ],
   "jp": "過去編プロローグは終了していない\\n",
-  "en": "",
+  "en": "The Past prologue is not finished.\\n",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,9 +46,9 @@
    172
   ],
   "jp": "現代編プロローグは終了している\\n",
-  "en": "",
+  "en": "The Present prologue is finished.\\n",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,9 +59,9 @@
    184
   ],
   "jp": "現代編プロローグは終了していない\\n",
-  "en": "",
+  "en": "The Present prologue is not finished.\\n",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,9 +72,9 @@
    206
   ],
   "jp": "未来編プロローグは終了している\\n",
-  "en": "",
+  "en": "The Future prologue is finished.\\n",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,9 +85,9 @@
    218
   ],
   "jp": "未来編プロローグは終了していない\\n",
-  "en": "",
+  "en": "The Future prologue is not finished.\\n",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,9 +107,9 @@
    298
   ],
   "jp": "過去編本編は終了\\n",
-  "en": "",
+  "en": "The Past main story: finished\\n",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,9 +120,9 @@
    310
   ],
   "jp": "過去編本編は未終了\\n",
-  "en": "",
+  "en": "The Past main story: not finished\\n",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,9 +133,9 @@
    332
   ],
   "jp": "現代編本編は終了　",
-  "en": "",
+  "en": "Present main: finished ",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -146,9 +146,9 @@
    354
   ],
   "jp": "本編２は終了\\n",
-  "en": "",
+  "en": "Main 2: finished\\n",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -159,9 +159,9 @@
    366
   ],
   "jp": "本編２は未終了\\n",
-  "en": "",
+  "en": "Main 2: not finished\\n",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -172,9 +172,9 @@
    400
   ],
   "jp": "現代編本編は未終了　",
-  "en": "",
+  "en": "Present main: not finished ",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,9 +185,9 @@
    422
   ],
   "jp": "未来編本編は終了\\n",
-  "en": "",
+  "en": "The Future main story: finished\\n",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -198,9 +198,9 @@
    434
   ],
   "jp": "未来編本編は未終了\\n",
-  "en": "",
+  "en": "The Future main story: not finished\\n",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -211,9 +211,9 @@
    458
   ],
   "jp": "ゲーム終了\\c",
-  "en": "",
+  "en": "End of game.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,9 +224,9 @@
    718
   ],
   "jp": "過去編プロローグを最初から実行\\c",
-  "en": "",
+  "en": "Start the Past prologue from the beginning.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,9 +237,9 @@
    726
   ],
   "jp": "過去編プロローグを再開\\c",
-  "en": "",
+  "en": "Resume the Past prologue.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,9 +250,9 @@
    732
   ],
   "jp": "過去編プロローグを終了します。",
-  "en": "",
+  "en": "End the Past prologue.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -263,9 +263,9 @@
    740
   ],
   "jp": "過去編プロローグを続けます。",
-  "en": "",
+  "en": "Continue the Past prologue.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -276,9 +276,9 @@
    816
   ],
   "jp": "過去編本編を最初から実行\\c",
-  "en": "",
+  "en": "Start the Past main story from the beginning.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -289,9 +289,9 @@
    824
   ],
   "jp": "過去編本編を再開\\c",
-  "en": "",
+  "en": "Resume the Past main story.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -302,9 +302,9 @@
    830
   ],
   "jp": "過去編本編を終了します。",
-  "en": "",
+  "en": "End the Past main story.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -315,9 +315,9 @@
    838
   ],
   "jp": "過去編本編を続けます。",
-  "en": "",
+  "en": "Continue the Past main story.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -328,9 +328,9 @@
    914
   ],
   "jp": "現代編プロローグを最初から実行\\c",
-  "en": "",
+  "en": "Start the Present prologue from the beginning.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -341,9 +341,9 @@
    922
   ],
   "jp": "現代編プロローグを再開\\c",
-  "en": "",
+  "en": "Resume the Present prologue.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -354,9 +354,9 @@
    928
   ],
   "jp": "現代編プロローグを終了します。",
-  "en": "",
+  "en": "End the Present prologue.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -367,9 +367,9 @@
    936
   ],
   "jp": "現代編プロローグを続けます",
-  "en": "",
+  "en": "Continue the Present prologue.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,9 +380,9 @@
    1012
   ],
   "jp": "現代編本編を最初から実行\\c",
-  "en": "",
+  "en": "Start the Present main story from the beginning.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -393,9 +393,9 @@
    1020
   ],
   "jp": "現代編本編を再開\\c",
-  "en": "",
+  "en": "Resume the Present main story.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -406,9 +406,9 @@
    1026
   ],
   "jp": "現代編本編を終了します。",
-  "en": "",
+  "en": "End the Present main story.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -419,9 +419,9 @@
    1034
   ],
   "jp": "現代編本編を続けます",
-  "en": "",
+  "en": "Continue the Present main story.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -432,9 +432,9 @@
    1110
   ],
   "jp": "現代編本編２を最初から実行\\c",
-  "en": "",
+  "en": "Start the Present main story 2 from the beginning.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -445,9 +445,9 @@
    1118
   ],
   "jp": "現代編本編２を再開\\c",
-  "en": "",
+  "en": "Resume the Present main story 2.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -458,9 +458,9 @@
    1124
   ],
   "jp": "現代編本編２を終了する",
-  "en": "",
+  "en": "End the Present main story 2.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -471,9 +471,9 @@
    1132
   ],
   "jp": "現代編本編２を続ける",
-  "en": "",
+  "en": "Continue the Present main story 2.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -484,9 +484,9 @@
    1208
   ],
   "jp": "未来編プロローグを最初から実行\\c",
-  "en": "",
+  "en": "Start the Future prologue from the beginning.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -497,9 +497,9 @@
    1216
   ],
   "jp": "未来編プロローグを再開",
-  "en": "",
+  "en": "Resume the Future prologue.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -510,9 +510,9 @@
    1222
   ],
   "jp": "未来編プロローグを終了します",
-  "en": "",
+  "en": "End the Future prologue.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -523,9 +523,9 @@
    1230
   ],
   "jp": "未来編プロローグを続けます",
-  "en": "",
+  "en": "Continue the Future prologue.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -536,9 +536,9 @@
    1306
   ],
   "jp": "未来編本編を最初から実行します\\c",
-  "en": "",
+  "en": "Start the Future main story from the beginning.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -549,9 +549,9 @@
    1314
   ],
   "jp": "未来編本編を再開\\c",
-  "en": "",
+  "en": "Resume the Future main story.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -562,9 +562,9 @@
    1320
   ],
   "jp": "未来編本編を終了します",
-  "en": "",
+  "en": "End the Future main story.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -575,9 +575,9 @@
    1328
   ],
   "jp": "未来編本編を続けます",
-  "en": "",
+  "en": "Continue the Future main story.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -588,9 +588,9 @@
    1336
   ],
   "jp": "現代編２を開始します",
-  "en": "",
+  "en": "Start the Present 2.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -68,9 +68,9 @@
    1558
   ],
   "jp": "【少女】私は\\b1神の唄のウィル\\b0‥‥。\\c【ウィル】プレン・アーク滅亡の罪は、すべて私にあります‥‥。\\c【ウィル】どのような罰もうけましょう。ですが、民だけは‥‥。\\c【アーレス】ウィル、おれは神官ではない。アーレスだ。\\c【ウィル】アーレス‥‥ウルの剣士ですね。\\c【アーレス】マーサからの伝言がある。\\c【ウィル】マーサ‥‥私はマーサに出会ってはいけない。\\c【アーレス】わかっている。マーサはもう死んだ。\\c",
-  "en": "",
+  "en": "[Girl] I am \\b1Will, the Song of God\\b0...\\c[Will] The blame for the fall of Plen Arc is mine, all of it...\\c[Will] I will accept any punishment. But please, spare the people...\\c[Ales] Will, I'm not a priest. I'm Ales.\\c[Will] Ales... The swordsman from Ul.\\c[Ales] I have a message from Masa.\\c[Will] Masa... I must not meet Masa.\\c[Ales] I know. Masa's already dead.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,9 +97,9 @@
    1716
   ],
   "jp": "はいつぎ。\\c",
-  "en": "",
+  "en": "Okay, next.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,9 +126,9 @@
    1790
   ],
   "jp": "【アーレス】‥‥勝負あったな。\\c",
-  "en": "",
+  "en": "[Ales] ...It's over.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,9 +147,9 @@
    1838
   ],
   "jp": "【アーレス】ウィル！！！\\c",
-  "en": "",
+  "en": "[Ales] Will!!!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,9 +160,9 @@
    1936
   ],
   "jp": "【クエイク】ちっ‥‥相変わらず、かたっくるしい所だぜ。\\c",
-  "en": "",
+  "en": "[Quake] Tch... This place is as stuffy as ever.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,9 +197,9 @@
    2038
   ],
   "jp": "【ウィンディ】ば、バカな‥‥。\\c",
-  "en": "",
+  "en": "[Windy] Th-This cannot be...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,9 +234,9 @@
    2206
   ],
   "jp": "うぃ。\\c",
-  "en": "",
+  "en": "Yup.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,9 +255,9 @@
    2258
   ],
   "jp": "【誰か】あとは、真道のこせがれ、そしてもう１人やっかいなヤツだけ‥‥。\\c",
-  "en": "",
+  "en": "[Someone] That leaves only Shindo's brat, and one other nuisance...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -276,9 +276,9 @@
    2314
   ],
   "jp": "【カスミ】‥‥おまえがファントムか。\\c",
-  "en": "",
+  "en": "[Kasumi] ...So you're Phantom.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -289,9 +289,9 @@
    2332
   ],
   "jp": "【カスミ】（レイナさん‥‥子供のようにふるえてるぜ‥‥。）\\c【カスミ】（彼女をなぐさめてやれるのは、今はオレだけ‥‥か。）\\c【カスミ】（しょうがないだろ‥‥みんな、目をつむってろよ。）\\c【カスミ】（大人の時間さ‥‥。）\\c",
-  "en": "",
+  "en": "[Kasumi] (Reina-san's trembling like a child...)\\c[Kasumi] (And right now, I'm the only one who can comfort her... huh.)\\c[Kasumi] (What else can I do...? Hey, everybody, close your eyes.)\\c[Kasumi] (For what happens next...)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -302,9 +302,9 @@
    2364
   ],
   "jp": "【レイナ】おねがい、このことはアイに‥‥。\\c【カスミ】言わないよ。言えないさ。\\c【レイナ】そう、ありがとう‥‥。\\c【カスミ】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Reina] Please, about this... Ai can't...\\c[Kasumi] I won't tell her. I couldn't.\\c[Reina] I see. Thank you...\\c[Kasumi] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -315,9 +315,9 @@
    2378
   ],
   "jp": "【カスミ】ばっ‥‥湖の方を見るんじゃねぇ！\\c",
-  "en": "",
+  "en": "[Kasumi] Hey...! Don't look at the lake!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -328,9 +328,9 @@
    2418
   ],
   "jp": "【アイ】な、なにこれ‥‥ど、どうなってんの！？\\c",
-  "en": "",
+  "en": "[Ai] Wh-what IS that...? Wh-what's going on!?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -341,9 +341,9 @@
    2444
   ],
   "jp": "【目の前の女の子】‥‥超盛大に蹴破り倒しようけん、どなたですと？\\c",
-  "en": "",
+  "en": "[Girl] ...That was one spectacular job of kickin' my door down. Who might y'all be?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -354,9 +354,9 @@
    2462
   ],
   "jp": "【タツタ】スィーを連れてさっさと逃げるんだよ！\\c【リリーヌ】タイムリミットよ。スィーを残して、全員お仕置きだよ！\\c",
-  "en": "",
+  "en": "[Tatsuta] Take Sui and run for it, right now!\\c[Lilean] Time's up. Leave Sui, and punish all the rest of them!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -367,9 +367,9 @@
    2526
   ],
   "jp": "【リリーヌ】ば、バカな‥‥無傷だと！\\c【リリーヌ】お遊びはここまでのようね！　私の電撃ウィップをお受け！\\c",
-  "en": "",
+  "en": "[Lilean] Th-That's absurd... Not a scratch?!\\c[Lilean] Playtime is over! Have a taste of my Shock Whip!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -388,9 +388,9 @@
    2572
   ],
   "jp": "【リリーヌ】私の‥‥電撃ウィップの直撃を受けて‥‥まさか！？\\c",
-  "en": "",
+  "en": "[Lilean] A direct hit... from my Shock Whip... It can't be!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -449,9 +449,9 @@
    2706
   ],
   "jp": "【スィー】ライリーのせいじゃないわ。\\c",
-  "en": "",
+  "en": "[Sui] It's not your fault, Laily.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -494,9 +494,9 @@
    2794
   ],
   "jp": "【ウー】おおっ、輝く１２枚の羽‥‥。\\c",
-  "en": "",
+  "en": "[Uu] Ohh, twelve shining wings...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

@@ -7,9 +7,9 @@
    44
   ],
   "jp": "むーびーもーど。\\c",
-  "en": "",
+  "en": "Movie Mode.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -20,9 +20,9 @@
    260
   ],
   "jp": "過去編",
-  "en": "",
+  "en": "The Past",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,9 +33,9 @@
    268
   ],
   "jp": "現代編",
-  "en": "",
+  "en": "The Present",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,9 +46,9 @@
    276
   ],
   "jp": "未来編",
-  "en": "",
+  "en": "The Future",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,9 +59,9 @@
    284
   ],
   "jp": "α版解説",
-  "en": "",
+  "en": "Alpha version notes",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

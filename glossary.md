@@ -152,9 +152,36 @@ Speaker labels are in `tbl/speakers.tsv`.
 | 悪魔の杖 | Staff of the Devil / staff of the Devil | | | |
 | チタンワイヤー | Titanium Wire | | | |
 | 合成食 | synthetic food | | | |
-| 未来編 | the Future | | menu word for the era: "the Future chapter" | |
-| 現代編 | the Present | | | |
-| 過去編 | the Past | | | |
+| 未来編 | the Future / Future | | menu word for the era: "the Future chapter"; Future / Present / Past alone in save titles | |
+| 現代編 | the Present / Present | | | |
+| 過去編 | the Past / Past | | | |
+| いきじびき | living dictionary | | | |
+| 杖の印 | mark of the staff | | on Masa and Will | sign of the staff |
+| 聖なる印 | holy mark | | | |
+| 啓示 | revelation / Revelation | | | |
+| 玄室 | burial chamber | | | |
+| 伝説の女神 | goddess of legend / Goddess-carved | | second form: the Key of Will's menu text | |
+| 通信機 | communicator / radio | | Kasumi's Night Vision has a communicator; the cell phone in B140 is a radio | |
+| 国際科学アカデミー | International Academy of Sciences | | | |
+| 監視塔 | watchtower | | | |
+| 関所 | checkpoint | | | |
+| 詰め所 / 詰所 | guardhouse / my post | | "my post": Costner, present | |
+| 大聖堂 | cathedral | | | |
+| 首切り堂 | Beheading Hall | | | |
+| 記録室 | record room | | | records room |
+| 防御機構 / 防衛機構 | defense system / defense mechanism | | Saar's own is "the Saar defense system" | |
+| 防御フィールド | defense field | | | |
+| 王室文字 | royal script | | | |
+| 王家の扉 | royal door | | | |
+| 褐色の扉 | umber door | | matches the Umber Dagger; violet and ebony doors too | |
+| ジブラール坑道 | Gibral Mine | | | |
+| ザールの塔 | Tower of Saar | | | |
+| お色気大作戦 | Operation Charm Offensive | | toned: Sui takes part | |
+| 凶悪２人組 | vicious duo | | | |
+| フォー・オペレータ | four operators | | | |
+| リリーヌどの | Lilean-dono | | どの = -dono everywhere | Lady Lilean, Captain Lilean |
+| ムービーモード | Movie Mode / Movie Mooode | | second form: Ii's opening call | |
+| ルビー | Ruby / ruby | | rank 4 | |
 
 ## Items (Japanese column of the item list; \iN prints them)
 0 Abrahm's Diary, 1 Blue Diamond, 2 Giant's Hammer, 3 Amulet of the Sky, 4 Salamander Ring, 5 Gate Key, 7 Flame of the Sun,

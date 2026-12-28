@@ -400,7 +400,7 @@
    1790
   ],
   "jp": "【カスミ】いずれにせよ、定期的に連絡を入れるようにしろ。\\c【アルゲリーチ】カスミの\\i23には、通信機能がついとったな。\\c【カスミ】よく知ってんな。\\c",
-  "en": "[Kasumi] Either way, make sure you check in with me regularly.\\c[Argerich] Your \\i23's got a radio built in, right, Kasumi?\\c[Kasumi] You sure know your stuff.\\c",
+  "en": "[Kasumi] Either way, make sure you check in with me regularly.\\c[Argerich] Your \\i23's got a communicator built in, right, Kasumi?\\c[Kasumi] You sure know your stuff.\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -439,7 +439,7 @@
    1842
   ],
   "jp": "【カスミ】いちいち説明的なやつだな。テレビの前のみんな、わかったかい？\\c【カスミ】\\i23の通信機に連絡があったら、アイテムで使うんだぜ‥‥。\\c",
-  "en": "[Kasumi] You and your instruction-manual talk. Did everybody in front of the TV get that?\\c[Kasumi] When a call comes in on the \\i23's radio, use it from your items...\\c",
+  "en": "[Kasumi] You and your instruction-manual talk. Did everybody in front of the TV get that?\\c[Kasumi] When a call comes in on the \\i23's communicator, use it from your items...\\c",
   "max": null,
   "status": "done",
   "notes": ""

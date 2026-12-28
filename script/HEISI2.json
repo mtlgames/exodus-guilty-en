@@ -7,9 +7,9 @@
    56
   ],
   "jp": "【兵士】‥‥‥‥。\\c【兵士】偶然とは思うが、やっぱり隠れ場所を変えるか。\\c【兵士】今度は、ずぇっっったいに見つからない自信があるもん。\\c【兵士】昔、リリーヌさまに教えてもらった、あの場所だからな‥‥。\\c【兵士】はっはっは、さらば。\\c",
-  "en": "",
+  "en": "[Soldier] ...\\c[Soldier] It's probably just a coincidence, but maybe I'd better change hiding places after all.\\c[Soldier] This time I'm suuure nobody's gonna find me.\\c[Soldier] It's that place Lilean-sama told me about, way back when...\\c[Soldier] Ha ha ha. So long!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -20,9 +20,9 @@
    110
   ],
   "jp": "【兵士】うわぁぁっ！\\c【兵士】お、おまえまさか、オレのあとをついてきてるなんて‥‥。\\c【兵士】ははは、そんなわけないか。偶然に決まってる。相手は動物だぞおい。\\c【兵士】これはな、ザザンさまから大切にあずかってるモノなんだ。あいにくだが、渡せないぞ。\\c【兵士】‥‥って、おれ誰に言ってるんだろうなぁ。\\c【兵士】リリーヌどのの下で働いていたときは、楽しかったがな‥‥。\\c",
-  "en": "",
+  "en": "[Soldier] Whoooa!\\c[Soldier] Y-You! Don't tell me you've been following me around...\\c[Soldier] Ha ha ha, nah, can't be. Gotta be a coincidence. Come on, it's just an animal.\\c[Soldier] This, you see, is something Zazan-sama entrusted to me personally. Sorry, but you can't have it.\\c[Soldier] ...Who am I even talking to?\\c[Soldier] It sure was fun back when I was serving under Lilean-dono...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,9 +33,9 @@
    160
   ],
   "jp": "【兵士】よく会うなぁ‥‥ここって、見つけられやすいのかな？\\c【兵士】場所を変えた方がいいのかな‥‥よしっ。\\c【兵士】今度はあそこに隠れよう。あそこなら海も神殿もよく見える‥‥おっとっと。\\c【兵士】じゃあな、チビスケ。\\c",
-  "en": "",
+  "en": "[Soldier] We sure do keep running into each other... Is this spot that easy to find?\\c[Soldier] Maybe I'd better move someplace else... All right.\\c[Soldier] Next time I'll hide over there. From there you get a good view of the sea AND the temple... Whoops.\\c[Soldier] See ya, runt.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,9 +46,9 @@
    194
   ],
   "jp": "【兵士】なんだチビスケ、また来たのか‥‥ここには来るなと言うておろうが。\\c【兵士】業務命令でな、ここに隠れてることはナイショ、なんだよ。\\c【兵士】さっ、行った行った。\\c",
-  "en": "",
+  "en": "[Soldier] What, you again, runt...? Didn't I tell you not to come here?\\c[Soldier] I'm under orders, see. The fact that I'm hiding here is a se-cret.\\c[Soldier] Now shoo, off you go.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,9 +59,9 @@
    236
   ],
   "jp": "【兵士】ふぅ‥‥業務とはいえ、つらいなぁ。\\c【兵士】こんなところにいろ、だなんて、ザザンさまはもう‥‥。\\c【兵士】リリーヌどのを斬り殺したというのは、本当なんだろうか‥‥。\\c【兵士】リリーヌどのは騎士として尊敬していたんだがな‥‥ふぅ。\\c【兵士】あーぁ、転職してぇなぁ‥‥\\sうおぉっ！？\\c",
-  "en": "",
+  "en": "[Soldier] Whew... Duty's duty, but this is rough.\\c[Soldier] Making me stay in a place like this... Honestly, that Zazan-sama...\\c[Soldier] Is it true, I wonder, that he cut down Lilean-dono...?\\c[Soldier] I really looked up to Lilean-dono as a knight... *Sigh*\\c[Soldier] Aaah, I wish I could change jobs...\\s Whoa!?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,9 +72,9 @@
    244
   ],
   "jp": "【レイルル】クーン？\\c【兵士】なんだ、フェレックスか‥‥。\\c【兵士】絶滅したときいたが、野生のは意外にしぶといのかもしれないなぁ。\\c【兵士】シッ、シッ、ほら、向こう行けったら。\\c【兵士】ったく、こんなもんを隠すために‥‥ふぅ。\\c【兵士】ちゃんと隠れていなくっちゃ。\\c【兵士】根気よくこないと、オレ様とはなかなか会えないなんてことは、絶対誰にも言うなよ。\\c",
-  "en": "",
+  "en": "[Reilulu] Kyuu?\\c[Soldier] Oh, it's just a ferrex...\\c[Soldier] I heard they'd gone extinct, but maybe the wild ones are tougher than you'd think.\\c[Soldier] Shoo, shoo! Come on, go over there.\\c[Soldier] Sheesh. All this just to hide a thing like this... *Sigh*\\c[Soldier] Gotta stay good and hidden.\\c[Soldier] And don't you ever tell anybody that yours truly is awful hard to find unless you keep on trying.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

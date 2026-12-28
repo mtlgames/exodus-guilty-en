@@ -421,9 +421,9 @@
    2910
   ],
   "jp": "【トレディアン】もう、あんたの根性には負けたわ‥‥。\\c【トレディアン】クイズしなくても、売ってあげるわよ、ほら。\\c",
-  "en": "",
+  "en": "[Tredian] All right, honey, I give up. You've got more grit than I can handle...\\c[Tredian] I'll sell it to you without the quiz. Here.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -435,9 +435,9 @@
    4064
   ],
   "jp": "アーレスは「\\b1\\i16\\b0」を手に入れた。\\w60\\s\\h",
-  "en": "",
+  "en": "Ales obtained the \\b1\\i16\\b0.\\w60\\s\\h",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -448,9 +448,9 @@
    2950
   ],
   "jp": "【トレディアン】その根性があれば、きっとゲームをクリアできるわ。\\c【トレディアン】じゃあね、アーレス。\\c",
-  "en": "",
+  "en": "[Tredian] With grit like that, I'm sure you can beat the game.\\c[Tredian] So long, Ales.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -461,9 +461,9 @@
    3014
   ],
   "jp": "【トレディアン】あはは‥‥グレイツよ、アーレス。\\c【トレディアン】あんたの根性なら、神様も説得できるわ。\\c【トレディアン】もう、何も言わない。あんたと会った回数は\\$6回だわ。\\c【トレディアン】１００回私に会えたら、ごほうびあげちゃうわよ‥‥ふう。\\c【トレディアン】でもいちおう決まりだから、問題ださせてね。\\c【トレディアン】がんばっておくれよ‥‥それじゃあ、第\\$8問目だからねっ。\\c",
-  "en": "",
+  "en": "[Tredian] Ah ha ha... You're the greatest, Ales.\\c[Tredian] With that grit of yours, you could talk God himself around.\\c[Tredian] I won't say another word. Number of times we've met: \\$6.\\c[Tredian] Make it a hundred and I'll give you a little reward... Whew.\\c[Tredian] But rules are rules, so let me ask you a question.\\c[Tredian] Do your best, honey... Here comes question number \\$8!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -474,9 +474,9 @@
    3134
   ],
   "jp": "【トレディアン】あんたね、わざとやってないかい？\\c【トレディアン】こんなとこで、プレイ時間無駄にしちゃだめよ。\\c【トレディアン】先はまだまだ、ながーいんだから。\\c【トレディアン】これから、あんたは冒険をして、たくさんの人と交わっていかなくちゃならない。\\c【トレディアン】がんばるんだよっ。\\c【トレディアン】がんばっておくれよ‥‥それじゃあ、第\\$8問目だからねっ。\\c【トレディアン】と、\\$6回も同じことを言ったような気が‥‥トホホ。\\c",
-  "en": "",
+  "en": "[Tredian] Now look, are you doing this on purpose?\\c[Tredian] You mustn't waste your play time in a place like this, honey.\\c[Tredian] There's still a looong way to go.\\c[Tredian] You've got an adventure ahead of you, and a whole lot of people to get to know.\\c[Tredian] So you hang in there!\\c[Tredian] Do your best, honey... Here comes question number \\$8!\\c[Tredian] And I get the feeling I've said this same thing \\$6 times now... Oh, brother.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -487,9 +487,9 @@
    3254
   ],
   "jp": "【トレディアン】はあ‥‥疲れた。\\c【トレディアン】あたしゃ、あんたに商品を売りたいだけなのに‥‥。\\c【トレディアン】んもう、\\$6回もあんたに会ってるよ‥‥ふう。\\c【トレディアン】３択問題なんだから、\\$9回も答えを間違えるやつがどこにいる。\\c【トレディアン】がんばっておくれよ‥‥それじゃあ、第\\$8問目だからねっ。\\c",
-  "en": "",
+  "en": "[Tredian] Haah... I'm worn out.\\c[Tredian] All I want is to sell you my goods, and look at me...\\c[Tredian] Honestly, I've met you \\$6 times now... Whew.\\c[Tredian] It's a three-choice quiz! Who in the world gets it wrong \\$9 times?\\c[Tredian] Do your best, honey... Here comes question number \\$8!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -500,9 +500,9 @@
    3374
   ],
   "jp": "【トレディアン】アーレス‥‥あたしゃくたびれたよ。\\c【トレディアン】いいかい、あんたに会ったのは、これで\\$6回目。あんたが答えを間違えたのは\\$9回だよ。\\c【トレディアン】じゃあ、第\\$8問目だからねっ、ふう。\\c",
-  "en": "",
+  "en": "[Tredian] Ales... I'm tired out, honey.\\c[Tredian] Now listen. Times I've met you: \\$6. Times you've gotten the answer wrong: \\$9.\\c[Tredian] All right, here comes question number \\$8! Whew.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -513,9 +513,9 @@
    3494
   ],
   "jp": "【トレディアン】おや、アーレス。また会ったね‥‥って、いい加減にしておくれよ。\\c【トレディアン】あんたに会ったのは、これで\\$6回目だよ‥‥",
-  "en": "",
+  "en": "[Tredian] Well, well, Ales. We meet again... Oh, give me a break, will you?\\c[Tredian] That makes \\$6 times I've run into you\\n",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -526,9 +526,9 @@
    3512
   ],
   "jp": "まったく、あんな簡単な問題に、なに手こずってるんだい。\\c【トレディアン】しょうがないねぇ‥‥。\\c",
-  "en": "",
+  "en": "now... Honestly, how can such an easy question give you so much trouble?\\c[Tredian] What am I going to do with you...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -539,9 +539,9 @@
    3534
   ],
   "jp": "。\\c【トレディアン】いいかげん、問題を出させておくれ。\\c【トレディアン】いいねっ！\\c",
-  "en": "",
+  "en": "now.\\c[Tredian] Let me ask you my question already.\\c[Tredian] Got that!?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -552,9 +552,9 @@
    3546
   ],
   "jp": "【トレディアン】じゃあ、第\\$8問目だよ。\\c",
-  "en": "",
+  "en": "[Tredian] All right, here's question number \\$8.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -565,9 +565,9 @@
    3678
   ],
   "jp": "【トレディアン】おや、アーレス。また会ったね。\\c",
-  "en": "",
+  "en": "[Tredian] Well, well, Ales. We meet again.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -578,9 +578,9 @@
    3696
   ],
   "jp": "【トレディアン】あんたはまだ、１問も正解してないね。\\c【トレディアン】ダメだよ、そんなことじゃ。じゃあ、第１問目だよ。\\c",
-  "en": "",
+  "en": "[Tredian] You still haven't gotten a single question right.\\c[Tredian] That won't do, honey. All right, here's question number 1.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -591,9 +591,9 @@
    3718
   ],
   "jp": "【トレディアン】あんたは確か‥‥\\$5問正解してたね。\\c【トレディアン】じゃあ、次は第\\$8問目だよ。\\c",
-  "en": "",
+  "en": "[Tredian] Let me see, you've gotten... \\$5 right so far, haven't you?\\c[Tredian] All right, next is question number \\$8.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -604,9 +604,9 @@
    3836
   ],
   "jp": "【トレディアン】おや、アーレスじゃないか。\\c【トレディアン】どうだい？　商才があるかをためしてみるかい？\\c",
-  "en": "",
+  "en": "[Tredian] Well, if it isn't Ales.\\c[Tredian] What do you say? Want to find out if you've got a head for business?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -617,9 +617,9 @@
    3884
   ],
   "jp": "【トレディアン】おや、アーレスじゃないか。\\c",
-  "en": "",
+  "en": "[Tredian] Well, if it isn't Ales.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -630,9 +630,9 @@
    3902
   ],
   "jp": "【トレディアン】まったくもう、ウルって集落は、誰もいなくなっちまったんだねぇ。\\c【トレディアン】いい商売ができると思ってたんだが。\\c【トレディアン】どうだい、私が持ってるもんは、何でも売ってあげるよ。\\c",
-  "en": "",
+  "en": "[Tredian] Good grief, there's not a soul left in this village of Ul.\\c[Tredian] And here I thought I'd do some good business.\\c[Tredian] What do you say, honey? If I've got it, I'll sell it to you, whatever it is.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -643,9 +643,9 @@
    3924
   ],
   "jp": "【トレディアン】さては、私に何かを売ってもらいに来たってわけね。\\c",
-  "en": "",
+  "en": "[Tredian] Aha. You came to get me to sell you something, didn't you?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -656,9 +656,9 @@
    3928
   ],
   "jp": "【トレディアン】だがねぇ、条件がある。\\c【トレディアン】私はこう見えてもね、お客を選ぶのさ。ま、アーレスは可愛いから特別だけどね。\\c【トレディアン】商人は、商才がなきゃやってけないんだ。商才は知識に結びつく。\\c【トレディアン】アーレス、あんたがどれだけ商才があるか、見させてもらってからだね。\\c【トレディアン】いいかい？\\c",
-  "en": "",
+  "en": "[Tredian] But there's one condition, honey.\\c[Tredian] I may not look it, but I'm choosy about my customers. Well, you're cute, Ales, so you're a special case.\\c[Tredian] A merchant can't get by without a head for business. And a head for business comes from knowledge.\\c[Tredian] So first, Ales, you'll have to show me just how much of a head for business you've got.\\c[Tredian] All right?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -671,9 +671,9 @@
    4480
   ],
   "jp": "【トレディアン】あんたは同じ問題を\\$7回まちがってるんだからね。\\c【トレディアン】しっかりしてちょうだいよ。\\c",
-  "en": "",
+  "en": "[Tredian] Times you've missed this very same question: \\$7.\\c[Tredian] Pull yourself together, honey.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -684,9 +684,9 @@
    3972
   ],
   "jp": "\\b1２つの杖が交わると、何が起こると言われてる？\\b0\\c",
-  "en": "",
+  "en": "\\b1What do they say will happen when the two staffs cross?\\b0\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -697,9 +697,9 @@
    3992
   ],
   "jp": "良くないこと",
-  "en": "",
+  "en": "Something bad",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -710,9 +710,9 @@
    4000
   ],
   "jp": "とてもハッピーなこと",
-  "en": "",
+  "en": "Something very happy",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -723,9 +723,9 @@
    4008
   ],
   "jp": "何が起きるかわからない",
-  "en": "",
+  "en": "Nobody knows what will happen",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -736,9 +736,9 @@
    4038
   ],
   "jp": "【トレディアン】正解。マーサは２つの杖が交わり、凶事が起きることをさけるため、みずからの命をたったのね‥‥。\\c【トレディアン】え、何でそんなことを知ってるのかって？\\c【トレディアン】うふふーん、それが商才ってものよ。\\c【トレディアン】アーレス、あんたに商才があるのはわかったわ。だからこれを売ってあげよう。\\c",
-  "en": "",
+  "en": "[Tredian] Correct. Masa took her own life to keep the two staffs from crossing and bringing disaster...\\c[Tredian] Hm? How do I know a thing like that?\\c[Tredian] Hee hee hee, that's what a head for business is, honey.\\c[Tredian] Ales, I can see you've got a head for business. So I'll sell you this.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -749,9 +749,9 @@
    4078
   ],
   "jp": "【トレディアン】こいつがあれば、どんな暗いところもオッケーさ。\\c【トレディアン】あんたほどの商才があれば、きっとゲームをクリアできるわ。\\c【トレディアン】じゃあね、アーレス。\\c",
-  "en": "",
+  "en": "[Tredian] With this little beauty, you'll be fine in any dark place.\\c[Tredian] With a head for business like yours, I'm sure you can beat the game.\\c[Tredian] So long, Ales.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -763,9 +763,9 @@
    4190
   ],
   "jp": "【トレディアン】ぶっぶー。残念でした。\\c【トレディアン】アーレス、あんたにはまだ知識が足りないようね‥‥出直してらっしゃい。\\c【トレディアン】２つの杖が交わったら、凶事が起きるに決まってるじゃない。\\c【トレディアン】凶事といえば‥‥あとはわかるわよね。\\c【トレディアン】また私のとこに来な。私はウルのどこかにいるよ‥‥。\\c",
-  "en": "",
+  "en": "[Tredian] Bzzzt! Too bad, honey.\\c[Tredian] Ales, it looks like you don't know enough yet... Go away and try again later.\\c[Tredian] If the two staffs cross, it's bound to bring disaster.\\c[Tredian] And speaking of disaster... You can work out the rest, can't you?\\c[Tredian] Come and see me again. I'll be somewhere in Ul...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -776,9 +776,9 @@
    4252
   ],
   "jp": "\\b1４人の神官は神の使い。だがプレン・アークのさばきに参加しない神官がいた。\\b0\\c\\b1水の神官と、あともう１人は？\\b0\\c",
-  "en": "",
+  "en": "\\b1The four priests are God's messengers. But some of them took no part in the Judgment on Plen Arc.\\b0\\c\\b1One was the water priest. Who was the other?\\b0\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -789,9 +789,9 @@
    4272
   ],
   "jp": "風の神官",
-  "en": "",
+  "en": "The wind priest",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -802,9 +802,9 @@
    4280
   ],
   "jp": "炎の神官",
-  "en": "",
+  "en": "The fire priest",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -815,9 +815,9 @@
    4288
   ],
   "jp": "砂の神官",
-  "en": "",
+  "en": "The sand priest",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -829,9 +829,9 @@
    4376
   ],
   "jp": "【トレディアン】ぶっぶー。残念でした。\\c【トレディアン】プレン・アークはどんな風に崩壊していたか、よく思い出しなさい。\\c【トレディアン】火に焼かれ、風で倒れていたでしょう？\\c【トレディアン】足りないのは‥‥もうわかるわね。\\c【トレディアン】また私のとこに来な。私はウルのどこかにいるよ‥‥。\\c",
-  "en": "",
+  "en": "[Tredian] Bzzzt! Too bad, honey.\\c[Tredian] Think back carefully on how Plen Arc was destroyed.\\c[Tredian] It was burned by fire and knocked down by wind, wasn't it?\\c[Tredian] So what's missing is... You've got it now, haven't you?\\c[Tredian] Come and see me again. I'll be somewhere in Ul...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -842,9 +842,9 @@
    4434
   ],
   "jp": "【トレディアン】うっ‥‥せ、正解。\\c【トレディアン】水の神官と、砂の神官が、プレン・アークへのさばきに参加しなかった‥‥。\\c【トレディアン】よく、この世のことわりを知ってること。だけど、まだまだこんなもんじゃ、私は満足できないね。\\c【トレディアン】次、会うときまで問題を考えておくからね。私はウルのどこかにいるよ‥‥。\\c",
-  "en": "",
+  "en": "[Tredian] Ugh... C-Correct.\\c[Tredian] The water priest and the sand priest took no part in the Judgment on Plen Arc...\\c[Tredian] You sure know the ways of this world. But it'll take a lot more than that to satisfy me, honey.\\c[Tredian] I'll think up another question for the next time we meet. I'll be somewhere in Ul...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -855,9 +855,9 @@
    4484
   ],
   "jp": "\\b1杖の形をしたアザが、浮き出ている者こそ神に選ばれし者。\\b0\\c\\b1さて、神に選ばれし者はマーサとあともう１人の女性。その女性の名前は？\\b0\\c",
-  "en": "",
+  "en": "\\b1She who bears a birthmark in the shape of a staff is the one chosen by God.\\b0\\c\\b1Now, those chosen by God are Masa and one other woman. What is that woman's name?\\b0\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -868,9 +868,9 @@
    4504
   ],
   "jp": "ウェル",
-  "en": "",
+  "en": "Well",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -881,9 +881,9 @@
    4512
   ],
   "jp": "ウィル",
-  "en": "",
+  "en": "Will",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -894,9 +894,9 @@
    4520
   ],
   "jp": "ウェップ",
-  "en": "",
+  "en": "Welp",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -908,9 +908,9 @@
    4654
   ],
   "jp": "【トレディアン】ぶっぶー。残念でした。\\c【トレディアン】アーレス、あんたにはまだ知識が足りないようね‥‥出直してらっしゃい。\\c【トレディアン】商才が身についたら、また私のとこに来な。私はウルのどこかにいるよ‥‥。\\c",
-  "en": "",
+  "en": "[Tredian] Bzzzt! Too bad, honey.\\c[Tredian] Ales, it looks like you don't know enough yet... Go away and try again later.\\c[Tredian] When you've got yourself a head for business, come and see me again. I'll be somewhere in Ul...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -921,9 +921,9 @@
    4608
   ],
   "jp": "【トレディアン】うっ‥‥せ、正解。\\c【トレディアン】杖を身体に持つ者こそ、神に選ばれし者ってことね。その名はウィル。\\c【トレディアン】プレン・アークにいたはずの女性だけど‥‥いまはどこへ行ってるのやら。\\c【トレディアン】よく、この世のことわりを知ってること。だけど、まだまだこんなもんじゃ、私は満足できないね。\\c【トレディアン】次、会うときまで問題を考えておくからね。私はウルのどこかにいるよ‥‥。\\c",
-  "en": "",
+  "en": "[Tredian] Ugh... C-Correct.\\c[Tredian] The one who bears the staff on her body is the one chosen by God. And her name is Will.\\c[Tredian] She was supposed to be in Plen Arc... Who knows where she's gone off to now?\\c[Tredian] You sure know the ways of this world. But it'll take a lot more than that to satisfy me, honey.\\c[Tredian] I'll think up another question for the next time we meet. I'll be somewhere in Ul...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -934,9 +934,9 @@
    4714
   ],
   "jp": "わかった、何でも聞いてくれ",
-  "en": "",
+  "en": "All right, ask me anything",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -947,9 +947,9 @@
    4722
   ],
   "jp": "そんなつまらないことはしたくない",
-  "en": "",
+  "en": "No, I won't do anything that silly",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -960,9 +960,9 @@
    4750
   ],
   "jp": "【トレディアン】いい返事だねぇ。食べちゃいたいくらい、可愛いよ、アーレス。\\c【トレディアン】冗談よ、冗談。そんな後ずさりしないでおくれよ。\\c【トレディアン】じゃあ、第１問！\\c【トレディアン】え、第１問ってなんだって？　まさか第２、第３があるんじゃあ？\\c【トレディアン】おほほほ、よくわかったわねっ。じゃあ、第１問よっ。\\c",
-  "en": "",
+  "en": "[Tredian] Now that's what I like to hear. You're so cute I could eat you right up, Ales.\\c[Tredian] Just kidding, honey, just kidding. Don't go backing away from me like that.\\c[Tredian] All right, question number 1!\\c[Tredian] Hm? What do I mean, number 1? Surely there isn't a number 2, and a number 3?\\c[Tredian] Oh ho ho, clever boy! All right, here's question number 1!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -973,9 +973,9 @@
    4784
   ],
   "jp": "【トレディアン】おやそうかい。商才のない人に、商品は売れないねぇ。\\c【トレディアン】商才が身についたら、また私のとこに来な。私はウルのどこかにいるよ‥‥。\\c",
-  "en": "",
+  "en": "[Tredian] Oh, is that so? Well, I can't sell my goods to somebody without a head for business.\\c[Tredian] When you've got yourself a head for business, come and see me again. I'll be somewhere in Ul...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

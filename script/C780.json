@@ -1269,7 +1269,7 @@
    6888
   ],
   "jp": "【声】《現在、ザール防御機構は無効。ラ・ムーにより解除されています。》\\c",
-  "en": "[Voice] <Saar defense system is currently disabled. It has been released by La Mu.>\\c",
+  "en": "[Voice] <The Saar defense system is currently disabled. It has been released by La Mu.>\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1285,7 +1285,7 @@
    6910
   ],
   "jp": "【声】《現在、ザール防御機構は有効。侵入不可となっています。》\\c",
-  "en": "[Voice] <Saar defense system is currently active. Entry is not possible.>\\c",
+  "en": "[Voice] <The Saar defense system is currently active. Entry is not possible.>\\c",
   "max": null,
   "status": "done",
   "notes": ""

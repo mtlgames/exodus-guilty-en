@@ -1854,7 +1854,7 @@
   ],
   "size": 48,
   "jp": "王家の紋章が彫られた短剣。紫の扉を開けられる。",
-  "en": "Bears the royal crest. Opens violet doors.",
+  "en": "Royal-crested dagger. Opens violet doors.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1868,7 +1868,7 @@
   ],
   "size": 52,
   "jp": "王家の紋章が彫られた短剣。漆黒の扉を開けられる。",
-  "en": "Bears the royal crest. Opens ebony doors.",
+  "en": "Royal-crested dagger. Opens ebony doors.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1882,7 +1882,7 @@
   ],
   "size": 52,
   "jp": "王家の紋章が彫られた短剣。褐色の扉を開けられる。",
-  "en": "Bears the royal crest. Opens umber doors.",
+  "en": "Royal-crested dagger. Opens umber doors.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2022,7 +2022,7 @@
   ],
   "size": 44,
   "jp": "暗い場所でも見られる暗視装置。通信機能付。",
-  "en": "Lets you see in the dark. Has a built-in radio.",
+  "en": "Lets you see in the dark. Built-in communicator.",
   "max": null,
   "status": "done",
   "notes": ""
