@@ -25,3 +25,4 @@ D1-D8 come from the owner's standing answers for harness runs, given before the 
 | D15 | 2026-12-29 | Memory card title (default, not asked) | keep the place name, drop it | Full-width so the BIOS card browser can show it; era, name and play time fit, the place does not. |
 | D16 | 2026-12-29 | Message log rows (default, not asked) | drop letters, smaller page | 6 rows a page instead of 8: a page of 7 or 8 full English rows needs more letter sprites than the game has. Nothing is lost, it scrolls one row more. |
 | D17 | 2026-12-29 | C330 hand-holding scene with Tatsuta (follows D10) | keep "Smooch.", tone down | "Squeeze." there; the same Japanese sound elsewhere keeps "Smooch.". |
+| D18 | 2026-12-29 | First local patch version (unattended default under D6) | 0.9, 1.0 | Use 1.0 for the first verified English patch. Keep the ZIP local. Chapter samples and the limits of testing are documented in both READMEs. |

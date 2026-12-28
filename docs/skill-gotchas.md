@@ -29,3 +29,6 @@
 - emulator-qa.md (Text coverage): a string viewer that logs every answer of a menu counts answers hidden by a story flag as shown; set the condition in the played copy and log only the answers on screen.
 - emulator-qa.md (Text coverage): passwords the player types are strings no screen shows; type each one and check that the game accepts it, then waive it with that reason.
 - pipeline.md (Checks): when a fit check gets stricter, run it on the Japanese too: a developers' menu there overflowed its box already.
+- pipeline.md (Release): `qa_gate.py scope` exits 0 even with scenes to re-tour. Check for empty stdout as well. The count goes to stderr.
+- emulator-qa.md (Agent playtest): the PS1 session export hashes the CUE, which stays identical after a rebuild. Record the BIN hash separately.
+- emulator-qa.md (Agent playtest): a direct warp into a helper can miss a caller argument or return address. Compare the original and enter the conversation directly, as in `tools/debug/tombstone.lua`.

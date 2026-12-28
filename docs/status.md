@@ -2,15 +2,17 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: not started. Phase 8 passed (`python -X utf8 tools/qa_check.py`): every string, menu, picture, movie
-  caption and scene of the English disc was shown in the emulator, checked by machine and read by codex.
+- **Phase:** 9. Release 1.0 built and verified locally on 2026-12-29. All phases passed. Nothing published.
+- **Release check:** `python -X utf8 tools/release.py --version 1.0 --force` exited 0. The xdelta applied to a clean dump
+  reproduced the English BIN byte for byte. The patch audit passed. The ZIP holds the patch and README only.
+- **Files:** `release/Exodus_Guilty_EN_v1.0.zip` (3,383,585 bytes, SHA-1 `0cf49d8f069b02d7b47a2dfa8ee930fb4aa2fba1`),
+  `build/exodus_en.cue` and `.bin` (BIN SHA-1 `7a4e00aec975cf07ca54604f25aee7f222d40215`). Both directories stay local.
+- **QA:** Cold boot passed. All 755 visual sheets and 36 story reviews passed, 0 scenes to re-tour. The tour showed 3,520 of
+  3,531 strings. Ten answers are compared with input and one slot is unused (`docs/text_unshown.tsv`). Playtesters sampled
+  all 36 sections on this disc. Both diagnostics from direct warps also occurred on the original disc (`docs/bugs.md`).
 - **Build:** `python -X utf8 tools/build.py` makes the English disc (byte-identical each time): scripts, 233 EXE strings, 96 redrawn
   images, 24 movie captions, 8-letter passwords, 6-row message log (`docs/re/insert.md`). `docs/polish.md` has no open line.
-- **Earlier:** phases 0-7 passed. RE notes: `docs/re/README.md`.
-- **Next (phase 9):** `tools/release.py` from the skill's `assets/release.py` (its QA gates: `tools/qa_check.py`, `tools/insert_check.py`,
-  `tools/translate_check.py`), agent playtests of every chapter on the release candidate (reports to `docs/bugs.md`), 4 page
-  screenshots in `docs/screenshots/`, README with the base disc hashes, xdelta patch re-applied and compared, zip. Stop at the verified
-  zip: publishing is the user's.
+- **Next:** No outstanding phase. Publishing remains the owner's decision. RE notes in `docs/re/README.md`.
 - **After any text or code change:** `tools/repl.py F.tsv` (id, old, new) for English, `tools/consistency.py`, `tools/batches.py chapters`,
   `tools/review.py story` (reads only changed chapters), `tools/polish.py`, `tools/translate_check.py`; then `tools/build.py`,
   `tools/qa_tour.py` (replays only changed scripts; a change to the program or to `tools/viewer.py`, `tools/wrap.py`, `tools/fit.py` replays all,
@@ -21,5 +23,5 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Text printed in a row:** records without `\c` share rows with the next one. `tools/fit.py` (in the phase-7 check)
   fails a split word; fix it with `\n` in the English, as C580_0144/0145, C600_0146 and C697_0162 have.
 - **Open bugs:** none known.
-- **Not verified:** movie audio (nobody can listen; `docs/re/graphics.md`), real hardware, a playthrough from start to end (phase 9).
+- **Not verified:** movie audio by ear (`docs/re/graphics.md`), real hardware, every possible branch or a continuous playthrough.
 - **Waiting on the user:** nothing blocking.

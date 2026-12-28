@@ -14,7 +14,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Smoke:    `python -X utf8 tools/skillrun.py emu.py build/exodus_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (ends on the title menu; original disc: `"rom/Exodus Guilty (Japan).cue"`)
 - Warp:     `python -X utf8 tools/skillrun.py emu.py build/exodus_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --debugger --frames 12000` (+ `--var STRING=<n>`: string viewer; never ask the user to play to a scene)
 - Scenes:   `python -X utf8 tools/debug/regen.py [--resume]` (all 277 states + proof shots, `work/states/scenes/`); English disc: add `--rom build/exodus_en.cue --var ANY_SIZE=true --out work/qa/regen-en`
-- Release:  `python -X utf8 tools/release.py --version X.Y` (not written yet: phase 9; never publish without the user)
+- Release:  `python -X utf8 tools/release.py --version X.Y` (add `--force` to rebuild the same version locally, never publish without the user)
 - Unpack:   from `work/disc/`: `../../tools/mkpsxiso/*/dumpsxiso.exe -x tree -s layout.xml "../../rom/Exodus Guilty (Japan).cue"` (relative `-x`, or the rebuild packs the wrong tree)
 
 ## Paths
