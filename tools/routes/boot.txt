@@ -1,0 +1,2 @@
+# Cold boot, no input: Imadio logo movie, Abel logo, then the title menu (up from about frame 1700).
+2100 -
