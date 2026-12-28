@@ -1313,7 +1313,7 @@
    6630
   ],
   "jp": "【声】《フォー・オペレータ感知‥‥。》\\c【声】《ミスティック・フォレスト、稼働システムスタンバイ‥‥。》\\c【声】《ザールの塔にて、コントロールを許可します‥‥。》\\c【声】《コントロールには、当センターにフォー・オペレータが必要です‥‥。》\\c【声】《ザール防御機構、解除しますか？》\\c",
-  "en": "[Voice] <Four operators detected...>\\c[Voice] <Mystic Forest: operating system on standby...>\\c[Voice] <Control is permitted from the Tower of Saar...>\\c[Voice] <Control requires four operators to be present at this center...>\\c[Voice] <Release the Saar defense system?>\\c",
+  "en": "[Voice] <Four operators detected...>\\c[Voice] <Mystic Forest: operating system on standby...>\\c[Voice] <Control is permitted from the Tower of Saar...>\\c[Voice] <Control requires four operators to be present at this center...>\\c[Voice] <Disable the Saar defense system?>\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1352,7 +1352,7 @@
    6704
   ],
   "jp": "【声】《ミスティック・フォレスト、稼働システムスタンバイ‥‥。》\\c【声】《ザールの塔にて、コントロールを許可します‥‥。》\\c【声】《コントロールには、当センターにフォー・オペレータが必要です‥‥。》\\c【タツタ】いってぇ、何のことでい？\\c【ティティ】つまり、ようするに。\\c【タツタ】おう。\\c【ティティ】ミスティック・フォレストのコントロールは、ザールの塔で行うってことになりようとです。\\c【タツタ】ザールの塔って何のことだ？\\c【ティティ】さあ。\\c【タツタ】フォー・オペレータって？\\c【ティティ】‥‥すんません。そのへん、ようわからんとです。\\c【タツタ】何だよ、何にもわからねぇんじゃねぇか。\\c【スィー】タツタ、ティティは全知全能じゃないのだから。\\c【タツタ】そりゃ、わかってるけどよ‥‥はがゆいぜ。\\c【声】《ザール防御機構、解除しますか？》\\c【ティティ】スィーさん、どげんします？\\c【スィー】‥‥‥‥。\\c",
-  "en": "[Voice] <Mystic Forest: operating system on standby...>\\c[Voice] <Control is permitted from the Tower of Saar...>\\c[Voice] <Control requires four operators to be present at this center...>\\c[Tatsuta] What the heck's it talkin' about?\\c[Titi] Well, in other words, what it means is...\\c[Tatsuta] Yeah?\\c[Titi] You control Mystic Forest from the Tower of Saar. That's what it comes down to.\\c[Tatsuta] What's the Tower of Saar?\\c[Titi] Beats me.\\c[Tatsuta] And the \"four operators\"?\\c[Titi] ...Sorry. I ain't too clear on that part.\\c[Tatsuta] What the heck, you don't know anything!\\c[Sui] Tatsuta, Titi isn't all-knowing and all-powerful.\\c[Tatsuta] Yeah, I know that... It just bugs me, is all.\\c[Voice] <Release the Saar defense system?>\\c[Titi] Sui-san, what d'you wanna do?\\c[Sui] ...\\c",
+  "en": "[Voice] <Mystic Forest: operating system on standby...>\\c[Voice] <Control is permitted from the Tower of Saar...>\\c[Voice] <Control requires four operators to be present at this center...>\\c[Tatsuta] What the heck's it talkin' about?\\c[Titi] Well, in other words, what it means is...\\c[Tatsuta] Yeah?\\c[Titi] You control Mystic Forest from the Tower of Saar. That's what it comes down to.\\c[Tatsuta] What's the Tower of Saar?\\c[Titi] Beats me.\\c[Tatsuta] And the \"four operators\"?\\c[Titi] ...Sorry. I ain't too clear on that part.\\c[Tatsuta] What the heck, you don't know anything!\\c[Sui] Tatsuta, Titi isn't all-knowing and all-powerful.\\c[Tatsuta] Yeah, I know that... It just bugs me, is all.\\c[Voice] <Disable the Saar defense system?>\\c[Titi] Sui-san, what d'you wanna do?\\c[Sui] ...\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1365,7 +1365,7 @@
    6762
   ],
   "jp": "ザール防御機構を解除する",
-  "en": "Release the Saar defense system",
+  "en": "Disable the Saar defense system",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1378,7 +1378,7 @@
    6770
   ],
   "jp": "解除しない",
-  "en": "Don't release it",
+  "en": "Leave it active",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1391,7 +1391,7 @@
    6810
   ],
   "jp": "【スィー】やっぱり、解除しましょう。\\c【ティティ】わかったとです。\\c",
-  "en": "[Sui] Let's release it after all.\\c[Titi] Gotcha.\\c",
+  "en": "[Sui] Let's disable it after all.\\c[Titi] Gotcha.\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1418,7 +1418,7 @@
    6880
   ],
   "jp": "【スィー】もう解除してあるわ‥‥。\\c",
-  "en": "[Sui] It's already been released...\\c",
+  "en": "[Sui] It's already been disabled...\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1431,7 +1431,7 @@
    6906
   ],
   "jp": "【スィー】解除しましょう。\\c",
-  "en": "[Sui] Let's release it.\\c",
+  "en": "[Sui] Let's disable it.\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1483,7 +1483,7 @@
    7020
   ],
   "jp": "【スィー】解除はやめましょう。\\c【ティティ】あの‥‥よかとですか？\\c【スィー】いいわ。\\c",
-  "en": "[Sui] Let's not release it.\\c[Titi] Um... You sure about that?\\c[Sui] I'm sure.\\c",
+  "en": "[Sui] Let's leave it active.\\c[Titi] Um... You sure about that?\\c[Sui] I'm sure.\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1522,7 +1522,7 @@
    7096
   ],
   "jp": "【スィー】解除はやめましょう。\\c",
-  "en": "[Sui] Let's not release it.\\c",
+  "en": "[Sui] Let's leave it active.\\c",
   "max": null,
   "status": "done",
   "notes": ""

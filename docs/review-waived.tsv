@@ -1,2 +1,15 @@
 A590_0058	What the hell is God	fixed as "To hell with God!!": the suggested line addresses God directly, the Japanese doesn't
 A430_0062	You foo...	fixed as "You idi..."
+B030_0031	Sounds like the radio	already fixed: communicator everywhere
+B030_0032	Lord Richter	already fixed
+B030_0045	Go wash your face	fixed as "Come back when you've got a better offer." in all three places
+B205_0059	Go wash your face	same
+B460_0048	Go wash your face	same
+B090_0077	only way prettier	B053_0039 was changed to this wording instead, so the callback matches
+B430_0048	Kasumi lost the	already fixed
+B440_0036	you still don't know	kept milder on purpose (docs/translator-brief.md, toned lines)
+C123_0142	black door	kept: the Book of Waters clue says "the holy land with the black door" (C005_0015), and the Japanese has 黒い there, not 漆黒
+C123_0147	black door	same
+C123_0148	black door	same
+C123_0149	black door	same
+C690_0159	atone for	kept: "too much to atone for" is what しょく罪が大きすぎる means

@@ -1826,7 +1826,7 @@
   ],
   "size": 48,
   "jp": "黄色がかった表紙に、砂の紋章が記された預言書。",
-  "en": "A prophecy, yellowish, with the crest of sand.",
+  "en": "A pale yellow prophecy book with the sand crest.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1896,7 +1896,7 @@
   ],
   "size": 48,
   "jp": "獅子が彫られた六角形の紋章。ある場所を開く鍵。",
-  "en": "A hexagonal lion crest. A key to a certain spot.",
+  "en": "Hexagonal lion crest. A key to a certain spot.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1910,7 +1910,7 @@
   ],
   "size": 52,
   "jp": "虎が彫られた六角形をした紋章。ある場所を開く鍵。",
-  "en": "A hexagonal tiger crest. A key to some place.",
+  "en": "Hexagonal tiger crest. A key to a certain spot.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1938,7 +1938,7 @@
   ],
   "size": 52,
   "jp": "人類が僅かに生き残っている地域をあらわした地図。",
-  "en": "Shows the few lands where humanity survives.",
+  "en": "Shows where the last few humans live.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1980,7 +1980,7 @@
   ],
   "size": 12,
   "jp": "悪魔の杖。",
-  "en": "The staff of the devil.",
+  "en": "The staff of the Devil.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2078,7 +2078,7 @@
   ],
   "size": 48,
   "jp": "指向性が高く、通常のサーチライトの５倍の明度。",
-  "en": "A narrow beam, five times a usual searchlight.",
+  "en": "Narrow beam, 5 times as bright as a searchlight.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2190,7 +2190,7 @@
   ],
   "size": 52,
   "jp": "これをかかげればどのようなめくらましも見破れる。",
-  "en": "Raised high, it sees through any illusion.",
+  "en": "Hold it high to see through any illusion.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2302,7 +2302,7 @@
   ],
   "size": 48,
   "jp": "大地の力を操る、巨人の骨を加工したハンマー。",
-  "en": "Made of giant's bone, it wields the earth.",
+  "en": "Carved from a giant's bone. Commands the earth.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2472,7 +2472,7 @@
   ],
   "size": 16,
   "jp": "墓地・地下通路",
-  "en": "Underground Cemetery",
+  "en": "Cemetery Tunnel",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3102,7 +3102,7 @@
   ],
   "size": 12,
   "jp": "ウーの聖地",
-  "en": "Sanctuary of Uu",
+  "en": "Holy Land of Uu",
   "max": null,
   "status": "done",
   "notes": ""

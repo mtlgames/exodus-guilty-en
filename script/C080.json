@@ -508,7 +508,7 @@
    2358
   ],
   "jp": "【アイ】ウィルさん、何でザザンなんかの手に‥‥。\\c【アイ】ううん、スィーさんたちのせいだなんて言ってないわ。\\c【アイ】ただ、私にはウィルさんがみずから‥‥。\\c",
-  "en": "[Ai] Will-san, how did you end up in the hands of someone like Zazan...?\\c[Ai] No, no, I'm not saying it's your fault, Sui-san.\\c[Ai] It's just that, to me, it looked like Will-san herself...\\c",
+  "en": "[Ai] Will-san, how did you end up in the hands of someone like Zazan...?\\c[Ai] No, no, I'm not saying it's your fault, Sui-san.\\c[Ai] It's just... I got the feeling Will-san might've chosen to...\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -547,7 +547,7 @@
    2522
   ],
   "jp": "【ラーライラ】私たちのあとをつけているわけじゃないですね‥‥。\\c【ラーライラ】スィーさまはこれからの世界に、なくてはならない方。\\c【ラーライラ】私はスィーさまのためなら、命もなげうつの。\\c【ラーライラ】敵同士として会わないことを祈ってるわ‥‥。\\c",
-  "en": "[Lalaila] You are not following us, are you...?\\c[Lalaila] Sui-sama is someone the world to come cannot do without.\\c[Lalaila] For Sui-sama's sake, I would throw away my life.\\c[Lalaila] I pray that we never meet as enemies...\\c",
+  "en": "[Lalaila] You are not following us, are you...?\\c[Lalaila] The world to come needs Sui-sama.\\c[Lalaila] For Sui-sama's sake, I would throw away my life.\\c[Lalaila] I pray that we never meet as enemies...\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -638,7 +638,7 @@
    2852
   ],
   "jp": "【リリーヌ】王女さまかい‥‥。\\c【リリーヌ】何とも因果なもんだね‥‥あんたと私が、こうして話しているなんて。\\c【リリーヌ】私は一度、ザザンさまに斬られた身‥‥。\\c【リリーヌ】だがそれがみねうちである限り、あんたとは敵対しているのさ‥‥。\\c",
-  "en": "[Lilean] Well, if it isn't the princess...\\c[Lilean] Fate has a cruel sense of humor... You and I, standing here chatting like this.\\c[Lilean] Zazan-sama has already cut me down once...\\c[Lilean] But as long as it was only the back of his blade, you and I are still enemies...\\c",
+  "en": "[Lilean] Well, if it isn't the princess...\\c[Lilean] Fate has a cruel sense of humor... You and I, standing here chatting like this.\\c[Lilean] Zazan-sama has already cut me down once...\\c[Lilean] But he used the back of his blade. That means you and I are still enemies...\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -802,7 +802,7 @@
    3304
   ],
   "jp": "【アイ】あら、おチビちゃんじゃない。\\c【リリーヌ】なるほど、ここにスィーが捕らえられているというのかい。\\c",
-  "en": "[Ai] Oh, if it isn't the little guy!\\c[Lilean] I see. So this is where they're holding Sui, is it?\\c",
+  "en": "[Ai] Oh, if it isn't the little cutie!\\c[Lilean] I see. So this is where they're holding Sui, is it?\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -884,7 +884,7 @@
    3426
   ],
   "jp": "【アイ】あら、おチビちゃん。よく会うわね。\\c【リリーヌ】なるほど、やはりスィーのペットだったわけだね。\\c",
-  "en": "[Ai] Oh, hi, little guy! We keep running into you.\\c[Lilean] I see. So you're Sui's pet after all.\\c",
+  "en": "[Ai] Oh, hi, cutie! We keep running into you.\\c[Lilean] I see. So you're Sui's pet after all.\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -923,7 +923,7 @@
    3556
   ],
   "jp": "【スィー】あぁ‥‥。\\c【イイナ】ふはははっ、やはり僕の思ったとおりだ！\\c【イイナ】これで\\i30に秘められた謎がとけたぞ。\\c【イイナ】スィー、キミはやはり杖だったのだな。旧世界を滅ぼした、２つの杖の、片割れなのだ。\\c【イイナ】ふふふっ、これで僕にもめが出るというものだ。\\c【イイナ】スィー、キミは僕の切り札だ。ザザンと効果的に交渉をしてやろう。\\c【スィー】あなた‥‥ザザンの部下なんじゃないの。\\c【イイナ】剣術にも体術にも遅れをとってる僕が、唯一、世をわたっていける才能が、この頭脳さ。\\c【イイナ】世界の征服者が、剣術だけしか能のないザザンである必要が、どこにあるという。\\c【スィー】イイナ、あなたサイテーだわ。自分の仕える主に！\\c【イイナ】ふははははっ。\\c",
-  "en": "[Sui] Ohh...\\c[Ina] Ha ha ha ha! I knew it! It's just as I thought!\\c[Ina] And that solves the riddle hidden in the \\i30!\\c[Ina] Sui, so you are a staff after all. One of the two staffs that destroyed the old world!\\c[Ina] Heh heh heh! My luck is finally about to bloom.\\c[Ina] Sui, you are my trump card. I'll put you to good use when I bargain with Zazan.\\c[Sui] You...? But aren't you one of Zazan's men?\\c[Ina] I'm no match for the others with a sword or with my fists. The one talent I have for getting ahead in this world is this brain of mine.\\c[Ina] And who says the conqueror of the world has to be Zazan, a man who's good for nothing but swinging a sword?\\c[Sui] Ina, you're the lowest of the low. That's the master you serve!\\c[Ina] Ha ha ha ha ha!\\c",
+  "en": "[Sui] Ohh...\\c[Ina] Ha ha ha ha! I knew it! It's just as I thought!\\c[Ina] And that solves the riddle hidden in the \\i30!\\c[Ina] Sui, so you are a staff after all. One of the two staffs that destroyed the old world!\\c[Ina] Heh heh heh! At last, my fortunes are looking up!\\c[Ina] Sui, you are my trump card. I'll put you to good use when I bargain with Zazan.\\c[Sui] You...? But aren't you one of Zazan's men?\\c[Ina] I'm no match for the others with a sword or with my fists. The one talent I have for getting ahead in this world is this brain of mine.\\c[Ina] And who says the conqueror of the world has to be Zazan, a man who's good for nothing but swinging a sword?\\c[Sui] Ina, you're the lowest of the low. That's the master you serve!\\c[Ina] Ha ha ha ha ha!\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -975,7 +975,7 @@
    3638
   ],
   "jp": "【イイナ】くそぉ、ザザンさまがもうすぐ到着するというのに！\\c【カスミ】うっせえな。\\c【イイナ】誰だ、きさまらは！\\c【カスミ】名のっただろ。トレジャーハンター・カスミと、しもじもの者だって。\\c【アイ】だーれがしもじも、よっ。\\c【イイナ】リリーヌ、き、きさまが手引きしたというわけか‥‥。\\c【スィー】リリーヌ‥‥なぜ？\\c【リリーヌ】‥‥‥‥。\\c【イイナ】フン、どうして助かったかはわからんが、王侯騎士団の名誉も誇りも無くなったらしいな。\\c【イイナ】きさまは、主にさからう反逆者だ。名誉を踏みにじる逆賊だ。誇りを捨て去ったメス犬だっ。\\c【カスミ】こいつ、さっきまで自分がなんて言ってたかきかせてやりてぇな。\\c【イイナ】だーまれっ！　リリーヌ、きさまはメス犬の分際で、この世界を征服する僕のやることのジャマをするなどと‥‥。\\c",
-  "en": "[Ina] Damn it! And just when Zazan-sama is about to arrive!\\c[Kasumi] Aw, pipe down.\\c[Ina] Who are you people?!\\c[Kasumi] We told you. Treasure hunter Kasumi and his lowly underlings.\\c[Ai] Who are you calling LOWLY?!\\c[Ina] Lilean, s-so you're the one who let them in...\\c[Sui] Lilean... Why?\\c[Lilean] ...\\c[Ina] Hmph. I don't know how you survived, but it seems the Royal Knights have lost all their honor and pride.\\c[Ina] You're a rebel who defies her own master! A traitor who tramples on honor! A stray dog who's thrown away her pride!\\c[Kasumi] Man, I wish I could play him back what he was sayin' a minute ago.\\c[Ina] Si-lence! Lilean, how dare a stray dog like you get in my way, when I am going to conquer this world...\\c",
+  "en": "[Ina] Damn it! And just when Zazan-sama is about to arrive!\\c[Kasumi] Aw, pipe down.\\c[Ina] Who are you people?!\\c[Kasumi] We told you. Treasure hunter Kasumi and his lowly underlings.\\c[Ai] Who are you calling LOWLY?!\\c[Ina] Lilean, s-so you're the one who let them in...\\c[Sui] Lilean... Why?\\c[Lilean] ...\\c[Ina] Hmph. I don't know how you survived, but it seems you've lost every shred of honor and pride you had as one of the Royal Knights.\\c[Ina] You're a rebel who defies her own master! A traitor who tramples on honor! A stray dog who's thrown away her pride!\\c[Kasumi] Man, I wish I could play him back what he was sayin' a minute ago.\\c[Ina] Si-lence! Lilean, how dare a stray dog like you get in my way, when I am going to conquer this world...\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -988,7 +988,7 @@
    3702
   ],
   "jp": "【カスミ】殺さなかったのは、あんたの余裕かい？\\c【リリーヌ】あの男は小さな男だわ。捨ておいて、何の不利益にもならない。\\c【カスミ】へぇ、そうかい。\\c【スィー】リリーヌ‥‥。\\c",
-  "en": "[Kasumi] You didn't kill him. That you showin' off how easy it was?\\c[Lilean] He's a small man. Leave him be, and it costs us nothing.\\c[Kasumi] Huh. If you say so.\\c[Sui] Lilean...\\c",
+  "en": "[Kasumi] You didn't kill him. That sure he's no threat to you, huh?\\c[Lilean] He's a small man. Leave him be, and it costs us nothing.\\c[Kasumi] Huh. If you say so.\\c[Sui] Lilean...\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1105,7 +1105,7 @@
    3814
   ],
   "jp": "【アイ】オッパイがおっきいからよねー。\\c【カスミ】アホ、そんなんじゃねぇ。\\c【アイ】じゃあ、何よ。\\c【カスミ】ザザンってヤツが為政者になったときは、ヤツからたんまり謝礼を取るためさ。\\c【アイ】‥‥きくんじゃなかった。\\c【ウィル】フフ‥‥カスミさまは、そうおっしゃらないと、気がすまない方なのですよ。\\c【カスミ】んじゃ、行くぜ、てめぇら。\\c【アイ】おう！\\c",
-  "en": "[Ai] It's because she's got a big chest, isn't it?\\c[Kasumi] No, dummy, it's nothin' like that.\\c[Ai] Then what IS it?\\c[Kasumi] If that Zazan guy ends up runnin' the place, I'm gonna squeeze a nice fat reward outta him.\\c[Ai] ...Sorry I asked.\\c[Will] Hee hee... Kasumi-sama is a person who cannot rest until he has said something like that.\\c[Kasumi] All right, you lot, let's move out.\\c[Ai] Yeah!\\c",
+  "en": "[Ai] It's because she's got a big chest, isn't it?\\c[Kasumi] No, dummy, it's nothin' like that.\\c[Ai] Then what IS it?\\c[Kasumi] If that Zazan guy ends up runnin' the place, I'm gonna squeeze a nice fat reward outta him.\\c[Ai] ...Sorry I asked.\\c[Will] Hee hee... Kasumi-sama would not be himself if he did not say something like that.\\c[Kasumi] All right, you lot, let's move out.\\c[Ai] Yeah!\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1118,7 +1118,7 @@
    4030
   ],
   "jp": "【カスミ】殺さなかったのは、リリーヌの余裕というところか。\\c【リリーヌ】あの男は小さな男だわ。捨て置いて、何の不利益にもならない。\\c【スィー】リリーヌ‥‥。\\c【リリーヌ】スィーか‥‥。\\c【スィー】どういう理由で？　あなたが私たちを助ける理由がわからないわ。\\c",
-  "en": "[Kasumi] You didn't kill him. That you showin' off how easy it was, Lilean?\\c[Lilean] He's a small man. Leave him be, and it costs us nothing.\\c[Sui] Lilean...\\c[Lilean] Sui, is it...\\c[Sui] What's your reason? I don't understand why you'd help us.\\c",
+  "en": "[Kasumi] You didn't kill him. That sure he's no threat to you, huh, Lilean?\\c[Lilean] He's a small man. Leave him be, and it costs us nothing.\\c[Sui] Lilean...\\c[Lilean] Sui, is it...\\c[Sui] What's your reason? I don't understand why you'd help us.\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1131,7 +1131,7 @@
    4042
   ],
   "jp": "【カスミ】政治的な理由と、愛情のためだろ。な？\\c【リリーヌ】‥‥‥‥。\\c【スィー】あなたは‥‥どなたですか。\\c【カスミ】何度も言わせないでくれ。とおりすがりのトレジャーハンターさ。\\c【ラーライラ】‥‥？\\c【カスミ】理解しろってのは無理な話だ。要はザザンってヤツに必ずしも肯定的なヤツばかりじゃねぇ、ってことかな。\\c【ラーライラ】お礼は述べておきます。ですが、私たちに関わると‥‥。\\c【カスミ】もう関わってる。\\c【スィー】ライリー、大丈夫よ‥‥目的はなに？\\c【カスミ】あんたが王女さまだってきいたんでね。そうだな、王政復興後、財産分与ってのはどうだい。\\c【ラーライラ】金が目当ての、流浪の輩ね。\\c【カスミ】悪ぃかい。\\c【ティティ】ども始めまして。私、名前はティティといいようとです。\\c【カスミ】ああ‥‥？\\c【ティティ】面白い武器を持ちようとですね。火薬で金属片を飛ばすんは、かなり昔の武器に見えようとですが？\\c【カスミ】昔の武器、ね‥‥おいおい、さわるなよ。\\c【スィー】ティティは、興味深いものは、何でも見たがるのよ。\\c【カスミ】オレは、カスミ。\\c【スィー】ありがとう、カスミ。ザザンをうち破り、人類に平和が戻ったそのときは、あなたに十分な謝礼を送りましょう。\\c【カスミ】王さまってのは太っ腹じゃねぇとな。その点あんたなら、いい女王になりそうだ。\\c【スィー】ザザンをうち破るのが私たちの使命なの。だけどそのリリーヌは‥‥。\\c【カスミ】だいたいはわかってる。だがこの女は引き渡せねぇ。オレたちに協力してくれている。\\c【ラーライラ】スィーさま、危険すぎます。\\c【カスミ】どうする？　オレたちともう一戦やるかい。\\c【スィー】‥‥わかったわ。ただ、リリーヌと一緒に行動はできない。リリーヌと一緒にいるあなたたちとも。\\c【カスミ】謝礼をくれれば、オレは満足さ‥‥。\\c【スィー】いいわ。王政が復興したらね。\\c",
-  "en": "[Kasumi] Political reasons, and love. Right?\\c[Lilean] ...\\c[Sui] And you are...? Who are you?\\c[Kasumi] Don't make me say it again. Just a treasure hunter passin' through.\\c[Lalaila] ...?\\c[Kasumi] Guess it's too much to expect you to get it. Point is, not everybody's a big fan of this Zazan guy.\\c[Lalaila] You have our thanks. However, if you become involved with us...\\c[Kasumi] We're already involved.\\c[Sui] Laily, it's okay... What are you after?\\c[Kasumi] Well, I heard you were a princess. So let's see... Once you've got your throne back, how about a share of the estate?\\c[Lalaila] So you are drifters, and you are only after money.\\c[Kasumi] Somethin' wrong with that?\\c[Titi] Howdy, pleased to meet ya. Titi's what they call me.\\c[Kasumi] Uh, yeah...?\\c[Titi] That's a mighty interestin' weapon you've got there. Usin' gunpowder to fling a bit of metal, that looks to me like a real old-time weapon?\\c[Kasumi] Old-time, huh... Hey, hey, hands off.\\c[Sui] When something fascinates Titi, she just has to have a look at it.\\c[Kasumi] I'm Kasumi.\\c[Sui] Thank you, Kasumi. When we've defeated Zazan and mankind has peace again, I will see that you are properly rewarded.\\c[Kasumi] A ruler's gotta be generous. On that score, I'd say you'll make a good queen.\\c[Sui] Defeating Zazan is our mission. But Lilean there is...\\c[Kasumi] I get the gist. But I can't hand her over. She's been helpin' us out.\\c[Lalaila] Sui-sama, it is too dangerous.\\c[Kasumi] So what'll it be? You wanna go a round with us, too?\\c[Sui] ...All right. But we can't travel with Lilean. Or with you, as long as she's with you.\\c[Kasumi] Long as I get my reward, I'm happy...\\c[Sui] Fine. Once the throne is restored.\\c",
+  "en": "[Kasumi] Political reasons, and love. Right?\\c[Lilean] ...\\c[Sui] And you... Who are you?\\c[Kasumi] Don't make me say it again. Just a treasure hunter passin' through.\\c[Lalaila] ...?\\c[Kasumi] Guess it's too much to expect you to get it. Point is, not everybody's a big fan of this Zazan guy.\\c[Lalaila] You have our thanks. However, if you become involved with us...\\c[Kasumi] We're already involved.\\c[Sui] Laily, it's okay... What are you after?\\c[Kasumi] Well, I heard you were a princess. So let's see... Once you've got your throne back, how about a share of the estate?\\c[Lalaila] So you are drifters, and you are only after money.\\c[Kasumi] Somethin' wrong with that?\\c[Titi] Howdy, pleased to meet ya. Titi's what they call me.\\c[Kasumi] Uh, yeah...?\\c[Titi] That's a mighty interestin' weapon you've got there. Usin' gunpowder to fling a bit of metal, that looks to me like a real old-time weapon?\\c[Kasumi] Old-time, huh... Hey, hey, hands off.\\c[Sui] When something fascinates Titi, she just has to have a look at it.\\c[Kasumi] I'm Kasumi.\\c[Sui] Thank you, Kasumi. When we've defeated Zazan and mankind has peace again, I will see that you are properly rewarded.\\c[Kasumi] A ruler's gotta be generous. On that score, I'd say you'll make a good queen.\\c[Sui] Defeating Zazan is our mission. But Lilean there is...\\c[Kasumi] I get the gist. But I can't hand her over. She's been helpin' us out.\\c[Lalaila] Sui-sama, it is too dangerous.\\c[Kasumi] So what'll it be? You wanna go a round with us, too?\\c[Sui] ...All right. But we can't travel with Lilean. Or with you, as long as she's with you.\\c[Kasumi] Long as I get my reward, I'm happy...\\c[Sui] Fine. Once the throne is restored.\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1236,7 +1236,7 @@
    4468
   ],
   "jp": "【アイ】あら、おチビちゃん。よく会うわね。\\c【アイ】でも、もうあげるもの、ないわよ。\\c",
-  "en": "[Ai] Oh, hi, little guy! We keep running into you.\\c[Ai] But I don't have anything left to give you.\\c",
+  "en": "[Ai] Oh, hi, cutie! We keep running into you.\\c[Ai] But I don't have anything left to give you.\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1310,7 +1310,7 @@
    4692
   ],
   "jp": "【レイルル】クク、ク、クク‥‥。\\c【ウィル】何か、言いたがっているようですね。\\c【アイ】カスミ、あなたのそれを見てるみたい。\\c【カスミ】これぇ？\\c",
-  "en": "[Reilulu] Kyu, kyu, kyu-kyu...\\c[Will] It seems to want to tell us something.\\c[Ai] Kasumi, I think it's looking at that thing of yours.\\c[Kasumi] What, this?\\c",
+  "en": "[Reilulu] Kyu, kyu, kyu-kyu...\\c[Will] She seems to want to tell us something.\\c[Ai] Kasumi, I think she's looking at that thing of yours.\\c[Kasumi] What, this?\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1363,7 +1363,7 @@
    4646
   ],
   "jp": "【アイ】走って行っちゃったわ‥‥。\\c【カスミ】よっぽど、やることがあるんだろうな‥‥。\\c【リリーヌ】‥‥‥‥。\\c",
-  "en": "[Ai] And off it goes...\\c[Kasumi] Must have somethin' real important to do...\\c[Lilean] ...\\c",
+  "en": "[Ai] And off she goes...\\c[Kasumi] Must have somethin' real important to do...\\c[Lilean] ...\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1484,7 +1484,7 @@
    5128
   ],
   "jp": "【レイルル】クン、ククン。\\c【ウィル】何かを伝えようとしてるんでしょうか‥‥。\\c【アイ】私、イタチ語なんてわからないわ。\\c【カスミ】胸でもポロロンと出して誘惑してみろ。\\c",
-  "en": "[Reilulu] Kyu, kyu-kyu.\\c[Will] Perhaps it is trying to tell us something...\\c[Ai] Well, I don't speak Weasel.\\c[Kasumi] Try flashin' it some cleavage. Maybe you can charm it outta the little guy.\\c",
+  "en": "[Reilulu] Kyu, kyu-kyu.\\c[Will] Perhaps she is trying to tell us something...\\c[Ai] Well, I don't speak Weasel.\\c[Kasumi] Try flashin' a little cleavage. Maybe that'll get her talkin'.\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1511,7 +1511,7 @@
    5064
   ],
   "jp": "【アイ】ンもう、驚いて逃げちゃったじゃないの。\\c【カスミ】おまえのせいだろうが。\\c",
-  "en": "[Ai] Oh, now look! You scared it away!\\c[Kasumi] That was YOU.\\c",
+  "en": "[Ai] Oh, now look! You scared her away!\\c[Kasumi] That was YOU.\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1537,7 +1537,7 @@
    5238
   ],
   "jp": "【アイ】良く会うわね、キミキミ。\\c",
-  "en": "[Ai] We sure do meet a lot, little you.\\c",
+  "en": "[Ai] Well, look who it is again, cutie!\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1550,7 +1550,7 @@
    5266
   ],
   "jp": "【アイ】何か、用事でもあったのかしら‥‥。\\c",
-  "en": "[Ai] I wonder if it needed something from us...\\c",
+  "en": "[Ai] I wonder if she needed something from us...\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1602,7 +1602,7 @@
    5404
   ],
   "jp": "【アイ】きゃぁぁぁっ、かっわいーー！\\c【カスミ】へぇ、こんな動物がまだいるんだ。\\c【アイ】みて、しっぽフリフリしてるぅ。\\c【カスミ】こら、やたらとさわるんじゃねぇ。\\c",
-  "en": "[Ai] Eeeeek! How CUUUTE!\\c[Kasumi] Huh. So there's still animals like this around.\\c[Ai] Look, it's wagging its little tail!\\c[Kasumi] Hey, don't go pettin' everything you see.\\c",
+  "en": "[Ai] Eeeeek! How CUUUTE!\\c[Kasumi] Huh. So there's still animals like this around.\\c[Ai] Look, she's wagging her little tail!\\c[Kasumi] Hey, don't go pettin' everything you see.\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1615,7 +1615,7 @@
    5432
   ],
   "jp": "【アイ】あっ、行っちゃったわ‥‥。\\c【ウィル】‥‥何かを伝えようとしているように見えましたが。\\c【アイ】当然、私たちを愛してる！よね。\\c",
-  "en": "[Ai] Oh, it's gone...\\c[Will] ...It looked to me as if it was trying to tell us something.\\c[Ai] \"I love you guys!\" Obviously. Right?\\c",
+  "en": "[Ai] Oh, she's gone...\\c[Will] ...It looked to me as if she was trying to tell us something.\\c[Ai] \"I love you guys!\" Obviously. Right?\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1628,7 +1628,7 @@
    5450
   ],
   "jp": "【リリーヌ】どこかで見たことがあるわね‥‥。\\c【カスミ】意外だな、ああいうのを「かっわいー」とか言うのかい。\\c【リリーヌ】‥‥‥‥。\\c",
-  "en": "[Lilean] I've seen it somewhere before...\\c[Kasumi] Well, there's a surprise. You go \"how cuuute\" over things like that, too?\\c[Lilean] ...\\c",
+  "en": "[Lilean] I've seen her somewhere before...\\c[Kasumi] Well, there's a surprise. You go \"how cuuute\" over things like that, too?\\c[Lilean] ...\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1654,7 +1654,7 @@
    5500
   ],
   "jp": "【アイ】きゃぁぁぁっ、かっわいーー！\\c【カスミ】へぇ、こんな動物がまだいるんだ。\\c【アイ】みて、しっぽフリフリしてるぅ。\\c【カスミ】こら、やたらとさわるんじゃねぇ。野生動物には気をつけなきゃならん。\\c【アイ】ふーんだ、オジンくさいこと言って、さ。\\c",
-  "en": "[Ai] Eeeeek! How CUUUTE!\\c[Kasumi] Huh. So there's still animals like this around.\\c[Ai] Look, it's wagging its little tail!\\c[Kasumi] Hey, don't go pettin' everything you see. Ya gotta be careful with wild animals.\\c[Ai] Hmph! You sound like somebody's grandpa.\\c",
+  "en": "[Ai] Eeeeek! How CUUUTE!\\c[Kasumi] Huh. So there's still animals like this around.\\c[Ai] Look, she's wagging her little tail!\\c[Kasumi] Hey, don't go pettin' everything you see. Ya gotta be careful with wild animals.\\c[Ai] Hmph! You sound like somebody's grandpa.\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1953,7 +1953,7 @@
    6788
   ],
   "jp": "【スィー】処刑場といったら、ジーナ＝イー城よりもふさわしい場所があったはずだわ‥‥。\\c",
-  "en": "[Sui] If they wanted an execution ground, there must have been a better place for it than Gina Ii Castle...\\c",
+  "en": "[Sui] An execution ground... I remember a place that fits the bill better than Gina Ii Castle...\\c",
   "max": null,
   "status": "done",
   "notes": ""

@@ -523,7 +523,7 @@
    1994
   ],
   "jp": "【スィー】ここは詰め所近くだし、結構あぶな‥‥。\\c",
-  "en": "[Sui] We're close to the guardhouse here, so it's pretty dang...\\c",
+  "en": "[Sui] We're awfully close to the guardhouse. It's danger...\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1428,7 +1428,7 @@
    6138
   ],
   "jp": "【兵士】これは、リリーヌどの‥‥おっと。\\c【兵士】隠密行動のことは、誰にも言っておりませんぞ。\\c",
-  "en": "[Soldier] Why, if it isn't Lilean-dono... Oops.\\c[Soldier] I haven't told a soul about your covert operation, ma'am.\\c",
+  "en": "[Soldier] Why, if it isn't Lilean-dono... Oops.\\c[Soldier] I haven't told a soul about Lilean-dono's covert operation.\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1441,7 +1441,7 @@
    6078
   ],
   "jp": "【兵士】これは、リリーヌどの‥‥のお仲間たち。\\c【兵士】隠密行動のことは、誰にも言っておりませんぞ。\\c",
-  "en": "[Soldier] Why, if it isn't Lilean-dono's... companions.\\c[Soldier] I haven't told a soul about your covert operation, ma'am.\\c",
+  "en": "[Soldier] Why, if it isn't Lilean-dono's... companions.\\c[Soldier] I haven't told a soul about Lilean-dono's covert operation.\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1454,7 +1454,7 @@
    6198
   ],
   "jp": "【兵士】これは、リリーヌどの‥‥おっと。\\c【兵士】隠密行動のことは、誰にも言っておりませんぞ。\\c【兵士】隠密行動中の兵士は、騎士団の緊急召集場所へ隠れとります。\\c",
-  "en": "[Soldier] Why, if it isn't Lilean-dono... Oops.\\c[Soldier] I haven't told a soul about your covert operation, ma'am.\\c[Soldier] The soldier on the covert operation is hiding at the Knights' emergency muster point.\\c",
+  "en": "[Soldier] Why, if it isn't Lilean-dono... Oops.\\c[Soldier] I haven't told a soul about Lilean-dono's covert operation.\\c[Soldier] The soldier on the covert operation is hiding at the Knights' emergency muster point.\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2013,7 +2013,7 @@
    8070
   ],
   "jp": "【レイルル】クンーー‥‥。\\c【スィー】あら、そういえば、ティティは？　いつの間にかいない。\\c【ラーライラ】さっきまで、いたのですが。\\c【スィー】どこへ行ったの‥‥まさか、兵士たちに？\\c【ラーライラ】わかりません。ただ、私たちと詰め所をおそったのですから、彼女も無事ではすみません。\\c【スィー】ティティ‥‥とにかく探しましょう。\\c【ラーライラ】スィーさま、お言葉ですが。\\c【スィー】え‥‥なに？\\c【ラーライラ】ティティとは、あまり関わらない方がいいと思います。\\c【スィー】なぜよ。協力してくれたわ。\\c【ラーライラ】確かに。しかしそれは、たまたま彼女の目的と一致しただけのこと。\\c【スィー】‥‥‥‥。\\c【ラーライラ】彼女が、私たちに肯定的になる合理的な理由は、１つもありません。\\c【スィー】放っておけというの、ライリー。もしかしたら、あのリリーヌがここへ戻ってくるかもしれないわ。\\c【ラーライラ】はい。\\c【スィー】リリーヌに捕まるかもしれないティティを、放ってはおけないわ。\\c【ラーライラ】放っておくわけではありません。関わらない方がよいと。\\c【スィー】見殺しにするのと同じことだわ。\\c【ラーライラ】ですがスィーさま、私たちには大きな目的が‥‥。\\c【スィー】目的のためなら仲間を切り捨てる、なんて言わないでね。ライリー、嫌いになりたくないの。\\c【ラーライラ】わかりました‥‥ただ、お気をつけ下さい。身の危険を感じたら、必ず逃げて下さい。\\c【スィー】あのリリーヌに、ライリーは勝てる？\\c【ラーライラ】剣技では勝てないと思います。ただ体術となれば、あるいは。\\c【スィー】とっくみあいね。\\c【ラーライラ】はい。小言を申し上げてすみません‥‥ただ、私はスィーさまが本当に心配なのです。\\c【スィー】うん。大丈夫よ。さっ、ティティを探しに行きましょう。\\c【ラーライラ】はい。また兵士たちが戻ってくるかもしれませんね‥‥。\\c【スィー】早めに、立ち去りましょう。\\c",
-  "en": "[Reilulu] Kyuuu...\\c[Sui] Oh, wait, where's Titi? She's disappeared on us.\\c[Lalaila] She was here just a moment ago.\\c[Sui] Where did she go...? You don't think the soldiers got her?\\c[Lalaila] I do not know. But she raided the guardhouse with us. She will not be let off lightly, either.\\c[Sui] Titi... Anyway, let's look for her.\\c[Lalaila] Sui-sama, if I may.\\c[Sui] Huh...? What is it?\\c[Lalaila] I believe it would be better not to get too involved with Titi.\\c[Sui] Why? She helped us.\\c[Lalaila] She did. But only because it happened to suit her own purpose.\\c[Sui] ...\\c[Lalaila] There is not one logical reason for her to be on our side.\\c[Sui] You're telling me to leave her, Laily? That Lilean might come back here.\\c[Lalaila] Yes.\\c[Sui] I can't just leave Titi to be caught by Lilean.\\c[Lalaila] I am not saying to leave her. Only that we should not get involved.\\c[Sui] That's the same as leaving her to die.\\c[Lalaila] But Sui-sama, we have a greater purpose...\\c[Sui] Don't tell me you'd cast off a friend for the sake of a purpose. I don't want to start disliking you, Laily.\\c[Lalaila] Understood... But please be careful. If you sense any danger to yourself, you must run.\\c[Sui] Could you beat that Lilean, Laily?\\c[Lalaila] I do not think I could win with swords. But hand to hand, perhaps.\\c[Sui] A good old scuffle, huh?\\c[Lalaila] Yes. I am sorry for lecturing you... It is only that I truly worry about you, Sui-sama.\\c[Sui] Mm. I'll be fine. Come on, let's go and find Titi.\\c[Lalaila] Yes. The soldiers may come back again, too...\\c[Sui] Let's get out of here, and soon.\\c",
+  "en": "[Reilulu] Kyuuu...\\c[Sui] Oh, wait, where's Titi? She's disappeared on us.\\c[Lalaila] She was here just a moment ago.\\c[Sui] Where did she go...? You don't think the soldiers got her?\\c[Lalaila] I do not know. But she raided the guardhouse with us. She will not be let off lightly, either.\\c[Sui] Titi... Anyway, let's look for her.\\c[Lalaila] Sui-sama, if I may.\\c[Sui] Huh...? What is it?\\c[Lalaila] I believe it would be better not to get too involved with Titi.\\c[Sui] Why? She helped us.\\c[Lalaila] She did. But only because it happened to suit her own purpose.\\c[Sui] ...\\c[Lalaila] There is not one logical reason for her to be on our side.\\c[Sui] You're telling me to leave her, Laily? That Lilean might come back here.\\c[Lalaila] Yes.\\c[Sui] I can't just leave Titi to be caught by Lilean.\\c[Lalaila] I am not saying to leave her. Only that we should not get involved.\\c[Sui] That's the same as leaving her to die.\\c[Lalaila] But Sui-sama, we have a greater purpose...\\c[Sui] Don't tell me you'd abandon a friend to get what you want. I don't want to hate you, Laily.\\c[Lalaila] Understood... But please be careful. If you sense any danger to yourself, you must run.\\c[Sui] Could you beat that Lilean, Laily?\\c[Lalaila] I do not think I could win with swords. But hand to hand, perhaps.\\c[Sui] A good old scuffle, huh?\\c[Lalaila] Yes. I am sorry for lecturing you... It is only that I truly worry about you, Sui-sama.\\c[Sui] Mm. I'll be fine. Come on, let's go and find Titi.\\c[Lalaila] Yes. The soldiers may come back again, too...\\c[Sui] Let's get out of here, and soon.\\c",
   "max": null,
   "status": "done",
   "notes": ""

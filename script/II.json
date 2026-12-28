@@ -434,7 +434,7 @@
    2926
   ],
   "jp": "【イー】負けたわ‥‥あなたのガッツには。\\c【イー】ゲーム制作者も、まさかここまでやる人いるなんて、思わなかったと賞賛してるわよン。\\c【イー】はい、約束のアレ。\\c",
-  "en": "[Ii] I give up... You've got guts, darlings, I'll grant you that.\\c[Ii] Even the makers of this game are applauding you. They never dreamed anyone would go this faaar!\\c[Ii] Here, that you-know-what I promised.\\c",
+  "en": "[Ii] I give up... You've got guts, darlings, I'll grant you that.\\c[Ii] Even the makers of this game are applauding you. They never dreamed anyone would go this faaar!\\c[Ii] Here you are, the little something I promised!\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -468,7 +468,7 @@
    3038
   ],
   "jp": "【イー】や、やるじゃない‥‥あたしを５０回も見つけるなんて。\\c【イー】でもねぇ、１００回は会えないでしょ！\\c【イー】ヘヘーン。もう私はおなじとこにいないで、隠れちゃうモンね。\\c【イー】でもこれで、１００回会うことができたら‥‥。\\c【イー】今度は１０００回に挑戦してもらおうかしらン。なーんてね。\\c",
-  "en": "[Ii] N-Not bad... Finding little old me fifty times!\\c[Ii] But you'll never make it to a hundred, now will you!\\c[Ii] Nyah nyah! I shan't be in the same old spot anymore. I'm going to hiiide!\\c[Ii] But if you do manage to meet me a hundred times with this...\\c[Ii] Perhaps next I'll have you try for a thousaaand. Just kidding, darlings!\\c",
+  "en": "[Ii] N-Not bad... Finding little old me fifty times!\\c[Ii] But you'll never make it to a hundred, now will you!\\c[Ii] Nyah nyah! I shan't be in the same old spot anymore. I'm going to hiiide!\\c[Ii] But if you still manage to find me a hundred times...\\c[Ii] Perhaps next I'll have you try for a thousaaand. Just kidding, darlings!\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -481,7 +481,7 @@
    3072
   ],
   "jp": "【イー】間違っても、私と５０回以上会わない方がいいわよン‥‥。\\c【イー】たーいへんなことになるからネ。\\c【イー】はい、言い分をききましょうか。\\c",
-  "en": "[Ii] Whatever you do, my dears, don't meet me more than fifty times...\\c[Ii] Something simply dreeeadful will happen.\\c[Ii] Now then, let's hear what you've got to say for yourselves.\\c",
+  "en": "[Ii] Whatever you do, my dears, don't go finding me a fiftieth time...\\c[Ii] Something simply dreeeadful will happen.\\c[Ii] Now then, let's hear what you've got to say for yourselves.\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -755,7 +755,7 @@
    4612
   ],
   "jp": "【ティティ】あー、スッキリしたとです。何日もたまっとったんが、朝すーっと出よったみたいですね。\\c【スィー】ちょっと、ティティ。\\c【ティティ】はい？\\c【スィー】ジロり！\\c【ティティ】こ、恐い顔せんといて下さいよう。選びようたんはスィーさんじゃなかですかぁ。\\c【スィー】‥‥‥‥。\\c",
-  "en": "[Titi] Ahhh, what a relief. I'd been backed up for days, but this mornin' it all came out slick as a whistle.\\c[Sui] Hey, Titi.\\c[Titi] Yeah?\\c[Sui] Glaaare!\\c[Titi] D-Don't look at me all scary like that. You're the one who picked it, ain't ya, Sui-san?\\c[Sui] ...\\c",
+  "en": "[Titi] Ahhh, what a relief. It's like finally gettin' things movin' one fine mornin' after bein' backed up for days.\\c[Sui] Hey, Titi.\\c[Titi] Yeah?\\c[Sui] Glaaare!\\c[Titi] D-Don't look at me all scary like that. You're the one who picked it, ain't ya, Sui-san?\\c[Sui] ...\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -781,7 +781,7 @@
    4654
   ],
   "jp": "【スィー】ライリー。\\c【ラーライラ】私はスィーさまの心の代弁者です。\\c【スィー】‥‥‥‥。\\c",
-  "en": "[Sui] Laily.\\c[Lalaila] I speak for your heart, Sui-sama.\\c[Sui] ...\\c",
+  "en": "[Sui] Laily.\\c[Lalaila] I merely said what you were thinking, Sui-sama.\\c[Sui] ...\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -924,7 +924,7 @@
    4816
   ],
   "jp": "【ラーライラ】スィーさま、何とか手に入れられましたね。\\c【ティティ】そんかわり、食料を全部持っていかれたとですぅ～‥‥。\\c",
-  "en": "[Lalaila] Sui-sama, we managed to get it back somehow.\\c[Titi] But we got all our food carted off in exchange...\\c",
+  "en": "[Lalaila] Sui-sama, we managed to get it back somehow.\\c[Titi] Yeah, but there goes every last scrap of our food...\\c",
   "max": null,
   "status": "done",
   "notes": ""

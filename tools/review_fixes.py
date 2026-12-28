@@ -20,7 +20,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 WAIVED = ROOT / "docs/review-waived.tsv"
 REVIEWS = ROOT / "work/review"
 ISSUE = re.compile(r"^\W*([A-Z][A-Z0-9_]*_[0-9A-F]{4,5})\W* [-–—] (.*)$")
-PAIR = re.compile(r'.* [-–—:] `?["“](.+)["”]`? => `?["“](.*)["”]`?\s*\.?$')  # the last ` - "` before the arrow opens the old phrase
+PAIR = re.compile(r'.*(?: [-–—:]|\.) `?["“](.+)["”]`? => `?["“](.*)["”]`?\s*\.?$')  # the last ` - "` or `. "` before the arrow opens the old phrase
 
 
 def issues(path):
@@ -63,10 +63,24 @@ def still_open():
     return 1 if bad else 0
 
 
+def show(rows, entries):
+    """Pages match one to one (batches.py check), so the English page's number finds the Japanese."""
+    for key, old, new in rows:
+        jp, en = entries[key]["jp"].split("\\c"), entries[key]["en"].split("\\c")
+        at = entries[key]["en"].find(old)
+        page = entries[key]["en"][:max(at, 0)].count("\\c")
+        last = page + old.count("\\c")
+        print(f"## {key}")
+        for n in range(max(0, page - 1), min(len(en), last + 2)):
+            print(f"{'>' if page <= n <= last else ' '} {jp[n] if n < len(jp) else ''}\n    {en[n]}")
+        print(f"  OLD {old}\n  NEW {new}")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("reports", nargs="*")
     parser.add_argument("--out")
+    parser.add_argument("--show", action="store_true", help="print each row with its Japanese page, the pages around it and the English")
     parser.add_argument("--open", action="store_true")
     args = parser.parse_args()
     if args.open:
@@ -84,6 +98,8 @@ def main():
                 current[key] = english.replace(old, new)
             else:
                 print(f"BY HAND {severity} {key} ({english.count(old) if old else 'no'} match): {note}")
+    if args.show:
+        show(rows, entries)
     if args.out:
         pathlib.Path(args.out).write_text("".join("\t".join(r) + "\n" for r in rows), encoding="utf-8", newline="\n")
     print(f"{dict(count)}; {len(rows)} rows")

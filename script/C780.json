@@ -1269,7 +1269,7 @@
    6888
   ],
   "jp": "【声】《現在、ザール防御機構は無効。ラ・ムーにより解除されています。》\\c",
-  "en": "[Voice] <The Saar defense system is currently disabled. It has been released by La Mu.>\\c",
+  "en": "[Voice] <The Saar defense system is currently offline. It has been disabled by La Mu.>\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1416,7 +1416,7 @@
    6490
   ],
   "jp": "【タツタ】ラーライラも、きいただろう、リリィの言葉を。\\c【ラーライラ】ええ、きいたわ。\\c【タツタ】なら、わかるはずだ。\\c【ラーライラ】わかるわ。彼女がここにいてはいけない人だということが。\\c【タツタ】リリィは、さびしがっているんだ。\\c【ラーライラ】だからといって、生きているあなたが、犠牲になる必要があるというの。\\c【タツタ】オイラは、リリィに何もしてやれなかった‥‥それがくやしくてたまらない。\\c【ラーライラ】タツタ、目をさまして。あなたは生きてる人間よ。\\c【タツタ】リリィも人間だ。\\c【ラーライラ】過去形だわ。\\c【タツタ】そんなことを言わないでくれ、ラーライラ。リリィが悲しむ。\\c【ラーライラ】タツタ‥‥。\\c【タツタ】ラーライラはさっき言ったよな。リリィがここにいてはいけないと。\\c【ラーライラ】ええ‥‥。\\c【タツタ】なぜ、リリィはここにいるんだと思う？\\c【ラーライラ】‥‥‥‥。\\c【タツタ】リリィは、その想いによってこの地にとらえられている。\\b1母なる心\\b0が、そう言うんだと。\\c【ラーライラ】母なる心‥‥？\\c【タツタ】この地に、炎の雨をふらせ、滅ぼした神さまさ‥‥。\\c【ラーライラ】そんなのはいないわ。神じゃない。神じゃないの。\\c【タツタ】神さまなんて、オイラはどうだっていいんだ。問題は、だ。\\c【タツタ】オイラしか、リリィを助けられねぇってことだ。\\c【ラーライラ】タツタ‥‥。\\c【タツタ】リリィと一緒に行く。\\c",
-  "en": "[Tatsuta] You heard what Lily said too, didn't ya, Lalaila?\\c[Lalaila] Yes, I heard.\\c[Tatsuta] Then you gotta understand.\\c[Lalaila] I do understand. I understand that she must not be here.\\c[Tatsuta] Lily's lonely.\\c[Lalaila] And does that mean you have to sacrifice yourself, when you are alive?\\c[Tatsuta] I never did a single thing for Lily... It eats me up so bad I can't stand it.\\c[Lalaila] Tatsuta, wake up. You are a living person.\\c[Tatsuta] Lily's a person, too.\\c[Lalaila] She was.\\c[Tatsuta] Don't say that, Lalaila. You'll make Lily sad.\\c[Lalaila] Tatsuta...\\c[Tatsuta] You said it yourself just now, Lalaila. That Lily must not be here.\\c[Lalaila] Yes...\\c[Tatsuta] So why do ya think she IS here?\\c[Lalaila] ...\\c[Tatsuta] It's her feelings that keep her trapped in this place. That's what the \\b1Mother Heart\\b0 says, she told me.\\c[Lalaila] The Mother Heart...?\\c[Tatsuta] The god that made it rain fire here and wiped it all out...\\c[Lalaila] There is no such thing. That is no god. It's not a god.\\c[Tatsuta] I don't give a hoot about gods. Here's what matters.\\c[Tatsuta] I'm the only one who can save Lily.\\c[Lalaila] Tatsuta...\\c[Tatsuta] I'm goin' with her.\\c",
+  "en": "[Tatsuta] You heard what Lily said too, didn't ya, Lalaila?\\c[Lalaila] Yes, I heard.\\c[Tatsuta] Then you gotta understand.\\c[Lalaila] I do understand. I understand that she must not be here.\\c[Tatsuta] Lily's lonely.\\c[Lalaila] And does that mean you have to sacrifice yourself, when you are alive?\\c[Tatsuta] I couldn't do a single thing for Lily... It eats me up so bad I can't stand it.\\c[Lalaila] Tatsuta, wake up. You are a living person.\\c[Tatsuta] Lily's a person, too.\\c[Lalaila] She was.\\c[Tatsuta] Don't say that, Lalaila. You'll make Lily sad.\\c[Lalaila] Tatsuta...\\c[Tatsuta] You said it yourself just now, Lalaila. That Lily must not be here.\\c[Lalaila] Yes...\\c[Tatsuta] So why do ya think she IS here?\\c[Lalaila] ...\\c[Tatsuta] It's her feelings that keep her trapped in this place. That's what the \\b1Mother Heart\\b0 says, she told me.\\c[Lalaila] The Mother Heart...?\\c[Tatsuta] The god that made it rain fire here and wiped it all out...\\c[Lalaila] There is no such thing. That is no god. It's not a god.\\c[Tatsuta] I don't give a hoot about gods. Here's what matters.\\c[Tatsuta] I'm the only one who can save Lily.\\c[Lalaila] Tatsuta...\\c[Tatsuta] I'm goin' with her.\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1429,7 +1429,7 @@
    6508
   ],
   "jp": "【ラーライラ】タツタ、だめ‥‥。\\c【タツタ】オイラの、兄としてやってやれる最後のことさ‥‥へへっ。\\c【スィー】ライリー、言うのよっ。ライリー！\\c【ラーライラ】タツタ、行かないで。\\c【タツタ】ラーライラ‥‥ダメだ。さもないと、おまえたちが無事じゃすまねぇ。\\c【ラーライラ】イヤ。そんなの。約束したじゃない。\\c【タツタ】次の人生があったら、そんときにまた、な‥‥。\\c【ラーライラ】私、あなたのことを‥‥。\\c",
-  "en": "[Lalaila] Tatsuta, don't...\\c[Tatsuta] It's the last thing I can do for her as her big brother... Heheh.\\c[Sui] Laily, say it! LAILY!\\c[Lalaila] Tatsuta, don't go.\\c[Tatsuta] Lalaila... I can't stay. If I do, you guys won't get outta here in one piece.\\c[Lalaila] No. I won't have it. You promised me.\\c[Tatsuta] If there's a next life, then we'll do it then, okay...?\\c[Lalaila] Tatsuta, I...\\c",
+  "en": "[Lalaila] Tatsuta, don't...\\c[Tatsuta] It's the last thing I can do for her as her big brother... Heheh.\\c[Sui] Laily, say it! LAILY!\\c[Lalaila] Tatsuta, don't go.\\c[Tatsuta] Lalaila... I can't stay. If I do, you guys won't get outta here in one piece.\\c[Lalaila] No. I won't have it. You promised me.\\c[Tatsuta] If there's a next life, let's be together then, okay...?\\c[Lalaila] Tatsuta, I...\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1502,7 +1502,7 @@
    6616
   ],
   "jp": "【タツタ】（オイラ、おまえのこと‥‥。）\\c【リリィ】お兄ちゃん‥‥。\\c【タツタ】ん。\\c【リリィ】なみだ‥‥。\\c【タツタ】あ‥‥やべ‥‥。\\c【タツタ】何で泣いてんだろう、オイラ‥‥。\\c【タツタ】ごめん、リリィ。\\c【リリィ】うん‥‥。\\c【タツタ】やっぱオイラ‥‥‥‥。\\c",
-  "en": "[Tatsuta] (Lalaila, I...)\\c[Lily] Big brother...\\c[Tatsuta] Hm?\\c[Lily] You're crying...\\c[Tatsuta] Ah... Aw, shoot...\\c[Tatsuta] What am I cryin' for...?\\c[Tatsuta] Sorry, Lily.\\c[Lily] It's okay...\\c[Tatsuta] I guess I really do...\\c",
+  "en": "[Tatsuta] (Lalaila, I...)\\c[Lily] Big brother...\\c[Tatsuta] Hm?\\c[Lily] You're crying...\\c[Tatsuta] Ah... Aw, shoot...\\c[Tatsuta] What am I cryin' for...?\\c[Tatsuta] Sorry, Lily.\\c[Lily] It's okay...\\c[Tatsuta] But I... I...\\c",
   "max": null,
   "status": "done",
   "notes": ""

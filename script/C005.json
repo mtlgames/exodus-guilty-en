@@ -150,7 +150,7 @@
    682
   ],
   "jp": "スィーは「\\b1\\i1\\b0」を手に入れた。\\w60\\c\\b1【目の前の女の子】おぬしがどのような顔でいるのか、目にうかぶようじゃ‥‥。\\b0\\c\\b1【目の前の女の子】再び会うときは、きっと真の平和が導かれておるじゃろう‥‥。\\b0\\c\\b1【目の前の女の子】たっしゃでな‥‥。\\b0\\c",
-  "en": "Sui obtained the \\b1\\i1\\b0.\\w60\\c\\b1[Girl] Goodness me, I can just picture the look on your face...\\b0\\c\\b1[Girl] When we meet again, I'm sure true peace will have been brought about...\\b0\\c\\b1[Girl] Take good care of yourself, eh...?\\b0\\c",
+  "en": "Sui obtained the \\b1\\i1\\b0.\\w60\\c\\b1[Girl] Goodness me, I can just picture the look on your face...\\b0\\c\\b1[Girl] By the time we meet again, I'm sure there'll be true peace...\\b0\\c\\b1[Girl] Take good care of yourself, eh...?\\b0\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -241,7 +241,7 @@
    792
   ],
   "jp": "ぎょかいるい",
-  "en": "FISHY",
+  "en": "AFISH",
   "max": null,
   "status": "done",
   "notes": "Password comparison key. Coordinate with the Latin keyboard and riddle."
@@ -734,7 +734,7 @@
    1944
   ],
   "jp": "【リリーヌ】問題は、スィーとかいう小娘の行き先なんだよ！　お言い！！\\c【イイナ】そ、それは‥‥。\\c【リリーヌ】フン、使えない男だね。\\c【イイナ】り、リリーヌさま。ネーネを逃せば、必ず\\i30のところへ行くと提案したのは僕です！\\c【リリーヌ】ちっ。\\c【イイナ】あなたは、拷問に失敗して、ネーネの口を‥‥\\s",
-  "en": "[Lilean] What I want to know is where that little Sui girl has gone! Out with it!!\\c[Ina] W-Well, that is...\\c[Lilean] Hmph. What a useless man.\\c[Ina] L-Lilean-sama. I was the one who proposed it! Let Nene escape, I said, and she's sure to go straight to the \\i30!\\c[Lilean] Tch.\\c[Ina] YOU botched the torture! You shut Nene's mouth for...\\s\\n",
+  "en": "[Lilean] What I want to know is where that little Sui girl has gone! Out with it!!\\c[Ina] W-Well, that is...\\c[Lilean] Hmph. What a useless man.\\c[Ina] L-Lilean-sama. I was the one who proposed it! Let Nene escape, I said, and she's sure to go straight to the \\i30!\\c[Lilean] Tch.\\c[Ina] YOU botched the torture! You couldn't even get Nene to...\\s\\n",
   "max": null,
   "status": "done",
   "notes": ""
@@ -786,7 +786,7 @@
    2030
   ],
   "jp": "【スィー】そうね‥‥悲観しても、ネーネは帰ってこない。もうもとには戻れない。\\c【ラーライラ】はい。\\c【スィー】それに、あなたが一番悲しむ権利があるというのに‥‥私だけ涙なんて流せない。\\c【ラーライラ】‥‥ありがとうございます。\\c【スィー】ライリー、強いのね。\\c【ラーライラ】そんな‥‥どうなさいますか、これから。\\c【スィー】ウーという人に会うわ。\\c【ラーライラ】はい。\\c【スィー】彼がどういう人で、どこにいるかもわからないけど‥‥。\\c【ラーライラ】‥‥‥‥。\\c【スィー】でも、ネーネの言葉を信じて探してみようと思うの。\\c【ラーライラ】はい。\\c【スィー】私が持っている\\i30‥‥これが、みちびいてくれるのかもね。\\c【ラーライラ】きっとそう思います。\\c【スィー】そうだといいわ‥‥。\\c【ラーライラ】はい。\\c【スィー】‥‥‥‥。\\c",
-  "en": "[Sui] You're right... Moping won't bring Nene back. Things can't go back to the way they were.\\c[Lalaila] No.\\c[Sui] Besides, you're the one with the most right to grieve... I can't be the only one crying.\\c[Lalaila] ...Thank you.\\c[Sui] You're strong, Laily.\\c[Lalaila] Not at all... What will you do now?\\c[Sui] I'm going to see this person called Uu.\\c[Lalaila] Yes.\\c[Sui] I don't know what he's like, or even where he is...\\c[Lalaila] ...\\c[Sui] But I want to believe what Nene told me, and try to find him.\\c[Lalaila] Yes.\\c[Sui] This \\i30 I'm carrying... Maybe it'll guide us.\\c[Lalaila] I am sure it will.\\c[Sui] I hope so...\\c[Lalaila] Yes.\\c[Sui] ...\\c",
+  "en": "[Sui] You're right... Moping won't bring Nene back. Things can't go back to the way they were.\\c[Lalaila] No.\\c[Sui] Besides, you have more right to grieve than anyone... I can't be the only one crying.\\c[Lalaila] ...Thank you.\\c[Sui] You're strong, Laily.\\c[Lalaila] Not at all... What will you do now?\\c[Sui] I'm going to see this person called Uu.\\c[Lalaila] Yes.\\c[Sui] I don't know what he's like, or even where he is...\\c[Lalaila] ...\\c[Sui] But I want to believe what Nene told me, and try to find him.\\c[Lalaila] Yes.\\c[Sui] This \\i30 I'm carrying... Maybe it'll guide us.\\c[Lalaila] I am sure it will.\\c[Sui] I hope so...\\c[Lalaila] Yes.\\c[Sui] ...\\c",
   "max": null,
   "status": "done",
   "notes": ""

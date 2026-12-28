@@ -1210,7 +1210,7 @@
    5686
   ],
   "jp": "【リリーヌ】案内されたいというのは、ここのことかい。\\c【カスミ】いや、ぜんぜん。\\c【リリーヌ】おかしな男ね‥‥。\\c",
-  "en": "[Lilean] Is this where you wanted to be guided?\\c[Kasumi] Nope. Not even close.\\c[Lilean] What a strange man you are...\\c",
+  "en": "[Lilean] Is this where you wanted me to take you?\\c[Kasumi] Nope. Not even close.\\c[Lilean] What a strange man you are...\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1262,7 +1262,7 @@
    5832
   ],
   "jp": "【ウィル】斬るは長のため。斬らぬは情のためかと。\\c【カスミ】ってーことは、あいつはリリーヌちゃんにホレてんのか。\\c【アイ】で、ご飯どうするの。お腹へった。\\c【カスミ】チャチャいれんじゃねぇよ‥‥ったく。\\c【アイ】言っておきますけどね、食料もなく行動させようとする無能な指揮官は、すぐに戦死だかんね。\\c【カスミ】んだとこのう。\\c【リリーヌ】‥‥食料の配給が、１日１回、はずれであるわ。\\c【カスミ】なんだよ、起きてたのか。\\c",
-  "en": "[Will] He struck because he is a leader. He spared her, I believe, because he has a heart.\\c[Kasumi] So what you're saying is, he's got a thing for our Lilean-chan?\\c[Ai] So what are we doing about food? I'm hungry.\\c[Kasumi] Quit butting in... Sheesh.\\c[Ai] I'll have you know, an incompetent commander who marches his troops without food gets killed in action in no time.\\c[Kasumi] Why, you little...\\c[Lilean] ...They hand out food rations once a day, at the edge of the village.\\c[Kasumi] Oh, you were awake?\\c",
+  "en": "[Will] He struck her out of duty as a leader. He spared her, I believe, out of affection.\\c[Kasumi] So what you're saying is, he's got a thing for our Lilean-chan?\\c[Ai] So what are we doing about food? I'm hungry.\\c[Kasumi] Quit butting in... Sheesh.\\c[Ai] I'll have you know, an incompetent commander who marches his troops without food gets killed in action in no time.\\c[Kasumi] Why, you little...\\c[Lilean] ...They hand out food rations once a day, at the edge of the village.\\c[Kasumi] Oh, you were awake?\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1626,7 +1626,7 @@
    6472
   ],
   "jp": "【ラーライラ】私はスィーさまと、どこまでもご一緒です。\\c【ティティ】私の頭脳をもってすれば、宣教師がどこにおるかたちどころに‥‥わかるとよかっちゃけどね。\\c【スィー】私とレイルル、そしてあと１人で宣教師を探すわ。\\c【ラーライラ】残りは虎牢関の情報収集ですね。\\c【ティティ】とりあえず、私は仲間からはずれようとです。\\c",
-  "en": "[Lalaila] I will go with Sui-sama, no matter where.\\c[Titi] With a brain like mine, I'll have that missionary tracked down in two shakes... or so I'd like to think.\\c[Sui] Reilulu and I will look for the missionary, plus one more person.\\c[Lalaila] And the rest will gather information on Tiger Gate.\\c[Titi] I'll go on and step out of the party for now.\\c",
+  "en": "[Lalaila] I will go with Sui-sama, no matter where.\\c[Titi] With a brain like mine, I'll have that missionary tracked down in two shakes... or so I'd like to think.\\c[Sui] Reilulu and I will take one more person along to look for the missionary.\\c[Lalaila] And the rest will gather information on Tiger Gate.\\c[Titi] I'll go on and step out of the party for now.\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1908,7 +1908,7 @@
    6900
   ],
   "jp": "【ティティ】何か、アザになりようとですね‥‥興味深かです。まるで、模様みたいです。\\c【スィー】ええ。１年ほど前から出始めたの。タトゥーみたいに。\\c【ラーライラ】背中のアザ、ずいぶんとハッキリしましたね‥‥。\\c【スィー】そうね‥‥殿方に見せられないわ。\\c【ラーライラ】ティティ、スィーさまは気にしてらっしゃるのだから、あまりきかないようにして下さい。\\c【スィー】いいのよ、ライリー。私自身も、興味あることだし。殿方に見せられないけど。\\c【ラーライラ】はい。\\c【スィー】ネーネは、私のアザを見たときに何か言っていたわ‥‥。\\c【ラーライラ】スィーさまの運命そのものだと。\\c【スィー】ええ。いむべき運命にうち勝ってほしいって‥‥そう言っていたわ。\\c【ラーライラ】王室と何か関係があるのでしょうか。\\c【ティティ】なかなか興味深かですね。\\c【スィー】じゃ、先に出るわね。ライリー、ちゃんと肩までつかって３０数えるのよ。\\c【ラーライラ】はい。\\c",
-  "en": "[Titi] Looks like some kinda birthmark... Fascinatin'. Why, it's almost like a pattern.\\c[Sui] Yes. It started to appear about a year ago. Like a tattoo.\\c[Lalaila] The mark on your back has become much clearer...\\c[Sui] It has... There go my dreams of a backless gown.\\c[Lalaila] Titi, it weighs on Sui-sama's mind, so please try not to ask too much about it.\\c[Sui] It's all right, Laily. I'm curious about it myself. Backless gown or no backless gown.\\c[Lalaila] Yes, Sui-sama.\\c[Sui] When Nene saw my mark, she said something about it...\\c[Lalaila] That it is your very destiny, Sui-sama.\\c[Sui] Yes. She wanted me to triumph over that hateful destiny... That's what she said.\\c[Lalaila] Could it have something to do with the royal family?\\c[Titi] This is all mighty fascinatin'.\\c[Sui] Well, I'll get out first. Laily, get in right up to your shoulders and count to thirty.\\c[Lalaila] Yes, Sui-sama.\\c",
+  "en": "[Titi] Looks like some kinda mark... Fascinatin'. Why, it's almost like a pattern.\\c[Sui] Yes. It started to appear about a year ago. Like a tattoo.\\c[Lalaila] The mark on your back has become much clearer...\\c[Sui] It has... There go my dreams of a backless gown.\\c[Lalaila] Titi, it weighs on Sui-sama's mind, so please try not to ask too much about it.\\c[Sui] It's all right, Laily. I'm curious about it myself. Backless gown or no backless gown.\\c[Lalaila] Yes, Sui-sama.\\c[Sui] When Nene saw my mark, she said something about it...\\c[Lalaila] That it is your very destiny, Sui-sama.\\c[Sui] Yes. She wanted me to triumph over that hateful destiny... That's what she said.\\c[Lalaila] Could it have something to do with the royal family?\\c[Titi] This is all mighty fascinatin'.\\c[Sui] Well, I'll get out first. Laily, get in right up to your shoulders and count to thirty.\\c[Lalaila] Yes, Sui-sama.\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1986,7 +1986,7 @@
    7004
   ],
   "jp": "【スィー】ウフフ、気になる？\\c【ラーライラ】人として。\\c【スィー】女としては？\\c【ラーライラ】知りません。\\c【スィー】でも、何だか危うさみたいなのは感じるわ。\\c【ラーライラ】‥‥はい。\\c【スィー】まだ１２歳くらいでしょ？　彼くらいの歳だと、もっともっと、人に寄りかかりたいんじゃないかしら。\\c【ラーライラ】それが、妹探索に転化されているのかも。\\c【スィー】心の支えを、常に追い求めているのかもね。それが死んだはずの妹であり、ライリー、あなたかもしれない。\\c【ラーライラ】‥‥‥‥。\\c【スィー】何だか、危なっかしい弟を見てる気分だわ‥‥ライリー、彼を見守ってあげて。\\c【ラーライラ】スィーさま、そんな‥‥。\\c【スィー】ウフフ、違うわよ。そういう意味じゃなくて。\\c【ラーライラ】‥‥‥‥。\\c【スィー】私、シティ付近からほとんど外に出たことなかったから‥‥。\\c【ラーライラ】はい。\\c【スィー】ここまでの旅で見てきて、世界があるていど理解できたわ。つらくて寒い世界。\\c【ラーライラ】‥‥はい。\\c【スィー】タツタは、あの歳で色々なことを見てきたみたい。そしてそんな子が、まだたくさんいるんだわ。\\c【ラーライラ】今は誰もがそうかもしれません。\\c【スィー】ええ。変えなくちゃならないわ。この世界を。\\c【ラーライラ】ご立派です。私も微力ながらお力になります。\\c【スィー】じゃ、タツタをお願いね。\\c【ラーライラ】‥‥‥‥。\\c【スィー】彼、今晩あたり、アタックしてくるかもよ。\\c【ラーライラ】彼には同情しますが、それ以上の感情はありません。\\c【スィー】じゃあ、そのことを彼に、あなたの口から伝えなさい。\\c【ラーライラ】え‥‥。\\c【スィー】え、じゃなーいの。彼の、あなたに対する気持ちは純粋なものだわ。ライリーも誠実にね。\\c【ラーライラ】‥‥わかりました。ですが、断る以外ありえません。\\c【スィー】ライリーって、男の子に告白されたの、もしかして初めて？\\c",
-  "en": "[Sui] Hee hee. Does he worry you?\\c[Lalaila] As a person, yes.\\c[Sui] And as a girl with a suitor?\\c[Lalaila] I would not know.\\c[Sui] But I do get the feeling there's something fragile about him.\\c[Lalaila] ...Yes.\\c[Sui] He's only about twelve, right? At his age, I think you'd want to lean on people much, much more.\\c[Lalaila] Perhaps that has turned into the search for his sister.\\c[Sui] He may always be looking for something to hold him up. It could be the sister who ought to be dead, or it could be you, Laily.\\c[Lalaila] ...\\c[Sui] It's like watching a little brother who's about to trip and fall... Laily, watch over him for me.\\c[Lalaila] Sui-sama, I could not...\\c[Sui] Hee hee, no, no. I didn't mean it like that.\\c[Lalaila] ...\\c[Sui] I'd hardly ever been outside the City before...\\c[Lalaila] Yes.\\c[Sui] After all I've seen on this journey, I think I understand the world a little. It's a cold, painful world.\\c[Lalaila] ...Yes.\\c[Sui] Tatsuta seems to have seen so much, at his age. And there must be so many more children like him.\\c[Lalaila] These days, that may be true of everyone.\\c[Sui] Yes. We have to change it. This world.\\c[Lalaila] That is splendid, Sui-sama. I will help, what little I can.\\c[Sui] Then I'm leaving Tatsuta to you.\\c[Lalaila] ...\\c[Sui] He might turn up tonight with a big speech, you know.\\c[Lalaila] I sympathize with him, but I feel nothing beyond that.\\c[Sui] Then tell him so. In your own words.\\c[Lalaila] Huh...?\\c[Sui] Don't you \"huh\" me. His feelings for you are pure. So you be sincere, too, Laily.\\c[Lalaila] ...I understand. But I can only refuse him.\\c[Sui] Laily, could this be the first time a boy ever told you he liked you?\\c",
+  "en": "[Sui] Hee hee. Does he worry you?\\c[Lalaila] As a person, yes.\\c[Sui] And as a girl with a suitor?\\c[Lalaila] I would not know.\\c[Sui] But I do get the feeling there's something fragile about him.\\c[Lalaila] ...Yes.\\c[Sui] He's only about twelve, right? At his age, I think you'd want to lean on people much, much more.\\c[Lalaila] Perhaps that has turned into the search for his sister.\\c[Sui] Maybe he's always looking for someone to lean on. Maybe it's his sister, even though she's probably gone. Or maybe it's you, Laily.\\c[Lalaila] ...\\c[Sui] It's like watching a little brother who's about to trip and fall... Laily, watch over him for me.\\c[Lalaila] Sui-sama, I could not...\\c[Sui] Hee hee, no, no. I didn't mean it like that.\\c[Lalaila] ...\\c[Sui] I'd hardly ever been outside the City before...\\c[Lalaila] Yes.\\c[Sui] After all I've seen on this journey, I think I understand the world a little. It's a cold, painful world.\\c[Lalaila] ...Yes.\\c[Sui] Tatsuta seems to have seen so much, at his age. And there must be so many more children like him.\\c[Lalaila] These days, that may be true of everyone.\\c[Sui] Yes. We have to change it. This world.\\c[Lalaila] That is splendid, Sui-sama. I will help, what little I can.\\c[Sui] Then I'm leaving Tatsuta to you.\\c[Lalaila] ...\\c[Sui] He might turn up tonight with a big speech, you know.\\c[Lalaila] I sympathize with him, but I feel nothing beyond that.\\c[Sui] Then tell him so. In your own words.\\c[Lalaila] Huh...?\\c[Sui] Don't you \"huh\" me. His feelings for you are pure. So you be sincere, too, Laily.\\c[Lalaila] ...I understand. But I can only refuse him.\\c[Sui] Laily, could this be the first time a boy ever told you he liked you?\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2103,7 +2103,7 @@
    7204
   ],
   "jp": "【ラーライラ】じゃあ、ハッキリ言うわ。私は別にあなたのことを‥‥\\s",
-  "en": "[Lalaila] Then I'll say it plainly. I don't feel anything for you in partic...\\s",
+  "en": "[Lalaila] Then I'll say it plainly. I don't have any special feelings for...\\s",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2207,7 +2207,7 @@
    7350
   ],
   "jp": "【スィー】はあ‥‥。\\c【ティティ】どげんしたとですか？　そげにため息つきようて。\\c【スィー】ウフフ。ライリーにも、春がきたのかな。\\c【ティティ】あれが春といいようとですか。\\c【スィー】良かったわ、笑顔が戻って。\\c【ティティ】ほんとに楽しそうですけんね‥‥スィーさんも。\\c【スィー】ライリーの幸せは、私の幸せだもん。\\c【ティティ】ふうん‥‥わっ、あんなに接近しようとですよ、お２人さん。\\c【スィー】もう、タツタなにやってんのよ。もうちょっと強引に‥‥こうよ。\\c【ティティ】んがっ‥‥い、痛かとです、スィーさん。\\c【スィー】じれったいわね‥‥こうよ、こう。\\c【ティティ】なんか私ら、こげにしとっては単なるデバカメ‥‥。\\c",
-  "en": "[Sui] Sigh...\\c[Titi] What's the matter? Heavin' a big ol' sigh like that.\\c[Sui] Hee hee. I wonder if spring has come for Laily, too.\\c[Titi] Y'all call that spring?\\c[Sui] I'm so glad. She's smiling again.\\c[Titi] You sure do look like you're havin' fun... You too, Sui-san.\\c[Sui] Laily's happiness is my happiness.\\c[Titi] Huh... Oh my, now the two of 'em are sittin' right side by side.\\c[Sui] Oh, Tatsuta, what are you doing? You've got to shake her hand like you mean it... Like THIS!\\c[Titi] Ngah... Th-That hurts, Sui-san.\\c[Sui] He's driving me crazy... Like this! THIS!\\c[Titi] Carryin' on like this, I'd say we're nothin' but a couple of snoops...\\c",
+  "en": "[Sui] Sigh...\\c[Titi] What's the matter? Heavin' a big ol' sigh like that.\\c[Sui] Hee hee. I wonder if spring has come for Laily, too.\\c[Titi] Y'all call that spring?\\c[Sui] I'm so glad. She's smiling again.\\c[Titi] She sure looks like she's havin' fun... And so do you, Sui-san.\\c[Sui] Laily's happiness is my happiness.\\c[Titi] Huh... Oh my, now the two of 'em are sittin' right side by side.\\c[Sui] Oh, Tatsuta, what are you doing? You've got to shake her hand like you mean it... Like THIS!\\c[Titi] Ngah... Th-That hurts, Sui-san.\\c[Sui] He's driving me crazy... Like this! THIS!\\c[Titi] Carryin' on like this, I'd say we're nothin' but a couple of snoops...\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2259,7 +2259,7 @@
    7488
   ],
   "jp": "【ティティ】私は虎牢関の情報収集ですとね。\\c【スィー】ティティの頭脳で、明快な解析を期待するわ。\\c【ティティ】まかしといてください。\\c",
-  "en": "[Titi] So I'm on information gatherin' for Tiger Gate.\\c[Sui] With that brain of yours, Titi, I'm expecting a crystal-clear analysis.\\c[Titi] You can count on me.\\c",
+  "en": "[Titi] So I'm to find out what I can about Tiger Gate.\\c[Sui] With that brain of yours, Titi, I'm expecting a crystal-clear analysis.\\c[Titi] You can count on me.\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2311,7 +2311,7 @@
    7642
   ],
   "jp": "【リリーヌ】しかし、この部屋は‥‥。\\c【リリーヌ】よくザザンさまはこの\\b1エレメントの間\\b0へいらっしゃる。\\c【リリーヌ】何をなさっているのか‥‥。\\c【リリーヌ】いや、そんなことはどうでもいい。\\c【リリーヌ】私は、ザザンさまのために‥‥あの方のために、手足のように動くのだ。\\c【リリーヌ】それが、私の愛なのだから‥‥。\\c【リリーヌ】ザザンさま‥‥。\\c",
-  "en": "[Lilean] Still, this room...\\c[Lilean] Zazan-sama often comes here, to this \\b1Element Chamber\\b0.\\c[Lilean] What does he do in here...?\\c[Lilean] No. That doesn't matter.\\c[Lilean] For Zazan-sama's sake... for that man's sake, I will move like his own hands and feet.\\c[Lilean] For that is how I love him...\\c[Lilean] Zazan-sama...\\c",
+  "en": "[Lilean] Still, this room...\\c[Lilean] Zazan-sama often comes here, to this \\b1Element Chamber\\b0.\\c[Lilean] What does he do in here...?\\c[Lilean] No. That doesn't matter.\\c[Lilean] For Zazan-sama... for him, I will be his hands and feet.\\c[Lilean] For that is how I love him...\\c[Lilean] Zazan-sama...\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2452,7 +2452,7 @@
    7980
   ],
   "jp": "【スィー】私と、レイルルで行ってみることにするわ。\\c",
-  "en": "[Sui] I'll go with just Reilulu and me.\\c",
+  "en": "[Sui] It'll be just Reilulu and me.\\c",
   "max": null,
   "status": "done",
   "notes": ""

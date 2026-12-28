@@ -1326,7 +1326,7 @@
    6494
   ],
   "jp": "【ラーライラ】スィーさま！\\c【スィー】また、この服に助けられたわ‥‥。\\c【ラーライラ】おけがは？\\c【スィー】大丈夫‥‥みたい。\\c【ティティ】興味深かです！　兵士が放つビーム兵器を、はじき返しようなんて！\\c",
-  "en": "[Lalaila] Sui-sama!\\c[Sui] These clothes saved me again...\\c[Lalaila] Are you hurt?\\c[Sui] I'm okay... I think.\\c[Titi] Fascinatin'! It bounced the soldiers' beam weapons right back at 'em!\\c",
+  "en": "[Lalaila] Sui-sama!\\c[Sui] These clothes saved me again...\\c[Lalaila] Are you hurt?\\c[Sui] I'm okay... I think.\\c[Titi] Fascinatin'! It bounced the soldiers' beams right back at 'em!\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1482,7 +1482,7 @@
    6710
   ],
   "jp": "【ラーライラ】すみません‥‥。\\c【スィー】私たちは、虎牢関を開けるという目的があるのよ。まだ目的は達成されていないわ。\\c【ラーライラ】はい、そのとおりです。\\c【スィー】ちゅーは、それからよ。\\c【ラーライラ】‥‥‥‥。\\c【タツタ】なに固ぇこと言ってんだよ。敵は撤退、虎牢関は赤ん坊が昼寝するのにもってこいなくらい静かだぜ。\\c【ラーライラ】でも、油断は禁物です。リリーヌや兵士の言によれば‥‥。\\c【ティティ】ザザンが、こっちへ向かいよるらしいですね。\\c【スィー】その前に、何としても虎牢関を開けなくてはならないわ。\\c【タツタ】オイラも手伝うぜ。\\c",
-  "en": "[Lalaila] I am sorry...\\c[Sui] We have a goal, remember? Opening Tiger Gate. And we haven't reached it yet.\\c[Lalaila] Yes. You are quite right.\\c[Sui] Pats on the head come AFTER that.\\c[Lalaila] ...\\c[Tatsuta] Aw, don't be such a stick-in-the-mud. The enemy's run off, and Tiger Gate's so quiet, a baby could take a nap in it.\\c[Lalaila] Even so, we must not be careless. According to Lilean and the soldiers...\\c[Titi] Sounds like Zazan's headed this way.\\c[Sui] We have to get Tiger Gate open before he does, no matter what.\\c[Tatsuta] I'll help, too.\\c",
+  "en": "[Lalaila] I am sorry...\\c[Sui] We have a goal, remember? Opening Tiger Gate. And we haven't reached it yet.\\c[Lalaila] Yes. You are quite right.\\c[Sui] Pats on the head come AFTER that.\\c[Lalaila] ...\\c[Tatsuta] Aw, don't be such a stick-in-the-mud. The enemy's run off, and Tiger Gate's so quiet, a baby could take a nap in it.\\c[Lalaila] Even so, we must not be careless. According to Lilean and the soldiers...\\c[Titi] Sounds like Zazan's headed this way.\\c[Sui] We have to get Tiger Gate open before he gets here, no matter what.\\c[Tatsuta] I'll help, too.\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1635,7 +1635,7 @@
    7088
   ],
   "jp": "【兵士】なんだ、まだ何か用か。\\c【スィー】あの、何かさわがしいようですけど‥‥。\\c【兵士】ああ。どうやら賊が侵入したらしくてな‥‥リリーヌさまの召集が功を奏したらしい。\\c【スィー】召集‥‥。\\c【兵士】いま、ここには続々と各地の兵士が集まってきておる。何でも謀反人が、このかいわいにいるらしい。\\c【スィー】‥‥‥‥。\\c【兵士】何とシティ・ギルドを壊滅させた、凶悪なヤツらだ。ったく、どんな化け物なのやら‥‥。\\c【スィー】しっつれいね！‥‥っとっと、ほんっとに恐ろしいです。\\c【兵士】‥‥‥‥。\\c【他の兵士】たいちょーっ、早く来て下さい！\\c【兵士】わかった！　いいか、ガキのおしめでもかえて、とっとと寝てろ！\\c",
-  "en": "[Soldier] What is it? Is there something else?\\c[Sui] Um, there seems to be some kind of commotion...\\c[Soldier] Ah, yes. It seems some intruders got in... Looks like Lilean-sama's summons has paid off.\\c[Sui] Summons...?\\c[Soldier] Soldiers are gathering here from all over as we speak. Word is there are traitors in the area.\\c[Sui] ...\\c[Soldier] Vicious brutes. They wiped out the entire City Guild, if you can believe it. What kind of monsters could they be...?\\c[Sui] How RUDE! ...Oops. I mean, how perfectly dreadful.\\c[Soldier] ...\\c[Another Soldier] Captaaain! Come quick!\\c[Soldier] On my way! Now, you, go change that brat's diaper and get to bed!\\c",
+  "en": "[Soldier] What is it? Is there something else?\\c[Sui] Um, there seems to be some kind of commotion...\\c[Soldier] Ah, yes. It seems some intruders got in... Looks like Lilean-sama's emergency summons has paid off.\\c[Sui] Summons...?\\c[Soldier] Soldiers are gathering here from all over as we speak. Word is there are traitors in the area.\\c[Sui] ...\\c[Soldier] Vicious brutes. They wiped out the entire City Guild, if you can believe it. What kind of monsters could they be...?\\c[Sui] How RUDE! ...Oops. I mean, how perfectly dreadful.\\c[Soldier] ...\\c[Another Soldier] Captaaain! Come quick!\\c[Soldier] On my way! Now, you, go change that brat's diaper and get to bed!\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1799,7 +1799,7 @@
    7402
   ],
   "jp": "【ラーライラ】出入り口は‥‥どこでしょうか。\\c【スィー】うーん、わからないわ。タツタがいれば、わかったかもしれないけど‥‥。\\c",
-  "en": "[Lalaila] Where could... the way in and out be?\\c[Sui] Hmm, I don't know. Tatsuta might have known, if he were here...\\c",
+  "en": "[Lalaila] Where could the entrance be...?\\c[Sui] Hmm, I don't know. Tatsuta might have known, if he were here...\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1981,7 +1981,7 @@
    7914
   ],
   "jp": "【スィー】あはは‥‥あたしみたい。\\c【ティティ】スィーさん。もう。\\c【スィー】ティティの意見に賛同したんじゃない。言葉ではなく、ボディーラングウィッジでね。\\c【ティティ】そういや、宣教師さんにお食事さしあげよってから、何も食べとらんとですよ。\\c",
-  "en": "[Sui] Ahaha... I think it was me.\\c[Titi] Aw, Sui-san.\\c[Sui] I was just agreeing with you, Titi. Not in words. In body language.\\c[Titi] Come to think of it, we ain't had a bite since we gave all our food to that missionary.\\c",
+  "en": "[Sui] Ahaha... I think it was me.\\c[Titi] Aw, Sui-san.\\c[Sui] I was just agreeing with you, Titi. Not in words. In body language.\\c[Titi] Come to think of it, we ain't had a bite since we gave all our food to Mr. Missionary.\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1994,7 +1994,7 @@
    7926
   ],
   "jp": "【ラーライラ】スィーさま、緊張をもっと高めて下さい。\\c【スィー】そうは言っても、ライリー。\\c【ラーライラ】スィーさまは‥‥。\\c",
-  "en": "[Lalaila] Sui-sama, please stay more on edge.\\c[Sui] That's easy for you to say, Laily.\\c[Lalaila] Sui-sama, you are...\\c",
+  "en": "[Lalaila] Sui-sama, please try to stay alert.\\c[Sui] That's easy for you to say, Laily.\\c[Lalaila] Sui-sama, you are...\\c",
   "max": null,
   "status": "done",
   "notes": ""
