@@ -10,11 +10,20 @@ ending at 0x62C3C. Sectors are 2048 bytes from the start of `CD.IMG`. The index 
 grow and move inside `CD.IMG` (**guess** that nothing else hard-codes a sector; test with the identity and marker
 builds). The disc has room: `DUMMY.BIN` can shrink.
 
-## !SD! LZSS (verified: decoder disassembled at 0x8001D040; every `!SD!` file decompresses to its stated size)
+## Identity build (verified by `python -X utf8 tools/build.py --identity`)
+The build verifies the dump with `check_rom.check()`, then runs dumpsxiso and mkpsxiso 2.30 in a fresh
+directory under `work/`. The XML uses a relative `tree` path. The reference extraction in `work/disc` is
+independent of the build. `cdimg.pack` writes members in index order, pads each to 2048 bytes with
+`0x55` and regenerates every record in the EXE. The full raw track matches byte for byte (199,823 sectors).
+The cue refers to the renamed BIN. This proves the original layout. Testing changed LBAs still needs a marker build.
+
+## !SD! LZSS (verified by disassembly at 0x8001D040 and a byte-exact round trip of all 310 streams)
 `"!SD!"`, u32 output size, then flag bytes (LSB first, 1 = literal). Match = 2 bytes `lo, hi`:
 window position `lo | (hi & 3) << 8`, length `(hi >> 2) + 3`. Window 0x400 bytes, zero-filled, write position
-starts at 0x3BE. Used by `.SBN`, `.GTZ`, `.VMP`. The loader (0x8001C704) checks the magic and passes other data
-through unchanged (**guess** that a raw script would also load), so a compressor is optional.
+starts at 0x3BE. `sdlz.compress` reproduces 273 SBN, 9 GTZ and 28 VMP files. The encoder uses a 66-byte
+lookahead, picks the first longest match along a binary tree search path and pads to four bytes with zeros.
+The loader (0x8001C704) checks the magic and passes other data through unchanged (**guess** that a raw
+script would also load).
 
 ## Images (verified: 1150 images render with `tools/tim.py`)
 `.BGG .WIZ .EVC .CHG .64K .256 .STF`: 16-byte `TISP` header, then a standard TIM. `.GTZ` (compressed) and `.TIO`

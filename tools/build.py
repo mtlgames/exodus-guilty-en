@@ -1,0 +1,104 @@
+"""Build a PS1 disc from a verified dump. Until text insertion, the default is the identity test."""
+import argparse
+import hashlib
+import subprocess
+import tempfile
+from pathlib import Path
+
+import cdimg
+import check_rom
+import sdlz
+
+ROOT = check_rom.ROOT
+SOURCE = ROOT / "rom/Exodus Guilty (Japan).bin"
+OUTPUT = ROOT / "build/exodus_en.bin"
+
+
+def run_tool(stage, name, *args):
+    tools = list((ROOT / "tools/mkpsxiso").glob(f"*/{name}.exe"))
+    if len(tools) != 1:
+        raise SystemExit(f"Expected one {name}.exe under tools/mkpsxiso/. See AGENTS.md for setup.")
+    result = subprocess.run([tools[0], *args], cwd=stage, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+    if result.returncode:
+        raise SystemExit(f"{name} failed ({result.returncode})\n{result.stdout.decode(errors='replace')}")
+
+
+def members(exe, img):
+    compressed = 0
+    for _, name, sector, size in cdimg.entries(exe):
+        img.seek(sector * cdimg.SECTOR)
+        data = img.read(size)
+        if len(data) != size:
+            raise ValueError(f"{name}: short read from CD.IMG")
+        if data.startswith(sdlz.MAGIC):
+            rebuilt = sdlz.compress(sdlz.decompress(data))
+            if rebuilt != data:
+                raise ValueError(f"{name}: !SD! round trip changed compressed bytes")
+            data = rebuilt
+            compressed += 1
+        yield name, data
+    if compressed != 310:
+        raise ValueError(f"expected 310 !SD! streams, found {compressed}")
+    print(f"Recompressed {compressed} !SD! streams exactly.", flush=True)
+
+
+def rebuild_archive(tree):
+    exe_path = tree / cdimg.EXE.name
+    img_path = tree / cdimg.IMG.name
+    exe = bytearray(exe_path.read_bytes())
+    count = len(cdimg.entries(exe))
+    if count != 2087:
+        raise ValueError(f"expected 2087 CD.IMG entries, found {count}")
+    tmp = img_path.with_suffix(".new")
+    with img_path.open("rb") as src, tmp.open("wb") as dst:
+        cdimg.pack(exe, dst, members(exe, src))
+    tmp.replace(img_path)
+    exe_path.write_bytes(exe)
+    print(f"Rebuilt {count} CD.IMG members and the EXE index.", flush=True)
+
+
+def verify_image(original, rebuilt):
+    digest = hashlib.sha1()
+    offset = 0
+    with original.open("rb") as src, rebuilt.open("rb") as dst:
+        while True:
+            a, b = src.read(1024 * 1024), dst.read(1024 * 1024)
+            if a != b:
+                first = next((i for i, (x, y) in enumerate(zip(a, b)) if x != y), min(len(a), len(b)))
+                pos = offset + first
+                raise ValueError(f"disc differs at byte {pos:#x} (raw sector {pos // 2352})")
+            if not a:
+                break
+            digest.update(b)
+            offset += len(b)
+    return digest.hexdigest()
+
+
+def build():
+    check_rom.check()
+    work = ROOT / "work"
+    work.mkdir(exist_ok=True)
+    # A fresh tree avoids stale inputs and keeps work/disc pristine for extraction and debugging.
+    with tempfile.TemporaryDirectory(dir=work, prefix="build-") as folder:
+        stage = Path(folder)
+        print("Unpacking verified disc...", flush=True)
+        run_tool(stage, "dumpsxiso", "-x", "tree", "-s", "layout.xml", SOURCE.with_suffix(".cue"))
+        rebuild_archive(stage / "tree")
+        image = stage / OUTPUT.name
+        cue = image.with_suffix(".cue")
+        run_tool(stage, "mkpsxiso", "-y", "-o", image.name, "-c", cue.name, "layout.xml")
+        expected = [f'FILE "{image.name}" BINARY', "TRACK 01 MODE2/2352", "INDEX 01 00:00:00"]
+        if [line.strip() for line in cue.read_text(encoding="ascii").splitlines()] != expected:
+            raise ValueError("unexpected output cue sheet")
+        digest = verify_image(SOURCE, image)
+        OUTPUT.parent.mkdir(exist_ok=True)
+        image.replace(OUTPUT)
+        cue.replace(OUTPUT.with_suffix(".cue"))
+        print(f"{OUTPUT.relative_to(ROOT)}: byte-identical ({OUTPUT.stat().st_size} bytes, SHA-1 {digest})")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--identity", action="store_true", help="unpack, repack and compare all bytes (default)")
+    parser.parse_args()
+    build()

@@ -32,6 +32,17 @@ def entries(exe=None):
     return out
 
 
+def pack(exe, img, files):
+    """Write ordered (name, bytes) pairs to an empty stream and rebuild the EXE index in place."""
+    for (off, original, _, _), (name, data) in zip(entries(exe), files, strict=True):
+        if name != original:
+            raise ValueError(f"expected {original} at index offset {off:#x}, got {name}")
+        sector = img.tell() // SECTOR
+        struct.pack_into("<16sII", exe, off, name.encode("ascii"), sector, len(data))
+        img.write(data)
+        img.write(b"\x55" * (-len(data) % SECTOR))
+
+
 def main(argv):
     ents = entries()
     if argv[:1] == ["extract"]:
