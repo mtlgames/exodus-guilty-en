@@ -29,6 +29,7 @@ SPEC = ROOT / "gfx/text.tsv"
 SANS, SLANT, SERIF = "LiberationSans-Bold.ttf", "LiberationSans-BoldItalic.ttf", "LiberationSerif-Bold.ttf"
 CREDIT_X = 479  # the credits are centred here
 SAVE_POINTERS, SAVE_NAMES, SAVE_CELL = 0x68910, 59, (166, 16)
+SAVE_SEEN = 12  # rows of a cell that show: the Total Time strip covers the rest
 EXE_BASE = 0x80010000 - 0x800
 SCALE = 8
 
@@ -241,7 +242,9 @@ def places(name, data, lines):
         if not text:
             raise ValueError(f"place name {i} at {at:#x} has no English in script/EXE.json")
         cover = np.zeros((h, w))
-        place(cover, line_mask(text, SANS, 14, width=w - 6, stretch=1.5), w / 2, 1)
+        place(cover, line_mask(text, SANS, 12, width=w - 14, stretch=1.6), w / 2, -1)
+        if (cover[SAVE_SEEN:] > 0.1).any():
+            raise ValueError(f"{text!r} reaches under the save screen's Total Time strip")
         p.blend(cover, (8, 8, 0), (0, i * h))
     return p.save()
 
@@ -322,7 +325,8 @@ def keys(name, data, lines):
 
 
 def typed(name, data, lines):
-    """KANAFONT: what appears in the answer field. Cell = (second byte + 0x61) % 256, 7 to a row of 34x17."""
+    """KANAFONT: what appears in the answer field. Cell = (second byte + 0x61) % 256, 7 to a row of 34x17, of which the
+    patched game draws the left 26 pixels (tools/asm/patches.asm)."""
     p = Picture(data)
     p.solid = True
     exe = cdimg.EXE.read_bytes()
@@ -331,7 +335,7 @@ def typed(name, data, lines):
     cover = np.zeros((p.h, p.w))
     for i, cell in enumerate(markers.CELLS):
         n = (exe[0x68400 + 2 * cell + 1] + 0x61) & 0xFF
-        place(cover, line_mask(chr(65 + i), SANS, 18, stretch=1.7), 34 * (n % 7) + 17, 17 * (n // 7) - 1)
+        place(cover, line_mask(chr(65 + i), SANS, 18, stretch=1.5), 34 * (n % 7) + 13, 17 * (n // 7) - 1)
     p.blend(cover[:p.h], (0, 0, 0))
     return p.save()
 

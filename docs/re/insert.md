@@ -26,13 +26,17 @@ The memory card title is full-width (the BIOS browser reads Shift-JIS) and leave
 
 ## Code patches (`tools/asm/`)
 - "Tiger Gate": the fixed location copy at 0x80022EB0 took 7 bytes, now 12.
-- Password entry takes 8 letters (MOUNTAIN). Its buffer and sprite pointers moved into the EXE text blocks.
+- Password entry takes 8 letters (MOUNTAIN). Its buffer and sprite pointers moved into the EXE text blocks. The typed
+  letters are 26 pixels wide and apart (32 before), so eight fill the white field; `tools/pictures.py password` types it.
   Unused keyboard cells are blank, so the cursor skips them.
+- Letters take sprites from one pool (below), and English needs twice the letters of Japanese: `print_letter` only moves
+  the cursor for a space (it used to take a sprite), and the message log shows 6 rows instead of 8. A full log page now needs
+  249 of the about 271 sprites a scene leaves; before, its last letters went missing.
 - Movie captions: see below.
 
 ## Movie captions
 The player (0x80039950) uploads each 24-bit frame as 16-pixel strips through `LoadImage` at 0x80039744.
-`cap_draw` darkens a panel over the Japanese and prints the English into the strip, chosen by movie number and
+`cap_draw` fills a near-black panel over the Japanese (a merely shaded one left it readable) and prints the English into the strip, chosen by movie number and
 stream frame (0xCE8(gp)). The movie number is read from the file name after `sprintf` (0x800399D0).
 
 Code, font and text live in library functions that nothing calls or points at (`movie.CODE`, `movie.DEAD`,

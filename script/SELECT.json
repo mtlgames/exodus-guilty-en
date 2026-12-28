@@ -133,7 +133,7 @@
    332
   ],
   "jp": "現代編本編は終了　",
-  "en": "Present main: finished ",
+  "en": "Present main: finished. ",
   "max": null,
   "status": "done",
   "notes": ""
@@ -172,7 +172,7 @@
    400
   ],
   "jp": "現代編本編は未終了　",
-  "en": "Present main: not finished ",
+  "en": "Present main: not finished. ",
   "max": null,
   "status": "done",
   "notes": ""

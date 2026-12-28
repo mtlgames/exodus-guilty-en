@@ -1,7 +1,7 @@
 """Draw the built English the way the printer does, carrying the cursor from record to record.
 
-The dialogue and book printers keep their cursor until a clear (\\c, \\h) or a choice list, so a sentence built from
-several records (or a record without a page end) shares rows with the next one. walk() follows every branch of a
+The dialogue and book printers keep their cursor until a clear (\\c, \\h); a choice list does not clear the page. So a
+sentence built from several records (or a record without a page end) shares rows with the next one. walk() follows every branch of a
 script and reports each record that, on some path, splits a word, draws below the box, skips a row or passes the
 book's glyph limit.
 """
@@ -12,7 +12,6 @@ import wrap
 WIDTH = 50  # the printer wraps by itself after this column
 TOKEN = re.compile(r"\\(b[01]|i\d{1,2}|w\d{2}|\$\d{1,3}|[cnsh])|(.)", re.S)
 TEXT_OPS = {0x3B: "dialogue", 0x6F: "book"}
-CHOICE = 0x67
 FRESH = (0, 0, False, False, 0)  # row, column, last cell inked, the printer just wrapped by itself, glyphs on the page
 
 
@@ -78,8 +77,6 @@ def walk(script, strings):
                 state, _, bad = draw(state, strings[args[0][1]], box)
                 if bad:
                     found.setdefault(args[0][1], set()).update(bad)
-            elif op == CHOICE:
-                state = FRESH
             if op in (1, 5) and types == 2:  # jump, conditional jump
                 todo.append((script.code_start + 2 * args[0][1], box, state))
                 if op == 1:

@@ -34,6 +34,9 @@ at 0x801FC340 and 512 text records at 0x801EB140 are not the limiting pools. Use
 240 rendered characters per book page and 50 per line. The measured page fills rows one and ten
 and exercises all intervening rows. Split longer pages using \c. Check backlog scrolling in QA.
 
+When the pool is empty 0x80017E4C runs and the letter is silently dropped. The tours hook it, so any missing letter fails
+them. The message log's page is drawn by 0x8002B464-0x8002BAE4, row printer 0x8002B278, font 4.
+
 ## Control handling
 
 The dispatch table starts at 0x8001113C. \n advances one row, \c waits and clears, \h clears,

@@ -1,7 +1,7 @@
 """Play every captioned movie on the English disc and shoot the middle of each caption (debug/movie.lua).
 
 Usage (repo root, after tools/build.py): python -X utf8 tools/debug/movies.py [MOV.. ]
-Shots and one sheet per movie: work/qa/movie/<MOV>/, work/qa/movie/<MOV>.png.
+Shots: work/qa/movie/<MOV>/. One sheet per movie: work/qa/sheets/movie/<MOV>.png.
 """
 import pathlib
 import subprocess
@@ -13,7 +13,8 @@ sys.path.insert(0, str(ROOT / "tools"))
 import movie  # noqa: E402
 from skill import SKILL  # noqa: E402
 
-START, PER_FRAME = 724, 4.1  # game frame of the movie's first picture, game frames per movie frame
+SHEETS = ROOT / "work/qa/sheets/movie"
+START, PER_FRAME =724, 4.1  # game frame of the movie's first picture, game frames per movie frame
 
 
 def shoot(name):
@@ -30,10 +31,11 @@ def shoot(name):
     if log.returncode:
         raise SystemExit(f"{name}: {log.stdout}{log.stderr}")
     subprocess.run([sys.executable, "-X", "utf8", f"{SKILL}/scripts/sheet.py", str(out), "--cols", "2", "--div", "1",
-                    "--max", "8", "--out", str(out.parent / f"{name}.png")], cwd=ROOT, check=True)
+                    "--max", "8", "--out", str(SHEETS / f"{name}.png")], cwd=ROOT, check=True)
 
 
 if __name__ == "__main__":
     names = sys.argv[1:] or sorted({r[0] for r in movie.rows()})
+    SHEETS.mkdir(parents=True, exist_ok=True)
     with ThreadPoolExecutor(max_workers=6) as pool:
         list(pool.map(shoot, names))

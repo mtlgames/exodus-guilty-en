@@ -1,0 +1,2 @@
+# Strings no tour can show, for tools/qa_check.py: id, reason.
+EXE_02208	Unreachable: the pointer at 0x80092278 (gp+0xD34) has no reader in the program; an empty save slot shows the picture -NO DATA- instead.

@@ -2,6 +2,7 @@
 ; -equ PASSBUF / PASSSPR: free RAM inside the EXE's text blocks, both in 0x80010000-0x80017FFF.
 .psx
 .open EXE_IN, EXE_OUT, 0x8000F800
+PASSX equ 0xD6  ; password screen: x of the first typed letter
 
 ; "Tiger Gate": the location copy at 0x80022EB0 took 7 bytes (a 3-kanji name), English needs 11. The source
 ; string is 4-byte aligned after relocation, so copy three words.
@@ -52,9 +53,13 @@
 .org 0x800430B0
     slti    v0, v1, 0x10
 
-; 8 letter sprites, the row re-centred one cell further left (0xDC - 32)
+; 8 letter sprites of 26 pixels instead of 6 of 34 (32 apart): the row fills the white field, x 214 to 422
 .org 0x80042984
-    addiu   s2, zero, 0xBC
+    addiu   s2, zero, PASSX
+.org 0x800429CC
+    addiu   v0, zero, 26
+.org 0x800429F0
+    addiu   s2, s2, 26
 .org 0x80042988
     lui     v0, 0x8001
     addiu   s1, v0, PASSSPR & 0xFFFF
@@ -75,8 +80,31 @@
 .org 0x80042B10
     lui     v0, 0x8001
     addiu   s2, v0, PASSSPR & 0xFFFF
-.org 0x80042E28
-    addiu   a0, a0, 0xBC
+; the cursor behind the letters: a0 = bytes typed, 2 a letter (password_cursor is in captions.asm)
+.org 0x80042E24
+    sw      ra, 0x10(sp)
+    jal     password_cursor
+    sll     t0, a0, 4
+    lw      v1, 0xE3C(gp)
+    addiu   v0, zero, 0x2C
+    sh      a0, 8(v1)
+
+; Half-width letters: spaces take no sprite (print_letter is in captions.asm, where there is room).
+.org 0x8002A034
+    jal     print_letter
+
+; Message log: 6 rows instead of 8. The fullest 6 rows of the script take 249 sprites; the scene leaves 271 of the 280,
+; fewer with a long place label (tools/pictures.py, case "log").
+.org 0x8002B938
+    slti    v0, a3, 7
+.org 0x8002B94C
+    addiu   s1, a3, -6
+.org 0x8002B950
+    addiu   s2, zero, 6
+.org 0x8002BA14
+    addiu   s1, s1, 6
+.org 0x8002BA4C
+    addiu   s1, s1, -6
 
 .include "captions.asm"
 

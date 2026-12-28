@@ -33,6 +33,19 @@ complement; current script name at 0xFF0, background names at 0xFFC (**guess**);
 - The part's other resources (0x8003D508, 0x8002EBD4) are only loaded by the story dispatcher, not by the warp
   (**guess** that no screen needs them; compare B/C scenes against a real playthrough if something looks off).
 
+## Tours of the English disc
+
+`tools/qa_tour.py` runs them all and lists them in its header. Two ways to show a thing without playing to it, both **verified**:
+- `viewer.lua`, `stills.lua`: at the interpreter's loop head 0x80024228 the position is the word at gp+0x1090. Copy any
+  instruction to the start of the code and point there: the game's own handler runs it. Hooking the loop head, not the
+  function's entry, matters: one call runs many instructions.
+- Pictures and credits (0x50, 0x51, 0x57, 0x9E, 0x9F) need their own code in order (`NATIVE_FROM`/`NATIVE_TO`); copied singly they
+  end in "FILE NOT FOUND".
+
+Useful ops: 0x6E place label, 0x8E/0x8F hide/show label and compass (scripts hide them around book pages), 0x5D wait (any
+button can end it early, so shoot when it ends), 0x92 the number puzzle of B469. A choice (0x67) leaves the open page on screen.
+A card with 8 or more saves stops the Japanese disc as well.
+
 ## Marker tour
 
 `python -X utf8 tools/marker_check.py` builds, cold-boots the title and runs the probes

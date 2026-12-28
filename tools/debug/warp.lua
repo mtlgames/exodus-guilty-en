@@ -94,7 +94,7 @@ else
     poke(PART, row[1])
     local r = PCSX.getRegisters()
     r.GPR.n.a0 = NAME_BUF
-    if scene == PARENT or field then jumped, jump_frame = true, L.frame end
+    if scene == PARENT and not VIEW or field then jumped, jump_frame = true, L.frame end
     L.log("WARP " .. scene .. " frame " .. L.frame)
   end)
   -- The parent's first jump (to a020, after its opening talk) loads the scene instead: the name pointer in s0 and
@@ -107,6 +107,7 @@ else
     r.GPR.n.s0 = NAME_BUF
     local copy = r.GPR.n.sp % 0x200000 + 0x10
     for i = 0, #scene do poke(copy + i, mem(NAME_BUF + i)) end
+    VIEW_READY = true  -- viewer.lua: the next script loaded is the scene
     L.log("JUMP " .. scene .. " frame " .. L.frame)
   end)
   local next_index = tonumber(STRING)

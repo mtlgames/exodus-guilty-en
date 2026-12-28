@@ -949,7 +949,7 @@
    3588
   ],
   "jp": "【イイナ】だ、誰だ！？\\c",
-  "en": "[Ina] Wh-Who's there?!\\c",
+  "en": "[Ina] Wh-Who's there!?\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -962,7 +962,7 @@
    3602
   ],
   "jp": "【アイ】トレジャーハンター・アイと、その仲間たちでーす！\\c【カスミ】そりゃもうやったよ‥‥。\\c【イイナ】な、なんだきさまら‥‥衛兵！\\c【リリーヌ】衛兵なら、外でおねんねしてるわよ‥‥。\\c【イイナ】ばっ‥‥り、リリーヌ！？\\c【カスミ】王女さん、弾の代金はちーとばかし、高くつくぜ！\\c",
-  "en": "[Ai] Treasure hunter Ai and her merry band!\\c[Kasumi] We did that one already...\\c[Ina] Wh-Who the devil are you?! Guards!\\c[Lilean] If you mean the guards, they're outside, having a little nap...\\c[Ina] Wha... L-Lilean?!\\c[Kasumi] Hey, Princess! These bullets are gonna cost ya a pretty penny!\\c",
+  "en": "[Ai] Treasure hunter Ai and her merry band!\\c[Kasumi] We did that one already...\\c[Ina] Wh-Who the devil are you!? Guards!\\c[Lilean] If you mean the guards, they're outside, having a little nap...\\c[Ina] Wha... L-Lilean!?\\c[Kasumi] Hey, Princess! These bullets are gonna cost ya a pretty penny!\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -975,7 +975,7 @@
    3638
   ],
   "jp": "【イイナ】くそぉ、ザザンさまがもうすぐ到着するというのに！\\c【カスミ】うっせえな。\\c【イイナ】誰だ、きさまらは！\\c【カスミ】名のっただろ。トレジャーハンター・カスミと、しもじもの者だって。\\c【アイ】だーれがしもじも、よっ。\\c【イイナ】リリーヌ、き、きさまが手引きしたというわけか‥‥。\\c【スィー】リリーヌ‥‥なぜ？\\c【リリーヌ】‥‥‥‥。\\c【イイナ】フン、どうして助かったかはわからんが、王侯騎士団の名誉も誇りも無くなったらしいな。\\c【イイナ】きさまは、主にさからう反逆者だ。名誉を踏みにじる逆賊だ。誇りを捨て去ったメス犬だっ。\\c【カスミ】こいつ、さっきまで自分がなんて言ってたかきかせてやりてぇな。\\c【イイナ】だーまれっ！　リリーヌ、きさまはメス犬の分際で、この世界を征服する僕のやることのジャマをするなどと‥‥。\\c",
-  "en": "[Ina] Damn it! And just when Zazan-sama is about to arrive!\\c[Kasumi] Aw, pipe down.\\c[Ina] Who are you people?!\\c[Kasumi] We told you. Treasure hunter Kasumi and his lowly underlings.\\c[Ai] Who are you calling LOWLY?!\\c[Ina] Lilean, s-so you're the one who let them in...\\c[Sui] Lilean... Why?\\c[Lilean] ...\\c[Ina] Hmph. I don't know how you survived, but it seems you've lost every shred of honor and pride you had as one of the Royal Knights.\\c[Ina] You're a rebel who defies her own master! A traitor who tramples on honor! A bitch who's thrown away her pride!\\c[Kasumi] Man, I wish I could play him back what he was saying a minute ago.\\c[Ina] Si-lence! Lilean, how dare a bitch like you get in my way, when I am going to conquer this world...\\c",
+  "en": "[Ina] Damn it! And just when Zazan-sama is about to arrive!\\c[Kasumi] Aw, pipe down.\\c[Ina] Who are you people!?\\c[Kasumi] We told you. Treasure hunter Kasumi and his lowly underlings.\\c[Ai] Who are you calling LOWLY!?\\c[Ina] Lilean, s-so you're the one who let them in...\\c[Sui] Lilean... Why?\\c[Lilean] ...\\c[Ina] Hmph. I don't know how you survived, but it seems you've lost every shred of honor and pride you had as one of the Royal Knights.\\c[Ina] You're a rebel who defies her own master! A traitor who tramples on honor! A bitch who's thrown away her pride!\\c[Kasumi] Man, I wish I could play him back what he was saying a minute ago.\\c[Ina] Si-lence! Lilean, how dare a bitch like you get in my way, when I am going to conquer this world...\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1079,7 +1079,7 @@
    3790
   ],
   "jp": "【アイ】リリーヌさん、行っちゃったわよ。\\c【カスミ】あんだって！？\\c【アイ】迷惑をかけたわねって‥‥カスミが謝礼謝礼って言ってるあいだに。\\c",
-  "en": "[Ai] Lilean-san's gone, too, you know.\\c[Kasumi] Say WHAT?!\\c[Ai] She said she was sorry for the trouble... while you were busy going \"reward, reward, reward\".\\c",
+  "en": "[Ai] Lilean-san's gone, too, you know.\\c[Kasumi] Say WHAT!?\\c[Ai] She said she was sorry for the trouble... while you were busy going \"reward, reward, reward\".\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1680,7 +1680,7 @@
    5632
   ],
   "jp": "【兵士】なんだきさまら。\\c【兵士】ぬわにぃ～！？　ザザンさまに会わせろだ～！？\\c【兵士】おととい来てから、言ってみるのだな‥‥。\\c",
-  "en": "[Soldier] Who the heck are you?\\c[Soldier] Whaaaat?! You want us to let you see Zazan-sama?!\\c[Soldier] Come back yesterday and try asking again...\\c",
+  "en": "[Soldier] Who the heck are you?\\c[Soldier] Whaaaat!? You want us to let you see Zazan-sama!?\\c[Soldier] Come back yesterday and try asking again...\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1719,7 +1719,7 @@
    5846
   ],
   "jp": "【兵士】うぉっ、きさまはスィーとその一党だなっ。\\c【兵士】バカめ、いま城は厳戒態勢中なのだ。皆の者、出あえぃ！\\c【兵士】城には一歩も近づけさせんぞっ。バカめ！\\c【兵士】逃げる気かっ！　待てぃ！\\c",
-  "en": "[Soldier] Whoa! You're Sui and her gang!\\c[Soldier] You fools, the castle is on high alert! To arms, men! To arms!\\c[Soldier] You won't get one step closer to the castle! Fools!\\c[Soldier] Running away, are you?! Halt!\\c",
+  "en": "[Soldier] Whoa! You're Sui and her gang!\\c[Soldier] You fools, the castle is on high alert! To arms, men! To arms!\\c[Soldier] You won't get one step closer to the castle! Fools!\\c[Soldier] Running away, are you!? Halt!\\c",
   "max": null,
   "status": "done",
   "notes": ""

@@ -87,7 +87,7 @@ cap_draw:
     divu    zero, t0, t1
     mflo    s0                      ; s0 = first pixel column of the strip
 
-    ; darken the panel: columns max(x0, s0) .. min(x1, s0 + 16), rows y0 .. y1
+    ; fill the panel: columns max(x0, s0) .. min(x1, s0 + 16), rows y0 .. y1
     lhu     t4, 6(t3)
     lhu     t5, 8(t3)
     lbu     t6, 10(t3)
@@ -115,15 +115,12 @@ cap_draw:
     addu    t0, t0, t1
     addu    t0, t0, a1
     addu    t0, t0, t4              ; t0 = first byte of the panel
-    li      t9, 0x07070707
+    li      t4, 0x06060606          ; near black: a shaded picture still let the Japanese be read
 @@panelrow:
     move    t1, t0
     addu    t2, t0, t5
 @@panelword:
-    lw      t4, 0(t1)
     addiu   t1, t1, 4
-    srl     t4, t4, 5
-    and     t4, t4, t9
     bne     t1, t2, @@panelword
     sw      t4, -4(t1)
     addiu   t6, t6, 1
@@ -201,4 +198,24 @@ cap_draw:
 @@tail:
     j       0x8004BC64              ; LoadImage, returns to the caller of cap_draw
     nop
+
+; a0 = half-width letter, a1 = font record. A space only moves the cursor: it took one of the 280 sprites, and a
+; full message log ran out of them and lost its last lines.
+print_letter:
+    li      v0, ' '
+    beq     a0, v0, @@space
+    nop
+    j       0x80029928              ; the original printer
+    nop
+@@space:
+    j       0x80029AFC              ; advance half a cell, wrap at the box's width
+    move    a0, a1
+
+; a0 = bytes typed (2 a letter), t0 = 16 * a0. Returns a0 = the cursor's x on the password screen, 26 pixels a letter.
+password_cursor:
+    sll     t1, a0, 1
+    subu    t0, t0, t1
+    subu    a0, t0, a0
+    jr      ra
+    addiu   a0, a0, PASSX
 .endarea

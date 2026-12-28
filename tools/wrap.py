@@ -141,9 +141,10 @@ def fit(text, box):
         page = part.rstrip(" ") if box == "book" else part.strip(" ")
         split = split_page(page, box) if part else [""]
         out.append("\\c".join("\\n".join(layout(p)) for p in split))
-    # no \c at the end: the game prints another string on the same page, right after this one
+    # A string without a page end shares its page with the next one: a space at either end of an entry separates them.
     joined = " " if parts[-1].endswith(" ") else ""
-    return "\\c".join(out) + joined
+    before = " " if box == "dialogue" and parts[0].startswith(" ") else ""
+    return before + "\\c".join(out) + joined
 
 
 def pages(text, box):

@@ -21,11 +21,18 @@ WRITES = ROOT / "build/writes.txt"
 # RAM address: the original instructions tools/asm/*.asm replaces there (little-endian bytes).
 HOOKS = {
     0x80022EB0: "0000e48c0400e5840000c4ac0400c5a40600e480000000000600c4a0",  # location copy
-    0x80039744: "192f010c",                  # jal LoadImage (movie strips)
+    0x8002A034: "4aa6000c",                  # jal the half-width letter printer
+    0x8002B938: "0900e228",                  # message log rows: 8 and page steps
+    0x8002B94C: "f8fff124",
+    0x8002B950: "08001224",
+    0x8002BA14: "08003126",
+    0x8002BA4C: "f8ff3126",
+    0x80039744: "192f010c",                 # jal LoadImage (movie strips)
     0x800399D0: "1723010c",                  # jal sprintf (movie file name)
     0x8003A4EC: "1000a2af",                  # memory card title argument
     0x80042984: "dc0012241f80023c48415124",  # password screen from here to 0x80043310
-    0x800429F4: "0600622a",
+    0x800429CC: "22000224",
+    0x800429F0: "200052260600622a",
     0x80042A30: "1f80023c",
     0x80042A38: "48415024",
     0x80042A60: "0600222a",
@@ -33,7 +40,7 @@ HOOKS = {
     0x80042AA0: "48415024",
     0x80042AC4: "0600222a",
     0x80042B10: "1f80023c48415224",
-    0x80042E28: "dc008424",
+    0x80042E24: "00210400dc0084243c0e838f2c0002241000bfaf080064a4",
     0x80042EC4: "0b000324",
     0x80042ECC: "1f80023c384142240b004224",
     0x80042EEC: "1f80143c",

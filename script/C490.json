@@ -1235,7 +1235,7 @@
    5804
   ],
   "jp": "【兵士】なんだ、きさまらっ。\\c【兵士】もうすぐザザンさまが来られるんだっ、こんなところでウロウロしてるだけで、捕まえるぞ！\\c",
-  "en": "[Soldier] Who the heck are you people?!\\c[Soldier] Zazan-sama will be here any minute! Just for loitering around here, I'll haul you in!\\c",
+  "en": "[Soldier] Who the heck are you people!?\\c[Soldier] Zazan-sama will be here any minute! Just for loitering around here, I'll haul you in!\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1248,7 +1248,7 @@
    5882
   ],
   "jp": "【兵士】なんだ、きさまらっ。\\c【兵士】このあたりは非常警戒区域だっ。虎牢関は通せぬぞ。\\c【兵士】行った、行った！\\c",
-  "en": "[Soldier] Who the heck are you people?!\\c[Soldier] This whole area is on emergency alert! Nobody gets through Tiger Gate.\\c[Soldier] Move along, move along!\\c",
+  "en": "[Soldier] Who the heck are you people!?\\c[Soldier] This whole area is on emergency alert! Nobody gets through Tiger Gate.\\c[Soldier] Move along, move along!\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1274,7 +1274,7 @@
    6098
   ],
   "jp": "【兵士】し、信じられん！　なぜ虎牢関がまた‥‥。\\c【兵士】\\i31を持って隠れた、あの兵士は何をやっておったのだ！\\c",
-  "en": "[Soldier] I-I don't believe it! How did Tiger Gate get opened again...?\\c[Soldier] What was that soldier doing, the one who took the \\i31 and hid?!\\c",
+  "en": "[Soldier] I-I don't believe it! How did Tiger Gate get opened again...?\\c[Soldier] What was that soldier doing, the one who took the \\i31 and hid!?\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1300,7 +1300,7 @@
    6422
   ],
   "jp": "【リリーヌ】ウフフ、待ちわびたじゃないか。やけに遅かったねぇ。\\c【スィー】リリーヌ！\\c【リリーヌ】王侯騎士団の、リリーヌさまだよっ。ウフフ。\\c【スィー】（タツタが‥‥どうしよう！）\\c【リリーヌ】さぁて、もしも目が悪くなければ、この坊やのことをよーく見るのね。\\c【タツタ】ってぇな、はなしやがれ！\\c【リリーヌ】坊やを大切に思うなら、無条件で降伏なさい。\\c【ラーライラ】陳腐なセリフですね。\\c【リリーヌ】だったらこの陳腐な要求に、反論してみなよ、え？\\c【ラーライラ】‥‥‥‥。\\c【リリーヌ】スィー、特にきさまのその聖衣は、くせ者だからねぇ。\\c【スィー】‥‥‥‥。\\c【リリーヌ】ここで裸におなり。１分待ってあげる。\\c【スィー】そ、そんなこと、できるわけが‥‥。\\c【タツタ】めんぼくねぇ‥‥つかまっちまった。\\c【スィー】大丈夫よ、タツタ。助けてあげるわ。必ず。\\c【タツタ】ははは、期待しねぇで待ってるぜ‥‥それはそうと、みんな無事でなによりだったな。\\c【ラーライラ】タツタが、効果的に陽動をしてくれたからよ。\\c【タツタ】ラーライラ、少し話があんだけどよ。\\c【ラーライラ】こんなときに‥‥。\\c【リリーヌ】何をゴチャゴチャ話してるんだい。早く降伏を‥‥。\\c【タツタ】ウダウダうるせぇオバはんだな、１分待つんだろ。\\c【リリーヌ】お、オバはんって‥‥こ、このガキ！\\c【タツタ】おこっと、シワよるぜ。ザザンに嫌われるぜ、シワシワな女は嫌いってよ。\\c【リリーヌ】‥‥‥‥。\\c【タツタ】１分までまだあんだろ。ラーライラ、こんなときだから、きいてほしいんじゃねぇか。\\c【ラーライラ】‥‥いいわ。\\c【タツタ】おまえの目標っつーか、目的をきいて、オイラは素直に感心したぜ。その目的のためには犠牲もやむをえない。\\c【ラーライラ】な、何を言っているの。タツタ。\\c【タツタ】わかってんだろ。スィー、あんたならわかんだろ。\\c【スィー】‥‥‥‥。\\c【タツタ】せめて、妹のリリィをとむらってやりたかったがな‥‥しょうがねぇ。オイラがまねいた不始末だ。\\c【スィー】タツタ‥‥あなたを殺させはしないわ。\\c【タツタ】この人数みろよ。多勢に無勢、空から見たら真っ黒に見えるくらい人口密度高いぜ、このへんよ。\\c【スィー】タツタ‥‥。\\c【タツタ】しょうがねぇんだよ。スィーたちと行動しようと思ったときから、覚悟はしてた。いいんだ。\\c【リリーヌ】ウフフ、泣かせるじゃないのよさ。スィー、まさかこの坊やを見殺しになんか、しないわよねぇ。\\c【ラーライラ】スィーさま‥‥。\\c【リリーヌ】さあ、聖衣の武装解除をするんだよ。さっさとおし！\\c【スィー】（どうすれば‥‥どうすればいいの！？）\\c【リリーヌ】撃ち方用意！\\c【タツタ】バカ！　ラーライラ、さっさとスィーを連れて逃げやがれ！\\c【ラーライラ】だ、だって‥‥スィーさまは‥‥。\\c【タツタ】人情にほされんじゃねぇ。おまえたちは、もっと大きなことをするって、オイラに言ったじゃねぇか。\\c【タツタ】こんなとこで、そいつをドブにすてんのか！？\\c【ラーライラ】た、タツタ‥‥だって、私どうしたらいいの。\\c【タツタ】スィーを連れてさっさと逃げるんだよ！\\c【リリーヌ】タイムリミットよ。スィーを残して、全員お仕置きだよ！\\c",
-  "en": "[Lilean] Heh heh heh, I was growing tired of waiting. You certainly took your time.\\c[Sui] Lilean!\\c[Lilean] That's Lilean-sama of the Royal Knights to you! Heh heh heh.\\c[Sui] (Tatsuta... What do I do?!)\\c[Lilean] Now, then. If there's nothing wrong with your eyes, take a good, long look at this little boy.\\c[Tatsuta] Ow! Lemme go, dang it!\\c[Lilean] If the boy means anything to you, surrender. Unconditionally.\\c[Lalaila] What a hackneyed line.\\c[Lilean] Then let's hear you argue with my hackneyed demand. Well?\\c[Lalaila] ...\\c[Lilean] And you, Sui. That holy garment of yours is a nasty piece of work.\\c[Sui] ...\\c[Lilean] Disarm it, here and now. I'll give you one minute.\\c[Sui] I-I can't... There's no way I could do that...\\c[Tatsuta] I'm real sorry... They got me.\\c[Sui] It's okay, Tatsuta. I'll save you. I promise.\\c[Tatsuta] Hahaha, I won't hold my breath... Anyhow, I'm just glad you're all in one piece.\\c[Lalaila] That is because you made such an effective diversion, Tatsuta.\\c[Tatsuta] Lalaila, there's somethin' I wanna talk to ya about.\\c[Lalaila] At a time like this...?\\c[Lilean] What are you jabbering about over there? Hurry up and surren--\\c[Tatsuta] Quit your yappin', ya old hag. Ya said one minute, didn't ya?\\c[Lilean] O-Old hag...?! Why, you little brat!\\c[Tatsuta] Get mad and you'll get wrinkles. Zazan'll hate ya. I hear he can't stand a wrinkly woman.\\c[Lilean] ...\\c[Tatsuta] We still got time left on that minute, right? Lalaila, it's 'cause it's a time like this that I want ya to hear me out.\\c[Lalaila] ...All right.\\c[Tatsuta] When I heard about your goal, or your mission, or whatever ya call it, I was honestly impressed. For somethin' like that, there's gonna be sacrifices.\\c[Lalaila] Wh-What are you saying, Tatsuta?\\c[Tatsuta] You know what I'm sayin'. Sui, you get it, don't ya?\\c[Sui] ...\\c[Tatsuta] I just wish I coulda given my sister Lily a proper goodbye... Oh, well. This is my own mess.\\c[Sui] Tatsuta... I won't let them kill you.\\c[Tatsuta] Look how many of 'em there are. We're way outnumbered. It's so packed around here, it'd look solid black from up in the sky.\\c[Sui] Tatsuta...\\c[Tatsuta] That's just how it goes. I was ready for this from the minute I decided to stick with you guys, Sui. It's okay.\\c[Lilean] Heh heh heh, how touching. Sui, surely you wouldn't leave this poor boy to die, now would you?\\c[Lalaila] Sui-sama...\\c[Lilean] Come, now, disarm that holy garment. Be quick about it!\\c[Sui] (What do I do...? What am I supposed to do?!)\\c[Lilean] Take aim!\\c[Tatsuta] Stupid! Lalaila, grab Sui and get outta here, quick!\\c[Lalaila] B-But... Sui-sama is...\\c[Tatsuta] Don't go gettin' all softhearted! You're the ones who told me you're gonna do somethin' way bigger than this!\\c[Tatsuta] You gonna throw that in the gutter in a place like this?!\\c[Lalaila] T-Tatsuta... But what am I supposed to do?\\c[Tatsuta] Take Sui and run for it, right now!\\c[Lilean] Time's up. Leave Sui, and punish all the rest of them!\\c",
+  "en": "[Lilean] Heh heh heh, I was growing tired of waiting. You certainly took your time.\\c[Sui] Lilean!\\c[Lilean] That's Lilean-sama of the Royal Knights to you! Heh heh heh.\\c[Sui] (Tatsuta... What do I do!?)\\c[Lilean] Now, then. If there's nothing wrong with your eyes, take a good, long look at this little boy.\\c[Tatsuta] Ow! Lemme go, dang it!\\c[Lilean] If the boy means anything to you, surrender. Unconditionally.\\c[Lalaila] What a hackneyed line.\\c[Lilean] Then let's hear you argue with my hackneyed demand. Well?\\c[Lalaila] ...\\c[Lilean] And you, Sui. That holy garment of yours is a nasty piece of work.\\c[Sui] ...\\c[Lilean] Disarm it, here and now. I'll give you one minute.\\c[Sui] I-I can't... There's no way I could do that...\\c[Tatsuta] I'm real sorry... They got me.\\c[Sui] It's okay, Tatsuta. I'll save you. I promise.\\c[Tatsuta] Hahaha, I won't hold my breath... Anyhow, I'm just glad you're all in one piece.\\c[Lalaila] That is because you made such an effective diversion, Tatsuta.\\c[Tatsuta] Lalaila, there's somethin' I wanna talk to ya about.\\c[Lalaila] At a time like this...?\\c[Lilean] What are you jabbering about over there? Hurry up and surren--\\c[Tatsuta] Quit your yappin', ya old hag. Ya said one minute, didn't ya?\\c[Lilean] O-Old hag...!? Why, you little brat!\\c[Tatsuta] Get mad and you'll get wrinkles. Zazan'll hate ya. I hear he can't stand a wrinkly woman.\\c[Lilean] ...\\c[Tatsuta] We still got time left on that minute, right? Lalaila, it's 'cause it's a time like this that I want ya to hear me out.\\c[Lalaila] ...All right.\\c[Tatsuta] When I heard about your goal, or your mission, or whatever ya call it, I was honestly impressed. For somethin' like that, there's gonna be sacrifices.\\c[Lalaila] Wh-What are you saying, Tatsuta?\\c[Tatsuta] You know what I'm sayin'. Sui, you get it, don't ya?\\c[Sui] ...\\c[Tatsuta] I just wish I coulda given my sister Lily a proper goodbye... Oh, well. This is my own mess.\\c[Sui] Tatsuta... I won't let them kill you.\\c[Tatsuta] Look how many of 'em there are. We're way outnumbered. It's so packed around here, it'd look solid black from up in the sky.\\c[Sui] Tatsuta...\\c[Tatsuta] That's just how it goes. I was ready for this from the minute I decided to stick with you guys, Sui. It's okay.\\c[Lilean] Heh heh heh, how touching. Sui, surely you wouldn't leave this poor boy to die, now would you?\\c[Lalaila] Sui-sama...\\c[Lilean] Come, now, disarm that holy garment. Be quick about it!\\c[Sui] (What do I do...? What am I supposed to do!?)\\c[Lilean] Take aim!\\c[Tatsuta] Stupid! Lalaila, grab Sui and get outta here, quick!\\c[Lalaila] B-But... Sui-sama is...\\c[Tatsuta] Don't go gettin' all softhearted! You're the ones who told me you're gonna do somethin' way bigger than this!\\c[Tatsuta] You gonna throw that in the gutter in a place like this!?\\c[Lalaila] T-Tatsuta... But what am I supposed to do?\\c[Tatsuta] Take Sui and run for it, right now!\\c[Lilean] Time's up. Leave Sui, and punish all the rest of them!\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1313,7 +1313,7 @@
    6486
   ],
   "jp": "【リリーヌ】ば、バカな‥‥無傷だと！\\c",
-  "en": "[Lilean] Th-That's absurd... Not a scratch?!\\c",
+  "en": "[Lilean] Th-That's absurd... Not a scratch!?\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1352,7 +1352,7 @@
    6526
   ],
   "jp": "【リリーヌ】どうだっ！\\c【リリーヌ】フン、身体がバラバラになったところで、\\i30さえ無事なら、ザザンさまは‥‥。\\c【リリーヌ】な、なんだと！！？\\c",
-  "en": "[Lilean] How's that?!\\c[Lilean] Hmph. You can be blown to pieces, for all I care. As long as the \\i30 is safe, Zazan-sama will...\\c[Lilean] Wh-WHAT?!\\c",
+  "en": "[Lilean] How's that!?\\c[Lilean] Hmph. You can be blown to pieces, for all I care. As long as the \\i30 is safe, Zazan-sama will...\\c[Lilean] Wh-WHAT!?\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1365,7 +1365,7 @@
    6548
   ],
   "jp": "【リリーヌ】私の‥‥電撃ウィップの直撃を受けて‥‥まさか！？\\c【兵士】リリーヌさまの攻撃をうけて、傷一つないぞ！\\c【兵士】あれが、王家の力なのかっ。\\c【兵士】て、撤退っ、撤退だーっ！\\c",
-  "en": "[Lilean] A direct hit... from my Shock Whip... It can't be!\\c[Soldier] Lilean-sama's attack didn't leave a scratch on her!\\c[Soldier] Is that the power of the royal family?!\\c[Soldier] R-Retreat! Retreeeat!\\c",
+  "en": "[Lilean] A direct hit... from my Shock Whip... It can't be!\\c[Soldier] Lilean-sama's attack didn't leave a scratch on her!\\c[Soldier] Is that the power of the royal family!?\\c[Soldier] R-Retreat! Retreeeat!\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1443,7 +1443,7 @@
    6678
   ],
   "jp": "チュッ。\\c【タツタ】ら、ラーライラ‥‥？\\c【スィー】ライリー‥‥自分からキスなんて。わは。\\c【ラーライラ】タツタ。あなたは私や、スィーさま、ティティ、レイルル、みんなを助けようと必死にがんばってくれたわ。\\c【タツタ】ああ、だけど‥‥。\\c【ラーライラ】ううん、その気持ちが大切なの‥‥結果ではなく、その過程が大切なのよ。素敵だったわ。\\c【タツタ】ほ、ホントかい？\\c【ラーライラ】ええ。殿方にときめいたのは、久しぶりのことよ。\\c【タツタ】久しぶりぃ？　じゃあ最初は？\\c【ラーライラ】父親。\\c【タツタ】っしゃあ。オイラのこと、好きになってくれるかい？\\c【ラーライラ】ええ。好きよ。\\c【タツタ】キスしていい？\\c【ラーライラ】こら。\\c【タツタ】へへっ、よかったぜ。ラーライラに、あきれられたかと思ってたしよ。\\c【ラーライラ】そんなこと‥‥一生懸命な人は好きだわ。\\c【タツタ】ラーライラ‥‥。\\c",
-  "en": "Pat, pat.\\c[Tatsuta] L-Lalaila...?\\c[Sui] Laily... patting someone on the head, all on her own. Wow.\\c[Lalaila] Tatsuta. You tried so desperately to save us all. Me, Sui-sama, Titi, and Reilulu.\\c[Tatsuta] Yeah, but...\\c[Lalaila] No. It is the feeling that matters... Not the result, but how you got there. You were splendid.\\c[Tatsuta] R-Really?\\c[Lalaila] Yes. It has been a long time since a gentleman impressed me so.\\c[Tatsuta] A long time?! Then who was the first?\\c[Lalaila] My father.\\c[Tatsuta] All riiight! So, d'ya think you could like me?\\c[Lalaila] Yes. I do like you.\\c[Tatsuta] Can I hold your hand?\\c[Lalaila] Now, now.\\c[Tatsuta] Heheh, what a relief. I was scared you'd given up on me, Lalaila.\\c[Lalaila] Never... I like people who try their hardest.\\c[Tatsuta] Lalaila...\\c",
+  "en": "Pat, pat.\\c[Tatsuta] L-Lalaila...?\\c[Sui] Laily... patting someone on the head, all on her own. Wow.\\c[Lalaila] Tatsuta. You tried so desperately to save us all. Me, Sui-sama, Titi, and Reilulu.\\c[Tatsuta] Yeah, but...\\c[Lalaila] No. It is the feeling that matters... Not the result, but how you got there. You were splendid.\\c[Tatsuta] R-Really?\\c[Lalaila] Yes. It has been a long time since a gentleman impressed me so.\\c[Tatsuta] A long time!? Then who was the first?\\c[Lalaila] My father.\\c[Tatsuta] All riiight! So, d'ya think you could like me?\\c[Lalaila] Yes. I do like you.\\c[Tatsuta] Can I hold your hand?\\c[Lalaila] Now, now.\\c[Tatsuta] Heheh, what a relief. I was scared you'd given up on me, Lalaila.\\c[Lalaila] Never... I like people who try their hardest.\\c[Tatsuta] Lalaila...\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1560,7 +1560,7 @@
    7016
   ],
   "jp": "【兵士】くぉらっ、何をしとるかっ。\\c【タツタ】息してるんだよ、けっ。\\c【兵士】あぁ？　何か言ったか、ガキんちょが。\\c",
-  "en": "[Soldier] Hey, you! What do you think you're doing?!\\c[Tatsuta] Breathin'. Tch.\\c[Soldier] Huh? You say something, pipsqueak?\\c",
+  "en": "[Soldier] Hey, you! What do you think you're doing!?\\c[Tatsuta] Breathin'. Tch.\\c[Soldier] Huh? You say something, pipsqueak?\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1890,7 +1890,7 @@
    7838
   ],
   "jp": "【ラーライラ】こ、これは‥‥‥‥。\\c【スィー】ちょっと、ティティ。\\c【ティティ】はあ。\\c【スィー】これの、ど・こ・が、関所なのよっ。\\c【ティティ】はあ。\\c【ラーライラ】ほとんど、要塞ですね。\\c【ティティ】私はマップ情報そのまま伝えようだけで‥‥クスン。\\c【スィー】どうやって開ければいいの‥‥。\\c【ラーライラ】かなりむつかしそうですね。\\c",
-  "en": "[Lalaila] Th-This is...\\c[Sui] Hey, Titi.\\c[Titi] Yeah?\\c[Sui] WHAT part of this is a CHECKPOINT?!\\c[Titi] Uh...\\c[Lalaila] It is practically a fortress.\\c[Titi] I only told y'all what the map said... Sniffle.\\c[Sui] How are we supposed to open it...?\\c[Lalaila] It looks to be quite difficult.\\c",
+  "en": "[Lalaila] Th-This is...\\c[Sui] Hey, Titi.\\c[Titi] Yeah?\\c[Sui] WHAT part of this is a CHECKPOINT!?\\c[Titi] Uh...\\c[Lalaila] It is practically a fortress.\\c[Titi] I only told y'all what the map said... Sniffle.\\c[Sui] How are we supposed to open it...?\\c[Lalaila] It looks to be quite difficult.\\c",
   "max": null,
   "status": "done",
   "notes": ""

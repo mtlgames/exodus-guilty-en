@@ -977,7 +977,7 @@
    2788
   ],
   "jp": "【警備員コスナー】こりゃっ、何をやってるのだ。\\c【警備員コスナー】なに？　発掘現場？\\c【警備員コスナー】まったく逆の方向なのだ。居住エリア内で\\b1方向キー右\\b0を押せばいいのだ。\\c【警備員コスナー】えっ\\b1方向キー右\\b0って何のことかって？\\c【警備員コスナー】君は知らなくていいのだ。\\c【警備員コスナー】さあさあ、ここは危険だから、あまり長居してはいけないのだ。\\c",
-  "en": "[Security Guard Costner] Hey! What are you doing, yes sir?\\c[Security Guard Costner] Eh? The excavation site?\\c[Security Guard Costner] It is in the exact opposite direction. When you are in the residential area, just press \\b1Right on the D-pad\\b0, yes sir!\\c[Security Guard Costner] Hm? What do I mean by \"\\b1Right on the D-pad\\b0\"?\\c[Security Guard Costner] You do not need to know, yes sir!\\c[Security Guard Costner] Now, now, it is dangerous here, so do not stay too long, yes sir!\\c",
+  "en": "[Security Guard Costner] Hey! What are you doing, yes sir?\\c[Security Guard Costner] Eh? The excavation site?\\c[Security Guard Costner] It is in the opposite direction. When you are in the residential area, press \\b1Right on the D-pad\\b0, yes sir!\\c[Security Guard Costner] Hm? What do I mean by \"\\b1Right on the D-pad\\b0\"?\\c[Security Guard Costner] You do not need to know, yes sir!\\c[Security Guard Costner] Now, now, it is dangerous here, so do not stay too long, yes sir!\\c",
   "max": null,
   "status": "done",
   "notes": ""

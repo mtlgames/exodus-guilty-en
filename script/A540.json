@@ -521,7 +521,7 @@
    3212
   ],
   "jp": "【アーレス】‥‥なんだ、この神殿は。\\c【ディー】く、空中に浮いてやがる！\\c【アーレス】これが‥‥風の神殿か。\\c【ディー】アーレス、大丈夫なのか。こんなとこに住む神官と戦って。\\c【アーレス】‥‥わからん。\\c",
-  "en": "[Ales] ...What is this temple?\\c[Di] I-It's floatin' in midair!\\c[Ales] So this is... the temple of wind.\\c[Di] Ales, are ya sure about this? Fightin' a priestess who lives in a place like that?\\c[Ales] ...I don't know.\\c",
+  "en": "[Ales] ...What is this temple?\\c[Di] I-It's floatin' in midair!\\c[Ales] So this is... the Temple of Wind.\\c[Di] Ales, are ya sure about this? Fightin' a priestess who lives in a place like that?\\c[Ales] ...I don't know.\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -833,7 +833,7 @@
    3644
   ],
   "jp": "【アクア】見事であった。アーレス、おぬしの勝ちじゃ。\\c【アーレス】偶然だ。ウィンディの言うとおり、奇襲で偶然勝っただけだ。\\c【アクア】アーレス‥‥わしはおぬしの力を過小評価しておった。おぬしは、わしらには考えもおよばぬほどの力があるのやもしれぬ。\\c【アーレス】それは過大評価かもしれんな。\\c【アクア】母なる心に出会う資格があるのは、おぬしだけやもしれぬ。\\c【アーレス】‥‥だといいがな。\\c【アクア】フレアは、どうじゃ。\\c【アーレス】まずい。\\c【アクア】フレイム＝タンへつれていくのじゃ。\\c【アーレス】炎の神殿‥‥？\\c【アクア】うむ。風の神殿より北へ歩けば、そう遠くない。わしの力をいま、フレアにそそぎこんでおるが、限界もある。\\c【アーレス】神殿へ行けば‥‥。\\c【アクア】うむ。フレアは神殿から大いなる力を得ておる。生命力の源じゃ。\\c",
-  "en": "[Aqua] That was splendid. Ales, my boy, the victory is yours.\\c[Ales] It was luck. Windy's right. It was a surprise attack, and I got lucky.\\c[Aqua] Ales... I underestimated your strength. It may be that you have a power in you greater than any of us could imagine.\\c[Ales] Now you may be overestimating me.\\c[Aqua] It may be that you are the only one with the right to meet the Mother Heart.\\c[Ales] ...I hope so.\\c[Aqua] How is Flare?\\c[Ales] Not good.\\c[Aqua] Take her to Flame Tongue.\\c[Ales] The temple of fire...?\\c[Aqua] Mm. Walk north from the temple of wind. It isn't so far. I'm pouring my power into Flare now, but there's a limit to it.\\c[Ales] If I get her to the temple...\\c[Aqua] Mm. Flare draws great power from that temple. It's the source of her life.\\c",
+  "en": "[Aqua] That was splendid. Ales, my boy, the victory is yours.\\c[Ales] It was luck. Windy's right. It was a surprise attack, and I got lucky.\\c[Aqua] Ales... I underestimated your strength. It may be that you have a power in you greater than any of us could imagine.\\c[Ales] Now you may be overestimating me.\\c[Aqua] It may be that you are the only one with the right to meet the Mother Heart.\\c[Ales] ...I hope so.\\c[Aqua] How is Flare?\\c[Ales] Not good.\\c[Aqua] Take her to Flame Tongue.\\c[Ales] The Temple of Flame...?\\c[Aqua] Mm. Walk north from the Temple of Wind. It isn't so far. I'm pouring my power into Flare now, but there's a limit to it.\\c[Ales] If I get her to the temple...\\c[Aqua] Mm. Flare draws great power from that temple. It's the source of her life.\\c",
   "max": null,
   "status": "done",
   "notes": ""

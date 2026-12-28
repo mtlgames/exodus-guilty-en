@@ -6,7 +6,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 `tools/skillrun.py NAME.py ...` runs any skill script from any shell.
 - Setup:    `python -X utf8 tools/doctor_check.py` (phase-0 check: doctor, guard, smoke of the original disc)
 - Build:    `python -X utf8 tools/build.py` -> build/exodus_en.bin + .cue (English; `tools/insert.py`, `tools/movie.py`, `tools/asm/`). `--identity` checks the unedited rebuild against the dump.
-- Insert:   `python -X utf8 tools/insert_check.py` (phase 7: build, compare with the original, check, polish, graphics, smoke); `tools/screens.py` (menu shots), `tools/debug/movies.py` (caption shots)
+- Insert:   `python -X utf8 tools/insert_check.py` (phase 7: build, compare with the original, check, polish, graphics, smoke)
+- QA:       `python -X utf8 tools/qa_tour.py [STEP ..]` shows every string, menu, picture, movie caption and scene of the built disc (~25 min, unchanged scripts skipped; its header has the steps and the review commands); `python -X utf8 tools/qa_check.py` is the phase-8 check. After a text edit: build, `qa_tour.py`, review the changed sheets, `qa_check.py`.
 - Markers:  `python -X utf8 tools/marker_check.py` builds with `--markers`, boots and measures all groups (`docs/boxes.tsv`, `work/qa/boxes/`).
 - Extract:  `python -X utf8 tools/extract.py --check` verifies script/ against the original disc. Use `--out work/redump` without `--check` for a fresh copy.
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)

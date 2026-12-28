@@ -1480,7 +1480,7 @@
    6338
   ],
   "jp": "【兵士】やはりどこから見ても、リリーヌどのに‥‥。\\c【兵士】ぼ、亡霊なのか！\\c",
-  "en": "[Soldier] No matter how you look at it, that's Lilean-dono...\\c[Soldier] I-Is it a ghost?!\\c",
+  "en": "[Soldier] No matter how you look at it, that's Lilean-dono...\\c[Soldier] I-Is it a ghost!?\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1493,7 +1493,7 @@
    6402
   ],
   "jp": "【兵士】くおらっ、おまえたち‥‥ん？\\c【兵士】こ、これはこれは、王侯騎士団のリリーヌどの‥‥ん？\\c【兵士】よく考えたら、リリーヌどのは死罪となったではないか。\\c【兵士】リリーヌどのは、スィーらを逃した罪で、ザザンさまに処刑されたという話だしな。\\c【兵士】しかし、あの軽薄なイイナが、監視塔でスィーを捕らえるとは‥‥世も末だ。\\c【兵士】つまり、おまえがリリーヌどのである可能性はほとんどない。\\c【兵士】フン、その肌を露出した服といい、おっきくてふくよかな胸といい、充実したヒップといい‥‥うふっ。\\c【兵士】もしもおまえがリリーヌどのというなら、亡霊以外にないだろうな、はっはっは。\\c【兵士】ま、まさか、亡霊！？\\c",
-  "en": "[Soldier] Hey, you there! What are you... Hm?\\c[Soldier] W-Well, well, if it isn't Lilean-dono of the Royal Knights... Hm?\\c[Soldier] Come to think of it, wasn't Lilean-dono condemned to death?\\c[Soldier] They say Zazan-sama executed her for the crime of letting Sui and the others escape.\\c[Soldier] Still, to think that flighty Ina would be the one to catch Sui, at the watchtower... What is the world coming to?\\c[Soldier] In other words, there's next to no chance that you are Lilean-dono.\\c[Soldier] Hmph. That skin-baring outfit, that big, bountiful chest, those well-rounded hips... Heh heh.\\c[Soldier] If you say you're Lilean-dono, then you could only be a ghost! Ha ha ha.\\c[Soldier] D-Don't tell me... a ghost?!\\c",
+  "en": "[Soldier] Hey, you there! What are you... Hm?\\c[Soldier] W-Well, well, if it isn't Lilean-dono of the Royal Knights... Hm?\\c[Soldier] Come to think of it, wasn't Lilean-dono condemned to death?\\c[Soldier] They say Zazan-sama executed her for the crime of letting Sui and the others escape.\\c[Soldier] Still, to think that flighty Ina would be the one to catch Sui, at the watchtower... What is the world coming to?\\c[Soldier] In other words, there's next to no chance that you are Lilean-dono.\\c[Soldier] Hmph. That skin-baring outfit, that big, bountiful chest, those well-rounded hips... Heh heh.\\c[Soldier] If you say you're Lilean-dono, then you could only be a ghost! Ha ha ha.\\c[Soldier] D-Don't tell me... a ghost!?\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1519,7 +1519,7 @@
    6530
   ],
   "jp": "【兵士】何だか、急にアイツ、隠れ場所を変えるなんて言いやがって‥‥。\\c【兵士】小動物にすぐに見つけられるとか、何とか‥‥何のことやら。\\c【兵士】ったく、最近ノイローゼじゃ‥‥\\sぬぉっ！\\c【兵士】しょ、小動物！\\c【兵士】‥‥フッ、まさかな。\\c",
-  "en": "[Soldier] Out of nowhere, he goes and says he's changing his hiding place...\\c[Soldier] Says some little animal finds him right away, or something... I have no idea what he's on about.\\c[Soldier] Honestly, I think his nerves are going lately...\\sWhoa!\\c[Soldier] A l-little animal!\\c[Soldier] ...Heh. Nah, couldn't be.\\c",
+  "en": "[Soldier] Out of nowhere, he goes and says he's changing his hiding place...\\c[Soldier] Says some little animal finds him right away, or something... I have no idea what he's on about.\\c[Soldier] Honestly, I think his nerves are going lately...\\s Whoa!\\c[Soldier] A l-little animal!\\c[Soldier] ...Heh. Nah, couldn't be.\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1558,7 +1558,7 @@
    6650
   ],
   "jp": "【兵士】関所はもう重要な場所じゃなくなっちまったんだよな‥‥。\\c【兵士】虎牢関こそ、最重要関所である、かぁ‥‥。\\c【兵士】しかしなぁ、\\b1あんなところ\\b0に部下を隠れさせるかぁ、普通？\\c【兵士】寒いし、さびしいし‥‥まったく、\\b1あんな洞窟内\\b0によ。\\c【兵士】\\b1見晴らしがいい\\b0のが、唯一の救いだけどな‥‥。\\c【兵士】確かに、この隣の王家の部屋に、\\i32をかくしておいて、みつかっちまったよ‥‥。\\c【兵士】だからといって、なぁ‥‥\\sぬぉぉっ！\\c【兵士】なんだ、動物か‥‥ふう。\\c【兵士】最近、独り言、多いよな‥‥気をつけないと。\\c",
-  "en": "[Soldier] So the checkpoint isn't an important post anymore...\\c[Soldier] \"Tiger Gate is the most vital checkpoint of all,\" huh...?\\c[Soldier] Still, who makes his men hide in \\b1a place like that\\b0?\\c[Soldier] It's cold, it's lonely... I mean, really, \\b1inside a cave like that\\b0.\\c[Soldier] The \\b1good view\\b0 is its only saving grace...\\c[Soldier] Sure, I hid the \\i32 in the royal room next door here, and somebody found it...\\c[Soldier] But even so, that's just...\\sWhoooa!\\c[Soldier] Oh, just an animal... Phew.\\c[Soldier] I've been talking to myself a lot lately... Better watch that.\\c",
+  "en": "[Soldier] So the checkpoint isn't an important post anymore...\\c[Soldier] \"Tiger Gate is the most vital checkpoint of all,\" huh...?\\c[Soldier] Still, who makes his men hide in \\b1a place like that\\b0?\\c[Soldier] It's cold, it's lonely... I mean, really, \\b1inside a cave like that\\b0.\\c[Soldier] The \\b1good view\\b0 is its only saving grace...\\c[Soldier] Sure, I hid the \\i32 in the royal room next door here, and somebody found it...\\c[Soldier] But even so, that's just...\\s Whoooa!\\c[Soldier] Oh, just an animal... Phew.\\c[Soldier] I've been talking to myself a lot lately... Better watch that.\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1818,7 +1818,7 @@
    7434
   ],
   "jp": "にゅっ。\\c【スィー】あっっふーーーん。\\c【兵士Ａ】食い物屋なら、こっちじゃないぞ。\\c【兵士Ｂ】んだ。\\c【スィー】だーれが食い物を探してるのっ！\\c【兵士Ａ】なんか、今日は人通りが多いな。\\c【兵士Ｂ】たまたまだろう。\\c",
-  "en": "Pop!\\c[Sui] Ta-daaaaaa!\\c[Soldier A] If you're looking for the food stalls, this isn't the place.\\c[Soldier B] Yup.\\c[Sui] WHO is looking for food?!\\c[Soldier A] Lot of people passing through today.\\c[Soldier B] Just a coincidence, I bet.\\c",
+  "en": "Pop!\\c[Sui] Ta-daaaaaa!\\c[Soldier A] If you're looking for the food stalls, this isn't the place.\\c[Soldier B] Yup.\\c[Sui] WHO is looking for food!?\\c[Soldier A] Lot of people passing through today.\\c[Soldier B] Just a coincidence, I bet.\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1857,7 +1857,7 @@
    7492
   ],
   "jp": "【スィー】だーれが、あんな変態に似てるっていうのよっ。\\c【ラーライラ】スィーさま、こ、ここはおさがり下さい。\\c【スィー】あんたらなんてねっ、後ろからコツンコしたら、すぐにねっ。\\c【ティティ】スィーさん、ここはこらえようて下さいっ。\\c",
-  "en": "[Sui] WHO looks like that weirdo?!\\c[Lalaila] Sui-sama, p-please, you must withdraw.\\c[Sui] One good bonk from behind, and you two would be out like a...!\\c[Titi] Sui-san, hold it in! Y'all gotta hold it in!\\c",
+  "en": "[Sui] WHO looks like that weirdo!?\\c[Lalaila] Sui-sama, p-please, you must withdraw.\\c[Sui] One good bonk from behind, and you two would be out like a...!\\c[Titi] Sui-san, hold it in! Y'all gotta hold it in!\\c",
   "max": null,
   "status": "done",
   "notes": ""

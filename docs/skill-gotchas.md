@@ -18,3 +18,11 @@
 - platform-ps1.md: an English build can move the script size the warp tool checks; identify scripts by their code, not their file size.
 - pipeline.md (Insert): relocating only the strings that grew fragmented the EXE text blocks and ran out of room. Lay every string out again, then repoint.
 - pipeline.md (Checks): records without a page end share rows with the next one (the cursor carries), so fitting each record alone passed split words. Walk every script branch carrying the cursor until a clear.
+- platform-ps1.md: sprites for letters can come from one pool shared with the scene; the backlog page overflows first (most letters on screen). Hook the pool's "empty" path in every tour and fail on it: missing letters at the end of a page are easy to overlook.
+- emulator-qa.md (String viewer): checking each page's pixels against the script and font found lost button presses and dropped letters no reviewer saw; it needs no reviewer at all.
+- emulator-qa.md (Text coverage): equal strings share one address after relocation; map an address back to every id that has it, or the twins read as never shown.
+- emulator-qa.md (Screen tour): a wait op can end early, so take a shot when the wait ends as well as at its planned frame.
+- emulator-qa.md: two runs that share a memory card file (one writes, one boots it) must not run in the same pool.
+- emulator-qa.md (Visual QA): a translucent caption panel looked clean on the sheet but left the Japanese readable; look once with the contrast raised five times.
+- emulator-qa.md: PCSX-Redux with --debugger crawls during memory card checks; give save screens several times the frames.
+- emulator-qa.md: other projects can fill the disk for some minutes; a run that failed then says nothing about the build, so re-run it.

@@ -26,6 +26,10 @@ English redraws: `tools/gfx.py` draws them from the original disc and `gfx/text.
 art is in the repo. `python -X utf8 tools/gfx.py [NAME ..]` writes previews to `work/gfx/en/` and `work/gfx/pair/`;
 `--check` fails if a file of the two tables above or a captioned movie has no English or ruling.
 
+Redrawn, but no screen shows them (phase 8), so no tour has a shot: `SYS256.256` (its loader 0x80036E88 has no caller),
+`KANA.TIO` and `SUJIGAME.TIO` (named only in the file index, not by code or scripts), and the button help inside `ITEM.GTZ` (the
+item screen draws only the icons and the frame, the same on both discs). Every other redraw is on a sheet of `tools/qa_tour.py`.
+
 ## Unused, kept as they are
 Checked in phase 6: only `START.SBN`, a debug menu normal play can't reach, names the `G0001*` files.
 | File(s) | Why |
