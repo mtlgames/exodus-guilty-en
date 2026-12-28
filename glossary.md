@@ -185,7 +185,7 @@ Speaker labels are in `tbl/speakers.tsv`.
 
 ## Items (Japanese column of the item list; \iN prints them)
 0 Abrahm's Diary, 1 Blue Diamond, 2 Giant's Hammer, 3 Amulet of the Sky, 4 Salamander Ring, 5 Gate Key, 7 Flame of the Sun,
-8 Light of the Moon, 9 Exorcism, 10 Demon Bird Medallion, 11 Shield of Light, 12 Oak Pot, 13 Oak Pot (Flame),
+8 Light of the Moon, 9 Demon Blade Exorcism (dialogue calls the sword just Exorcism), 10 Demon Bird Medallion, 11 Shield of Light, 12 Oak Pot, 13 Oak Pot (Flame),
 14 Truth of the Emblem, 15 Beach Stone, 16 Torch, 17 Reduced Map, 18 Seven-Five, 19 Hand Light, 20 Water Glider, 21 Aqualung,
 22 Titanium Wire, 23 Night Vision, 24 Through-Found, 25 Staff of God, 26 Staff of the Devil, 27 Book of Flames,
 28 Broken Medallion, 29 World Map, 30 Key of Will, 31 Tiger Crest, 32 Lion Crest, 33 Book of Exodus, 34 Umber Dagger,

@@ -4,10 +4,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 7. Insert, fit, check: not started. Phase 6 passed (`python -X utf8 tools/translate_check.py`).
 - **Done in phase 6:** English for the 273 scripts and the EXE (in `script/`, checked by `tools/batches.py lint`), glossary, synopsis, scene
-  notes (`docs/story/`), 103 redrawn images (`tools/gfx.py`, `gfx/text.tsv`), 24 movie captions (`gfx/movies.tsv`), all 27 line reviews and
-  the 36-chapter story pass by codex, with every fix applied or ruled in `docs/review-waived.tsv`.
+  notes (`docs/story/`), 96 redrawn images and 7 kept as they are (`tools/gfx.py`, `gfx/text.tsv`), 24 movie captions (`gfx/movies.tsv`),
+  all 27 line reviews and the 36-chapter story pass by codex, with every Critical/Important fixed or ruled in `docs/review-waived.tsv`.
+- **Minor findings:** `docs/polish.md`, kept by `tools/polish.py`. Phase 7 closes every open line (`tools/polish.py --open` exits 0).
 - **Changing English from here on:** `tools/repl.py F.tsv` (id, old, new), then `tools/consistency.py`. The phase-6 check then fails for
-  the chapter you touched: reread its changed lines in context, then run `tools/story_verdicts.py`. More reviews: `tools/review.py`, `tools/review_fixes.py REPORT --show --out F.tsv`.
+  the chapter you touched, because a story report counts only for the exact text it read: `tools/batches.py chapters`, `tools/review.py story`
+  (reads only the changed chapters), `tools/polish.py`, then `tools/translate_check.py`. Collect edits first, so each chapter is read
+  once. Findings to a fix list: `tools/review_fixes.py REPORT --show --out F.tsv`.
 - **Earlier:** phases 0–5 passed. See `docs/re/README.md`, `docs/re/debug.md`, `docs/re/script.md`, `docs/re/text-renderer.md`.
 - **Next (phase 7):** put the English into the build. Notes gathered while translating:
   - `wrap.encode` drops a leading space: in sentences printed in pieces, the space belongs at the end of the piece before.

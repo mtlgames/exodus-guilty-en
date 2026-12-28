@@ -1,10 +1,10 @@
 file	kind	English
-SYS256.256	sysmenu	Switch Hero|Options|(Load)|Cancel|(Save)
+SYS256.256	sysmenu	Change Hero|Options|(Load)|Cancel|(Save)
 SAVEREGN.TIO	places	from script/EXE.json
 ITEM.GTZ	flat	Use item|Cancel
 SUJIGAME.TIO	flat	Select|Cancel|Finish
 KANABASE.TIO	board	What am I?
-KANA.TIO	keys	Del|OK
+KANA.TIO	keys	Delete|OK
 KANAFONT.GTZ	typed	A-Z
 A010B.BGG	card	Three days later...
 A140C.BGG	card	Temple of Flame|Flame Tongue
@@ -30,7 +30,7 @@ G0001C.EVC	keep	developer's alpha note, only START.SBN (unused debug menu) shows
 G0003.EVC	keep	handwritten placeholder that no script or code names
 G0020.EVC	keep	handwritten placeholder that no script or code names
 G0003B.WIZ	keep	transition mask of the unused G0003 placeholder
-S01_001.STF	credit	Planning & Producer
+S01_001.STF	credit	Planning & Production
 S01_002.STF	credit	Hiroyuki Kanno
 S02_001.STF	credit	Scenario & Game Design
 S02_002.STF	credit	Hiroyuki Kanno

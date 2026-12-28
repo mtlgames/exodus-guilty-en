@@ -2,8 +2,9 @@
 
 Usage (repo root): python -X utf8 tools/translate_check.py
 Runs side by side: batches.py lint (every line has checked English), consistency.py (repeated lines match), review_fixes.py
---open (no Critical/Important left), the story pass (chapter files rebuilt from script/, so a line changed since its chapter
-was read fails the gate), and gfx.py --check (graphics text and movie captions).
+--open (no Critical/Important left), polish.py --check (every Minor finding recorded in docs/polish.md; closing them is phase 7),
+the story pass (story_verdicts.py: chapter files rebuilt from script/, and a report counts only for the very text its reviewer
+read), and gfx.py --check (graphics text and movie captions).
 """
 import concurrent.futures
 import subprocess
@@ -18,9 +19,8 @@ STEPS = {
     "lint": [["tools/batches.py", "lint"]],
     "consistency": [["tools/consistency.py"]],
     "reviews": [["tools/review_fixes.py", "--open"]],
-    "story pass": [["tools/batches.py", "chapters"],
-                   [GATE, "init", STORY + "manifest.tsv", STORY + "chapters", "--glob", "*.txt"],
-                   [GATE, "check", STORY + "manifest.tsv", STORY + "verdicts"]],
+    "minor findings": [["tools/polish.py", "--check"]],
+    "story pass": [["tools/story_verdicts.py"], [GATE, "check", STORY + "manifest.tsv", STORY + "verdicts"]],
     "graphics": [["tools/gfx.py", "--check"]],
 }
 

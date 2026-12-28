@@ -1826,7 +1826,7 @@
   ],
   "size": 48,
   "jp": "黄色がかった表紙に、砂の紋章が記された預言書。",
-  "en": "A pale yellow prophecy book with the sand crest.",
+  "en": "A prophecy, yellow-bound, with the sand crest.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1896,7 +1896,7 @@
   ],
   "size": 48,
   "jp": "獅子が彫られた六角形の紋章。ある場所を開く鍵。",
-  "en": "Hexagonal lion crest. A key to a certain spot.",
+  "en": "Hexagonal lion crest. It opens a certain place.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1910,7 +1910,7 @@
   ],
   "size": 52,
   "jp": "虎が彫られた六角形をした紋章。ある場所を開く鍵。",
-  "en": "Hexagonal tiger crest. A key to a certain spot.",
+  "en": "Hexagonal tiger crest. It opens a certain place.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2330,7 +2330,7 @@
   ],
   "size": 48,
   "jp": "亡き英雄アブラームの絵日記。正確な縮小地図。",
-  "en": "Hero Abrahm's picture diary. An accurate map.",
+  "en": "Late hero Abrahm's picture diary. Map to scale.",
   "max": null,
   "status": "done",
   "notes": ""

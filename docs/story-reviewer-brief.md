@@ -15,13 +15,15 @@ line-by-line review can't see. Read-only: no edits, no git, no subagents. Return
 - `\c` page, `\s` wait, `\b1..\b0` highlight, `\iN` item name. The build wraps and splits boxes by itself.
 - Suggestive jokes by, about or to under-age characters (Tatsuta 12, Lily, Sui 17, Kasumi in flashbacks) and child-like Aqua are
   replaced on purpose (docs/translator-brief.md "Toned lines"). Never ask for the original; report any that is left.
-- Single-line accuracy was reviewed already.
+- Single-line accuracy was reviewed already, except for the entries your dispatch lists as edited since: check those against the Japanese too.
+- `docs/review-waived.tsv` (id, phrase, reason) holds findings ruled out: don't report those again.
+- Most chapters were reviewed and fixed before. Report only what you would insist on; `ok` with no findings is a fine result.
 
 ## Judge, across the whole chapter
 - Continuity: setups, callbacks and references back are kept; who knows what stays coherent; no later reveal is given away.
 - Voice: each character sounds like the same person all chapter and matches their row. Name the line where a voice drifts or goes neutral.
 - Emotion: anger, fear, grief and comedy are as strong as the Japanese; a running gag keeps its punchline.
-- Accuracy only where a line breaks one of the above.
+- Accuracy: in the edited entries (reversed or lost meaning is Critical), elsewhere only where a line breaks one of the above.
 
 ## Report
 ### Issues
@@ -29,5 +31,6 @@ line-by-line review can't see. Read-only: no edits, no git, no subagents. Return
 #### Important (voice drift or flattened, emotional beat lost, setup or callback dropped, joke dead)
 #### Minor (deferred to the polish pass)
 Each one line: `id - JP gist - problem - "exact old English phrase" => "new English phrase"`, the old phrase copied letter for letter.
+One id per finding, or `id, id` when the same phrase is in both; no bullets, no notes between the headings but findings or `None.`
 ### Assessment
 `ok` (no Critical/Important) | `issue` - one sentence why.

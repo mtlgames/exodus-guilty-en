@@ -434,7 +434,8 @@ def check():
     survey = (ROOT / "docs/re/graphics.md").read_text(encoding="utf-8").split("## Burned into movies")[1]
     captions = captions_by_movie()
     problems += [f"{m}: no captions in gfx/movies.tsv" for m in re.findall(r"^\| `(MOV\w+)` \|", survey, re.M) if m not in captions]
-    print("\n".join(problems) or f"graphics: {len(spec())} images redrawn or ruled, "
+    kept = sum(kind == "keep" for kind, _ in spec().values())
+    print("\n".join(problems) or f"graphics: {len(spec()) - kept} images redrawn, {kept} kept as they are, "
                                  f"{sum(map(len, captions.values()))} captions for {len(captions)} movies")
     return not problems
 

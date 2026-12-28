@@ -2,13 +2,18 @@
 
 Usage (repo root):
   python -X utf8 tools/review.py batch p01 p02 ..     work/review/<p>.txt -> work/review/<p>.report.md
-  python -X utf8 tools/review.py story CHAPTER ..      work/qa/story/chapters/<c>.txt -> work/qa/story/reports/<c>.md
+  python -X utf8 tools/review.py story [CHAPTER ..]    work/qa/story/chapters/<c>.txt -> work/qa/story/reports/<c>.md
+                                                       (default: every chapter; run `tools/batches.py chapters` first)
 Options: --jobs N (default 4), --spec agent[:model[:effort]] (default codex, docs/decisions.md D8).
-A review that already has a report is skipped; delete the report to run it again.
+The first line of a report is the hash of the file the reviewer read (stamp()). A review is skipped only while its report has
+the hash of the file as it is now; when the file changed, the old report moves to an `archive` folder beside it (its Minor
+findings stay in tools/polish.py's reach) and the review runs again.
 """
 import argparse
 import concurrent.futures
+import hashlib
 import pathlib
+import re
 import subprocess
 import sys
 import time
@@ -20,31 +25,89 @@ KINDS = {
     "batch": ("docs/reviewer-brief.md", "pairs file", "work/review/{}.txt", "work/review/{}.report.md"),
     "story": ("docs/story-reviewer-brief.md", "chapter file", "work/qa/story/chapters/{}.txt", "work/qa/story/reports/{}.md"),
 }
+STAMP = re.compile(r"<!-- read \S+ sha1 (\w{40}) -->\n")
+END = re.compile(r"^## END - (\d+) entries", re.M)
+
+
+def digest(path):
+    return hashlib.sha1(path.read_bytes()).hexdigest()
+
+
+def read_hash(report):
+    """The hash of the file a report's reviewer read; None without a report, or for one from before the stamps."""
+    found = STAMP.match(report.read_text(encoding="utf-8")) if report.exists() else None
+    return found and found[1]
+
+
+def current(source, report):
+    """The report's reviewer read this very text."""
+    return source.exists() and read_hash(report) == digest(source)
+
+
+def archive(report):
+    if report.exists():
+        folder = report.parent / "archive"
+        folder.mkdir(exist_ok=True)
+        # named by its own content: the reports from before the stamps have no hash of what they read
+        report.replace(folder / f"{report.stem}.{digest(report)[:10]}.md")
+
+
+def shown(path):
+    """{id: English} of a pairs or chapter file."""
+    lines = path.read_text(encoding="utf-8").splitlines()
+    return {m[1]: after.strip() for line, after in zip(lines, lines[1:]) if (m := re.match(r">> (\S+) \|", line))}
+
+
+def edited(source):
+    """Entries whose English is no longer what the line review (work/review/p*.txt) saw."""
+    seen = {}
+    for pairs in sorted((ROOT / "work/review").glob("p*.txt")):
+        seen.update(shown(pairs))
+    return [key for key, english in shown(source).items() if seen.get(key) != english]
 
 
 def run(kind, name, spec):
     brief, what, source, report = KINDS[kind]
-    source, report = source.format(name), ROOT / report.format(name)
-    if report.exists() and report.stat().st_size:
-        return name, 0, "already done"
-    if not (ROOT / source).exists():
+    source, report = ROOT / source.format(name), ROOT / report.format(name)
+    if not source.exists():
         return name, 1, f"no {source}"
-    report.parent.mkdir(parents=True, exist_ok=True)
-    prompt = (f"Read {brief} in this repository and follow it for the {what} {source}. "
+    if current(source, report):
+        return name, 0, "already done for this text"
+    where = source.relative_to(ROOT).as_posix()
+    prompt = (f"Read {brief} in this repository and follow it for the {what} {where}. "
               "Read the whole file. Your final message is the report itself, nothing else.")
+    if kind == "story" and (keys := edited(source)):
+        prompt += ("\n\nThese entries were edited after their line-by-line review. For them also check every page against the "
+                   f"Japanese (meaning, speaker, omissions): {' '.join(keys)}")
+    before, entries = digest(source), END.findall(source.read_text(encoding="utf-8"))[-1]
+    draft = report.with_name(report.name + ".draft")
+    report.parent.mkdir(parents=True, exist_ok=True)
     start = time.time()
     done = subprocess.run([sys.executable, "-X", "utf8", str(pathlib.Path(SKILL) / "scripts/review_agent.py"), spec,
-                           "--out", str(report)], input=prompt, text=True, encoding="utf-8", cwd=ROOT, capture_output=True)
-    return name, done.returncode, f"{time.time() - start:.0f} s {done.stderr[-300:] if done.returncode else ''}"
+                           "--out", str(draft)], input=prompt, text=True, encoding="utf-8", cwd=ROOT, capture_output=True)
+    took = f"{time.time() - start:.0f} s"
+    if done.returncode:
+        return name, 1, f"{took} {done.stderr[-300:]}"
+    text = draft.read_text(encoding="utf-8")
+    if digest(source) != before:
+        return name, 1, f"{took} {where} changed during the review: run it again"
+    if not re.search(r"^#+\s*Assessment", text, re.M) or entries not in re.findall(r"\d+", text.replace(",", "")):
+        return name, 1, f"{took} unfinished: no Assessment, or not all {entries} entries read ({draft})"
+    archive(report)
+    report.write_text(f"<!-- read {where} sha1 {before} -->\n{text}", encoding="utf-8", newline="\n")
+    draft.unlink()
+    return name, 0, took
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("kind", choices=KINDS)
-    parser.add_argument("names", nargs="+")
+    parser.add_argument("names", nargs="*")
     parser.add_argument("--jobs", type=int, default=4)
     parser.add_argument("--spec", default="codex")
     args = parser.parse_args()
+    if not args.names and args.kind == "story":
+        args.names = sorted(p.stem for p in (ROOT / "work/qa/story/chapters").glob("*.txt"))
     failed = 0
     with concurrent.futures.ThreadPoolExecutor(args.jobs) as pool:
         for task in concurrent.futures.as_completed([pool.submit(run, args.kind, n, args.spec) for n in args.names]):
