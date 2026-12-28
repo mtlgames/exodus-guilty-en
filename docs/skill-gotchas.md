@@ -17,3 +17,4 @@
 - platform-ps1.md: a CLUT word of 0 is see-through. Black lettering redrawn on a paletted image came out as holes until the redraw skipped those entries.
 - platform-ps1.md: an English build can move the script size the warp tool checks; identify scripts by their code, not their file size.
 - pipeline.md (Insert): relocating only the strings that grew fragmented the EXE text blocks and ran out of room. Lay every string out again, then repoint.
+- pipeline.md (Checks): records without a page end share rows with the next one (the cursor carries), so fitting each record alone passed split words. Walk every script branch carrying the cursor until a clear.

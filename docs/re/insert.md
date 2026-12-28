@@ -3,6 +3,17 @@
 `tools/build.py` calls `tools/insert.py`. `tools/insert_check.py` proves that only the places below changed.
 Each item is **verified** in PCSX-Redux unless marked.
 
+## What the check proves
+- **Writes** (`tools/audit.py`): every EXE write is logged in `build/writes.txt` with one writer per byte and replayed
+  by `tools/romdiff.py --writes`. The assembler's ranges are measured from its output; each hook must replace the
+  instructions in `audit.HOOKS`; no branch, jump or address in the original may land in overwritten code.
+- **Content:** every script equals the original with the expected English in its pool; every EXE pointer is decoded
+  and finds its expected bytes; `jp_left.py` finds nothing (keyboard tile indices, password answers and the
+  full-width card title strings are accepted one by one, with a reason).
+- **Fit:** `tools/fit.py` draws every script on every branch, carrying the cursor from record to record until a
+  `\c`, `\h` or choice list. `tools/english_boxes.py` exports the strings as drawn for the width gate
+  (`docs/boxes.tsv`; needs `marker_check.py`'s shots in `work/qa/boxes/`).
+
 ## Scripts
 Each SCJM pool is rebuilt from `script/` (header words 1, 5 and 6 follow). Place names take the EXE's English so
 the save screen's byte comparison still matches. `CD.IMG` members keep their order and grow. The game opens files

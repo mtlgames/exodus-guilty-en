@@ -53,7 +53,9 @@ def shown(text):
 def rows_of(text, columns=COLUMNS):
     """One hard line of text as wrapped rows."""
     rows, cur = [], ""
-    for word in text.split(" "):
+    words = text.lstrip(" ").split(" ")
+    words[0] = " " * (len(text) - len(text.lstrip(" "))) + words[0]  # leading spaces centre a book title: keep them
+    for word in words:
         new = f"{cur} {word}" if cur else word
         if cur and len(shown(new)) > columns:
             rows.append(cur)
@@ -136,7 +138,8 @@ def fit(text, box):
     parts = text.split("\\c")
     out = []
     for part in parts:
-        split = split_page(part.strip(" "), box) if part else [""]
+        page = part.rstrip(" ") if box == "book" else part.strip(" ")
+        split = split_page(page, box) if part else [""]
         out.append("\\c".join("\\n".join(layout(p)) for p in split))
     # no \c at the end: the game prints another string on the same page, right after this one
     joined = " " if parts[-1].endswith(" ") else ""

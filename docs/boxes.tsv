@@ -17,6 +17,9 @@ card	self	50	work/qa/boxes/save/f007950.png	Card prompts at x66. Three lines. Wr
 save_format	none	58	work/qa/boxes/save/f008370.png	Card metadata, 58 bytes after substitution. Debug preview wraps at 50. Actual title checked in card.
 save_name	none	8	work/qa/boxes/save/f008370.png	Fixed 8 bytes within generated title. Pad to width.
 save_era	none	6	work/qa/boxes/save/f008370.png	Fixed 6 bytes within generated title. Pad to width.
+card_title	none	64	work/qa/screens/save/f008370.png	English card title, full-width: the 64-byte card field. Shot: Present, Kasumi, 99:59 (the longest), 26 characters = 52 of the 64 bytes. The preview box wraps at 50; the card does not.
+card_name	none	12	work/qa/screens/save/f008370.png	English name inside the card title: full-width, variable length. Longest Kasumi.
+card_era	none	14	work/qa/screens/save/f008370.png	English era inside the card title: full-width, variable length. Longest Present.
 slot	stored	22	work/qa/boxes/save/f007350.png	2 rows, LF after each.
 system_menu	stored	12	work/qa/boxes/save/f006960.png	5 rows, LF after each. Highlight tracks longest label.
 era_menu	stored	16	work/qa/boxes/save/f002990.png	2 rows, LF after each.

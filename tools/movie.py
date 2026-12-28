@@ -94,31 +94,33 @@ def problems():
     return found
 
 
-def patch(exe):
-    """Write the caption data into exe (a bytearray). Returns the armips equates."""
+def patch(log):
+    """Write the caption data through log (audit.Log). Returns the armips equates."""
     if bad := problems():
         raise ValueError("\n".join(bad))
     free = [[address, size] for address, size in DEAD]
-    for address, size in (CODE, *DEAD):
-        # break instructions: a call into one of these functions would stop the game in QA, not misbehave quietly
-        exe[address - EXE_BASE:address - EXE_BASE + size] = struct.pack("<I", 0x0D) * (size // 4)
+    pieces = []
 
-    def put(data):
-        need = (len(data) + 3) & ~3
+    def reserve(size):
+        need = (size + 3) & ~3
         for block in free:
             if block[1] >= need:
                 at = block[0]
                 block[0] += need
                 block[1] -= need
-                exe[at - EXE_BASE:at - EXE_BASE + len(data)] = data
                 return at
         raise ValueError(f"no dead-code room left for {need} bytes of caption data")
 
     def fill(address, data):
-        exe[address - EXE_BASE:address - EXE_BASE + len(data)] = data
+        pieces.append((address - EXE_BASE, data))
+
+    def put(data):
+        at = reserve(len(data))
+        fill(at, data)
+        return at
 
     # the two tables need the largest pieces: take them first
-    table_at, glyphs_at = put(bytes(16 * len(rows()) + 16)), put(bytes(4 * 95))
+    table_at, glyphs_at = reserve(16 * len(rows()) + 16), reserve(4 * 95)
     caps, used = [], set()
     for movie, start, end, _, lines, _, box in rows():
         (x0, y0, x1, y1), placed = layout(box, lines)
@@ -133,5 +135,22 @@ def patch(exe):
                      for movie, start, end, x0, x1, y0, y1, text in caps) + bytes(16)
     fill(table_at, table)
     fill(glyphs_at, struct.pack("<95I", *glyphs))
-    return {"CAPCODE": CODE[0], "CAPEND": CODE[0] + CODE[1], "CAPS": table_at, "GLYPHS": glyphs_at,
-            "MOVNUM": put(bytes(4))}
+    equates = {"CAPCODE": CODE[0], "CAPEND": CODE[0] + CODE[1], "CAPS": table_at, "GLYPHS": glyphs_at,
+               "MOVNUM": put(bytes(4))}
+    # The rest of the dead functions becomes break instructions: a call into one would stop the game in QA, not
+    # misbehave quietly. CODE is the assembler's (tools/asm/captions.asm fills all of it).
+    covered = bytearray(len(log.exe))
+    for at, data in pieces:
+        covered[at:at + len(data)] = b"\1" * len(data)
+        log.put(at, data, "caption data")
+    for address, size in DEAD:
+        start, breaks = address - EXE_BASE, struct.pack("<I", 0x0D) * (size // 4)
+        at = start
+        while at < start + size:
+            end = at
+            while end < start + size and not covered[end]:
+                end += 1
+            if end > at:
+                log.put(at, breaks[at - start:end - start], "dead code fill")
+            at = end + 1
+    return equates

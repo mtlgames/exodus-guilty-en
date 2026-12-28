@@ -85,6 +85,7 @@ def rebuild_archive(tree, markers=None, translate=False):
         markers.executable(exe)
     elif english:
         exe = english.executable(exe)
+        english.log.save()
         print(f"EXE: {english.moved} strings relocated.", flush=True)
     exe_path.write_bytes(exe)
     print(f"Rebuilt {count} CD.IMG members and the EXE index.", flush=True)

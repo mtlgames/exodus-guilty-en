@@ -7,10 +7,8 @@ text blocks, and its pointers (words or lui+addiu pairs) follow. Code changes: t
 import functools
 import json
 import struct
-import subprocess
-import tempfile
-from pathlib import Path
 
+import audit
 import cdimg
 import exe_text
 import gfx
@@ -98,14 +96,17 @@ class English:
     def executable(self, exe):
         rows = read("EXE")
         refs = exe_text.references(self.original)
+        self.log = log = audit.Log(self.original, exe)
+        for off, name, *_ in cdimg.entries(self.original):  # cdimg.pack has already moved the members
+            if exe[off:off + cdimg.REC] != self.original[off:off + cdimg.REC]:
+                log.put(off, exe[off:off + cdimg.REC], f"CD.IMG index {name}")
         text, slots = {}, []
         for r in rows:
             pos, size = r["offset"], r["size"]
             if self.original[pos:pos + size].rstrip(b"\0") != japanese(r["jp"]):
                 raise ValueError(f"{r['id']}: script/EXE.json does not match the disc")
-            text[pos] = japanese(r["jp"]) if r["status"] == "data" else self.string(r)
+            text[pos] = self.expected(r)
             slots.append((pos, pos + size))
-            exe[pos:pos + size] = bytes(size)
         # All strings are laid out again. Only the low blocks (same lui half, 0x8001) take them.
         blocks = []
         for start, end in sorted(s for s in slots if s[1] <= 0x8800):
@@ -125,45 +126,45 @@ class English:
             return at
 
         sprites, buffer = take(SPRITES), take(BUFFER)
+        used = [(sprites, bytes(SPRITES), "password sprites"), (buffer, bytes(BUFFER), "password buffer")]
         placed = {}
         for r in sorted(rows, key=lambda r: -len(text[r["offset"]])):
             data = text[r["offset"]]
             if data not in placed:
-                placed[data] = at = take(len(data) + 1)
-                exe[at:at + len(data) + 1] = data + b"\0"
+                placed[data] = take(len(data) + 1)
+                used.append((placed[data], data + b"\0", r["id"]))
             if not refs[r["offset"]]:
                 raise ValueError(f"{r['id']}: no reference to move")
-            self.repoint(exe, refs[r["offset"]], placed[data] + BASE)
+        free = bytearray(len(self.original))
+        for start, end in slots:
+            free[start:end] = b"\1" * (end - start)
+        for at, data, by in used:
+            free[at:at + len(data)] = bytes(len(data))
+            log.put(at, data, by)
+        for start, end in audit.spans_of(free):
+            log.put(start, bytes(end - start), "cleared string slot")
+        for r in rows:
+            self.repoint(log, refs[r["offset"]], placed[text[r["offset"]]] + BASE, r["id"])
         self.moved = len(rows)
         for i in range(KEY_CELLS):
             at = KEYBOARD + 2 * i
             if i not in markers.CELLS and self.original[at:at + 2] not in ACTION_KEYS:
-                exe[at:at + 2] = BLANK_KEY
-        captions = movie.patch(exe)
-        return self.assemble(bytes(exe), PASSBUF=buffer + BASE, PASSSPR=sprites + BASE, **captions)
+                log.put(at, BLANK_KEY, "blank keyboard cell")
+        captions = movie.patch(log)
+        audit.assemble(log, {"PASSBUF": buffer + BASE, "PASSSPR": sprites + BASE, **captions})
+        return bytes(log.exe)
+
+    def expected(self, row):
+        """The bytes an EXE string's pointers must lead to."""
+        return japanese(row["jp"]) if row["status"] == "data" else self.string(row)
 
     @staticmethod
-    def repoint(exe, refs, address):
+    def repoint(log, refs, address, key):
+        by = "pointer " + key
         for ref in refs:
             if "+" not in ref:
-                struct.pack_into("<I", exe, int(ref, 16), address)
+                log.put(int(ref, 16), struct.pack("<I", address), by)
                 continue
             high, low = (int(x, 16) for x in ref.split("+"))
-            struct.pack_into("<H", exe, high, (address + 0x8000) >> 16)
-            struct.pack_into("<H", exe, low, address & 0xFFFF)
-
-    @staticmethod
-    def assemble(exe, **equ):
-        tool = next((ROOT / "tools/armips").rglob("armips.exe"))
-        with tempfile.TemporaryDirectory(dir=ROOT / "work", prefix="asm-") as folder:
-            src, out = Path(folder) / "in.bin", Path(folder) / "out.bin"
-            src.write_bytes(exe)
-            args = [str(tool), str(ROOT / "tools/asm/patches.asm"), "-strequ", "EXE_IN", str(src),
-                    "-strequ", "EXE_OUT", str(out)]
-            for name, value in equ.items():
-                args += ["-equ", name, hex(value)]
-            args += ["-root", str(ROOT / "tools/asm")]
-            result = subprocess.run(args, capture_output=True, text=True, cwd=folder)
-            if result.returncode:
-                raise ValueError(f"armips failed: {result.stdout}{result.stderr}")
-            return out.read_bytes()
+            log.put(high, struct.pack("<H", (address + 0x8000) >> 16), by)
+            log.put(low, struct.pack("<H", address & 0xFFFF), by)

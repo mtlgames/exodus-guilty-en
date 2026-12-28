@@ -14,7 +14,7 @@ if TRACE_TEXT then
 end
 L.on_exec(0x8002a4e4,function()
   local r = reg()
-  if title and r.a0==0x80011e6c then
+  if title and r.a0==(PROMPT or 0x80011e6c) then
     -- Preview the actual card title instead of the save completion prompt.
     r.a0=title
   end
@@ -75,7 +75,7 @@ end
 if MENU_ADDR then
   -- The number puzzle uses this same list routine as era selection.
   L.on_exec(0x800436e8,function()
-    if reg().a2==0x80012998 then reg().a2=MENU_ADDR end
+    if reg().a2==(ERA_MENU or 0x80012998) then reg().a2=MENU_ADDR end
   end)
 end
 if PLACE then
@@ -84,10 +84,22 @@ end
 if SHOW_TITLE then
   L.on_exec(0x8003a504,function()
     log("title %x",reg().s6)
+    local hex=""
+    for i=0,63 do
+      local x=b(reg().s6+i)
+      if x==0 then break end
+      hex=hex..string.format("%02x",x)
+    end
+    log("card title %s",hex)
     title=0x8000f900
     for i=0,59 do put(title+i,b(reg().s6+i)) end
     put(title+60,0)
   end)
+end
+if CARD then
+  -- {name index, era index, hours, minutes} for the card title builder: the longest values it can hold.
+  L.on_exec(0x8003a324,function() reg().a2,reg().a3=CARD[1],CARD[2] end)
+  L.on_exec(0x8003a430,function() reg().v1,reg().a2=CARD[3],CARD[4] end)
 end
 L.on_exec(0x80017e4c,function()
   if not seen.full then log("sprite pool exhausted") seen.full=true end
