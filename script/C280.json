@@ -1191,9 +1191,9 @@
    5616
   ],
   "jp": "【アイ】街‥‥かしら。\\c【カスミ】やけにさびれてやがる。\\c【アイ】リリーヌって女性、あそこに入っていったみたいよ。\\c【カスミ】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Ai] Is that... a town?\\c[Kasumi] Sure is run-down.\\c[Ai] It looks like that Lilean woman went in there.\\c[Kasumi] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1204,9 +1204,9 @@
    5804
   ],
   "jp": "【スィー】宣教師さんが、ここにいるとは思えないけど‥‥。\\c【ティティ】なら、どこを探しようとですか？\\c",
-  "en": "",
+  "en": "[Sui] I don't think Mr. Missionary would be here, but...\\c[Titi] Then where do we look?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1217,9 +1217,9 @@
    5900
   ],
   "jp": "【ティティ】あれがヴィレッジ・ギルドですとね。\\c【スィー】ずいぶん、ちっちゃい街ね。\\c【ラーライラ】ヴィレッジと呼ぶくらいですから、規模が小さいのでしょう。\\c",
-  "en": "",
+  "en": "[Titi] That there's Village Guild.\\c[Sui] What a teeny little town.\\c[Lalaila] They do call it a village. I expect it is small in scale.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

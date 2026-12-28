@@ -375,9 +375,9 @@
    1710
   ],
   "jp": "【スィー】あっ、こっちはダメなんだった‥‥。\\c【ラーライラ】落ちついて考えてください。スィーさまならきっと大丈夫です。\\c",
-  "en": "",
+  "en": "[Sui] Oh, that's right, we can't go this way...\\c[Lalaila] Please stay calm and think. I am sure you can do it, Sui-sama.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -388,9 +388,9 @@
    1750
   ],
   "jp": "【ラーライラ】スィーさま、こっちは危険です。\\c【スィー】そうね‥‥追ってがくるとしたら、こっちからだわ。\\c【ラーライラ】反対方向に逃げなくてはいけません。\\c【スィー】どうするのよ‥‥？\\c【ラーライラ】私は‥‥スィーさまの判断にしたがいます。\\c",
-  "en": "",
+  "en": "[Lalaila] Sui-sama, it is dangerous this way.\\c[Sui] You're right... If they come after us, it'll be from this direction.\\c[Lalaila] We must run the opposite way.\\c[Sui] So what do we do...?\\c[Lalaila] I... will follow your judgment, Sui-sama.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -401,9 +401,9 @@
    1758
   ],
   "jp": "【スィー】‥‥こっちはダメだわ。すぐに追っ手が現れてしまう。\\c【スィー】逆方向に行くべきだわ。\\c",
-  "en": "",
+  "en": "[Sui] ...This way's no good. They'd be on us in no time.\\c[Sui] We should go the opposite way.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -414,9 +414,9 @@
    1840
   ],
   "jp": "【ラーライラ】街中も、少しあわただしいようです‥‥。\\c【スィー】どうしちゃったのかしら。\\c",
-  "en": "",
+  "en": "[Lalaila] There seems to be some commotion in town, too...\\c[Sui] I wonder what's going on.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -427,9 +427,9 @@
    1856
   ],
   "jp": "【兵士】何をしている。フラフラと‥‥。\\c【兵士】住民はみな家の中に入っていろと言われてるはずだ‥‥。\\c【兵士】なに？　なぜだと？\\c【兵士】知らないのか。ジーナ＝イー城はいま、新たな国王がお生まれになったのだ。\\c【兵士】子供ではない。王侯騎士団を統括するザザンさまのことだ。\\c【兵士】不審な人物はビシビシ取り締まるからな‥‥早く帰れ。\\c【兵士】式典の日取りはおって通達する。\\c",
-  "en": "",
+  "en": "[Soldier] What are you doing, wandering around like that...?\\c[Soldier] All residents were told to stay in their homes...\\c[Soldier] What? You want to know why?\\c[Soldier] Haven't you heard? A new king has just been born at Gina Ii Castle.\\c[Soldier] Not a baby. I mean Zazan-sama, the head of the Royal Knights.\\c[Soldier] We're cracking down hard on anybody suspicious... So get on home.\\c[Soldier] The date of the ceremony will be announced later.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -440,9 +440,9 @@
    1868
   ],
   "jp": "【スィー】‥‥ねえ、聞いた？\\c",
-  "en": "",
+  "en": "[Sui] ...Say, did you hear that?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -453,9 +453,9 @@
    1884
   ],
   "jp": "【ラーライラ】はい、この耳でしかと。\\c【スィー】新しい国王ができたんですって。\\c【ラーライラ】城でのあわただしさは、そのためだったのですね。\\c【スィー】ザザンって‥‥さっきの、あの人？\\c【ラーライラ】黄金色の仮面をかぶった人ですね。\\c【スィー】あの人が、国王‥‥か。\\c【ラーライラ】あまり肯定的になれません。さきほどの王侯騎士のやりようを見てみても。\\c【スィー】ええ‥‥とにかく、帰ってネーネと相談しましょう。\\c【ラーライラ】はい。\\c",
-  "en": "",
+  "en": "[Lalaila] Yes, with my own two ears.\\c[Sui] He said we have a new king.\\c[Lalaila] So that was the reason for the commotion at the castle.\\c[Sui] By Zazan... he means that man we just saw?\\c[Lalaila] The one wearing the golden mask.\\c[Sui] So he's the king... huh.\\c[Lalaila] I cannot feel very positive about it. Not after seeing how those Royal Knights behaved.\\c[Sui] Yeah... Anyway, let's go home and talk it over with Nene.\\c[Lalaila] Yes.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -466,9 +466,9 @@
    1972
   ],
   "jp": "【スィー】相変わらず、光り輝いてるわね‥‥\\b1ジーナ＝イー城\\b0は。\\c【ラーライラ】はい。力の象徴です。\\c【スィー】あまり、好きじゃないのよね、あそこって‥‥。\\c",
-  "en": "",
+  "en": "[Sui] All lit up and glittering, same as ever... \\b1Gina Ii Castle\\b0, I mean.\\c[Lalaila] Yes. It is a symbol of power.\\c[Sui] I've never really liked that place...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

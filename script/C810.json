@@ -1193,9 +1193,9 @@
    5640
   ],
   "jp": "【アイ】ねぇ、カスミ！　リリーヌさん、行っちゃったわよ。\\c【カスミ】あんだって！？\\c【アイ】迷惑をかけたわねって‥‥カスミが謝礼謝礼って言ってるあいだに。\\c",
-  "en": "",
+  "en": "[Ai] Hey, Kasumi! Lilean-san's gone!\\c[Kasumi] Say WHAT!?\\c[Ai] She said she was sorry for the trouble... while you were busy going \"reward, reward, reward\".\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1206,9 +1206,9 @@
    5866
   ],
   "jp": "【声】スィー‥‥スィーじゃないか。\\c",
-  "en": "",
+  "en": "[Voice] Sui... Why, if it isn't Sui.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1219,9 +1219,9 @@
    5886
   ],
   "jp": "【スィー】イイナ！　な、何でこんなところに。\\c【ラーライラ】スィーさま、後ろへ。\\c【イイナ】相変わらず、ツンツンしているなぁ、ライリー。\\c【ラーライラ】‥‥‥‥。\\c【イイナ】ザザンのもとから、逃げてきたんだよ‥‥まったく、彼はひどい人間だ。\\c【スィー】‥‥‥‥。\\c【イイナ】キミの捕獲に失敗したリリーヌ‥‥第一の部下だった彼女を、一刀両断するのだから。\\c【スィー】リリーヌが‥‥。\\c【イイナ】ああ‥‥僕は何とかその場をとりつくろって、ザザンに取り入るフリをしながら、命からがら‥‥。\\c【ラーライラ】だまされてはなりません、スィーさま。ウソに決まっています。\\c【イイナ】なんてこと言うんだ、ラーライラ。疑わしきは罰せずという言葉もあるぞ。\\c【ラーライラ】警戒をしているだけです。\\c【イイナ】ザザンは、あの悪魔をよみがえらせるつもりだよ。\\c【スィー】悪魔‥‥？\\c【イイナ】\\b1ジーナ＝イー\\b0に根付く、あの旧世界を滅ぼした悪魔だ‥‥。\\c【スィー】‥‥‥‥。\\c【イイナ】\\b1\\i25\\b0と、\\b1\\i26\\b0‥‥２つを交わらせ、再びこの世界を滅ぼすつもりだ。\\c【スィー】\\b1\\i25\\b0、\\b1\\i26\\b0‥‥‥いったい何のこと？\\c【イイナ】僕が命をかけて入手した情報によると‥‥。\\c【スィー】ええ。\\c【ラーライラ】スィーさま。\\c【スィー】話をきくだけよ。\\c【イイナ】これは最重要機密だったんだ。この情報をもらしたとザザンに知れると、僕は殺される。\\c【スィー】言って。杖って、どういうこと？\\c【イイナ】耳をかしてくれ‥‥僕をザザンから守ってくれるかい？\\c【スィー】‥‥いいわ。\\c【イイナ】じゃあ、言ってあげよう。キミをご招待してから。\\c",
-  "en": "",
+  "en": "[Sui] Ina! Wh-What are you doing in a place like this?\\c[Lalaila] Sui-sama, get behind me.\\c[Ina] Prickly as ever, aren't you, Laily?\\c[Lalaila] ...\\c[Ina] I've run away from Zazan... Honestly, what a dreadful man he is.\\c[Sui] ...\\c[Ina] When Lilean failed to capture you... She was his right hand, and he cut her clean in two with a single stroke.\\c[Sui] Lilean...\\c[Ina] Yes... I managed to smooth things over, and while I pretended to curry favor with Zazan, I barely got away with my life...\\c[Lalaila] Do not be fooled, Sui-sama. It is certain to be a lie.\\c[Ina] What a thing to say, Lalaila. Haven't you heard of \"innocent until proven guilty\"?\\c[Lalaila] I am merely being cautious.\\c[Ina] Zazan means to bring that devil back to life.\\c[Sui] Devil...?\\c[Ina] The devil that destroyed the old world, the one rooted beneath \\b1Gina Ii\\b0...\\c[Sui] ...\\c[Ina] The \\b1\\i25\\b0 and the \\b1\\i26\\b0... He'll bring the two together and destroy this world all over again.\\c[Sui] The \\b1\\i25\\b0 and the \\b1\\i26\\b0... What on earth are those?\\c[Ina] According to the information I risked my life to get...\\c[Sui] Yes?\\c[Lalaila] Sui-sama.\\c[Sui] I'm only listening to what he has to say.\\c[Ina] This was top secret. If Zazan finds out I let it slip, he'll kill me.\\c[Sui] Tell me. What do you mean, staffs?\\c[Ina] Lend me your ear... Will you protect me from Zazan?\\c[Sui] ...All right.\\c[Ina] Then I'll tell you. Once I've had you over as my guest.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1232,9 +1232,9 @@
    5914
   ],
   "jp": "【スィー】あっ‥‥。\\c【ラーライラ】スィーさま！\\c【スィー】（私ってバカ‥‥こんな単純な手に‥‥。）\\c【イイナ】約束は守るよ、スィー。杖とはキミのことだ。\\c【スィー】（私が、杖‥‥？）\\c【スィー】（何を言っているの‥‥。）\\c【スィー】（ライリー‥‥‥‥。）\\c【スィー】（私‥‥‥‥。）\\c",
-  "en": "",
+  "en": "[Sui] Ah...\\c[Lalaila] Sui-sama!\\c[Sui] (I'm such an idiot... Falling for a trick as simple as this...)\\c[Ina] I keep my promises, Sui. The staff is you.\\c[Sui] (I'm... the staff...?)\\c[Sui] (What is he talking about...?)\\c[Sui] (Laily...)\\c[Sui] (I...)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1245,9 +1245,9 @@
    5994
   ],
   "jp": "【ティティ】道がふたまたにわかれようとです‥‥。\\c【スィー】道しるべに、何か書いてあるわね。\\c【ティティ】右は‥‥立ち入り禁止と書かれようですが。\\c【スィー】左は？\\c【ティティ】監視塔、とあるとですね。\\c【スィー】一方は立ち入り禁止で、もう一方は監視塔というわけね。\\c【ティティ】どっちもまずかと見えますが‥‥。\\c【スィー】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Titi] The road splits in two here...\\c[Sui] There's something written on the signpost.\\c[Titi] On the right... it says \"No Entry\".\\c[Sui] And on the left?\\c[Titi] It says \"Watchtower\".\\c[Sui] So one way is off limits, and the other way is a watchtower.\\c[Titi] Neither one looks too healthy to me...\\c[Sui] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

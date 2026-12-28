@@ -1191,9 +1191,9 @@
    5640
   ],
   "jp": "【声】ラーライラ！！\\c",
-  "en": "",
+  "en": "[Voice] Lalaila!!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1204,9 +1204,9 @@
    5656
   ],
   "jp": "【ラーライラ】タツタの声です！\\c【スィー】タツタ！　どこなの！！？\\c【声】オイラはリリィと一緒にいる‥‥もういいんだ！\\c【ラーライラ】タツタ！　あなたは術にかかっているんだわ！\\c",
-  "en": "",
+  "en": "[Lalaila] That is Tatsuta's voice!\\c[Sui] Tatsuta! Where are you!?\\c[Voice] I'm with Lily... It's okay now! Just leave me be!\\c[Lalaila] Tatsuta! You are under some kind of spell!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1217,9 +1217,9 @@
    5664
   ],
   "jp": "【スィー】どこかにいるはずよ。\\c【ラーライラ】私たちを見ているんだと思います。\\c【ティティ】ここを見渡せる場所は、一つしかなかとです。\\c【ラーライラ】スィーさま。\\c【スィー】わかってる。急ぎましょう。\\c",
-  "en": "",
+  "en": "[Sui] He must be around here somewhere.\\c[Lalaila] I believe he is watching us.\\c[Titi] There's only one place that looks out over all of this.\\c[Lalaila] Sui-sama.\\c[Sui] I know. Let's hurry.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1232,9 +1232,9 @@
    5810
   ],
   "jp": "【少女】ウフフフ‥‥。\\c",
-  "en": "",
+  "en": "[Girl] Hee hee hee...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1245,9 +1245,9 @@
    5786
   ],
   "jp": "【スィー】ね、ねぇ‥‥お嬢ちゃん。\\c【ティティ】スィーさんだって、まだお嬢さんって歳やなかですか。\\c【スィー】いいのよ、このさい。\\c",
-  "en": "",
+  "en": "[Sui] H-Hey there... little lady.\\c[Titi] Sui-san, you ain't so far past \"little lady\" yourself.\\c[Sui] Oh, who cares about that right now?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1258,9 +1258,9 @@
    5802
   ],
   "jp": "【ティティ】何か、寒くなかですか‥‥？\\c【スィー】ええ‥‥何だか、寒くなったような。\\c",
-  "en": "",
+  "en": "[Titi] Ain't it kinda chilly all of a sudden...?\\c[Sui] Yes... It does feel like it's gotten colder.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1271,9 +1271,9 @@
    5832
   ],
   "jp": "【少女】ここへ、何しに来たの。\\c",
-  "en": "",
+  "en": "[Girl] What did you come here for?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1284,9 +1284,9 @@
    5840
   ],
   "jp": "【ティティ】しゃ、しゃべったとですよ。\\c【スィー】私たちは、人を捜してるの。ライリーと、タツタよ。\\c【ティティ】お、お嬢さん、ここへ人が来んかったかね？\\c",
-  "en": "",
+  "en": "[Titi] Sh-She talked!\\c[Sui] We're looking for some people. Laily and Tatsuta.\\c[Titi] S-Say, miss, did anybody come by this way?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1297,9 +1297,9 @@
    5848
   ],
   "jp": "【少女】ウフフフ‥‥。\\c【少女】私と遊んでよ‥‥ねぇ。\\c",
-  "en": "",
+  "en": "[Girl] Hee hee hee...\\c[Girl] Come and play with me... Pleeease?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1310,9 +1310,9 @@
    5870
   ],
   "jp": "【少女】私と遊んでくれたら、いいところへ連れていってあげる。\\c【少女】ウフフフ‥‥い・い・と・こ。\\c【少女】誰も私と遊んでくれないの‥‥。\\c【少女】私と遊ぶと、死んでしまうから‥‥ウフフフ。\\c",
-  "en": "",
+  "en": "[Girl] If you play with me, I'll take you somewhere nice.\\c[Girl] Hee hee hee... Somewhere reeeally nice.\\c[Girl] Nobody ever plays with me...\\c[Girl] Because if they play with me, they die... Hee hee hee.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1323,9 +1323,9 @@
    5898
   ],
   "jp": "【少女】タツタ‥‥私と一緒に来て。\\c【少女】暗くて寒い、この地から助け出して‥‥。\\c【少女】私を縛り付ける、この地から‥‥‥‥。\\c【少女】ウフフフフ‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Girl] Tatsuta... Come with me.\\c[Girl] Take me away from this cold, dark place...\\c[Girl] This place that ties me down and won't let go...\\c[Girl] Hee hee hee hee...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1336,9 +1336,9 @@
    5928
   ],
   "jp": "【ティティ】スィー‥‥さん‥‥‥‥。\\c【スィー】‥‥ええ。\\c【ティティ】見よった、ですね？\\c【スィー】見たくなかったけど‥‥。\\c【ティティ】まさか、そんな‥‥ひ、非科学的です、ありえんとです。\\c【スィー】見たものを信じられなくなったら、科学もおしまいね。\\c",
-  "en": "",
+  "en": "[Titi] Sui... san...\\c[Sui] ...Yes.\\c[Titi] You saw that too, right?\\c[Sui] I wish I hadn't...\\c[Titi] It can't be... It's u-unscientific. It just ain't possible.\\c[Sui] If you can't believe what you've seen with your own eyes, that's the end of science, too.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1349,9 +1349,9 @@
    5936
   ],
   "jp": "【ティティ】シュン‥‥。\\c【スィー】あの子が‥‥タツタの妹の、リリィ。\\c",
-  "en": "",
+  "en": "[Titi] Aww...\\c[Sui] So that girl is... Tatsuta's little sister, Lily.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

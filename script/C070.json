@@ -375,9 +375,9 @@
    1766
   ],
   "jp": "【スィー】きゃっ。\\c【兵士】なんだ、おまえらは。\\c【スィー】わ、私たちはお城にお花をとどけに‥‥。\\c【兵士】はなぁ～？　手にもっておるではないか。\\c【スィー】ざ、ザザンさまという方が、帰っていいっていうから‥‥。\\c【兵士】なに、ザザンさまが‥‥よし、わかった。行っていい。\\c",
-  "en": "",
+  "en": "[Sui] Eek!\\c[Soldier] Who do you two think you are?\\c[Sui] W-We came to the castle to deliver some flowers...\\c[Soldier] Flowerrrs? You've still got 'em in your hands!\\c[Sui] Th-The one called Zazan-sama said we could go home...\\c[Soldier] What? Zazan-sama did...? All right, then. You may pass.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -388,9 +388,9 @@
    1774
   ],
   "jp": "【スィー】‥‥‥‥。\\c【ラーライラ】ザザンという人、そうとう恐れられていますね。\\c【スィー】ええ。本当に、どうしちゃったのかしら‥‥。\\c【ラーライラ】城内の動きは、不穏をとおりこしています。\\c【スィー】結局、ウーって人とは会えなかったし‥‥。\\c【ラーライラ】そうですね。とにかく家へ帰ってネーネと話してみましょう。\\c【スィー】わかったわ。\\c",
-  "en": "",
+  "en": "[Sui] ...\\c[Lalaila] They are quite afraid of that Zazan person.\\c[Sui] Yeah. What in the world is going on...?\\c[Lalaila] The activity in the castle has gone well past \"disturbing\".\\c[Sui] And we never did get to meet this Uu person...\\c[Lalaila] No. In any case, let us go home and talk to Nene.\\c[Sui] Okay.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -401,9 +401,9 @@
    1866
   ],
   "jp": "【スィー】いつ来ても、凄いわね‥‥。\\c【ラーライラ】はい。\\c【スィー】光の洪水という感じ。\\c【ラーライラ】力を誇示して、民を支配するためです。\\c【スィー】‥‥ライリーってさ。\\c【ラーライラ】はい。\\c【スィー】ときどき、ドッキリすること言うわね。\\c【ラーライラ】性格みたいです。\\c",
-  "en": "",
+  "en": "[Sui] It's amazing every time I see it...\\c[Lalaila] Yes.\\c[Sui] It's like a flood of light.\\c[Lalaila] It is there to flaunt their power, and so rule the people.\\c[Sui] ...You know, Laily...\\c[Lalaila] Yes.\\c[Sui] Sometimes you say the most startling things.\\c[Lalaila] It's just how I am.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

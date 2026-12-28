@@ -1196,9 +1196,9 @@
    5660
   ],
   "jp": "【兵士】ふぅ‥‥ザザンさまが、まもなくお出かけだ。\\c【兵士】そそうのないように、せねばなっ‥‥ふぅ。\\c【兵士】しかしザザンさまは、何をあせっておられるのだ‥‥。\\c【兵士】王侯騎士団のリリーヌどのまで殺して、何をやろうとしているのか‥‥。\\c【兵士】うわさのように、旧世界を滅ぼした悪魔を、復活させて、またこの世界を‥‥‥‥。\\c【兵士】うーブルブル。考えるのはよそう‥‥。\\c",
-  "en": "",
+  "en": "[Soldier] Phew... Zazan-sama will be setting out any minute now.\\c[Soldier] I'd better not slip up... Phew.\\c[Soldier] But what's Zazan-sama in such a hurry for...?\\c[Soldier] He even killed Lilean-dono of the Royal Knights. What is he trying to do...?\\c[Soldier] Is it like the rumors say? Is he gonna bring back the devil that destroyed the old world, and then this world, all over again...\\c[Soldier] Brrr. Better not think about it...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1209,9 +1209,9 @@
    5726
   ],
   "jp": "【兵士】なにをやってる！\\c【兵士】ったく、政権交代で超多忙というときに‥‥。\\c【兵士】とっとと帰らんか！\\c",
-  "en": "",
+  "en": "[Soldier] What do you think you're doing!?\\c[Soldier] Sheesh, and right when we're swamped with the change of regime...\\c[Soldier] Go on, get out of here!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

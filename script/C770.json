@@ -1191,9 +1191,9 @@
    5666
   ],
   "jp": "【タツタの声】やめろってば。こっちへ来るなっ！\\c【ラーライラ】タツタ、私の話をきいて。\\c【タツタの声】もう、遅い！\\c【ラーライラ】遅くないわ。ううん、遅くてもきいてもらいたいの。\\c【タツタの声】ダメだ、もう‥‥。\\c",
-  "en": "",
+  "en": "[Tatsuta's Voice] I said quit it! Don't come any closer!\\c[Lalaila] Tatsuta, listen to me.\\c[Tatsuta's Voice] It's too late!\\c[Lalaila] It is not too late. No... even if it is, I want you to hear this.\\c[Tatsuta's Voice] It's no good. Not anymore...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1204,9 +1204,9 @@
    5674
   ],
   "jp": "【ティティ】どうやら、上から聞こえようとです。\\c",
-  "en": "",
+  "en": "[Titi] Sounds like it's comin' from up above.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1217,9 +1217,9 @@
    5766
   ],
   "jp": "【ティティ】それにしても、この塔、高かとです‥‥何か監視でもしよるとですかね。\\c【スィー】ええ‥‥。\\c",
-  "en": "",
+  "en": "[Titi] Still, this is one mighty tall tower... You reckon they kept watch over somethin' from here?\\c[Sui] Maybe...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1230,9 +1230,9 @@
    5774
   ],
   "jp": "【声】あぁぁぁぁぁぁっ！！\\c",
-  "en": "",
+  "en": "[Voice] Aaaaaaaaah!!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1243,9 +1243,9 @@
    5790
   ],
   "jp": "【ティティ】な、何があったんかいな、今の悲鳴は。\\c【スィー】ライリー！！？\\c【ティティ】ラーライラさんの？\\c【スィー】間違いないわ！\\c【ティティ】ラーライラさん、あげな悲鳴出すっちゃね。\\c【スィー】そうね、めずらしい‥‥\\sなんて言ってる場合じゃなくて！\\c【ティティ】はい。ただごとではなかとです。\\c【スィー】ライリー‥‥何があったの！？\\c",
-  "en": "",
+  "en": "[Titi] Wh-What in the world was that scream?\\c[Sui] Laily!?\\c[Titi] That was Lalaila-san?\\c[Sui] I'm sure of it!\\c[Titi] Didn't know Lalaila-san could scream like that.\\c[Sui] I know, it's not like her at all... \\sWait, this is no time for that!\\c[Titi] Right. Somethin's bad wrong up there.\\c[Sui] Laily... What happened to you!?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1256,9 +1256,9 @@
    5844
   ],
   "jp": "【リリィ】ウフフフ‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Lily] Hee hee hee...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1269,9 +1269,9 @@
    5852
   ],
   "jp": "【ラーライラ】タツタを、お願い、返して。\\c【リリィ】タツタは私のお兄ちゃんよ‥‥私のものよ。\\c【ラーライラ】違うわ。あなたはここにいてはいけない子よ。\\c【リリィ】そーなの？　ウフフフ‥‥‥。\\c【ラーライラ】タツタを返して、帰るべき場所へ帰りなさい。\\c【リリィ】帰るべき場所‥‥どこなの、それは。\\c【ラーライラ】‥‥‥‥。\\c【リリィ】王室の方に連れてこられて、毎日が単調でつまらない生活。\\c【リリィ】貴族につかえて、毎日が単調でつまらない生活‥‥。\\c【リリィ】お兄ちゃんに会いたい‥‥お兄ちゃんからくる手紙だけが、私の唯一のささえ‥‥。\\c【リリィ】私が、貴族たちにどうされたか、教えて欲しいの？\\c【リリィ】若い女の子を連れていくのだから、わかるわよねぇ‥‥ウフフフ。\\c【ラーライラ】リリィ‥‥‥。\\c【リリィ】毎日を自堕落にすごす貴族たち‥‥神のさばきはくだされたわ。\\c【リリィ】私、神さまにお願いをしたの‥‥ここから、私を連れだしてと。\\c【リリィ】そうしたらね、ウフフフ‥‥。\\c【リリィ】空から炎がふってきたの‥‥。\\c【リリィ】地響きがして、建物が次々と倒れていくの‥‥。\\c【リリィ】貴族たちはあわてふためいて、神に許しをこうたわ‥‥ウフフフ。\\c【リリィ】許しがでないと、今度は悪魔とののしるの‥‥ウフフフ、面白い人たちだわ。\\c【リリィ】私にとっては、神のさばき‥‥神さま、ありがとう。\\c【リリィ】だって、汚らしい人たちが次々に、私の目の前で死んでいくのよ‥‥ウフフフ。\\c【リリィ】神さまの声がきこえたの‥‥痛いのは最初だけだって。\\c【リリィ】目をうーんとキツくつむってね、ウフフフ、じっとしていたら、身体が軽くなっていたの‥‥。\\c【ラーライラ】リリィ、あなたは‥‥。\\c【リリィ】私の帰るべき場所‥‥それはお兄ちゃんの腕の中。\\c【リリィ】ここに縛り付けられる私を解放するのは、お兄ちゃんだけ。\\c【ラーライラ】それはタツタを苦しめるわ。彼が不幸になる。\\c【リリィ】あなたと一緒なら、お兄ちゃんが幸福なの？\\c【ラーライラ】それは‥‥。\\c【リリィ】ウフフフ‥‥こっちにいらっしゃいよ。遊びましょう。\\c",
-  "en": "",
+  "en": "[Lalaila] Please. Give Tatsuta back.\\c[Lily] Tatsuta is MY big brother... He's all mine.\\c[Lalaila] No. You are a child who must not be here.\\c[Lily] Is that sooo? Hee hee hee...\\c[Lalaila] Give Tatsuta back, and return to where you belong.\\c[Lily] Where I belong... And where is that?\\c[Lalaila] ...\\c[Lily] The people from the palace brought me here. Every day was the same, and every day was dreary.\\c[Lily] I waited on the nobles. Every day was the same, and every day was dreary...\\c[Lily] I wanted to see my big brother... His letters were the only thing that kept me going...\\c[Lily] Do you want me to tell you how the nobles treated me?\\c[Lily] They take little girls away from home and never let them rest. You can guess what that's like, can't you...? Hee hee hee.\\c[Lalaila] Lily...\\c[Lily] Those nobles, idling every day away... And then God's Judgment came down on them.\\c[Lily] I made a wish to God, you see... I asked to be taken away from here.\\c[Lily] And do you know what happened? Hee hee hee...\\c[Lily] Fire came falling from the sky...\\c[Lily] The ground rumbled, and the buildings toppled over, one after another...\\c[Lily] The nobles ran about in a panic and begged God to forgive them... Hee hee hee.\\c[Lily] And when no forgiveness came, they called God a devil instead... Hee hee hee. What funny people.\\c[Lily] To me, it was God's Judgment... Thank you, God.\\c[Lily] Because all those horrid people were dying, one after another, right before my eyes... Hee hee hee.\\c[Lily] I heard God's voice... It told me the fire would only hurt for a moment.\\c[Lily] So I shut my eyes up tiiight, hee hee hee, and kept very still, and then my body felt so light...\\c[Lalaila] Lily, you are...\\c[Lily] The place where I belong... is in my big brother's arms.\\c[Lily] I'm tied down here, and my big brother is the only one who can set me free.\\c[Lalaila] That will only make Tatsuta suffer. It will bring him unhappiness.\\c[Lily] And if he's with you, my big brother will be happy?\\c[Lalaila] That...\\c[Lily] Hee hee hee... Come over here. Let's play.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1282,9 +1282,9 @@
    5864
   ],
   "jp": "【ラーライラ】（ダメ‥‥身体が、誘われるよう‥‥。）\\c【リリィ】そう、そのまま、まーっすぐ‥‥ウフフフ。\\c【ラーライラ】（スィーさま！）\\c",
-  "en": "",
+  "en": "[Lalaila] (No... It's as if something is drawing my body in...)\\c[Lily] That's it. Just like that, straaaight ahead... Hee hee hee.\\c[Lalaila] (Sui-sama!)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1295,9 +1295,9 @@
    5890
   ],
   "jp": "【ラーライラ】うっ‥‥。\\c【ラーライラ】あぁぁぁぁぁぁぁぁっ！！！\\c",
-  "en": "",
+  "en": "[Lalaila] Ngh...\\c[Lalaila] Aaaaaaaaaah!!!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1308,9 +1308,9 @@
    5914
   ],
   "jp": "【スィー】ライリー‥‥無事でいて。\\c",
-  "en": "",
+  "en": "[Sui] Laily... Please be safe.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1321,9 +1321,9 @@
    6006
   ],
   "jp": "【スィー】こんな所まで昇って来ちゃったわ‥‥。\\c【ティティ】どこまで続きようとですかね、この階段は。\\c【スィー】塔の最上階まで‥‥かもね。\\c【ティティ】この手の建造物は、たいてい制御室が頂上にあるとですが。\\c【スィー】何を制御するの。\\c【ティティ】な、何かを制御しよるとですよ。\\c【スィー】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Sui] We've climbed such a long way up...\\c[Titi] How far do these stairs go, anyhow?\\c[Sui] To the very top of the tower... maybe.\\c[Titi] This kinda structure mostly has its control room at the summit.\\c[Sui] To control what?\\c[Titi] Uh, w-well, it controls somethin'.\\c[Sui] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

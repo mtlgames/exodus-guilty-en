@@ -256,9 +256,9 @@
    2052
   ],
   "jp": "【カスミ】自室へ戻ってきたぜ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Back in my room...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,9 +269,9 @@
    1190
   ],
   "jp": "【カスミ】もう、ここともお別れだな‥‥。\\c【カスミ】さっ、行こうぜ。オレの行くべき場所は‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Guess it's goodbye to this place, too...\\c[Kasumi] Come on, let's go. The place I've gotta be is...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,9 +282,9 @@
    1288
   ],
   "jp": "【アルゲリーチ】ちょっと‥‥どうしたんや、部屋に戻ったりしてからに。\\c【カスミ】アルゲリーチ、おまえが欲しいっ。\\c【アルゲリーチ】ちょっ、ばっ、な、なに言うてるんや‥‥バカ。\\c【カスミ】なに顔を赤くしてるんだ。冗談に決まってる。\\c【アルゲリーチ】‥‥けとばすで。\\c",
-  "en": "",
+  "en": "[Argerich] Hey... What's the matter? Whaddaya doin', comin' back to your room?\\c[Kasumi] Argerich, I want you!\\c[Argerich] Wha-- hey-- wh-what are ya sayin'...? Idiot.\\c[Kasumi] What are you blushing for? It's a joke, obviously.\\c[Argerich] ...I'm gonna kick ya.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -295,9 +295,9 @@
    1332
   ],
   "jp": "【カスミ】自室に戻ってきたが‥‥。\\c【カスミ】ここでこんなことしてる場合か？\\c【カスミ】アルゲリーチの身に危険がせまってるのは、確かなんだ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] So I'm back in my room, but...\\c[Kasumi] Is this really the time to be doing this?\\c[Kasumi] Argerich's in danger, that much is for sure...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -308,9 +308,9 @@
    1428
   ],
   "jp": "【カスミ】ウィルを探さなくちゃならねぇ‥‥。\\c【カスミ】ここで、こうしてる場合じゃねぇぞ。\\c",
-  "en": "",
+  "en": "[Kasumi] I've gotta find Will...\\c[Kasumi] This is no time to be hanging around here.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -321,9 +321,9 @@
    1490
   ],
   "jp": "【カスミ】なるほど、だいたいわかった。とりあえず、かいつまんで平たく言えば‥‥。\\c【レイナ】あの女の子が、さらわれてしまったのっ！\\c【カスミ】だよな。しかもオレたちがパーティに興じてるあいだに、か。\\c【レイナ】どうしよう‥‥責任をもってあの子を保護するなんて言っておいて。\\c【カスミ】神さまじゃねぇんだ。不可抗力って言葉もあるぜ。\\c【レイナ】いったい誰が？　ベルマー君が死んで、事件は解決したんじゃなかったの？\\c【カスミ】解決したかったヤツが、そう言っただけだろう。\\c【レイナ】えっ‥‥ど、どういうことなの。\\c【カスミ】言葉どおりの意味さ。解決なんて、しちゃいねぇって‥‥。\\c【カスミ】（ヤバ‥‥言いすぎ！？）\\c【レイナ】どういうこと？　解決していないの？　女の子がなぜさらわれなきゃならないの？　ねぇ、カスミ君！\\c【カスミ】いやそれは‥‥。\\c【レイナ】カスミ君、答えて！　アンサーミー！\\c【カスミ】（やべぇな、レイナさんかなりつかれてる‥‥。）\\c【カスミ】（それもこれも、オレがまいた種か‥‥くそっ。）\\c【レイナ】意識も回復していない女の子がさらわれたなんて‥‥わたしっ。\\c【カスミ】落ち着けよ、レイナさん。\\c【レイナ】でも！\\c【カスミ】考えるな、とは言わない。だが、今はじっくりと休む方がいいと思う。\\c【レイナ】そんな無責任なこと‥‥。\\c【カスミ】レイナさん、あんたは神さまじゃねぇんだ。やれることに限界はあるし、責任だって有限さ。\\c【レイナ】だけど、今回のことは一切私の‥‥。\\c【カスミ】そりゃあ自信過剰ってもんだな。レイナさんにできることなんざ、たかがしれてる。それを認識しろ。\\c【レイナ】か、カスミ君‥‥。\\c【カスミ】いいか、何でも自分のせいだなんて思うんじゃねぇ。そういうのを慢心って言うんだ。\\c【レイナ】‥‥‥‥。\\c【カスミ】レイナさんはつかれてる。遺跡発掘の指揮をとり、結果も十分出してきたじゃねぇか。\\c【カスミ】トレジャー・ハンターが介入したのは、リヒテルの方針であってレイナさんの責任じゃない。\\c【カスミ】老人とベルマーが死に、発掘現場が埋まったのは不幸な事故だった。誰がレイナさんを責めるっていうんだ。\\c【カスミ】あの女の子がさらわれたのだって不可抗力じゃねぇか。\\c【レイナ】だって、注意深くしていたら‥‥。\\c【カスミ】注意深くしてたら、さらわれなかったってのかい？　もしかしたら、レイナさん、あんたも一緒にさらわれたかもな。\\c【レイナ】‥‥‥‥。\\c【カスミ】いいか、レイナさんのせいじゃねぇ。何でも自分のせいにしちまう自信過剰なヤツは、オレは大嫌いなんだよ。\\c【レイナ】ご、ごめんなさい‥‥私‥‥。\\c【カスミ】なはんてね。へへっ、生活指導の先生だったらこういうんじゃないかなぁって。\\c【レイナ】‥‥‥‥。\\c【カスミ】ジョークだよ、ジョーク。でも落ちついた？\\c【レイナ】う、うん‥‥。\\c【カスミ】ジョークにしてはオレも少し言いすぎた。すまない。\\c【レイナ】カスミ君‥‥本当に１８歳なの？\\c【カスミ】あっはっは。いや生活指導の先生の言うこと、まんまなんすよ。\\c",
-  "en": "",
+  "en": "[Kasumi] Okay, I think I've got the picture. To boil it all down and put it in plain words...\\c[Reina] That girl's been kidnapped!\\c[Kasumi] Right. And while we were living it up at the party, too, huh?\\c[Reina] What am I going to do...? After I said I'd take responsibility for keeping her safe.\\c[Kasumi] You're not God. There's such a thing as \"beyond your control\", you know.\\c[Reina] Who could have done it? Bellmer-kun died, and the case was solved, wasn't it?\\c[Kasumi] The people who wanted it solved said so. That's all.\\c[Reina] What...? Wh-what do you mean?\\c[Kasumi] I mean exactly what I said. Nothing's been solved at all...\\c[Kasumi] (Uh-oh... Did I say too much!?)\\c[Reina] What do you mean? It isn't solved? Why would anyone have to kidnap that girl? Tell me, Kasumi-kun!\\c[Kasumi] Well, uh, that's...\\c[Reina] Kasumi-kun, answer me! Please, answer me!\\c[Kasumi] (This is bad. Reina-san's really worn out...)\\c[Kasumi] (And I'm the one who planted the seeds for all of it... Damn it.)\\c[Reina] She hadn't even regained consciousness, and they kidnapped her... I...!\\c[Kasumi] Calm down, Reina-san.\\c[Reina] But!\\c[Kasumi] I'm not telling you not to think about it. But right now, I think you'd better get some good, long rest.\\c[Reina] I can't do something that irresponsible...\\c[Kasumi] Reina-san, you're not God. There's a limit to what you can do, and there's a limit to your responsibility, too.\\c[Reina] But this time it's entirely my...\\c[Kasumi] Now that's what I call overconfidence. There's only so much you can do, Reina-san. Get that through your head.\\c[Reina] K-Kasumi-kun...\\c[Kasumi] Listen. Don't go thinking everything's your fault. There's a word for that. It's conceit.\\c[Reina] ...\\c[Kasumi] You're tired, Reina-san. You've been running the whole excavation, and you've gotten plenty of results out of it.\\c[Kasumi] Bringing in a treasure hunter was Richter's policy. That's not your responsibility.\\c[Kasumi] The old man and Bellmer dying, the dig site getting buried, that was a tragic accident. Who's gonna blame you for it, Reina-san?\\c[Kasumi] And that girl getting kidnapped? That was out of your control, too.\\c[Reina] But if I'd been more careful...\\c[Kasumi] If you'd been more careful, she wouldn't have been kidnapped? Maybe they'd have kidnapped you right along with her, Reina-san.\\c[Reina] ...\\c[Kasumi] Listen, it's not your fault, Reina-san. Overconfident people who make everything their own fault? I can't stand 'em.\\c[Reina] I-I'm sorry... I...\\c[Kasumi] ...Or so they say. Heh heh, I figured that's how a guidance counselor would put it.\\c[Reina] ...\\c[Kasumi] It's a joke, just a joke. But did it calm you down?\\c[Reina] Y-yes...\\c[Kasumi] For a joke, I laid it on a little thick. Sorry.\\c[Reina] Kasumi-kun... Are you really eighteen?\\c[Kasumi] Ahaha. No, really, that's my guidance counselor, word for word.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -334,9 +334,9 @@
    1506
   ],
   "jp": "【レイナ】ありがと‥‥少しだけ、楽になった。\\c【カスミ】あの女の子はオレが探し出す。レイナさんはここで待ってろ。必ず見つけてきてやる。\\c【レイナ】でも‥‥。\\c【カスミ】あの遺跡内でも、オレの言うとおりにして良かっただろ？\\c【レイナ】良かったって‥‥バカ。\\c【カスミ】そういう意味じゃなくて‥‥。\\c【レイナ】そういう意味って‥‥もう！\\c【カスミ】ははは‥‥。（なんなの。）\\c【カスミ】（‥‥ま、元気出てきたみてぇだから、いっか。）\\c【声】お姉ちゃん！\\c",
-  "en": "",
+  "en": "[Reina] Thank you... I feel a little better now.\\c[Kasumi] I'll track that girl down. You wait here, Reina-san. I'll find her, no matter what.\\c[Reina] But...\\c[Kasumi] Back in the ruins, too, it was good when you did it my way, wasn't it?\\c[Reina] Was it good...? You dope.\\c[Kasumi] That's not how I meant it...\\c[Reina] How you MEANT it...? Oh, you!\\c[Kasumi] Ahaha... (What's with her?)\\c[Kasumi] (...Well, she seems to be cheering up, so I guess it's all right.)\\c[Voice] Sis!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -347,9 +347,9 @@
    1522
   ],
   "jp": "【レイナ】ち、違うわヨ！\\c【アイ】‥‥何のこと？\\c【カスミ】（レイナさん、モロバレだぞ。）\\c【レイナ】ち、違うというのは、違うの。アハハ、やっぱりあせってるのかな？\\c【カスミ】（かな？　じゃねぇぞ。）\\c【アイ】建物の中も探してみたけれど、どこにも‥‥。\\c【レイナ】そう‥‥カスミ君も、一緒に探してくれるそうよ。\\c【アイ】ふぅん、カスミが動くのは女か宝かってわけね。\\c【カスミ】なにぬかす。\\c【レイナ】‥‥なんのこと？\\c【カスミ】なんでもないです、ハイ。\\c【アイ】フン。\\c",
-  "en": "",
+  "en": "[Reina] N-no, it's not like that!\\c[Ai] ...What isn't?\\c[Kasumi] (Reina-san, you're giving the whole thing away.)\\c[Reina] I-it's not like that means it's not like that! Ahaha, I guess I'm a little flustered after all, maybe?\\c[Kasumi] (Don't give me \"maybe\".)\\c[Ai] I looked all through the building, too, but there's no sign of her...\\c[Reina] I see... Kasumi-kun says he'll help us look, too.\\c[Ai] Hmm. So the only things that get Kasumi moving are women and treasure, is THAT it?\\c[Kasumi] What're you talking about?\\c[Reina] ...What does she mean?\\c[Kasumi] It's nothing, ma'am. Nothing at all.\\c[Ai] Hmph.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -360,9 +360,9 @@
    1538
   ],
   "jp": "【レイナ】ビックリしたわ‥‥アイにきかれちゃったかと思った。\\c【カスミ】なかなかスリリングだったぜ。\\c【レイナ】フフ‥‥そうかもね。\\c【カスミ】落ちついたかい？\\c【レイナ】ええ‥‥ありがとう、これで３度目、カスミ君に助けられたの。\\c【カスミ】いちいち覚えちゃいねぇよ。\\c【レイナ】あったかいな、カスミ君といると。カスミ君なら、もしかしたら本当に見つけてくるかも。\\c【カスミ】もしかしたらじゃねぇよ。絶対に見つけてきてやるさ。あの女の子には、聞きたいこともあるしな。\\c【レイナ】え、なに？\\c【カスミ】いや、愛の告白をせにゃならんのでね。\\c【レイナ】‥‥なによそれ。\\c【カスミ】（なぜそこで声が恐くなる‥‥。）\\c【カスミ】いや、レイナさんのために、探してこよう！\\c【レイナ】わかったわ‥‥でもダメね、私。何だか最近、カスミ君の言うことばかりきいてる。\\c【カスミ】んじゃあ、エッチな下着つけてくれよ。\\c【レイナ】いい加減にしなさいっ。\\c【カスミ】へへっ、調子出てきたじゃねぇか。じゃ、ちょっくら行ってくる。ウィルは必ず探し出すぜ。\\c",
-  "en": "",
+  "en": "[Reina] That gave me a scare... I thought Ai had heard us.\\c[Kasumi] It was a pretty good thrill.\\c[Reina] Hee hee... Maybe it was.\\c[Kasumi] Calmed down now?\\c[Reina] Yes... Thank you. That makes three times you've come to my rescue, Kasumi-kun.\\c[Kasumi] I don't keep count of stuff like that.\\c[Reina] It feels so warm, being with you, Kasumi-kun. Maybe you really will find her.\\c[Kasumi] Forget \"maybe\". I'll find her, no matter what. There's something I want to ask that girl, too.\\c[Reina] Oh, what is it?\\c[Kasumi] Well, see, I've gotta confess my love to her.\\c[Reina] ...And just what is THAT supposed to mean?\\c[Kasumi] (Why'd her voice get so scary just now...?)\\c[Kasumi] I mean, I'll go find her for your sake, Reina-san!\\c[Reina] All right... But I'm hopeless, aren't I? Lately it seems all I do is what you tell me, Kasumi-kun.\\c[Kasumi] Okay, then wear some sexy underwear for me.\\c[Reina] That is quite enough out of YOU!\\c[Kasumi] Heh heh, now you're sounding like yourself again. Okay, I'm off. I'll track Will down, no matter what.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -373,9 +373,9 @@
    1584
   ],
   "jp": "【カスミ】自室へ戻ってきたぜ‥‥。\\c【カスミ】ウィルは隣で眠っている‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Back in my room...\\c[Kasumi] Will's asleep next door...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -386,9 +386,9 @@
    1622
   ],
   "jp": "【カスミ】自室へ戻ってきたぜ‥‥。\\c【カスミ】ウィルは、オレの部屋の隣だ‥‥。\\c【カスミ】今は眠っているぜ‥‥。\\c【カスミ】まるで、これからの苦難をみこして、ゆっくりと身体でも休めてるみたいだ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Back in my room...\\c[Kasumi] Will's in the room next to mine...\\c[Kasumi] She's asleep right now...\\c[Kasumi] It's like she can see the hard times ahead, and she's giving her body a good, long rest while she can...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -399,9 +399,9 @@
    1664
   ],
   "jp": "【レイナ】カスミ君、どうしたのよ、自室に戻ってきたりして。\\c【カスミ】さあ、外に出よう。\\c【レイナ】面白い子。\\c",
-  "en": "",
+  "en": "[Reina] Kasumi-kun, what's the matter? Coming back to your room like this.\\c[Kasumi] Okay, let's go outside.\\c[Reina] You funny boy.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -412,9 +412,9 @@
    1706
   ],
   "jp": "【レイナ】カスミ君、どうしたのよ、自室に戻ってきたりして。\\c【カスミ】実はレイナさんのことが、忘れられなくてさ。\\c【レイナ】‥‥‥‥。\\c【カスミ】ジョークだって。ジョーク。\\c【レイナ】なあんだ‥‥。\\c",
-  "en": "",
+  "en": "[Reina] Kasumi-kun, what's the matter? Coming back to your room like this.\\c[Kasumi] The truth is, I just can't get you out of my mind, Reina-san.\\c[Reina] ...\\c[Kasumi] It's a joke. Just a joke.\\c[Reina] Oh, is that all...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -425,9 +425,9 @@
    1714
   ],
   "jp": "【カスミ】（‥‥やめよう。妙なこと言ってっと、身を滅ぼすぞ。）\\c",
-  "en": "",
+  "en": "[Kasumi] (...I'd better quit it. If I keep on saying funny stuff like that, it'll be the ruin of me.)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -438,9 +438,9 @@
    1838
   ],
   "jp": "【アイ】きゃう！　もうちょっと優しくしてよっ。\\c【カスミ】ったく、男同士のケンカにわって入るなんてな‥‥やくざのアネさんでもねぇ限り、無理なんだよ。\\c【アイ】だって、見てられなかったんだもの‥‥ワッツさん、一方的に。\\c【カスミ】だからって、おまえが身体はる必要なんてねぇんだよ‥‥ったく。\\c【アイ】あいたっ‥‥ちょっと、あまりスカート、さげないでよねっ。必要以上に見たら、許さないんだからっ。\\c【カスミ】必要なとこだけ見りゃいいんだろ。ったく、誰がおめぇのケツなんか。\\c【アイ】何か言った？\\c【カスミ】いや。\\c【アイ】ワッツさんのこと、可哀相だと思うでしょ？\\c【カスミ】可哀相？　幸福の絶頂じゃねぇか。\\c【アイ】‥‥どういうことよ。\\c【カスミ】ワッツさんは、一方で名声を手に入れたわけさ。リスクと名声の交換ってわけだ。\\c【アイ】‥‥‥‥。\\c【カスミ】何でもタダで手に入ると思ったら、大間違いだぜ。\\c【アイ】そりゃ、そうだけどさ‥‥。\\c",
-  "en": "",
+  "en": "[Ai] Eek! Be a little more GENTLE, would you!?\\c[Kasumi] Jeez, jumping into the middle of a fight between men... Unless you're some mob boss's wife, it can't be done.\\c[Ai] But I couldn't just stand there and watch... It was so one-sided. Poor Watts-san...\\c[Kasumi] That doesn't mean you've gotta throw yourself in front of him... Jeez.\\c[Ai] Ouch... Hey, don't pull my skirt down so far! If you look any more than you have to, I'll never forgive you!\\c[Kasumi] So I'll only look where I have to. Jeez, like anybody'd want to see your rear end.\\c[Ai] Did you say something?\\c[Kasumi] Nope.\\c[Ai] Don't you feel sorry for Watts-san?\\c[Kasumi] Sorry for him? The guy's on top of the world.\\c[Ai] ...What do you mean by that?\\c[Kasumi] Look at the other side of it. Watts-san got himself famous. He traded some risk for some fame, that's all.\\c[Ai] ...\\c[Kasumi] If you think you can get anything in this world for free, you've got another think coming.\\c[Ai] Well, that's true, I guess, but...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -451,9 +451,9 @@
    1846
   ],
   "jp": "【カスミ】電話だ‥‥。\\c【アイ】この体勢で出られるわけないでしょ。\\c【カスミ】ちっ、しょうがねぇな。\\c",
-  "en": "",
+  "en": "[Kasumi] Phone's ringing...\\c[Ai] You can't possibly answer it in THIS position!\\c[Kasumi] Tch, guess I've got no choice.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -464,9 +464,9 @@
    1870
   ],
   "jp": "【カスミ】あー、もしもし‥‥Ｔ・Ｈ・Ｏか。\\n【アイ】ワッツさんだってね、一生懸命やってるのよ。\\c【カスミ】オレだ。真道カスミだ。\\n【アイ】それをあのベルマーがねたんでさっ‥‥。\\c【カスミ】認識番号０１５７３３４‥‥。\\n【アイ】男のねたみって、サイテーよねっ。\\c【カスミ】依頼した調査は‥‥終了したか。で？\\n【アイ】‥‥でも、私のこと助けてくれて、ありがと。\\c【カスミ】何だと？　墓守が‥‥元エメラルド？\\n【アイ】嬉しかった。カスミ、私のために怒ったのね。\\c【カスミ】ランク２のハンターだった‥‥ヤツが。\\n【アイ】あんな恐い顔、見たくないけど‥‥。\\c【カスミ】よくやった。寄付金の額は１割増しだ。\\n【アイ】私のためなら、許しちゃうわ。私を守るナイト。\\c【カスミ】引き続き、ファントムの情報も調べろ。\\n【アイ】最初会ったとき、もう何てヤなヤツって‥‥。\\c【カスミ】正体が知れないなんて事がある訳がねぇ。\\n【アイ】‥‥そう思ってたの。でも、今は良かったって。\\c【カスミ】いくらかかっても構わん。徹底的にやれ。\\n【アイ】カスミが、私の許婚で良かったって‥‥。\\c【カスミ】ああ。また連絡をくれ‥‥じゃ。\\n【アイ】ねぇ、そう思わない？\\c",
-  "en": "",
+  "en": "[Kasumi] Yeah, hello... That you, T.H.O.?\\n[Ai] You know, Watts-san is trying as hard as he can.\\c[Kasumi] It's me. Kasumi Shindo.\\n[Ai] And that Bellmer just got jealous of him...\\c[Kasumi] ID number 0157334...\\n[Ai] Jealous men are the absolute WORST!\\c[Kasumi] That check I ordered... It's done? And?\\n[Ai] ...But thank you for coming to my rescue.\\c[Kasumi] What? The grave keeper... was an Emerald?\\n[Ai] I was happy. You got angry for my sake, Kasumi.\\c[Kasumi] A rank 2 hunter... Him, of all people.\\n[Ai] I don't like seeing you with such a scary face, though...\\c[Kasumi] Nice work. I'll up my donation 10 percent.\\n[Ai] But if it's for me, I'll forgive you. My knight, protecting me.\\c[Kasumi] And keep digging for info on Phantom.\\n[Ai] When we first met, I thought, what an awful guy...\\c[Kasumi] No way is his identity a total mystery.\\n[Ai] ...That's what I thought. But now I'm glad.\\c[Kasumi] I don't care what it costs. Go all out.\\n[Ai] I'm glad that you're the one I'm engaged to, Kasumi...\\c[Kasumi] Yeah. Call me again... Bye.\\n[Ai] Hey, don't you think so, too?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -477,9 +477,9 @@
    1892
   ],
   "jp": "【アイ】きゃっ。\\c【カスミ】はい‥‥治療終わり。\\c",
-  "en": "",
+  "en": "[Ai] Eek!\\c[Kasumi] There you go... All patched up.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -490,9 +490,9 @@
    1916
   ],
   "jp": "【アイ】ねぇ‥‥。\\c【カスミ】あん？\\c【アイ】そう思わない？\\c【カスミ】いや、オレはファントムは絶対にいると思う。\\c【アイ】‥‥何のことよ。\\c【カスミ】何のことだよ。\\c【アイ】‥‥‥‥。\\c【カスミ】‥‥？\\c",
-  "en": "",
+  "en": "[Ai] Hey...\\c[Kasumi] Hm?\\c[Ai] Don't you think so, too?\\c[Kasumi] No, I think Phantom definitely exists.\\c[Ai] ...What are you talking about?\\c[Kasumi] What are YOU talking about?\\c[Ai] ...\\c[Kasumi] ...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -503,9 +503,9 @@
    1928
   ],
   "jp": "【アイ】ぜんっぜん、聞いてなかったの・ねっ！\\c【カスミ】なにを。\\c【アイ】聞いてなかったって、自覚すらないわ・け。\\c【カスミ】ああそういや、何かブツブツ、お経みてぇに唱えてたな。\\c【アイ】ええ、そうよ！　ワッツさんの方が、断然いいなって！\\c【カスミ】ま、おまえにはお似合いかもな。\\c【アイ】なによっ！　バカ！\\c【カスミ】バカとは何だ、バカとは。\\c【アイ】ワッツさんと組んで、カスミよりもずーっと先に宝見つけちゃうもんね。\\c【カスミ】へっ、素人が何人集まろうと関係ねぇな。やりたきゃやりな。\\c【アイ】あんたには、３割どころか、１円だってあげないからねっ。\\c【カスミ】他人のおこぼれをあてにするほど、落ちぶれちゃいねぇよ。おまえみたくな。\\c【アイ】言ったわねっ！　もう見てなさいよ！\\c",
-  "en": "",
+  "en": "[Ai] You weren't listening AT ALL, were you!?\\c[Kasumi] To what?\\c[Ai] So you don't even KNOW you weren't listening. Is THAT it?\\c[Kasumi] Oh, yeah, now that you mention it, you were mumbling something. Sounded like you were chanting a sutra.\\c[Ai] Yes, that's right! I was saying that Watts-san is a MILLION times better!\\c[Kasumi] Well, he might be just your speed.\\c[Ai] What's THAT supposed to mean!? Idiot!\\c[Kasumi] Who are you calling an idiot?\\c[Ai] I'm going to team up with Watts-san, and we'll find the treasure waaay before you do, Kasumi!\\c[Kasumi] Heh, you can round up all the amateurs you want, it won't make any difference. Knock yourself out.\\c[Ai] And you won't get 30 percent of it, either. You won't get one single yen!\\c[Kasumi] I haven't sunk so low that I count on other people's leftovers. Unlike you.\\c[Ai] Oh, you did NOT just say that! Just you wait!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -516,9 +516,9 @@
    1940
   ],
   "jp": "【カスミ】いま、カベにヒビが入ったぞ‥‥画面でお見せできなくて残念だが。\\c【カスミ】ったく、しおらしくなったり、急に怒りだしたり‥‥ははーん、さては。\\c",
-  "en": "",
+  "en": "[Kasumi] The wall just cracked... Too bad we can't show it to you on the screen.\\c[Kasumi] Jeez, one minute she's all meek and sweet, the next she blows her top... Aha. I bet it's that...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -529,9 +529,9 @@
    1952
   ],
   "jp": "【アイ】違うわよっ！\\c【カスミ】おわっ！\\c【アイ】１週間前に、もうちゃんと‥‥。\\c【カスミ】なにかあったの？\\c【アイ】ウルトラ・バカ！\\c",
-  "en": "",
+  "en": "[Ai] It is NOT!\\c[Kasumi] Whoa!\\c[Ai] That was a week ago, I already had my...\\c[Kasumi] Had your what?\\c[Ai] You ULTRA idiot!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -542,9 +542,9 @@
    1964
   ],
   "jp": "【カスミ】勝手にしゃべって、勝手に怒って出ていってしまった‥‥。\\c【カスミ】良い子のみんな、わっかるかな？\\c",
-  "en": "",
+  "en": "[Kasumi] She talked all by herself, got mad all by herself, and walked out...\\c[Kasumi] Okay, boys and girls, can YOU figure it out?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -555,9 +555,9 @@
    1980
   ],
   "jp": "【アイ】‥‥仲直りするつもりだったのに‥‥。\\c【アイ】バカ‥‥！　カスミのバカ！\\c【アイ】もう‥‥何でこうなのよ‥‥私たち。\\c",
-  "en": "",
+  "en": "[Ai] ...I was going to make up with him...\\c[Ai] Idiot...! Kasumi, you idiot!\\c[Ai] Oh... Why are we always like this...? You and me.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -568,9 +568,9 @@
    2088
   ],
   "jp": "【カスミ】‥‥誰とも会わなかったな。\\c【カスミ】くそっ、どこに消え‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] ...Didn't run into anybody.\\c[Kasumi] Damn it, where did he disappear t--\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -581,9 +581,9 @@
    2104
   ],
   "jp": "【カスミ】誰だ？\\c【声】真道カスミ君、だよね。少しいいかな。\\c【カスミ】（‥‥誰だ？　この間のびした軽薄な声は。）\\c",
-  "en": "",
+  "en": "[Kasumi] Who is it?\\c[Voice] Kasumi Shindo-kun, isn't it? Might I have a moment?\\c[Kasumi] (...Who's that? What a drawling, shallow voice.)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -594,9 +594,9 @@
    2112
   ],
   "jp": "【カスミ】開いてる。勝手に入りな。\\c",
-  "en": "",
+  "en": "[Kasumi] It's open. Let yourself in.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -607,9 +607,9 @@
    2132
   ],
   "jp": "【カスミ】よう、盗人たけだけしいとは、このことだな。\\c【男】何か誤解があるようだが。\\c",
-  "en": "",
+  "en": "[Kasumi] Well, well. Now that's what I call a thief with some nerve.\\c[Man] There seems to be some misunderstanding.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -620,9 +620,9 @@
    2150
   ],
   "jp": "【カスミ】１億円、オレから盗んだだろ。\\c【男】まさか、そんな。\\c【カスミ】１億円の機材を、オレから盗んだってことだ。他の装備はどこだ。今出せば、特別出血大サービスで、見逃してやる。\\c【男】あいにくだが、君の期待には応えられない。君の装備など、僕は知らないからね。\\c【カスミ】１億円の\\i24、持っていただろうが！\\c【男】あれは拾ったんだよ、偶然。本当だよ。\\c",
-  "en": "",
+  "en": "[Kasumi] You stole 100 million yen from me.\\c[Man] Heavens, no.\\c[Kasumi] I mean, you stole gear worth 100 million yen from me. Where's the rest of my equipment? Cough it up now, and as a special, everything-must-go bargain, I'll let you off.\\c[Man] Regrettably, I can't live up to your expectations. I know nothing about your equipment, you see.\\c[Kasumi] You had the \\i24, the one worth 100 million yen!\\c[Man] I happened to pick that up. By pure chance. It's the truth.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -633,9 +633,9 @@
    2154
   ],
   "jp": "【カスミ】‥‥‥‥。\\c【男】ずいぶんと活躍しているみたいだね。\\c【カスミ】何のことかな。\\c【男】ヘブライ語解読に、洞窟の発見。\\c【カスミ】ワッツさん、なかなかやるよな。\\c【男】申しわけないが、ワッツ君の学力は調べがついている。彼にはできすぎだ。\\c【カスミ】‥‥なにが言いたいんだい、オッサン。\\c【男】独身で「オッサン」とは言われたくないな。ま、結婚はしていたが‥‥ホリニーと呼んでくれ。\\c【カスミ】バツイチってやつかい。\\c【ホリニー】まあね。離婚歴ありさ‥‥話を戻していいかな。ワッツ君は、タチバナ博士の助手になってから、まだ半年たっていない。\\c【カスミ】‥‥で？\\c【ホリニー】その間の彼の学力検査は、３度おこなわれたが、いずれもＢとＣしかない。\\c【カスミ】だから、オレってわけか。悪ぃな、オレの成績はもっと下だ。\\c【ホリニー】ところで、君の両親はどうしてるのかな。\\c【カスミ】外国だ。\\c【ホリニー】君は、タチバナ博士の家に居候していたそうだね。\\c【カスミ】言っておくがガキの頃の話だし、親公認だぜ。\\c【ホリニー】君は父親を早くに亡くし、母親の女手一つで育てられた。現在その母親は骨董品店を経営し、外国へ素材の買い出しによく行く。\\c【カスミ】‥‥それが、どうした。\\c【ホリニー】骨董品店が、実は盗まれた財宝まで売買されてる‥‥なんてことはないだろうね。\\c【カスミ】‥‥悪ぃな、よくきこえなかった。\\c【ホリニー】そうだな、例えば君の母上が宝探し業をいとなんでるとか‥‥おや顔つきがずいぶん変わったな。１８歳の顔つきじゃないぞ。\\c【カスミ】つまり、なにが言いたいんだ？\\c【ホリニー】つまり、君がトレジャー‥‥\\sうわっ！\\c",
-  "en": "",
+  "en": "[Kasumi] ...\\c[Man] You've been doing great things around here, I hear.\\c[Kasumi] Beats me what you mean.\\c[Man] Deciphering Hebrew. Discovering a cave.\\c[Kasumi] Yeah, that Watts-san's pretty good.\\c[Man] I'm sorry to say that Watts-kun's academic record has been looked into. It's too good to be his work.\\c[Kasumi] ...What are you trying to say, pops?\\c[Man] I'm a single man, so I'd rather not be called \"pops\". Well, I was married once... Call me Horini.\\c[Kasumi] One strike already, huh?\\c[Horini] I suppose so. Yes, I'm divorced... May I get back to the subject? It hasn't been half a year since Watts-kun became Professor Tachibana's assistant.\\c[Kasumi] ...And?\\c[Horini] In that time, he has been given three academic tests, and he got nothing but Bs and Cs on all of them.\\c[Kasumi] So that makes it me? Sorry, but my grades are even lower.\\c[Horini] By the way, what are your parents doing these days?\\c[Kasumi] They're abroad.\\c[Horini] I understand you once lived in Professor Tachibana's house as a guest.\\c[Kasumi] Just so you know, that was when I was a little kid, and both our folks were fine with it.\\c[Horini] You lost your father early, and your mother raised you all on her own. At present she runs an antique shop, and often goes abroad to buy her stock.\\c[Kasumi] ...What about it?\\c[Horini] And this antique shop wouldn't, in fact, be dealing in stolen treasures as well... would it?\\c[Kasumi] ...Sorry, I didn't quite catch that.\\c[Horini] Well, suppose, for example, that your mother were in the treasure hunting trade... My, what a change in your face. That's not the face of an eighteen-year-old.\\c[Kasumi] So what are you trying to say?\\c[Horini] I'm saying that you are a treasure...\\s Wagh!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -646,9 +646,9 @@
    2182
   ],
   "jp": "【カスミ】何者だ、てめぇ。\\c【ホリニー】ちょ、い、痛いよ‥‥拳銃が。\\c【カスミ】さっきから、舌を動かしすぎなんだよ。レイナさんを泣かせやがって、気にくわねぇな。\\c【ホリニー】ＦＮ社の\\b1\\i18\\b0‥‥プロ仕様の拳銃だ。\\c【カスミ】誰なんだってきいてるんだよ。１０秒待つ。\\c【ホリニー】レイナから‥‥僕のことをきいたことは‥‥い、痛いよ。\\c【カスミ】なに彼女を呼び捨てにしてやがる。\\c【ホリニー】彼女‥‥離婚‥‥してる‥‥。\\c【カスミ】それが、なんだ。あと２秒。\\c【ホリニー】だから‥‥その離婚相手が‥‥この僕‥‥。\\c【カスミ】なんだって！？\\c",
-  "en": "",
+  "en": "[Kasumi] Who the hell are you?\\c[Horini] H-hey, th-that hurts... The gun...\\c[Kasumi] You've been flapping your tongue way too much. And you made Reina-san cry. I don't like that.\\c[Horini] An FN \\b1\\i18\\b0... A pistol for professionals.\\c[Kasumi] I'm asking who you are. You've got 10 seconds.\\c[Horini] Didn't Reina ever... tell you about me...? Th-that hurts.\\c[Kasumi] Where do you get off calling her just \"Reina\"?\\c[Horini] She's... divorced... you know...\\c[Kasumi] So what? 2 seconds left.\\c[Horini] So... the man she divorced... is me...\\c[Kasumi] Say what!?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -659,9 +659,9 @@
    2210
   ],
   "jp": "【ホリニー】ふぅ‥‥やっと助かった。\\c【カスミ】‥‥‥‥。\\c【ホリニー】きいたとおりのヤツだな、君は。僕を殺すつもりかい？\\c【カスミ】レイナさんの離婚相手のダンナか。彼女に小遣いでもせびりにきたのか。\\c【ホリニー】こいつは手厳しいな、トレジャー・ハンターの真道カスミ君。\\c",
-  "en": "",
+  "en": "[Horini] Whew... Saved at last.\\c[Kasumi] ...\\c[Horini] You're every bit what I heard you were. Do you intend to kill me?\\c[Kasumi] So you're the husband Reina-san divorced. Did you come to hit her up for pocket money?\\c[Horini] That's harsh, Kasumi Shindo-kun, treasure hunter.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -672,9 +672,9 @@
    2218
   ],
   "jp": "【カスミ】‥‥‥‥。\\c【ホリニー】そのスジではたいそう有名だそうだね。１８歳ながら凄腕という話だ。\\c【カスミ】腕？　他人より、ちーとばかしきたえてるだけさ。\\c【ホリニー】君のうわさはきいている。君の母親ともども、世界でもトップレベルのトレジャー・ハンターだとな。\\c【カスミ】オフクロのことはどうでもいい。オレはオレだ。関係ねぇ。\\c【ホリニー】君の母親は、最高ランク５の\\b1ダイアモンド\\b0だ。それは世界でも１２指に入るという意味だよ。\\c【カスミ】‥‥‥‥。\\c【ホリニー】残念なことに、宝物探索協会‥‥Ｔ・Ｈ・Ｏは、未成年の登録を認めていない。だから君はノンライセンスだ。\\c【カスミ】やけにくわしいじゃねぇか。誰だい、オッサン。\\c【ホリニー】国際科学アカデミーの調査員だよ。\\c【カスミ】で、本当の肩書きは？\\c【ホリニー】そんな目ですごまないでくれ。こう見えても気が小さいんだ。僕はね、君に忠告をしにきたのさ。\\c【カスミ】‥‥‥‥。\\c【ホリニー】モーゼの件からは手を引きたまえ。そのかわり君が墓守のブナンから購入した\\i7と\\i8は、倍の２千万円で買ってやろう。\\c【カスミ】悪ぃな。そんなゴミみてぇな金額のために、オレは動かねぇことにしてる。\\c【ホリニー】君がどこまで知っているかはわからんが、これっきりにしてくれたら君は命の危険にさらされることはない。\\c【カスミ】ナメんなよ、オッサン。\\c【ホリニー】‥‥‥‥。\\c【カスミ】言っておくが、オレは１けたの年齢のときから、スコップ片手に世界中を飛び回り、凶悪なライバルとわたりあってきたんだ。\\c【ホリニー】‥‥‥‥。\\c【カスミ】それでもオレは、こうして生きのびてる。てめぇのおどしなんざ、ヘにもなりゃしねぇんだよ。\\c【ホリニー】すさまじい目だな。そんなにらまれ方をしたら、レイナあたりは卒倒してしまうだろう。\\c【カスミ】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] ...\\c[Horini] I hear you're quite famous in certain circles. Only eighteen, and incredibly skilled, they say.\\c[Kasumi] Skilled? I've just trained a teensy bit more than the next guy.\\c[Horini] I've heard the rumors about you. That both you and your mother are among the top treasure hunters in the world.\\c[Kasumi] Leave my mom out of it. I'm me. She's got nothing to do with it.\\c[Horini] Your mother is a \\b1Diamond\\b0, the highest rank, rank 5. That means she is one of the twelve best in the world.\\c[Kasumi] ...\\c[Horini] Unfortunately, the Treasure Hunters' Organization... T.H.O., does not allow minors to register. And so you have no license.\\c[Kasumi] You sure know a lot about it. Who are you, pops?\\c[Horini] An investigator for the International Academy of Sciences.\\c[Kasumi] And your real title?\\c[Horini] Don't threaten me with those eyes, please. I'm a timid man, whatever I may look like. I came to give you a warning, my friend.\\c[Kasumi] ...\\c[Horini] Keep your hands off the Moses affair. In return, I'll buy the \\i7 and the \\i8 you purchased from Bunan the grave keeper. For double the price, 20 million yen.\\c[Kasumi] Sorry. I make it a rule not to budge for garbage money like that.\\c[Horini] I can't tell how much you know, but if you'll let it end here, your life won't be in any danger.\\c[Kasumi] Don't mess with me, pops.\\c[Horini] ...\\c[Kasumi] Let me tell you something. I've been flying all over the world with a shovel in my hand since my age was a single digit, going up against some really vicious rivals.\\c[Horini] ...\\c[Kasumi] And I'm still here. Still alive. Your threats ain't worth a fart to me.\\c[Horini] What a tremendous look in your eyes. If you glared at Reina like that, I expect she'd faint dead away.\\c[Kasumi] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -685,9 +685,9 @@
    2238
   ],
   "jp": "【ホリニー】わかったよ。とりあえず、君のものを返しておこう。\\c",
-  "en": "",
+  "en": "[Horini] All right, I understand. For now, let me return something of yours.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -698,9 +698,9 @@
    2250
   ],
   "jp": "【カスミ】こりゃ、\\i20じゃないか！\\c【ホリニー】言っておくが、僕は本当に盗んじゃいない。それも拾ったものさ。東の教会でね。\\c【カスミ】‥‥教会？　とりあえず、返してもらうぜ。\\c",
-  "en": "",
+  "en": "[Kasumi] Hey, that's my \\i20!\\c[Horini] Let me make this clear, I really didn't steal it. That's something I picked up, too. At the church in the east.\\c[Kasumi] ...A church? Well, I'll be taking it back.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -712,9 +712,9 @@
    4454
   ],
   "jp": "カスミは「\\b1\\i20\\b0」を手に入れた。\\w60\\s\\h",
-  "en": "",
+  "en": "Kasumi obtained the \\b1\\i20\\b0.\\w60\\s\\h",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -725,9 +725,9 @@
    2278
   ],
   "jp": "【ホリニー】レイナが泣いたのは、僕のせいじゃないよ。言っておくが。\\c【カスミ】じゃあ、虫歯で泣いたって言うのかい。\\c【ホリニー】リヒテルが、トレジャー・ハンターを雇ったのが、ハッキリとしたからだ。\\c【カスミ】そのハンターの名前は？\\c【ホリニー】そこまでは知らん‥‥おっと、本当だよ。そんなすごまないでくれ。僕はそのことをレイナに伝えただけだ。\\c【カスミ】‥‥‥‥。\\c【ホリニー】あいつは、昔からああいう性格だからな。墓泥棒を毛虫のように嫌って‥‥いや、君が毛虫というわけじゃないが。\\c【カスミ】レイナさんは、どうなる？\\c【ホリニー】近々、帰ることになるね。\\c【カスミ】困る。オレがここにいる理由がなくなる。\\c【ホリニー】それは僕ではなく、リヒテルに言ってくれよ。\\c【カスミ】ワッツさんの発見が、リヒテルを後押ししてるってわけか。\\c【ホリニー】君の発見だろう。カスミ君、きみがあそこまで活躍しなかったら、レイナはもう少しいられただろうね。\\c【カスミ】時間の問題だろうが。いずれはこうなった。\\c【ホリニー】レイナが、君と同等の活躍をしたらね。\\c【カスミ】‥‥‥‥。\\c【ホリニー】なぐさめてやったらどうだい？　僕はもう愛想をつかされてるからね。\\c【カスミ】そいつはワッツさんの役目だ。オレが彼女をなぐさめても１文にもなりゃしねぇ。\\c【ホリニー】ききしにまさる金の亡者だな。\\c【カスミ】ほめ言葉として受け取っておくぜ‥‥とりあえず事情はわかった。今回は見逃してやる。\\c【ホリニー】それはどうも。\\c【カスミ】だがよくきけ。今後オレの邪魔をしたらタダじゃおかねぇ。\\c【ホリニー】君の職業をバラしたりしたら？\\c【カスミ】‥‥‥‥。\\c【ホリニー】その目で答えがわかったよ。だが僕も忠告はしたぞ。\\c",
-  "en": "",
+  "en": "[Horini] It isn't my fault that Reina cried. Just so we're clear.\\c[Kasumi] Oh, so she was crying over a cavity?\\c[Horini] It's because she now knows for certain that Richter has hired a treasure hunter.\\c[Kasumi] And the hunter's name?\\c[Horini] That much I don't know... Whoa, it's the truth. Don't look so threatening, please. I only passed the news on to Reina.\\c[Kasumi] ...\\c[Horini] She's always been that way, you know. She loathes grave robbers like creepy-crawlies... Not that I'm calling you a creepy-crawly.\\c[Kasumi] What's gonna happen to Reina-san?\\c[Horini] She'll be going home before long.\\c[Kasumi] That's no good. I'd have no reason to be here anymore.\\c[Horini] Tell that to Richter, please, not to me.\\c[Kasumi] So Watts-san's discoveries are giving Richter a push from behind, huh?\\c[Horini] YOUR discoveries, surely. Kasumi-kun, if you hadn't done quite so well, Reina could have stayed here a little longer.\\c[Kasumi] It was only a matter of time. It would've come to this sooner or later.\\c[Horini] Not if Reina had done as well as you did.\\c[Kasumi] ...\\c[Horini] Why don't you go and comfort her? She's already had her fill of me, you see.\\c[Kasumi] That's Watts-san's job. There's not a dime in it for me if I comfort her.\\c[Horini] You're even more of a money-grubber than they say.\\c[Kasumi] I'll take that as a compliment... Anyway, I get the picture. I'll let you off this time.\\c[Horini] Most kind of you.\\c[Kasumi] But listen up. Get in my way again, and you're gonna pay for it.\\c[Horini] And if I were to let slip what you do for a living?\\c[Kasumi] ...\\c[Horini] Those eyes have given me my answer. But I did warn you, my friend.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -738,9 +738,9 @@
    2290
   ],
   "jp": "【カスミ】多少はキレるヤツらしいが、ヤツは単独じゃねぇ。\\c【カスミ】バックに、必ず誰かがいるはずだ。\\c【カスミ】いったい誰だ‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] He seems to be pretty sharp, but he ain't working alone.\\c[Kasumi] There's gotta be somebody behind him.\\c[Kasumi] Who the heck is it...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -751,9 +751,9 @@
    2338
   ],
   "jp": "【カスミ】７つ道具が入ったナップは、もうない‥‥くそっ。\\c",
-  "en": "",
+  "en": "[Kasumi] My knapsack with my seven tools in it is gone... Damn it.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -764,9 +764,9 @@
    2374
   ],
   "jp": "【カスミ】おいおい‥‥ここに怪しいヤツはいねぇぜ。\\c【カスミ】いや、怪しいヤツがもう盗んでいったあとだから、来てもムダ、と言い直すか。\\c【カスミ】ふぅ‥‥我ながら、情けねぇ。\\c",
-  "en": "",
+  "en": "[Kasumi] Hey, hey... There's nobody suspicious in here.\\c[Kasumi] Or let me put it this way. Somebody suspicious already cleaned the place out, so there's no point in coming.\\c[Kasumi] Whew... I'm pathetic, if I do say so myself.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -777,9 +777,9 @@
    2450
   ],
   "jp": "【カスミ】ははは‥‥日差しが平和に差し込んできてるよ。\\c【カスミ】何もねぇ自室だ‥‥なんでこんなところに戻ってきたんだ。\\c",
-  "en": "",
+  "en": "[Kasumi] Ahaha... The sun's shining in, nice and peaceful.\\c[Kasumi] There's nothing here in my room... Why'd I come back to a place like this?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -790,9 +790,9 @@
    2498
   ],
   "jp": "【カスミ】あれ‥‥。\\c【カスミ】‥‥ないぞ‥‥。\\c【カスミ】‥‥‥‥オレの、ナップ‥‥。\\c【カスミ】どどどど、どこに行ったぁ！？\\c",
-  "en": "",
+  "en": "[Kasumi] Huh...?\\c[Kasumi] ...It's not here...\\c[Kasumi] ...My knapsack...\\c[Kasumi] Wh-wh-wh-where did it GO!?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -803,9 +803,9 @@
    2506
   ],
   "jp": "【カスミ】くそっ‥‥オレの命の次に大事な７つ道具を‥‥。\\c【カスミ】盗んだヤツ、ぶっ殺してやるっ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Damn it... My seven tools, the most precious thing I've got after my own life...\\c[Kasumi] Whoever stole 'em, I'm gonna kill him...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -816,9 +816,9 @@
    2526
   ],
   "jp": "【カスミ】\\i24もか‥‥くそっ、１億円がっ。\\c【カスミ】なんてこった。\\c",
-  "en": "",
+  "en": "[Kasumi] The \\i24, too... Damn it, my 100 million yen!\\c[Kasumi] I don't believe this.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -829,9 +829,9 @@
    2546
   ],
   "jp": "【カスミ】あ、これは‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Oh, this is...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -842,9 +842,9 @@
    2558
   ],
   "jp": "【カスミ】\\i18だっ。やったぜ！\\c",
-  "en": "",
+  "en": "[Kasumi] It's the \\i18! All right!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -855,9 +855,9 @@
    2566
   ],
   "jp": "【カスミ】‥‥大丈夫そうだ。\\c【カスミ】弾も抜かれてねぇ。よっしゃ。\\c",
-  "en": "",
+  "en": "[Kasumi] ...Looks okay.\\c[Kasumi] Still loaded, too. Beautiful.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -869,9 +869,9 @@
    3978
   ],
   "jp": "カスミは「\\b1\\i18\\b0」を手に入れた。\\w60\\s\\h",
-  "en": "",
+  "en": "Kasumi obtained the \\b1\\i18\\b0.\\w60\\s\\h",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -882,9 +882,9 @@
    2610
   ],
   "jp": "【カスミ】あれ、\\i19が転がってる‥‥。\\c【カスミ】どうも、安もんはおいて行ったらしいな‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Hey, the \\i19's lying here...\\c[Kasumi] Looks like they left the cheap stuff behind...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -896,9 +896,9 @@
    4216
   ],
   "jp": "カスミは「\\b1\\i19\\b0」を手に入れた。\\w60\\s\\h",
-  "en": "",
+  "en": "Kasumi obtained the \\b1\\i19\\b0.\\w60\\s\\h",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -909,9 +909,9 @@
    2646
   ],
   "jp": "【カスミ】くそっ、ダメか‥‥。\\c【カスミ】せめてもの救いは、\\i18なんかが残ってるってとこか‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Damn it, no good...\\c[Kasumi] The one saving grace is that stuff like the \\i18's still here...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -922,9 +922,9 @@
    2678
   ],
   "jp": "【カスミ】オレが甘かった。こんな田舎町で、まさか盗難にあうとは‥‥。\\c【カスミ】リヒテルの客ってところで、気づくべきだったのか‥‥くそっ。\\c【カスミ】‥‥あれ？\\c【カスミ】だが待てよ、リヒテルは怪しいヤツがいるとか言ってなかったか？\\c【カスミ】おまけに「気をつけろ」とまで言われちまった‥‥。\\c【カスミ】とすると、リヒテルのオッサンとは、別ファクターと考えた方がいいんだろうか‥‥。\\c【カスミ】うーん‥‥どうする？　今のオレの装備は、大したことがねぇぞ。\\c",
-  "en": "",
+  "en": "[Kasumi] I was careless. Who'd have thought I'd get robbed in a hick town like this...?\\c[Kasumi] Should I have caught on when Richter's guest showed up...? Damn it.\\c[Kasumi] ...Huh?\\c[Kasumi] But hold on, didn't Richter say there was somebody suspicious around?\\c[Kasumi] He even told me, \"Be careful\"...\\c[Kasumi] So maybe I'd better figure this is a separate factor from old man Richter...\\c[Kasumi] Hmm... What do I do? The equipment I've got now doesn't amount to much.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -935,9 +935,9 @@
    2730
   ],
   "jp": "【リヒテル】真道カスミ君だったね。\\c【カスミ】アレ、ここはオレの部屋だったと思いましたが。\\c【リヒテル】なるほど、勝手に入ったことは謝ろう。ただ、ノックしても誰も出なかったし、ノブをひねればドアは開く‥‥というわけだよ。\\c【カスミ】カギがかかってなかった、ということですか。\\c【リヒテル】そういうことになるね。\\c【カスミ】（オレは部屋を出るときはカギをかける。）\\c【カスミ】（ということは、誰かが無断でオレの部屋に入ったか‥‥。）\\c【カスミ】（あるいは、このオッサンが平気でウソをついてるかの、どちらかだな。）\\c【カスミ】（だが、７つ道具が入ったナップはあるしな‥‥誰かダンボールにでも用があったのかもしれねぇ。）\\c【リヒテル】君は、タチバナ博士の親戚で、観光に来たらしいね。\\c【カスミ】ええ。親戚で、観光ですよ。\\c【リヒテル】観光は、面白いかね？\\c【カスミ】まぁまぁですね。\\c【リヒテル】こんなへんぴな場所だ。観光するところも少ないだろう。\\c【カスミ】そうかもしれませんが‥‥。\\c【リヒテル】たいくつかね？\\c【カスミ】‥‥‥‥。\\c【カスミ】（いったい、何を言い出すつもりだ、このオッサンは。）\\c【カスミ】（たあいのない世間話‥‥いや、財団の総帥さまが、わざわざオレの部屋に世間話をしにくるか？）\\c【カスミ】（だが、もしもオレの正体を知っていたら、立場的にタダじゃすみそうもない‥‥。）\\c【カスミ】（ってことは、何かを感づいた‥‥だが確信はしていない。）\\c【カスミ】（そして、その確認をしに来たってところか‥‥。）\\c【カスミ】（だが、初めて会ったときはこんな素振りはなかった‥‥。）\\c【カスミ】（‥‥ということは、さっきヘリで来たという客、だな。）\\c【カスミ】（なるほど。もしかすると、オレと無関係じゃない客かもしれねぇな‥‥。）\\c【カスミ】（ここは、受け流すのが得策だな‥‥適当にあしらうか。）\\c【カスミ】（このオッサンも、確信はしていねぇはずだ。いける。）\\c【リヒテル】どうしたのかね。それほど考え込むことかね？\\c【カスミ】いえ、何か色々な場所を見たせいで、胸がいっぱいになっちゃって。\\c【リヒテル】ほう。遺跡に興味があるのかね。\\c【カスミ】ええ、そりゃもう。オレみたいな年頃の野郎は、こういうロマンにあこがれるもんです。\\c【リヒテル】それは例えば‥‥宝かね。\\c【カスミ】（きたきた‥‥。）ええ、何でもそういう、うわさがあるらしいって、何人かの人にききました。\\c【リヒテル】現地の人にかね。\\c【カスミ】ワッツさんって、レイナさんの助手に。\\c【リヒテル】ふむ‥‥なるほど。\\c【カスミ】そうそう、思いすごしですよ。\\c【リヒテル】‥‥‥‥。\\c【カスミ】大規模な発掘ですね。現地の人も動員してるって話だ。\\c【リヒテル】うむ。この地には、ある伝説が眠っておるのだ。\\c【カスミ】伝説？\\c【リヒテル】伝説の２つの杖だよ‥‥。\\c【カスミ】杖‥‥？　おじいちゃんが持ったりするアレですか。\\c【リヒテル】わしも持っておるよ。おじいちゃんだからね。\\c",
-  "en": "",
+  "en": "[Richter] Kasumi Shindo-kun, I believe it was.\\c[Kasumi] Huh. I could've sworn this was my room.\\c[Richter] I see. Allow me to apologize for entering uninvited. However, I knocked and nobody answered, and when I turned the knob, the door opened... That is all there is to it.\\c[Kasumi] You're saying it wasn't locked?\\c[Richter] That would appear to be the case.\\c[Kasumi] (I always lock up when I leave a room.)\\c[Kasumi] (So either somebody let himself into my room...)\\c[Kasumi] (Or this old guy can lie without batting an eye. One or the other.)\\c[Kasumi] (But the pack with my seven tools is still here... Maybe somebody just needed something out of the boxes.)\\c[Richter] I am told you are a relative of Professor Tachibana's, here to see the sights.\\c[Kasumi] That's right. A relative, seeing the sights.\\c[Richter] And are the sights interesting?\\c[Kasumi] They're all right.\\c[Richter] It is such a remote place. I should think there are few sights to see.\\c[Kasumi] Maybe so, but...\\c[Richter] Are you bored?\\c[Kasumi] ...\\c[Kasumi] (What the heck is this old guy getting at?)\\c[Kasumi] (Just idle chitchat...? Nah. Would the head of a whole foundation come all the way to my room for chitchat?)\\c[Kasumi] (But if he knows what I really am, a man in his position ain't gonna let me off easy...)\\c[Kasumi] (Which means he's caught a whiff of something... but he ain't certain.)\\c[Kasumi] (And he's here to make certain. That's about the size of it...)\\c[Kasumi] (But he didn't act like this when we first met...)\\c[Kasumi] (...So it's that guest who came in on the helicopter just now.)\\c[Kasumi] (I get it. Could be that guest ain't exactly a stranger to me...)\\c[Kasumi] (Smart move here is to let it all slide off me... I'll just humor him.)\\c[Kasumi] (The old guy can't be certain, either. I can do this.)\\c[Richter] What is the matter? Does it require so much thought?\\c[Kasumi] Oh, no, sir. I've just seen so many places today, I'm all choked up.\\c[Richter] Oh? Are you interested in ruins?\\c[Kasumi] Yes, sir, you bet I am. Guys my age go crazy for this kind of romance and adventure.\\c[Richter] By which you mean, for example... treasure?\\c[Kasumi] (Here it comes...) Yes, sir. A few people told me there's some kind of rumor about that.\\c[Richter] Local people?\\c[Kasumi] Watts-san. You know, Reina-san's assistant.\\c[Richter] Hmm... I see.\\c[Kasumi] Yeah, see? You're reading too much into it.\\c[Richter] ...\\c[Kasumi] It's a big dig, huh? I hear you've even got the locals working on it.\\c[Richter] Indeed. A certain legend lies sleeping in this land.\\c[Kasumi] A legend?\\c[Richter] The legend of the two staffs...\\c[Kasumi] Staffs...? You mean those things grandpas carry around?\\c[Richter] I carry one myself. I am a grandpa, after all.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -948,9 +948,9 @@
    2744
   ],
   "jp": "【カスミ】（以前、見たヤツだ‥‥不気味なデザインだな。）\\c【リヒテル】これは\\b1\\i26\\b0と呼ばれるものでな‥‥。\\c【カスミ】名付けの親に、座布団１枚ですね。年代物ですか？\\c【リヒテル】目の輝きが違ってきたが？\\c【カスミ】やっぱオレ、高校生ッスから。こういうの、好きなんスよ。\\c【リヒテル】ふむ。残念ながらこれは昨年作ったものだよ。\\c【カスミ】‥‥‥‥。\\c【リヒテル】だが、この世界のどこかに、この杖のオリジナルがあるという話だ。\\c",
-  "en": "",
+  "en": "[Kasumi] (I've seen that one before... Creepy design.)\\c[Richter] This is what is known as the \\b1\\i26\\b0...\\c[Kasumi] Somebody give the guy who named it a prize. Is it an antique?\\c[Richter] Your eyes have taken on quite a different gleam.\\c[Kasumi] Well, I'm a high school kid, sir. I'm a sucker for this kind of stuff.\\c[Richter] Hmm. Unfortunately, this one was made last year.\\c[Kasumi] ...\\c[Richter] However, they say that somewhere in this world, the original of this staff exists.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -961,9 +961,9 @@
    2754
   ],
   "jp": "【カスミ】へぇ。もしかして、それが宝？\\c【リヒテル】宝、か‥‥まあ、歴史的価値はあるかもしれんな。\\c【カスミ】金銭的価値は、少ない？\\c【リヒテル】価値観にもよるな。\\c【カスミ】どんな価値観の人間なら、高く買い取ってくれんですか。\\c【リヒテル】世界の終えんを、金銭ではかれる人間だな。\\c【カスミ】‥‥‥‥。\\c【リヒテル】フフ‥‥君と話せて良かったよ。そうだ、君に頼みごとをしておこう。\\c【カスミ】金でも貸しましょうか。\\c【リヒテル】心配してくれてすまんね。君はまだハイスクールの学生というじゃないか。\\c【カスミ】‥‥それが？\\c【リヒテル】その身分をいかして、まわりにそれとなく気をくばってほしいのだ。\\c【カスミ】気を‥‥くばる？\\c【リヒテル】そうだ。君はまだ子供だ。だれも君に気をくばる者はいない。\\c【カスミ】‥‥‥‥。\\c【リヒテル】怪しい者がいないかどうか、ね。どうやら最近、このあたりは物騒になっている。\\c【カスミ】怪しい者‥‥ばくぜんとしてますね。\\c【リヒテル】見つけたら、君にはそうだな、こづかいをこれだけやろう。\\c【カスミ】へぇ、千ドル‥‥約１０万円か。そいつぁ豪勢だ。ふんぱつしましたね。\\c【リヒテル】ただし、怪しい者を見つけたらだ。\\c",
-  "en": "",
+  "en": "[Kasumi] Wow. And that'd be the treasure?\\c[Richter] Treasure... Well, it may have a certain historical value.\\c[Kasumi] But not much cash value?\\c[Richter] That depends on one's sense of values.\\c[Kasumi] What kind of values would a guy need to pay top dollar for it?\\c[Richter] He would have to be a man who can measure the end of the world in money.\\c[Kasumi] ...\\c[Richter] Heh, heh... I am glad we had this talk. Ah, yes. Let me ask a favor of you.\\c[Kasumi] Need me to lend you some money?\\c[Richter] How kind of you to worry. I am told you are still a high school student.\\c[Kasumi] ...What about it?\\c[Richter] I would like you to put that position to use, and discreetly keep an eye on those around you.\\c[Kasumi] Keep... an eye on them?\\c[Richter] Precisely. You are still a child. Nobody will be keeping an eye on you.\\c[Kasumi] ...\\c[Richter] See whether there is anyone suspicious about, you understand. It seems things have become rather dangerous around here of late.\\c[Kasumi] Anyone suspicious... That's kinda vague, sir.\\c[Richter] If you find someone, let me see... I will give you this much pocket money.\\c[Kasumi] Wow, a thousand dollars... About 100,000 yen. Now that's living large. You're really splurging, sir.\\c[Richter] But only if you find someone suspicious.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -974,9 +974,9 @@
    2766
   ],
   "jp": "【カスミ】‥‥けっ、ガキのつかいじゃねぇんだ。\\c【カスミ】オレを使うなら、その千倍はふんぱつしてくんなきゃな。\\c【カスミ】それなら１時間くらいは拘束されてやる。\\c【カスミ】怪しいヤツって‥‥だいたい、あんたが一番怪しいぜ。\\c【カスミ】まあいい。せっかく自室なんだ。装備の確認といこうぜ。\\c【カスミ】何かオレはいま、無性に装備の確認がしたい。\\c【カスミ】オレの勘は良く当たるんだ。さ、どうする？\\c",
-  "en": "",
+  "en": "[Kasumi] ...Tch. I ain't some kid you send on errands.\\c[Kasumi] You want to use me, you gotta splurge a thousand times that.\\c[Kasumi] For that much, I'd let you tie me up for an hour or so.\\c[Kasumi] Somebody suspicious... Heck, you're the most suspicious one here.\\c[Kasumi] Oh, well. I'm in my own room for once, so let's go over my gear.\\c[Kasumi] I don't know why, but right now I've got this terrible craving to go over my gear.\\c[Kasumi] And my hunches are usually right. So, what'll it be?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -987,9 +987,9 @@
    2808
   ],
   "jp": "【カスミ】自室へ戻ってきたぜ‥‥。\\c【カスミ】トレジャー・ハンター７つ道具の装備確認をするかい。\\c",
-  "en": "",
+  "en": "[Kasumi] Back in my own room...\\c[Kasumi] Want to go over my gear, the treasure hunter's seven tools?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1000,9 +1000,9 @@
    2842
   ],
   "jp": "【カスミ】へえ、悪くないな。\\c【レイナ】でしょ？　まずは荷物をプットダウンして。\\c【カスミ】そうだな‥‥\\sんこらしょっと！\\c",
-  "en": "",
+  "en": "[Kasumi] Hey, not bad.\\c[Reina] Right? First things first, put your baggage down, s'il vous plait.\\c[Kasumi] Good idea...\\s Hrrngh, there we go!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1013,9 +1013,9 @@
    2872
   ],
   "jp": "【レイナ】すっごく重そう。\\c【カスミ】なに、ほんの３０キロさ。\\c【レイナ】ええっ！？\\c【カスミ】ジョークジョーク。観光に、そんなヘビーなもん持ってくるわけないじゃん。\\c【レイナ】そ、そうよね。ンもう、ビックリしたワ。\\c【カスミ】ちなみに、オレはそこのハンモックで寝るわけね。\\c【レイナ】イエース。ベッドは置けなかったノ。ハンモックでスリーピンしてもらうワ。大丈夫？\\c【カスミ】もち。オレはどんな場所でも眠れる特技があるんだ。立ったままだって眠れるぜ。\\c【レイナ】ふぅん。で、奥のドアはバスルーム兼トイレット。ゴシゴシ身体をウォッシュして、ジャージャー出してネ。\\c【カスミ】なんちゅう言い方だ。\\c【レイナ】奥のボックス類は、調査団の用具が入ってたりするかラ、勝手にいじっちゃダメよ。\\c【カスミ】用具？\\c【レイナ】ペーパーとか、ペンシルとか。\\c【カスミ】あ、なるほど。\\c【レイナ】ちなみに、左奥のエアコンはあまり使えないワ。でも宿泊費タダですからネ。\\c【カスミ】ぜいたくは言わないさ。\\c【レイナ】オッケ。\\c【カスミ】お手数かけたね、倉庫をこんなにしてもらって。\\c【レイナ】フフ、誰がやったと思う？\\c【カスミ】レイナさんじゃないの？\\c【レイナ】アイが一生懸命、掃除したのヨ。\\c【カスミ】へえ‥‥。\\c【カスミ】（そういえば、アイって家庭的だったもんな‥‥。）\\c【カスミ】（お嬢様風で‥‥。）\\c【カスミ】（そう、確か‥‥。）\\c",
-  "en": "",
+  "en": "[Reina] That looks suuuper heavy.\\c[Kasumi] Nah, just thirty kilos or so.\\c[Reina] Whaaat!?\\c[Kasumi] Kidding, kidding. Who'd bring anything that heavy on a sightseeing trip?\\c[Reina] O-of course not. Oh, you! You gave me such a shock!\\c[Kasumi] So I take it I'm sleeping in that hammock.\\c[Reina] Oui, oui! We couldn't fit a bed in here. So it's sweet dreams in the hammock for you. Is that okay?\\c[Kasumi] Sure. I've got a special talent, I can sleep anyplace. I can even sleep standing up.\\c[Reina] Hmm! And the door in back is the bathroom slash toilet. Scrubby-scrub yourself clean, and tinkle-tinkle all you like!\\c[Kasumi] What a way to put it.\\c[Reina] Some of those boxes in back have the expedition's supplies in them, so no poking around, okay?\\c[Kasumi] Supplies?\\c[Reina] Paper, pencils, that sort of thing.\\c[Kasumi] Oh, gotcha.\\c[Reina] And the air conditioner in the back left isn't much use. But hey, your room is free of charge!\\c[Kasumi] I'm not asking for luxury.\\c[Reina] Super!\\c[Kasumi] Sorry to put you to the trouble. Fixing up a storeroom like this for me.\\c[Reina] Tee hee, guess who did it?\\c[Kasumi] Wasn't it you, Reina-san?\\c[Reina] Ai cleaned it. She worked soooo hard at it!\\c[Kasumi] No kidding...\\c[Kasumi] (Come to think of it, Ai always was the homey type...)\\c[Kasumi] (Like a proper young lady...)\\c[Kasumi] (Yeah, if I remember right...)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1026,9 +1026,9 @@
    2900
   ],
   "jp": "【カスミ】（良家のお嬢様って感じで、つつましやかっていうか、おしとやかというか。）\\c【カスミ】（いつもニコニコ、料理とか掃除とか、家事のさしすせそが好きな女の子だったな。）\\c【カスミ】（どんな風になってんのかね。）\\c【カスミ】（レイナさんは、ちょっと変わったけど、おおもとはほとんど一緒だな。）\\c【カスミ】（むかしっから、ボケたガリ勉女生徒ってところか。）\\c【カスミ】（あれから１０年だもんな‥‥。）\\c【カスミ】（アイか‥‥親が勝手に決めたとはいえ、やっぱ気になるよな、許婚って言葉は。）\\c【カスミ】（そうだな、やっぱ髪はロン毛にちがいないぜ‥‥。）\\c【カスミ】（で、後ろにたばねてて、いつも伏し目がちでこっちに目線をおくるような。）\\c【カスミ】（そんな女の子に成長してるに違いないぞ。）\\c【カスミ】（‥‥って、何だよこのオヤジ臭い論評は。）\\c【カスミ】（ははは、レイナさんとは正反対‥‥かも。）\\c【カスミ】（なんか、人形って感じの女の子だったしな‥‥。）\\c【カスミ】（‥‥‥‥。）\\c【カスミ】（わずらわしそうだから、必要以上に関わるつもりはなかったけど‥‥。）\\c【カスミ】（うーん、意外にナイスバディになってたら、どうしよう‥‥うっしっし。）\\c【レイナ】‥‥‥‥君ってば。\\c【レイナ】カ・ス・ミ君！　ヘロウ？\\c【カスミ】んえっ？\\c",
-  "en": "",
+  "en": "[Kasumi] (She was like a girl from a good family. Modest, I guess you'd say, or graceful.)\\c[Kasumi] (Always smiling. She loved cooking, cleaning, the whole A to Z of housework.)\\c[Kasumi] (Wonder what she's like now.)\\c[Kasumi] (Reina-san's changed a little, but deep down she's pretty much the same.)\\c[Kasumi] (She always was the spacey bookworm schoolgirl type.)\\c[Kasumi] (It's been ten years, after all...)\\c[Kasumi] (Ai, huh... Our parents cooked it up on their own, but still, a word like \"fiancee\" gets a guy curious.)\\c[Kasumi] (Let's see. I bet she's got long hair...)\\c[Kasumi] (Tied in back. And she's always got her eyes lowered, sneaking little glances my way.)\\c[Kasumi] (That's the kind of girl she's grown into. Gotta be.)\\c[Kasumi] (...Jeez, listen to me. I sound like some dirty old man.)\\c[Kasumi] (Ha ha ha, she could be... the exact opposite of Reina-san.)\\c[Kasumi] (She was kind of like a little doll, after all...)\\c[Kasumi] (...)\\c[Kasumi] (It sounded like a pain, so I wasn't planning on getting any more involved than I had to, but...)\\c[Kasumi] (Hmm, what'll I do if she's turned into a real knockout...? Heh heh heh.)\\c[Reina] ...Hey, you...\\c[Reina] Ka-su-mi-kun! Helloooo?\\c[Kasumi] Hwuh?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1039,9 +1039,9 @@
    2950
   ],
   "jp": "【レイナ】どうしたのよ、ウッシッシって。\\c【カスミ】んホン！　あー、ノドがいがらっぽいときって、おれウッシッシって言うんだ。うん。\\c【レイナ】さては、アイのこと考えてた？\\c【カスミ】さてね。\\c【レイナ】手紙のやりとりは、してたってきいてたわヨ。\\c【カスミ】まあ、たまにね。あいつ、写真も同封してきたから、その発育ぶりがウッシッシ‥‥どオホン！　オホン！\\c【レイナ】でも、アイ、どうしちゃったのかしラ。カスミ君と久々に会えるって、ものすごくウキウキしていたのに。\\c【カスミ】ふうん‥‥\\sシッ！\\c【レイナ】えっ？　《キャッ、どうしたのよ、口をふさいで。》\\c【カスミ】シッ、黙って‥‥。\\c",
-  "en": "",
+  "en": "[Reina] What's so funny? \"Heh heh heh\"?\\c[Kasumi] Ahem! Uh, when my throat gets scratchy, I go \"heh heh heh\". Yep.\\c[Reina] Aha! You were thinking about Ai, weren't you?\\c[Kasumi] Who knows?\\c[Reina] I hear you two have been writing letters.\\c[Kasumi] Well, now and then. She put photos in, too, and boy, the way she's grown up, heh heh h... AHEM! Ahem!\\c[Reina] But I wonder what's keeping Ai? She was sooo excited that she'd get to see you again after all this time, Kasumi-kun.\\c[Kasumi] Huh...\\s Shh!\\c[Reina] Huh? <Eek! What's gotten into you, covering my mouth like that?>\\c[Kasumi] Shh, quiet...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1052,9 +1052,9 @@
    2968
   ],
   "jp": "【カスミ】（‥‥ドアの外に誰かいやがる。）\\c【カスミ】（中をうかがってるようだが‥‥さっそくかよ、面白ぇ。）\\c【カスミ】（だが、気配の消し方が、まるでなってねぇな‥‥。）\\c【カスミ】（ど素人のスパイか？）\\c【カスミ】（よし‥‥ドアをあけて、相手の手をとり、室内へ投げ飛ばす。）\\c【カスミ】（飛び道具を持っていやがったら‥‥当て身だけじゃすまねぇかもな。）\\c【カスミ】（‥‥いくぜっ！）\\c",
-  "en": "",
+  "en": "[Kasumi] (...There's somebody outside the door.)\\c[Kasumi] (Trying to find out what's going on in here... Already? This is gonna be fun.)\\c[Kasumi] (But whoever it is has no clue how to hide his presence...)\\c[Kasumi] (Some rank amateur of a spy?)\\c[Kasumi] (Okay... I open the door, grab his arm, and throw him into the room.)\\c[Kasumi] (And if he's packing a gun... I might have to do more than knock him out.)\\c[Kasumi] (...Here goes!)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1065,9 +1065,9 @@
    2976
   ],
   "jp": "ガチャッ。\\n【声】きゃぁぁっ！\\c",
-  "en": "",
+  "en": "Clack!\\n[Voice] Eeeeeek!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1078,9 +1078,9 @@
    2992
   ],
   "jp": "どっすん！",
-  "en": "",
+  "en": "Thud!",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1104,9 +1104,9 @@
    3020
   ],
   "jp": "【目の前の女の子】アイタタ‥‥。\\c【カスミ】なんだあ？　女の子じゃないか。\\c",
-  "en": "",
+  "en": "[Girl] Ow, ow, ow...\\c[Kasumi] What the...? It's just a girl.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1117,9 +1117,9 @@
    3034
   ],
   "jp": "【目の前の女の子】ちょっとぉ、なにすんのよっ、この野蛮人！\\c【カスミ】や、やばんじん‥‥。\\c【目の前の女の子】ンもう、さいっってー。女の子を投げ飛ばすなんて！\\c【カスミ】おまえがドアの外で、立ちぎきなんかしてるからだ。\\c【目の前の女の子】あらそうドアの外に立ってるか弱き女性を、投げ飛ばすわけ。\\c【カスミ】ぐっ。\\c【目の前の女の子】ふーん、じゃあドア開けて入ってきた人は、月まで投げないとねっ。\\c【カスミ】なぜ、立ちぎきなんてしてた。\\c【目の前の女の子】入るきっかけがつかめなかっただけよっ、フン！\\c【カスミ】（なんなんだよ、この女の子は‥‥。）\\c【カスミ】（ったく、とんだはねっ返りだぜ。）\\c【レイナ】グッモーニン、アイ。遅かったわネ。\\c【カスミ】なぬっ！？　アイだと！？\\c【アイ】あによ、野蛮人。\\c【カスミ】こ、コレが、アイ？\\c【アイ】これとはなによっ、これとは。あなたが許婚なんて、ずぇったいに認めないんだからねっ。\\c【カスミ】‥‥‥‥。\\c【アイ】なによ、指でマユをもんだりして。\\c【カスミ】うち砕かれた青少年の夢を、なげいてるんだよ。\\c【アイ】はあ？　ほら、さっきから何やってんのよ。はやくっ。\\c【カスミ】あ？\\c【アイ】レディに手をさしのべるのが、ジェントルたる男のつとめでしょっ！\\c【カスミ】レディには手をさしのべるがな。\\c【アイ】なによっ！\\c【カスミ】ちぇっ、しょーがねーな。\\c",
-  "en": "",
+  "en": "[Girl] Hey! What do you think you're DOING, you barbarian!?\\c[Kasumi] B-barbarian...\\c[Girl] Ooh, you are the absolute WORST! Throwing a girl across the room!\\c[Kasumi] That's what you get for eavesdropping outside the door.\\c[Girl] Oh, is THAT so? You see a frail young lady standing outside your door, and you throw her?\\c[Kasumi] Urk.\\c[Girl] Hmm, then I guess if somebody opens the door and comes in, you've got to throw them to the MOON!\\c[Kasumi] Why were you eavesdropping?\\c[Girl] I just couldn't find the right moment to come in, that's all! Hmph!\\c[Kasumi] (What is with this girl...?)\\c[Kasumi] (Sheesh, what a little hellcat.)\\c[Reina] Good moooorning, Ai! You're late!\\c[Kasumi] Whaaat!? THIS is Ai!?\\c[Ai] What do you want, barbarian?\\c[Kasumi] Th-this thing is Ai?\\c[Ai] What do you mean, \"thing\"!? I will never, EVER accept you as my fiance!\\c[Kasumi] ...\\c[Ai] What? Why are you rubbing your forehead like that?\\c[Kasumi] I'm in mourning for a young man's shattered dreams.\\c[Ai] Excuse me? Come on, what are you waiting for? Hurry UP!\\c[Kasumi] Huh?\\c[Ai] A gentleman is supposed to offer a lady his hand!\\c[Kasumi] I would, if I saw a lady.\\c[Ai] What was THAT!?\\c[Kasumi] Tch, fine, fine.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1130,9 +1130,9 @@
    3060
   ],
   "jp": "【カスミ】いよっこらしょっと。\\c",
-  "en": "",
+  "en": "[Kasumi] Heave... ho!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1143,9 +1143,9 @@
    3072
   ],
   "jp": "【アイ】ちょっと、妙なかけ声かけないでよねっ。まるで私の体重が１００キロもあるみたいじゃない。\\c【カスミ】オレがかけ声かけんのは９０キロからだ。安心しろ、おまえの体重は１００キロもない。\\c【アイ】なんですって！？\\c【レイナ】あらあら。\\c",
-  "en": "",
+  "en": "[Ai] Hey, don't make weird noises like that! You make it sound like I weigh a hundred kilos!\\c[Kasumi] I don't start heave-hoing till ninety. Relax, you're nowhere near a hundred.\\c[Ai] What did you SAY!?\\c[Reina] My, my.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1156,9 +1156,9 @@
    3088
   ],
   "jp": "【レイナ】さっそくネぇ。ケンカするほど仲がいいって言うけド。\\c【カスミ】ちがう。\\n【アイ】違うわよっ。\\c【レイナ】じゃ、私はまた発掘現場に行くわネ。仕事一本に熱中できるっていいわよね。\\c【アイ】お姉ちゃん、少し休みなよ。\\c【レイナ】大丈夫よ。じゃあアイ、ちゃんとカスミ君の面倒をみるのヨ。\\c【アイ】フン、だ。\\c【レイナ】カスミ君、滞在は１週間だったわよネ。\\c【カスミ】それだけあれば仕事も終わるしな‥‥おっほん、つまりオレの今の仕事は観光というわけだが。\\c【レイナ】発掘現場の近くは美観をそこねてるけど、他は緑もゆたかだし、とても素敵な場所よ。\\c【カスミ】らしいね。\\c【レイナ】北の方へずっと歩けば、湖も見られると思うワ。\\c【カスミ】湖、か。\\c【レイナ】ええ。\\b1マリーン湖\\b0といって、素敵な湖だワ。\\c【カスミ】行ってみるよ。それよりもさレイナさん。頼みあんだけど。\\c【レイナ】ん？\\c【カスミ】いちど、発掘中の遺跡ってのを見せてほしいんだ。\\c【レイナ】そうね‥‥条件つきでオッケ。\\c【カスミ】して、その条件とは？\\c【レイナ】《アイと仲良くしてやってネ。》\\c【カスミ】‥‥‥‥。\\c【レイナ】ウフフ、カスミ君だったら、いつでもオッケーよ。あ、でも私が現場にいるときに、ネ。\\c【カスミ】オーライ。\\c【レイナ】ソーロング。\\c",
-  "en": "",
+  "en": "[Reina] At it already! Well, they do say you only fight with the ones you love.\\c[Kasumi] Not us.\\n[Ai] NOT us!\\c[Reina] Well, I'm off to the dig site again. It's so nice to have a job you can just throw yourself into.\\c[Ai] Sis, you should get some rest.\\c[Reina] I'm fine! Now, Ai, you take good care of Kasumi-kun, okay?\\c[Ai] Hmph!\\c[Reina] Kasumi-kun, you're staying for one week, right?\\c[Kasumi] Yeah, that's plenty of time to finish the job... Ahem! I mean, right now my job is sightseeing.\\c[Reina] It's a bit of an eyesore around the dig site, but everywhere else is so green. It's a really lovely place.\\c[Kasumi] So I hear.\\c[Reina] And if you walk way up to the north, you can even see a lake.\\c[Kasumi] A lake, huh?\\c[Reina] Oui. It's called \\b1Lake Marine\\b0, and it's just gorgeous!\\c[Kasumi] I'll check it out. But listen, Reina-san, I've got a favor to ask.\\c[Reina] Hmm?\\c[Kasumi] I'd like you to show me those ruins you're digging up, just once.\\c[Reina] Let me see... Okay! On one condition.\\c[Kasumi] And what might that condition be?\\c[Reina] <Be nice to Ai, okay?>\\c[Kasumi] ...\\c[Reina] Tee hee, for you, Kasumi-kun, it's okay anytime! Oh, but only when I'm at the site, okay?\\c[Kasumi] You got it.\\c[Reina] Au revoir!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1169,9 +1169,9 @@
    3104
   ],
   "jp": "\\b1レイナ\\b0が仲間からはずれた。\\c【カスミ】北にずっと歩けば、湖か‥‥ふむ。\\c【カスミ】そうだ、確か比較的せまい淡水湖（たんすいこ）がひろがっていたな‥‥。\\c【アイ】なに独り言いってんのよ。\\c",
-  "en": "",
+  "en": "\\b1Reina\\b0 left the party.\\c[Kasumi] Walk way up north and there's a lake... Hmm.\\c[Kasumi] Oh, yeah. There's a freshwater lake up there, on the small side, if I remember right...\\c[Ai] What are you mumbling to yourself about?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1182,9 +1182,9 @@
    3116
   ],
   "jp": "【カスミ】別に。おまえには関係ない。\\c【アイ】フン、「おまえ」なんてね、許婚かぜ、ふかさないでよネ。\\c【カスミ】あのな‥‥そういえば、レイナさんだが‥‥おい、鼻歌やめてこっち向け。\\c【アイ】フン。\\c【カスミ】子供かよ、ったく。\\c【アイ】お姉ちゃんの前ではデレデレしちゃって。男ってほんっとにやーね。\\c【カスミ】なぜそうなる。\\c【アイ】で、何がききたいの？\\c【カスミ】オレがききたいのは、レイナさんの旦那さんはどうしてるってことだ。\\c【アイ】旦那？\\c【カスミ】仕事一本って話してたじゃないか、彼女。旦那を長期間放っておいて、ずいぶん理解のあるヤツだなって。\\c【アイ】それきいて、どうすんの？\\c【カスミ】世間話だ。別にどうという意味はない。\\c【アイ】ふぅん。ま、旦那さんの心配なら無用ね。だって、離婚してるもの。\\c【カスミ】なぬ？\\c【アイ】バツイチ、離縁、言い方はいろいろあるけど、そういうこと。\\c【カスミ】離婚、か‥‥。\\c【アイ】お姉ちゃんったら、仕事に打ち込むのが忘れる秘訣とでも思ってるのね。\\c【カスミ】‥‥‥‥。\\c【アイ】もともとあの仕事が好きってのが幸いしてるみたいだけど‥‥無理してるわ。\\c【カスミ】（そっか。結構、苦労してるのかもな‥‥。）\\c【カスミ】（１０年も前だからな‥‥レイナさんがどんな人だか、いまいち覚えてないというか。）\\c【カスミ】（昔は、ガリ勉女生徒って感じだったよな‥‥うーん。）\\c【アイ】鈍感。\\c【カスミ】今日会ったばかりでわかるかよ。おまえだって、それだけイメチェンしてるんだ。\\c【アイ】イメチェン？\\c【カスミ】変わったってことさ。\\c【アイ】私は‥‥昔から変わってないわ。\\c【カスミ】そうかい？　イヌがゴリラに変わったくらいの衝撃を受けたが。\\c【アイ】ちょっと、カスミ。\\c【カスミ】なんだよ、やるか。\\c【アイ】お姉ちゃんの前では、絶対にそんな話をしないでねっ。\\c【カスミ】イヌが、ゴリラに？\\c【アイ】バカッ。バツイチの話よ。やっと吹っ切れてきたんだから。\\c【カスミ】そこまで不粋じゃないぜ。\\c【カスミ】（‥‥にしても、離婚か。）\\c【カスミ】（ま、働く女性の５割近くは離婚経験をするって、女性週刊誌に載っていたぞ。）\\c【カスミ】（レイナさんも、ご多分にもれずってことだろう‥‥。）\\c【カスミ】（オレの今回の目的には、何の影響もねぇからな。平たく言えば関係はまるでないと。）\\c【カスミ】（はやいとこ、装備の確認なんかをやってしまいたいんだが‥‥問題は、だ。）\\c【カスミ】（この、目の前でオレをにらみつけてる女だ‥‥。）\\c【アイ】なによ、そのつまんなそうな目。\\c【カスミ】別に。おまえと同じだよ。\\c【アイ】‥‥ばっかみたい。格好つけちゃってさっ、フン、だ。\\c",
-  "en": "",
+  "en": "[Kasumi] Nothing. It's none of your business, woman.\\c[Ai] Hmph! \"Woman\"? Don't you go playing the big bad fiance with ME.\\c[Kasumi] Look, you... Oh, yeah, about Reina-san... Hey, quit humming and turn around.\\c[Ai] Hmph.\\c[Kasumi] What are you, a little kid? Sheesh.\\c[Ai] You get all mushy the second my sister's around. Men are SO gross.\\c[Kasumi] How'd you get that out of this?\\c[Ai] So, what did you want to ask?\\c[Kasumi] I wanted to ask what Reina-san's husband is up to.\\c[Ai] Her husband?\\c[Kasumi] She was saying how she throws herself into her work, right? Leaving her husband alone all that time... He must be one understanding guy.\\c[Ai] And what are you going to do if I tell you?\\c[Kasumi] It's just small talk. I don't mean anything by it.\\c[Ai] Hmm. Well, you don't need to worry about her husband. They're divorced.\\c[Kasumi] Say what?\\c[Ai] Split up, called it quits, there are lots of ways to put it, but that's what happened.\\c[Kasumi] Divorced, huh...\\c[Ai] I think Sis believes the secret to forgetting is to bury herself in her work.\\c[Kasumi] ...\\c[Ai] It helps that she always loved that job to begin with... But she's pushing herself too hard.\\c[Kasumi] (I see. Maybe she's had a pretty rough time of it...)\\c[Kasumi] (It was ten years ago, after all... I can't quite remember what kind of person Reina-san was.)\\c[Kasumi] (She used to be kind of a bookworm schoolgirl... Hmm.)\\c[Ai] You're so dense.\\c[Kasumi] I only met her today, how was I supposed to know? And look at you, with that makeover of yours.\\c[Ai] Makeover?\\c[Kasumi] I mean you've changed.\\c[Ai] I... haven't changed. I'm the same as I always was.\\c[Kasumi] You sure? The shock I got was like seeing a dog turn into a gorilla.\\c[Ai] Now, listen here, Kasumi.\\c[Kasumi] What? You want to go?\\c[Ai] Don't you EVER talk about that in front of my sister!\\c[Kasumi] About a dog turning into a gorilla?\\c[Ai] No, stupid! About the divorce. She's only just starting to get over it.\\c[Kasumi] I'm not that much of a clod.\\c[Kasumi] (...Still, divorced, huh?)\\c[Kasumi] (Well, some women's weekly said that nearly half of all working women go through a divorce.)\\c[Kasumi] (Guess Reina-san's no exception...)\\c[Kasumi] (It's got no effect on what I came here for. In plain words, it's got nothing to do with me.)\\c[Kasumi] (I'd like to hurry up and go over my gear, but... there's one problem.)\\c[Kasumi] (This girl right here, glaring at me...)\\c[Ai] What's with that bored look in your eyes?\\c[Kasumi] Nothing. Same as yours.\\c[Ai] ...What an idiot. Acting all cool! Hmph!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1195,9 +1195,9 @@
    3128
   ],
   "jp": "バタン！\\c【カスミ】‥‥というわけで、置き去りにされちまったらしい。\\c",
-  "en": "",
+  "en": "Slam!\\c[Kasumi] ...And that's how I got left high and dry, it seems.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1208,9 +1208,9 @@
    3144
   ],
   "jp": "【カスミ】おわっ。お早いお帰りで。\\c【アイ】遺跡発掘現場は、ここ居住エリアの北よ。\\c【カスミ】わざわざ。\\c【アイ】でも、あんまりウロウロしてると、しかられるからねっ。\\c【アイ】私は、私の義務をはたしましたからねっ。べーーっだ。\\c",
-  "en": "",
+  "en": "[Kasumi] Whoa! Well, that was a quick trip.\\c[Ai] The dig site is north of here, the residential area.\\c[Kasumi] You came back just for that?\\c[Ai] But if you go wandering around too much, you'll get yelled at!\\c[Ai] There. I have now done my DUTY. Bleeeh!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1221,9 +1221,9 @@
    3160
   ],
   "jp": "【カスミ】まっかな舌を出して、嵐のように去っていった‥‥。\\c【カスミ】イチゴみたいだったな。\\c【カスミ】ま、独りで行動できるってのは、今のオレにとっちゃ好都合ってーわけさ。\\c【カスミ】よし、今のうちにトレジャー・ハンター７つ道具の、装備の確認でもしておこうぜ。\\c",
-  "en": "",
+  "en": "[Kasumi] She stuck out a bright red tongue and blew off like a storm...\\c[Kasumi] It looked like a strawberry.\\c[Kasumi] Well, being free to move around on my own suits me just fine right now.\\c[Kasumi] Okay, while I've got the chance, let's go over my gear, the treasure hunter's seven tools.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1416,9 +1416,9 @@
    3418
   ],
   "jp": "　装備をやりなおす",
-  "en": "",
+  "en": " Redo my gear",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1429,9 +1429,9 @@
    3426
   ],
   "jp": "　装備終了",
-  "en": "",
+  "en": " Done with my gear",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1449,9 +1449,9 @@
    5302
   ],
   "jp": "【カスミ】今の重量は、\\$1．\\$2キロになってるぜ。\\c",
-  "en": "",
+  "en": "[Kasumi] My load's at \\$1.\\$2 kg right now.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1462,9 +1462,9 @@
    3556
   ],
   "jp": "【カスミ】あと\\$3．\\$2キロ、装備を減らさないと‥‥ふぅ。\\c【カスミ】しょうがない、もう一度、装備をやりなおそうぜ。\\c【カスミ】「装備をやりなおす」を選ぶんだぜ。\\c【カスミ】って、誰に言ってるんだろうな、オレ。\\c",
-  "en": "",
+  "en": "[Kasumi] I've gotta lose another \\$3.\\$2 kg of gear... Phew.\\c[Kasumi] Nothing for it. Let's do my gear over again.\\c[Kasumi] Pick \"Redo my gear\", okay?\\c[Kasumi] ...Who the heck am I talking to?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1475,9 +1475,9 @@
    3578
   ],
   "jp": "【カスミ】今の重量は、\\$1キロになってるぜ。\\c",
-  "en": "",
+  "en": "[Kasumi] My load's at \\$1 kg right now.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1495,9 +1495,9 @@
    5360
   ],
   "jp": "【カスミ】あと\\$3キロ、装備を減らさないとならないな‥‥ふぅ。\\c【カスミ】しょうがない、もう一度、装備をやりなおそうぜ。\\c【カスミ】「装備をやりなおす」を選ぶんだぜ。\\c【カスミ】って、誰に言ってるんだろうな、オレ。\\c",
-  "en": "",
+  "en": "[Kasumi] I've gotta lose another \\$3 kg of gear... Phew.\\c[Kasumi] Nothing for it. Let's do my gear over again.\\c[Kasumi] Pick \"Redo my gear\", okay?\\c[Kasumi] ...Who the heck am I talking to?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1508,9 +1508,9 @@
    3630
   ],
   "jp": "【カスミ】よし、とりあえず持ってくのはこんなところだろう。\\c【カスミ】装備を終了するぞ。\\c",
-  "en": "",
+  "en": "[Kasumi] Okay, that oughta do it for what I'm taking along.\\c[Kasumi] I'm done with my gear.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1521,9 +1521,9 @@
    3656
   ],
   "jp": "【カスミ】よし、とりあえず持ってくのはこんなところ‥‥と思ったら、オレ何も持ってないや。\\c【カスミ】ま、とりあえず装備を終了するとするか。\\c",
-  "en": "",
+  "en": "[Kasumi] Okay, that oughta do it for what I'm taking a... Hey, I'm not carrying a thing.\\c[Kasumi] Oh, well. Guess I'm done with my gear anyway.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1534,9 +1534,9 @@
    3682
   ],
   "jp": "【カスミ】そうだな、もう一度はじめから装備しなおすか。\\cカスミは\\b1７つ道具の装備\\b0をはずしました。\\c",
-  "en": "",
+  "en": "[Kasumi] Yeah, let's start my gear over from scratch.\\cKasumi took off his \\b1seven tools\\b0.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1547,9 +1547,9 @@
    3792
   ],
   "jp": "【カスミ】\\i18はもう装備してるぜ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] I've already got the \\i18 on me...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1566,9 +1566,9 @@
    5256
   ],
   "jp": "【カスミ】おいおい、これ以上はもうもてないぜ。\\c【カスミ】持っていくのは、１０キロ以下だ。\\c",
-  "en": "",
+  "en": "[Kasumi] Whoa, whoa, I can't carry any more than this.\\c[Kasumi] I'm taking ten kilos or less.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1585,9 +1585,9 @@
    5320
   ],
   "jp": "【カスミ】あと\\$3．\\$2キロ、装備を減らさないとならないな‥‥ふぅ。\\c【カスミ】しょうがない、もう一度、装備をやりなおそうぜ。\\c【カスミ】「装備をやりなおす」を選ぶんだぜ。\\c【カスミ】って、誰に言ってるんだろうな、オレ。\\c",
-  "en": "",
+  "en": "[Kasumi] I've gotta lose another \\$3.\\$2 kg of gear... Phew.\\c[Kasumi] Nothing for it. Let's do my gear over again.\\c[Kasumi] Pick \"Redo my gear\", okay?\\c[Kasumi] ...Who the heck am I talking to?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1604,9 +1604,9 @@
    5342
   ],
   "jp": "【カスミ】おいおい、今の重量は、\\$1キロになってるぜ。\\c",
-  "en": "",
+  "en": "[Kasumi] Whoa, whoa, my load's at \\$1 kg right now.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1617,9 +1617,9 @@
    3962
   ],
   "jp": "【カスミ】よし、\\i18を装備するぜ。\\c【カスミ】こいつは、１ｋｇもないしな。\\c",
-  "en": "",
+  "en": "[Kasumi] Okay, I'm taking the \\i18.\\c[Kasumi] This baby doesn't even weigh one kilo.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1630,9 +1630,9 @@
    4030
   ],
   "jp": "【カスミ】\\i19はもう装備してるぜ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] I've already got the \\i19 on me...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1643,9 +1643,9 @@
    4200
   ],
   "jp": "【カスミ】\\i19は持っていった方がいいかもな。\\c【カスミ】重量も１ｋｇていどだから、かさばらない。\\c",
-  "en": "",
+  "en": "[Kasumi] Might be a good idea to take the \\i19.\\c[Kasumi] It only weighs about one kilo, so it won't get in the way.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1656,9 +1656,9 @@
    4268
   ],
   "jp": "【カスミ】\\i20はもう装備してるぜ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] I've already got the \\i20 on me...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1669,9 +1669,9 @@
    4438
   ],
   "jp": "【カスミ】おいおい、こいつは単体で１０ｋｇだ。\\c【カスミ】こいつを装備したら、他にはもう何も持っていけないんだぜ。\\c【カスミ】しょうがないな‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Hey, hey, this thing's ten kilos all by itself.\\c[Kasumi] If I take this, I can't take one single other thing.\\c[Kasumi] Oh, well...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1682,9 +1682,9 @@
    4506
   ],
   "jp": "【カスミ】\\i21はもう装備してるぜ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] I've already got the \\i21 on me...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1695,9 +1695,9 @@
    4676
   ],
   "jp": "【カスミ】\\i21か‥‥水辺の必需品かもな。\\c【カスミ】って、このへんに水なんてあったっけ？\\c【カスミ】‥‥ま、しょうがない。４ｋｇもあるが、\\i21を持っていくぜ。\\c",
-  "en": "",
+  "en": "[Kasumi] The \\i21, huh... Might be a must near the water.\\c[Kasumi] Wait, is there even any water around here?\\c[Kasumi] ...Oh, well. It weighs all of four kilos, but I'm taking the \\i21.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1708,9 +1708,9 @@
    4692
   ],
   "jp": "カスミは「\\b1\\i21\\b0」を手に入れた。\\w60\\s\\h",
-  "en": "",
+  "en": "Kasumi obtained the \\b1\\i21\\b0.\\w60\\s\\h",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1721,9 +1721,9 @@
    4744
   ],
   "jp": "【カスミ】\\i22はもう装備してるぜ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] I've already got the \\i22 on me...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1734,9 +1734,9 @@
    4914
   ],
   "jp": "【カスミ】\\i22か。何かと役立つかもしれないな‥‥。\\c【カスミ】こいつの重量は３ｋｇだぜ。忘れないようにな。\\c",
-  "en": "",
+  "en": "[Kasumi] The \\i22, huh? Might come in handy for this and that...\\c[Kasumi] This one weighs three kilos. Don't you forget it.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1747,9 +1747,9 @@
    4930
   ],
   "jp": "カスミは「\\b1\\i22\\b0」を手に入れた。\\w60\\s\\h",
-  "en": "",
+  "en": "Kasumi obtained the \\b1\\i22\\b0.\\w60\\s\\h",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1760,9 +1760,9 @@
    4982
   ],
   "jp": "【カスミ】\\i23はもう装備してるぜ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] I've already got the \\i23 on me...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1773,9 +1773,9 @@
    5152
   ],
   "jp": "【カスミ】暗視装置、\\i23だな。\\c【カスミ】暗い場所で役立つやつだ。おまけに通信機能付き。\\c【カスミ】重量は１ｋｇていどだしな‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] The night scope. \\i23.\\c[Kasumi] Comes in handy in dark places. It's even got a built-in communicator.\\c[Kasumi] And it only weighs about one kilo...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1786,9 +1786,9 @@
    5168
   ],
   "jp": "カスミは「\\b1\\i23\\b0」を手に入れた。\\w60\\s\\h",
-  "en": "",
+  "en": "Kasumi obtained the \\b1\\i23\\b0.\\w60\\s\\h",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1799,9 +1799,9 @@
    5220
   ],
   "jp": "【カスミ】\\i24はもう装備してるぜ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] I've already got the \\i24 on me...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1812,9 +1812,9 @@
    5390
   ],
   "jp": "【カスミ】\\i24か‥‥超音波重力変更測定器だ。\\c【カスミ】こいつがあれば、どんなもんでも見つけられるすぐれモンだ。\\c【カスミ】実は、あるとっからかっぱらって来たんだが‥‥ま、いずれ教えてやるぜ。\\c【カスミ】出所は確かだからな、信頼がおけるマシンだぜ。値段は何と１億円だ。\\c【カスミ】ま、クスねてきたから、この場合タダってやつだが。\\c【カスミ】重量は７ｋｇとチョイ重めだから気をつけてくれ。\\c",
-  "en": "",
+  "en": "[Kasumi] The \\i24, huh... It's an ultrasonic gravity shift detector.\\c[Kasumi] With this beauty, you can find anything, no matter what it is.\\c[Kasumi] Truth is, I swiped it from a certain somebody... Well, I'll tell you about it one of these days.\\c[Kasumi] It comes from a solid source, so it's a machine you can trust. And the price? A whopping 100 million yen.\\c[Kasumi] Well, I pinched it, so I guess in this case it was free.\\c[Kasumi] It's a little on the heavy side at seven kilos, so watch out.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1825,9 +1825,9 @@
    5406
   ],
   "jp": "カスミは「\\b1\\i24\\b0」を手に入れた。\\w60\\s\\h",
-  "en": "",
+  "en": "Kasumi obtained the \\b1\\i24\\b0.\\w60\\s\\h",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1839,9 +1839,9 @@
    8166
   ],
   "jp": "アイテムを見る",
-  "en": "",
+  "en": "Look at items",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1853,9 +1853,9 @@
    8174
   ],
   "jp": "アイテムを装備する",
-  "en": "",
+  "en": "Equip items",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1867,9 +1867,9 @@
    8182
   ],
   "jp": "部屋の外へ出る",
-  "en": "",
+  "en": "Leave the room",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2076,9 +2076,9 @@
    5672
   ],
   "jp": "やっぱり外に出たくない",
-  "en": "",
+  "en": "I'd rather not go out",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2090,9 +2090,9 @@
    8008
   ],
   "jp": "よし、外へ出るぞ",
-  "en": "",
+  "en": "Okay, I'm going out",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2104,9 +2104,9 @@
    8448
   ],
   "jp": "【カスミ】よし、もういちど装備しなおすか。\\c【カスミ】持っていく装備が１０キロをこえねぇようにしなくちゃな。\\c",
-  "en": "",
+  "en": "[Kasumi] Okay, let's redo my gear.\\c[Kasumi] I've gotta make sure what I take doesn't go over ten kilos.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2118,9 +2118,9 @@
    8474
   ],
   "jp": "【カスミ】よし‥‥アイテムを装備するぞ。\\c【カスミ】だが、全部持つと重さが３０キロ近くになっちまうからな‥‥。\\c【カスミ】ま、３０キロなんざオレにとっちゃヘみたいな重さだが、いざ実戦となると無視できねぇ重さだ。\\c【カスミ】オレは身軽に行動するのがモットーだからな。素早く迅速に、だ。\\c【カスミ】とりあえず装備は必要最小限、１０キログラム以下にしよう。あとはかくしておけば大丈夫さ。\\c【カスミ】オレの本業を知ってるやつは、ここにはいないはずだからな‥‥。\\c【カスミ】さっ、どれを装備していく？\\c",
-  "en": "",
+  "en": "[Kasumi] All right... Time to equip some items.\\c[Kasumi] But if I take everything, that's close to thirty kilos...\\c[Kasumi] Now, thirty kilos is a fart in the wind to me, but when things get hot, it's more weight than you can ignore.\\c[Kasumi] Travel light, that's my motto. Quick and nimble.\\c[Kasumi] So let's keep the gear to the bare minimum, ten kilograms or less. The rest I can just hide, and it'll be fine.\\c[Kasumi] There shouldn't be anybody here who knows my real line of work, after all...\\c[Kasumi] So, which ones do I take?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2131,9 +2131,9 @@
    5800
   ],
   "jp": "【カスミ】早く外へ出よう‥‥オレは疲れた。\\c",
-  "en": "",
+  "en": "[Kasumi] Let's hurry up and go outside... I'm tired.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2144,9 +2144,9 @@
    5846
   ],
   "jp": "【カスミ】頼むから外へ出てくれ。\\c【カスミ】でないと、ゲームが進行しないじゃないか。\\c【カスミ】‥‥って、何わけのわからないことを言ってるんだろうな、オレは。\\c",
-  "en": "",
+  "en": "[Kasumi] Please, I'm begging you, go outside.\\c[Kasumi] If you don't, the game can't go on.\\c[Kasumi] ...What kind of nonsense am I spouting now?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2157,9 +2157,9 @@
    5900
   ],
   "jp": "【カスミ】おいおい、いい加減、外へ出ようぜ。\\c【カスミ】オレはアウトドア指向なんだ。\\c",
-  "en": "",
+  "en": "[Kasumi] Come on, come on, let's get outside already.\\c[Kasumi] I'm the outdoor type.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2170,9 +2170,9 @@
    5954
   ],
   "jp": "【カスミ】あのなあ、わざとやってないか？\\c【カスミ】ったく、どうするんだよ？\\c",
-  "en": "",
+  "en": "[Kasumi] Look, you're doing this on purpose, aren't you?\\c[Kasumi] Sheesh. What's it gonna be?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2183,9 +2183,9 @@
    6008
   ],
   "jp": "【カスミ】っとっと。やっぱりやめるかい？\\c【カスミ】ふう‥‥ここでこうしていても、しょうがないんだが。\\c",
-  "en": "",
+  "en": "[Kasumi] Oops. Changed your mind?\\c[Kasumi] Phew... Hanging around in here ain't gonna get us anywhere, though.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2196,9 +2196,9 @@
    6050
   ],
   "jp": "【カスミ】なんだ、外に出たくないのか‥‥。\\c【カスミ】しょうがないな‥‥どうするんだい？\\c",
-  "en": "",
+  "en": "[Kasumi] What, you don't want to go outside...?\\c[Kasumi] Oh, well... So what'll it be?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2209,9 +2209,9 @@
    6092
   ],
   "jp": "【カスミ】そうだな。外へ出てみるか‥‥。\\c【カスミ】よし、外へ出るぞ。\\c",
-  "en": "",
+  "en": "[Kasumi] Yeah. Maybe I'll head outside...\\c[Kasumi] Okay, I'm going out.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2223,9 +2223,9 @@
    6384
   ],
   "jp": "【カスミ】７つ道具、そのイチだ。ベルギーＦＮ社製の\\b1\\i18\\b0だ。\\c【カスミ】ボディのほとんどはプラスチックで形成されている。携帯性も高く、５．７ミリの貫通力の高い弾丸を発射できるんだ。\\c【カスミ】対テロ用として、諸外国ではすでに実戦配備されている拳銃だぜ。\\c【カスミ】オレの\\i18は、弾丸の威力、重量など従来品よりもすぐれているがな‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Tool number one. The \\b1\\i18\\b0, made by FN of Belgium.\\c[Kasumi] The body's almost all plastic. It's easy to carry, and it fires a 5.7 mm round with serious penetrating power.\\c[Kasumi] It's an anti-terrorist pistol, already in active service in a bunch of other countries.\\c[Kasumi] And my \\i18 beats the regular model on firepower, weight, you name it...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2237,9 +2237,9 @@
    6404
   ],
   "jp": "【カスミ】いま、オレは\\b1\\i18\\b0を持っているぜ。\\c",
-  "en": "",
+  "en": "[Kasumi] I'm carrying the \\b1\\i18\\b0 right now.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2251,9 +2251,9 @@
    6450
   ],
   "jp": "【カスミ】７つ道具、そのイチ。ベルギーＦＮ社製の\\b1\\i18\\b0だ。\\c【カスミ】ボディのほとんどはプラスチックで形成されている。携帯性も高く、５．７ミリの貫通力の高い弾丸を発射できるんだ。\\c【カスミ】対テロ用として、諸外国ではすでに実戦配備されている拳銃だぜ。\\c【カスミ】オレの\\i18はカスタムしてあるからな、弾丸の威力、重量など従来品よりもすぐれている。\\c【カスミ】いうなればオレの相棒ってやつさ。どこへ行くときも、こいつはオレのかたわらにいるんだ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Tool number one. The \\b1\\i18\\b0, made by FN of Belgium.\\c[Kasumi] The body's almost all plastic. It's easy to carry, and it fires a 5.7 mm round with serious penetrating power.\\c[Kasumi] It's an anti-terrorist pistol, already in active service in a bunch of other countries.\\c[Kasumi] My \\i18 is customized, so it beats the regular model on firepower, weight, you name it.\\c[Kasumi] You could call it my partner. Wherever I go, this baby's right there at my side...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2265,9 +2265,9 @@
    6470
   ],
   "jp": "【カスミ】だが、今は持っていない‥‥持とうぜ。\\c",
-  "en": "",
+  "en": "[Kasumi] But I'm not carrying it right now... Let's take it.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2279,9 +2279,9 @@
    6688
   ],
   "jp": "【カスミ】７つ道具、そのニ。指向性が高い\\b1\\i19\\b0だぜ。\\c【カスミ】直径が１５センチほどにも関わらず、通常のサーチライトの５倍の明度をほこってるすぐれモンだ。\\c【カスミ】オレがＵＳクラフトワーク社に特注で作らせたカスタムライトだぜ。\\c",
-  "en": "",
+  "en": "[Kasumi] Tool number two. The \\b1\\i19\\b0, with a nice tight beam.\\c[Kasumi] It's only about fifteen centimeters across, but this beauty's five times as bright as a regular searchlight.\\c[Kasumi] It's a custom light. I had US Craftwork build it to order.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2293,9 +2293,9 @@
    6708
   ],
   "jp": "【カスミ】いま、オレは\\b1\\i19\\b0を持っているぜ。\\c",
-  "en": "",
+  "en": "[Kasumi] I'm carrying the \\b1\\i19\\b0 right now.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2307,9 +2307,9 @@
    6754
   ],
   "jp": "【カスミ】７つ道具、そのニだ。単なる懐中電灯たあ訳がちがう\\b1\\i19\\b0だ。\\c【カスミ】指向性が高いんだ。直径が１５センチほどにも関わらず、通常のサーチライトの５倍の明度をほこってるすぐれモンだ。\\c【カスミ】オレがＵＳクラフトワーク社に特注で作らせたカスタムライトだぜ。\\c",
-  "en": "",
+  "en": "[Kasumi] Tool number two. This ain't just any old flashlight, it's the \\b1\\i19\\b0.\\c[Kasumi] It's got a nice tight beam. It's only about fifteen centimeters across, but this beauty's five times as bright as a regular searchlight.\\c[Kasumi] It's a custom light. I had US Craftwork build it to order.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2321,9 +2321,9 @@
    6774
   ],
   "jp": "【カスミ】かさばるもんでもないしな‥‥ポケットにでもしのばせておこう。\\c",
-  "en": "",
+  "en": "[Kasumi] It's not like it takes up much room... I'll just slip it in my pocket.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2335,9 +2335,9 @@
    6952
   ],
   "jp": "【カスミ】こいつはＮＡＳＡが開発した超軽量の携帯小型ボートなのさ。\\c【カスミ】その名も、\\b1\\i20\\b0ってね。\\c【カスミ】下のボタンをおすと、中の圧縮空気が特殊ビニルに注入され、モノの１０秒でボートが目の前にできあがるって寸法だ。\\c【カスミ】この黒い箱は、そのまま小型の炭素エンジンとなってモーターボートに早変わりさ。\\c【カスミ】特殊ビニルの浮力は、通常の木材の２０倍だ。嵐がきても沈まねぇ。\\c",
-  "en": "",
+  "en": "[Kasumi] This here's an ultralight, compact portable boat, developed by NASA.\\c[Kasumi] And its name is the \\b1\\i20\\b0.\\c[Kasumi] Push the button on the bottom, and the compressed air inside shoots into the special vinyl. Ten seconds flat, and there's a boat in front of you.\\c[Kasumi] Then this black box turns into a compact carbon engine, and just like that, you've got yourself a motorboat.\\c[Kasumi] The special vinyl's got twenty times the buoyancy of regular wood. It won't sink even in a storm.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2349,9 +2349,9 @@
    6998
   ],
   "jp": "【カスミ】こんな３０センチ四方の箱の、どこが「うぉーたー」だって？\\c【カスミ】へへっ、きいておどろけよ。こいつはＮＡＳＡが開発した超軽量の携帯小型ボートなのさ。\\c【カスミ】その名も、\\b1\\i20\\b0ってね。\\c【カスミ】採算があわねぇってんで、やつらが試作品を制作した時点で、オレが下取りして改良をほどこしたやつだ。\\c【カスミ】え、どこがボートかって？　へへーん。\\c【カスミ】いいかい。下のボタンをおすと、中の圧縮空気が特殊ビニルに注入され、モノの１０秒でボートが目の前にできあがるって寸法だ。\\c【カスミ】この黒い箱は、そのまま小型の炭素エンジンとなってモーターボートに早変わりさ。\\c【カスミ】特殊ビニルの浮力は、通常の木材の２０倍だ。嵐がきても沈まねぇ。\\c【カスミ】こんなのに、何と大の大人が２人は乗れる。水場では必需品だよな。\\c",
-  "en": "",
+  "en": "[Kasumi] What's so \"water\" about a box thirty centimeters square, you ask?\\c[Kasumi] Heh heh, get a load of this. It's an ultralight, compact portable boat, developed by NASA.\\c[Kasumi] And its name is the \\b1\\i20\\b0.\\c[Kasumi] They figured it'd never pay for itself, so once they'd built the prototype, I took it off their hands and made some improvements.\\c[Kasumi] Huh? Where's the boat, you say? Heh heh heh.\\c[Kasumi] Listen up. Push the button on the bottom, and the compressed air inside shoots into the special vinyl. Ten seconds flat, and there's a boat in front of you.\\c[Kasumi] Then this black box turns into a compact carbon engine, and just like that, you've got yourself a motorboat.\\c[Kasumi] The special vinyl's got twenty times the buoyancy of regular wood. It won't sink even in a storm.\\c[Kasumi] And would you believe this little thing carries two full-grown adults? It's a must around water.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2363,9 +2363,9 @@
    7176
   ],
   "jp": "【カスミ】\\b1\\i21\\b0だ。７つ道具そのヨンってとこだな。\\c【カスミ】水中眼鏡にはサーモスタットが内蔵されていて、温度で像を結ぶことができるすぐれモンさ。\\c【カスミ】軽量ボンベは、これのみで１時間の潜水が可能になってる。水中活動にはかかせないアイテムだぜ。\\c",
-  "en": "",
+  "en": "[Kasumi] The \\b1\\i21\\b0. That'd make it tool number four.\\c[Kasumi] The diving mask's got a built-in thermostat. This beauty can form an image from temperature alone.\\c[Kasumi] And with just this lightweight tank, you can stay under for an hour. You can't do without it for underwater work.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2377,9 +2377,9 @@
    7222
   ],
   "jp": "【カスミ】水中眼鏡、軽量ボンベ、足ヒレからなる３点セット。\\c【カスミ】\\b1\\i21\\b0だ。７つ道具そのヨンってとこだな。\\c【カスミ】水中眼鏡にはサーモスタットが内蔵されていて、温度で像を結ぶことができるすぐれモンさ。\\c【カスミ】軽量ボンベは、これのみで１時間の潜水が可能になってる。水中活動にはかかせないアイテムだぜ。\\c",
-  "en": "",
+  "en": "[Kasumi] It's a three-piece set: diving mask, lightweight tank and flippers.\\c[Kasumi] The \\b1\\i21\\b0. That'd make it tool number four.\\c[Kasumi] The diving mask's got a built-in thermostat. This beauty can form an image from temperature alone.\\c[Kasumi] And with just this lightweight tank, you can stay under for an hour. You can't do without it for underwater work.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2391,9 +2391,9 @@
    7400
   ],
   "jp": "【カスミ】７つ道具そのゴ。\\b1\\i22\\b0だ。\\c【カスミ】強力なチタン合金が格子状に配列されて、直径は５ミリに満たない強化ワイヤーだぜ。\\c",
-  "en": "",
+  "en": "[Kasumi] Tool number five. The \\b1\\i22\\b0.\\c[Kasumi] It's reinforced wire, a tough titanium alloy laid out in a lattice, and it's less than five millimeters thick.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2405,9 +2405,9 @@
    7446
   ],
   "jp": "【カスミ】７つ道具そのゴ。\\b1\\i22\\b0だ。\\c【カスミ】強力なチタン合金が格子状に配列されて、直径は５ミリに満たない強化ワイヤーだぜ。\\c【カスミ】スペースシャトルの発射も、こいつを地上に結んでおけば止めることができる‥‥なんてメーカーのヤツは言っていたがね。\\c【カスミ】できなかったら、金をかえしてもらうか。\\c",
-  "en": "",
+  "en": "[Kasumi] Tool number five. The \\b1\\i22\\b0.\\c[Kasumi] It's reinforced wire, a tough titanium alloy laid out in a lattice, and it's less than five millimeters thick.\\c[Kasumi] Tie it to the ground, and it can even stop a space shuttle from launching... Or so the guy from the manufacturer told me.\\c[Kasumi] If it can't, maybe I'll get my money back.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2421,9 +2421,9 @@
    7670
   ],
   "jp": "【カスミ】７つ道具そのロク、\\b1\\i23\\b0だ。\\c【カスミ】赤外線を感知して、像を表示する暗視装置だ。ノゾキ装置では断じてないぞ。\\c【カスミ】たとえ光量ゼロの人間像も、表示することができる。\\c【カスミ】英国の特殊部隊には実戦配備されているもんだ。\\c【カスミ】おまけに通信機内蔵のすぐれもんだぜ。\\c",
-  "en": "",
+  "en": "[Kasumi] Tool number six, \\b1\\i23\\b0.\\c[Kasumi] It's a night scope that picks up infrared and turns it into an image. It is absolutely NOT a peeping device.\\c[Kasumi] It can show you a human figure even with zero light.\\c[Kasumi] The British special forces have it in active service.\\c[Kasumi] And on top of that, this beauty's got a built-in communicator.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2435,9 +2435,9 @@
    7848
   ],
   "jp": "【カスミ】７つ道具そのナナ、\\b1\\i24\\b0だ。\\c【カスミ】オレたちトレジャーハンター（宝探し屋）には必須アイテムだな。\\c【カスミ】超音波を発し、そのレスポンスで地中や壁の中に何があるかを分析する装置だ。\\c【カスミ】３０メートル以内なら、ほぼ確実に分析できる。\\c【カスミ】何かが地中に埋まってればたちどころに判明するし、空洞や隠し部屋の発見も得意だぜ。\\c【カスミ】ただし構造上、水や泥沼などには効果が薄いのが欠点だな‥‥。\\c【カスミ】値段は何と１億円だ。\\c",
-  "en": "",
+  "en": "[Kasumi] Tool number seven, the \\b1\\i24\\b0.\\c[Kasumi] For us treasure hunters (guys who go digging for loot, that is), it's a must-have item.\\c[Kasumi] It sends out ultrasonic waves, and from the response it analyzes what's underground or inside a wall.\\c[Kasumi] Anything within thirty meters, it can analyze almost without fail.\\c[Kasumi] If something's buried in the ground, you'll know right away. It's great at finding hollows and hidden rooms, too.\\c[Kasumi] The one drawback is, the way it's built, it doesn't work too well on water or bogs...\\c[Kasumi] And the price? A whopping 100 million yen.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2449,9 +2449,9 @@
    7894
   ],
   "jp": "【カスミ】こいつが、今回の目玉作品ってやつだな。\\c【カスミ】７つ道具そのナナ、\\b1\\i24\\b0だ。\\c【カスミ】オレたちトレジャーハンター（宝探し屋）には必須アイテムだな。\\c【カスミ】超音波を発し、そのレスポンスで地中や壁の中に何があるかを分析する装置だ。\\c【カスミ】３０メートル以内なら、ほぼ確実に分析できる。\\c【カスミ】何かが地中に埋まってればたちどころに判明するし、空洞や隠し部屋の発見も得意だぜ。\\c【カスミ】ただし構造上、水や泥沼などには効果が薄いのが欠点だな‥‥。\\c【カスミ】出所は確かだからな、信頼がおけるマシンだぜ。値段は何と１億円だ。\\c【カスミ】ま、クスねてきたから、この場合タダってやつだが。\\c",
-  "en": "",
+  "en": "[Kasumi] Now this one's the star of the show this time around.\\c[Kasumi] Tool number seven, the \\b1\\i24\\b0.\\c[Kasumi] For us treasure hunters (guys who go digging for loot, that is), it's a must-have item.\\c[Kasumi] It sends out ultrasonic waves, and from the response it analyzes what's underground or inside a wall.\\c[Kasumi] Anything within thirty meters, it can analyze almost without fail.\\c[Kasumi] If something's buried in the ground, you'll know right away. It's great at finding hollows and hidden rooms, too.\\c[Kasumi] The one drawback is, the way it's built, it doesn't work too well on water or bogs...\\c[Kasumi] It comes from a solid source, so it's a machine you can trust. And the price? A whopping 100 million yen.\\c[Kasumi] Well, I pinched it, so I guess in this case it was free.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2462,9 +2462,9 @@
    8000
   ],
   "jp": "まだ外に出たくないな",
-  "en": "",
+  "en": "I don't want to go out yet",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2475,9 +2475,9 @@
    8036
   ],
   "jp": "【カスミ】だよな。やっぱ装備の確認がさきだぜ。\\c",
-  "en": "",
+  "en": "[Kasumi] Yeah, figures. Going over my gear comes first.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2488,9 +2488,9 @@
    8060
   ],
   "jp": "【カスミ】よし、とりあえず外へ出てみるか。\\c",
-  "en": "",
+  "en": "[Kasumi] Okay, let's head outside for now.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2501,9 +2501,9 @@
    8336
   ],
   "jp": "【カスミ】やっぱ、外へ移動するかい？\\c",
-  "en": "",
+  "en": "[Kasumi] So, heading outside after all?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2514,9 +2514,9 @@
    8382
   ],
   "jp": "【カスミ】おいおい、まだ装備の確認はしてないぜ。\\c【カスミ】本当に外へ出るのかい？\\c",
-  "en": "",
+  "en": "[Kasumi] Hey, hey, I haven't gone over my gear yet.\\c[Kasumi] You really want to go outside?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2528,9 +2528,9 @@
    8652
   ],
   "jp": "【カスミ】７つ道具、そのイチだ。ベルギーＦＮ社製の\\b1\\i18\\b0だ。重量は５００ｇ。\\c【カスミ】ボディのほとんどはプラスチックで形成されている。携帯性も高く、５．７ミリの貫通力の高い弾丸を発射できるんだ。\\c【カスミ】対テロ用として、諸外国ではすでに実戦配備されている拳銃だぜ。\\c【カスミ】オレの\\i18は、弾丸の威力、重量など従来品よりもすぐれているがな‥‥。\\c【カスミ】本当はＰ９０あたりを持ってきたかったんだが‥‥なにせオレは観光客だからな。\\c【カスミ】かさばる銃など持ち込めるわけがねぇ‥‥残念だがあきらめよう。\\c",
-  "en": "",
+  "en": "[Kasumi] Tool number one. The \\b1\\i18\\b0, made by FN of Belgium. It weighs 500 grams.\\c[Kasumi] The body's almost all plastic. It's easy to carry, and it fires a 5.7 mm round with serious penetrating power.\\c[Kasumi] It's an anti-terrorist pistol, already in active service in a bunch of other countries.\\c[Kasumi] And my \\i18 beats the regular model on firepower, weight, you name it...\\c[Kasumi] What I really wanted to bring was something like a P90... but hey, I'm a tourist.\\c[Kasumi] No way I could get a big bulky gun in here... It's a shame, but I'll have to live without it.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2542,9 +2542,9 @@
    8698
   ],
   "jp": "【カスミ】７つ道具、そのイチ。ベルギーＦＮ社製の\\b1\\i18\\b0だ。重量は５００ｇ。\\c【カスミ】ボディのほとんどはプラスチックで形成されている。携帯性も高く、５．７ミリの貫通力の高い弾丸を発射できるんだ。\\c【カスミ】対テロ用として、諸外国ではすでに実戦配備されている拳銃だぜ。\\c【カスミ】オレの\\i18はカスタムしてあるからな、弾丸の威力、重量など従来品よりもすぐれている。\\c【カスミ】いうなればオレの相棒ってやつさ。どこへ行くときも、こいつはオレのかたわらにいるんだ‥‥。\\c【カスミ】本当はＰ９０あたりを持ってきたかったんだが‥‥なにせオレは観光客だからな。\\c【カスミ】かさばる銃など持ち込めるわけがねぇ‥‥残念だがあきらめよう。\\c",
-  "en": "",
+  "en": "[Kasumi] Tool number one. The \\b1\\i18\\b0, made by FN of Belgium. It weighs 500 grams.\\c[Kasumi] The body's almost all plastic. It's easy to carry, and it fires a 5.7 mm round with serious penetrating power.\\c[Kasumi] It's an anti-terrorist pistol, already in active service in a bunch of other countries.\\c[Kasumi] My \\i18 is customized, so it beats the regular model on firepower, weight, you name it.\\c[Kasumi] You could call it my partner. Wherever I go, this baby's right there at my side...\\c[Kasumi] What I really wanted to bring was something like a P90... but hey, I'm a tourist.\\c[Kasumi] No way I could get a big bulky gun in here... It's a shame, but I'll have to live without it.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2556,9 +2556,9 @@
    8876
   ],
   "jp": "【カスミ】７つ道具、そのニ。指向性が高い\\b1\\i19\\b0だぜ。重量は１ｋｇと若干重いがね。\\c【カスミ】直径が１５センチほどにも関わらず、通常のサーチライトの５倍の明度をほこってるすぐれモンだ。\\c【カスミ】オレがＵＳクラフトワーク社に特注で作らせたカスタムライトだぜ。\\c",
-  "en": "",
+  "en": "[Kasumi] Tool number two. The \\b1\\i19\\b0, with a nice tight beam. It's a tad heavy at one kilo, though.\\c[Kasumi] It's only about fifteen centimeters across, but this beauty's five times as bright as a regular searchlight.\\c[Kasumi] It's a custom light. I had US Craftwork build it to order.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2570,9 +2570,9 @@
    8922
   ],
   "jp": "【カスミ】７つ道具、そのニだ。単なる懐中電灯たあ訳がちがう\\b1\\i19\\b0だ。\\c【カスミ】重量は１ｋｇと若干重いがね。\\c【カスミ】指向性が高いんだ。直径が１５センチほどにも関わらず、通常のサーチライトの５倍の明度をほこってるすぐれモンだ。\\c【カスミ】オレがＵＳクラフトワーク社に特注で作らせたカスタムライトだぜ。\\c【カスミ】かさばるもんでもないしな‥‥ポケットにでもしのばせておこう。\\c",
-  "en": "",
+  "en": "[Kasumi] Tool number two. This ain't just any old flashlight, it's the \\b1\\i19\\b0.\\c[Kasumi] It's a tad heavy at one kilo, though.\\c[Kasumi] It's got a nice tight beam. It's only about fifteen centimeters across, but this beauty's five times as bright as a regular searchlight.\\c[Kasumi] It's a custom light. I had US Craftwork build it to order.\\c[Kasumi] It's not like it takes up much room... I'll just slip it in my pocket.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2584,9 +2584,9 @@
    9100
   ],
   "jp": "【カスミ】こいつはＮＡＳＡが開発した超軽量の携帯小型ボートなのさ。\\c【カスミ】七つ道具そのサン、その名も\\b1\\i20\\b0ってね。重量はたったの１０ｋｇだぜ。\\c【カスミ】下のボタンをおすと、中の圧縮空気が特殊ビニルに注入され、モノの１０秒でボートが目の前にできあがるって寸法だ。\\c【カスミ】この黒い箱は、そのまま小型の炭素エンジンとなってモーターボートに早変わりさ。\\c【カスミ】特殊ビニルの浮力は、通常の木材の２０倍だ。嵐がきても沈まねぇ。\\c",
-  "en": "",
+  "en": "[Kasumi] This here's an ultralight, compact portable boat, developed by NASA.\\c[Kasumi] Tool number three, and its name is the \\b1\\i20\\b0. It weighs a mere ten kilos.\\c[Kasumi] Push the button on the bottom, and the compressed air inside shoots into the special vinyl. Ten seconds flat, and there's a boat in front of you.\\c[Kasumi] Then this black box turns into a compact carbon engine, and just like that, you've got yourself a motorboat.\\c[Kasumi] The special vinyl's got twenty times the buoyancy of regular wood. It won't sink even in a storm.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2598,9 +2598,9 @@
    9146
   ],
   "jp": "【カスミ】こんな３０センチ四方の箱の、どこが「うぉーたー」だって？\\c【カスミ】へへっ、きいておどろけよ。こいつはＮＡＳＡが開発した超軽量の携帯小型ボートなのさ。\\c【カスミ】七つ道具そのサン、その名も\\b1\\i20\\b0ってね。\\c【カスミ】採算があわねぇってんで、やつらが試作品を制作した時点で、オレが下取りして改良をほどこしたやつだ。\\c【カスミ】え、どこがボートかって？　へへーん。\\c【カスミ】いいかい。下のボタンをおすと、中の圧縮空気が特殊ビニルに注入され、モノの１０秒でボートが目の前にできあがるって寸法だ。\\c【カスミ】この黒い箱は、そのまま小型の炭素エンジンとなってモーターボートに早変わりさ。\\c【カスミ】特殊ビニルの浮力は、通常の木材の２０倍だ。嵐がきても沈まねぇ。\\c【カスミ】そのくせ、重量が１０ｋｇしかないときてる。\\c【カスミ】おまけに、大の大人が２人は乗りこめる。水場では必需品だよな。\\c",
-  "en": "",
+  "en": "[Kasumi] What's so \"water\" about a box thirty centimeters square, you ask?\\c[Kasumi] Heh heh, get a load of this. It's an ultralight, compact portable boat, developed by NASA.\\c[Kasumi] Tool number three, and its name is the \\b1\\i20\\b0.\\c[Kasumi] They figured it'd never pay for itself, so once they'd built the prototype, I took it off their hands and made some improvements.\\c[Kasumi] Huh? Where's the boat, you say? Heh heh heh.\\c[Kasumi] Listen up. Push the button on the bottom, and the compressed air inside shoots into the special vinyl. Ten seconds flat, and there's a boat in front of you.\\c[Kasumi] Then this black box turns into a compact carbon engine, and just like that, you've got yourself a motorboat.\\c[Kasumi] The special vinyl's got twenty times the buoyancy of regular wood. It won't sink even in a storm.\\c[Kasumi] And for all that, it only weighs ten kilos.\\c[Kasumi] Plus, two full-grown adults can climb aboard. It's a must around water.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2612,9 +2612,9 @@
    9324
   ],
   "jp": "【カスミ】\\b1\\i21\\b0だ。７つ道具そのヨンってとこだな。\\c【カスミ】水中眼鏡にはサーモスタットが内蔵されていて、温度で像を結ぶことができるすぐれモンさ。\\c【カスミ】軽量ボンベは、これのみで１時間の潜水が可能になってる。水中活動にはかかせないアイテムだぜ。\\c【カスミ】装備をぜんぶもつと４ｋｇにはなるかな。\\c",
-  "en": "",
+  "en": "[Kasumi] The \\b1\\i21\\b0. That'd make it tool number four.\\c[Kasumi] The diving mask's got a built-in thermostat. This beauty can form an image from temperature alone.\\c[Kasumi] And with just this lightweight tank, you can stay under for an hour. You can't do without it for underwater work.\\c[Kasumi] With all the pieces together, I'd say it comes to four kilos.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2626,9 +2626,9 @@
    9370
   ],
   "jp": "【カスミ】水中眼鏡、軽量ボンベ、足ヒレからなる３点セット。\\c【カスミ】\\b1\\i21\\b0だ。７つ道具そのヨンってとこだな。\\c【カスミ】水中眼鏡にはサーモスタットが内蔵されていて、温度で像を結ぶことができるすぐれモンさ。\\c【カスミ】軽量ボンベは、これのみで１時間の潜水が可能になってる。水中活動にはかかせないアイテムだぜ。\\c【カスミ】装備をぜんぶ持つと４ｋｇにはなるかな。\\c",
-  "en": "",
+  "en": "[Kasumi] It's a three-piece set: diving mask, lightweight tank and flippers.\\c[Kasumi] The \\b1\\i21\\b0. That'd make it tool number four.\\c[Kasumi] The diving mask's got a built-in thermostat. This beauty can form an image from temperature alone.\\c[Kasumi] And with just this lightweight tank, you can stay under for an hour. You can't do without it for underwater work.\\c[Kasumi] With all the pieces together, I'd say it comes to four kilos.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2640,9 +2640,9 @@
    9548
   ],
   "jp": "【カスミ】７つ道具そのゴ。\\b1\\i22\\b0だ。\\c【カスミ】強力なチタン合金が格子状に配列されて、直径は５ミリに満たない強化ワイヤーだぜ。\\c【カスミ】装備をぜんぶもつと３ｋｇにはなるかな。\\c",
-  "en": "",
+  "en": "[Kasumi] Tool number five. The \\b1\\i22\\b0.\\c[Kasumi] It's reinforced wire, a tough titanium alloy laid out in a lattice, and it's less than five millimeters thick.\\c[Kasumi] With all the pieces together, I'd say it comes to three kilos.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2654,9 +2654,9 @@
    9594
   ],
   "jp": "【カスミ】７つ道具そのゴ。\\b1\\i22\\b0だ。\\c【カスミ】強力なチタン合金が格子状に配列されて、直径は５ミリに満たない強化ワイヤーだぜ。\\c【カスミ】スペースシャトルの発射も、こいつを地上に結んでおけば止めることができる‥‥なんてメーカーのヤツは言っていたがね。\\c【カスミ】できなかったら、金をかえしてもらうか。\\c【カスミ】装備をぜんぶもつと３ｋｇにはなるかな。\\c",
-  "en": "",
+  "en": "[Kasumi] Tool number five. The \\b1\\i22\\b0.\\c[Kasumi] It's reinforced wire, a tough titanium alloy laid out in a lattice, and it's less than five millimeters thick.\\c[Kasumi] Tie it to the ground, and it can even stop a space shuttle from launching... Or so the guy from the manufacturer told me.\\c[Kasumi] If it can't, maybe I'll get my money back.\\c[Kasumi] With all the pieces together, I'd say it comes to three kilos.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2668,9 +2668,9 @@
    9772
   ],
   "jp": "【カスミ】７つ道具そのロク、\\b1\\i23\\b0だ。\\c【カスミ】赤外線を感知して、像を表示する暗視装置だ。ノゾキ装置では断じてないぞ。\\c【カスミ】たとえ光量ゼロの人間像も、表示することができる。\\c【カスミ】英国の特殊部隊には実戦配備されているもんだ。\\c【カスミ】おまけに通信機内蔵のすぐれもんだぜ。\\c【カスミ】重量は１セットで、１ｋｇていどだ。\\c",
-  "en": "",
+  "en": "[Kasumi] Tool number six, \\b1\\i23\\b0.\\c[Kasumi] It's a night scope that picks up infrared and turns it into an image. It is absolutely NOT a peeping device.\\c[Kasumi] It can show you a human figure even with zero light.\\c[Kasumi] The British special forces have it in active service.\\c[Kasumi] And on top of that, this beauty's got a built-in communicator.\\c[Kasumi] One set weighs about one kilo.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2682,9 +2682,9 @@
    9818
   ],
   "jp": "【カスミ】７つ道具そのロク、\\b1\\i23\\b0だ。\\c【カスミ】赤外線を感知して、像を表示する暗視装置だ。ノゾキ装置では断じてないぞ。\\c【カスミ】たとえ光量ゼロの人間像も、表示することができる。\\c【カスミ】英国の特殊部隊には実戦配備されているもんだ。\\c【カスミ】\\i23自体の重さは６００ｇしかないが、補充のバッテリーもあるからな。\\c【カスミ】おまけに通信機が内蔵されてる。\\c【カスミ】全部あわせると、１ｋｇにはなっちまうぜ。\\c",
-  "en": "",
+  "en": "[Kasumi] Tool number six, \\b1\\i23\\b0.\\c[Kasumi] It's a night scope that picks up infrared and turns it into an image. It is absolutely NOT a peeping device.\\c[Kasumi] It can show you a human figure even with zero light.\\c[Kasumi] The British special forces have it in active service.\\c[Kasumi] The \\i23 itself only weighs 600 grams, but there's the spare battery, too.\\c[Kasumi] And on top of that, it's got a built-in communicator.\\c[Kasumi] Put it all together, and it comes to one kilo.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2696,9 +2696,9 @@
    9996
   ],
   "jp": "【カスミ】７つ道具そのナナ、\\b1\\i24\\b0だ。\\c【カスミ】オレたちトレジャーハンター（宝探し屋）には必須アイテムだな。\\c【カスミ】超音波を発し、そのレスポンスで地中や壁の中に何があるかを分析する装置だ。\\c【カスミ】３０メートル以内なら、ほぼ確実に分析できる。\\c【カスミ】何かが地中に埋まってればたちどころに判明するし、空洞や隠し部屋の発見も得意だぜ。\\c【カスミ】ただし構造上、水や泥沼などには効果が薄いのが欠点だな‥‥。\\c【カスミ】おまけに重量が７ｋｇもありやがる。もうちょっと小型化しねぇとな‥‥。\\c【カスミ】値段は何と１億円だ。\\c",
-  "en": "",
+  "en": "[Kasumi] Tool number seven, the \\b1\\i24\\b0.\\c[Kasumi] For us treasure hunters (guys who go digging for loot, that is), it's a must-have item.\\c[Kasumi] It sends out ultrasonic waves, and from the response it analyzes what's underground or inside a wall.\\c[Kasumi] Anything within thirty meters, it can analyze almost without fail.\\c[Kasumi] If something's buried in the ground, you'll know right away. It's great at finding hollows and hidden rooms, too.\\c[Kasumi] The one drawback is, the way it's built, it doesn't work too well on water or bogs...\\c[Kasumi] On top of that, the darn thing weighs seven kilos. They've gotta make it a little smaller...\\c[Kasumi] And the price? A whopping 100 million yen.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2710,9 +2710,9 @@
    10042
   ],
   "jp": "【カスミ】こいつが、今回の目玉作品ってやつだな。\\c【カスミ】７つ道具そのナナ、\\b1\\i24\\b0だ。\\c【カスミ】オレたちトレジャーハンター（宝探し屋）には必須アイテムだな。\\c【カスミ】超音波を発し、そのレスポンスで地中や壁の中に何があるかを分析する装置だ。\\c【カスミ】３０メートル以内なら、ほぼ確実に分析できる。\\c【カスミ】何かが地中に埋まってればたちどころに判明するし、空洞や隠し部屋の発見も得意だぜ。\\c【カスミ】ただし構造上、水や泥沼などには効果が薄いのが欠点だな‥‥。\\c【カスミ】おまけに重量が７ｋｇもありやがる。もうちょっと小型化しねぇとな‥‥。\\c【カスミ】出所は宝物探索協会（Ｔ・Ｈ・Ｏ）から購入したヤツから、借りてきたもんだ。\\c【カスミ】Ｔ・Ｈ・Ｏが出所だから、信頼がおけるマシンだぜ。値段は何と１億円だ。\\c【カスミ】ま、クスねてきたから、この場合タダってやつだが。\\c",
-  "en": "",
+  "en": "[Kasumi] Now this one's the star of the show this time around.\\c[Kasumi] Tool number seven, the \\b1\\i24\\b0.\\c[Kasumi] For us treasure hunters (guys who go digging for loot, that is), it's a must-have item.\\c[Kasumi] It sends out ultrasonic waves, and from the response it analyzes what's underground or inside a wall.\\c[Kasumi] Anything within thirty meters, it can analyze almost without fail.\\c[Kasumi] If something's buried in the ground, you'll know right away. It's great at finding hollows and hidden rooms, too.\\c[Kasumi] The one drawback is, the way it's built, it doesn't work too well on water or bogs...\\c[Kasumi] On top of that, the darn thing weighs seven kilos. They've gotta make it a little smaller...\\c[Kasumi] As for where it came from, somebody bought it from the Treasure Hunters' Organization (T.H.O.), and I borrowed it from him.\\c[Kasumi] It comes from the T.H.O., so it's a machine you can trust. And the price? A whopping 100 million yen.\\c[Kasumi] Well, I pinched it, so I guess in this case it was free.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

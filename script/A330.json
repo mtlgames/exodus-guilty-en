@@ -429,9 +429,9 @@
    2942
   ],
   "jp": "【クエイク】よっしゃ、今日はここに一泊して、そんで明日になったら出発すっか。\\c【アクア】もてなせよ、クエイク。まずは酒じゃ。\\c【クエイク】おうよ。ごちそうも用意しなくちゃなんねぇしな。\\c",
-  "en": "",
+  "en": "[Quake] All right, we stay here for the night, and then tomorrow we head out.\\c[Aqua] See that you treat us well, Quake. We'll start with drinks.\\c[Quake] You bet. Gotta get a feast ready, too.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
    2958
   ],
   "jp": "【アクア】ウィルは、何が食べたい？\\c【ウィル】ぜいたくはもうしません。何でも結構です。\\c",
-  "en": "",
+  "en": "[Aqua] What would you like to eat, Will?\\c[Will] I will not ask for luxuries anymore. Anything at all will be fine.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -455,9 +455,9 @@
    2974
   ],
   "jp": "【アクア】ふむ。アーレスは？\\c【アーレス】そうだな。アクアの尻の肉なんかがいいな。\\c【クエイク】ぷっ。やるじゃねぇか、アーレス。\\c【アクア】こら！　フフフ、おぬしが冗談を言うの、はじめて聞いたわ。\\c【クエイク】今日は、楽しくやろうぜ。\\c【アーレス】そうだな‥‥。\\c【アーレス】（今日は楽しく、か‥‥。）\\c【アーレス】（明日は‥‥どうなるんだろうか。）\\c",
-  "en": "",
+  "en": "[Aqua] Hm. And you, Ales?\\c[Ales] Let's see. Roast Aqua sounds good. With plenty of salt.\\c[Quake] Pfft. Not bad, Ales.\\c[Aqua] Why, you! Heh heh heh, that's the first time I've ever heard you tell a joke, my boy.\\c[Quake] Let's have us a good time tonight.\\c[Ales] Yeah... Let's.\\c[Ales] (A good time tonight, huh...?)\\c[Ales] (And tomorrow... What's going to happen tomorrow?)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -468,9 +468,9 @@
    3254
   ],
   "jp": "【アーレス】どうしたんだ。眠れないのか‥‥？\\c【ウィル】いえ。夜風にあたりたくて‥‥。\\c【アーレス】‥‥‥‥。\\c【ウィル】聞かないのですか‥‥アーレスさま。\\c【アーレス】聞く？　なにを。\\c【ウィル】色々なことをお聞きになりたがっている‥‥けれど、私のことを思いやり、聞かないでくれています。\\c【アーレス】そうか‥‥そう見えるか。\\c【ウィル】はい。\\c【アーレス】君にはやはりその‥‥マーサのようなアザが？\\c【ウィル】はい。身体に杖の印が‥‥お見せしましょうか。\\c【アーレス】いや、いいよ‥‥だが不思議だ。マーサと一緒にいるようだ。\\c【ウィル】そうかもしれません。\\c【アーレス】‥‥‥‥。\\c【ウィル】ウル・アークでの続き、ですね。\\c【アーレス】君が話してもいいのなら。\\c【ウィル】‥‥わかりました。もう、あとがありませんから。\\c【アーレス】‥‥？\\c【ウィル】何なりとお聞き下さい。\\c【アーレス】おれがわからないのは、なぜ杖のようなアザを持つ者をわざわざ神が必要とするのか。\\c【ウィル】どういうことでしょうか‥‥。\\c【アーレス】君とマーサを神の前で交わらせ‥‥その結果人間が滅びるという。\\c【ウィル】はい。\\c【アーレス】なぜ、そんな遠回りなことを。\\c【ウィル】遠回り‥‥なのでしょうか。\\c【アーレス】そうだ。人間を滅ぼすなら、神官のあの絶大な力を使えばぞうさもないことではないか。\\c【ウィル】アーレスさまは先ほど言われました。私とマーサさまが神の前で交わり、その結果人間が滅びると。\\c【アーレス】ああ‥‥それが？\\c【ウィル】人間が滅びるのは‥‥結果なのです。\\c【アーレス】よくわからない。\\c【ウィル】‥‥‥‥。\\c【アーレス】君とマーサにきざまれた杖の印‥‥あれはいったい何だ。\\c【ウィル】大いなる意志のあらわれです‥‥。\\c【アーレス】大いなる意志とやらが、その杖のアザを、君とマーサにきざんだ‥‥。\\c【ウィル】はい。\\c【アーレス】そして、２人が一緒に神の前で交われば人間が滅びる。\\c【ウィル】そうです。\\c【アーレス】わからぬ。なぜ神官たちに、人間を滅ぼさせない。なぜそんな回りくどいことをする。\\c【ウィル】神の意志なのです‥‥神は決して人間の滅亡を望んではおられません。\\c【アーレス】冗談を言わないでくれ。君はプレン・アークの惨状を見ただろう。\\c【ウィル】‥‥はい。\\c【アーレス】なぜ、そんなことが言えるのだ。君のせいで、プレン・アークの人間が皆殺しにされてるというのに‥‥。\\c",
-  "en": "",
+  "en": "[Ales] What's wrong? Can't you sleep...?\\c[Will] No, it is not that. I wanted to feel the night breeze...\\c[Ales] ...\\c[Will] Are you not going to ask me... Ales-sama?\\c[Ales] Ask? Ask what?\\c[Will] There are many things you wish to ask... But you are thinking of my feelings, and so you do not ask them.\\c[Ales] I see... Is that how it looks?\\c[Will] Yes.\\c[Ales] So you do have, well... a mark like Masa's?\\c[Will] Yes. The sign of a staff is on my body... Shall I show you?\\c[Ales] No, that's all right... It's strange, though. It feels like being with Masa.\\c[Will] Perhaps it is.\\c[Ales] ...\\c[Will] You wish to go on from where we stopped in Ul Arc.\\c[Ales] If you don't mind talking about it.\\c[Will] ...Very well. There is not much time left to me.\\c[Ales] ...?\\c[Will] Please ask me anything.\\c[Ales] What I don't understand is why God would go out of the way to need people with marks like staffs.\\c[Will] What do you mean...?\\c[Ales] You and Masa are brought together before God... and mankind perishes as a result. So they say.\\c[Will] Yes.\\c[Ales] Why do it in such a roundabout way?\\c[Will] Is it... roundabout?\\c[Ales] It is. If the point is to destroy mankind, it'd be easy with that enormous power the priests have.\\c[Will] You said it yourself just now, Ales-sama. Masa-sama and I come together before God, and mankind perishes as a result.\\c[Ales] Yeah... What about it?\\c[Will] That mankind perishes... is the result.\\c[Ales] I don't quite follow.\\c[Will] ...\\c[Ales] The sign of the staff engraved on you and Masa... What is it, exactly?\\c[Will] It is a sign of the great will...\\c[Ales] This great will engraved the mark of the staff on you and Masa...\\c[Will] Yes.\\c[Ales] And if the two of you come together before God, mankind perishes.\\c[Will] That is so.\\c[Ales] I don't understand. Why not have the priests destroy mankind? Why do something so roundabout?\\c[Will] It is the will of God... God does not wish for mankind to perish at all.\\c[Ales] Don't joke about this. You saw what was done to Plen Arc.\\c[Will] ...Yes.\\c[Ales] How can you say something like that? Because of you, every last person in Plen Arc was slaughtered...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -481,9 +481,9 @@
    3268
   ],
   "jp": "【アーレス】‥‥す、すまない。言いすぎた。\\c【ウィル】‥‥‥‥。\\c【アーレス】おれが悪かった。無神経な言い方だった‥‥。\\c【ウィル】いえ。そのとおりです。私の責任です‥‥私は死よりも重い罪をせおっています。\\c【アーレス】だがなぜ、神が人間の滅亡を望んでいないなどと‥‥。\\c【ウィル】そう、感じるのです。\\c【アーレス】だが現実をみろ。神官は人間を苦しめ、そして滅ぼすための道具として、君らを捕まえようとしていた。\\c【ウィル】滅びるのは、結果なのです‥‥。\\c【アーレス】わからぬ‥‥おれには、わからぬ。\\c【ウィル】感じます‥‥私は神の意志を。\\c【アーレス】なんだって？\\c【ウィル】神は‥‥助けを欲しているのです。\\c【アーレス】バカな！\\c【ウィル】本当なのです。神が病み、疲れたときに、私とマーサさまのような人間が必要となるのです。\\c【アーレス】（‥‥どういうことなんだ。）\\c【アーレス】（神が病み、疲れたとき、ウィルとマーサが必要となる‥‥？）\\c【ウィル】アーレスさま‥‥。\\c",
-  "en": "",
+  "en": "[Ales] ...I-I'm sorry. I went too far.\\c[Will] ...\\c[Ales] That was wrong of me. It was a thoughtless thing to say...\\c[Will] No. It is just as you say. I am to blame... I bear a sin heavier than death.\\c[Ales] But why would you say God doesn't wish for mankind to perish...?\\c[Will] That is what I feel.\\c[Ales] Look at what's really happening. The priests make humans suffer, and they were trying to catch you two as tools to destroy us.\\c[Will] That mankind perishes is the result...\\c[Ales] I don't understand... I just don't understand.\\c[Will] I can feel it... I feel the will of God.\\c[Ales] What?\\c[Will] God... is in need of help.\\c[Ales] That's ridiculous!\\c[Will] It is true. When God grows sick and weary, humans like Masa-sama and me are needed.\\c[Ales] (...What does that mean?)\\c[Ales] (When God grows sick and weary, Will and Masa are needed...?)\\c[Will] Ales-sama...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -494,9 +494,9 @@
    3288
   ],
   "jp": "【ウィル】私の身は、もうすぐ滅びます‥‥。\\c【アーレス】なんだって！？\\c【ウィル】でも、悲しまないで下さい‥‥消滅はあらたな誕生のはじまりなのです。\\c【アーレス】何を言っているんだ、ウィル‥‥それは死ぬってことなのか。\\c【ウィル】違います。消滅は、新たな誕生のはじまりです。\\c【アーレス】（ウィルは‥‥何を言っているんだ。）\\c【ウィル】私を滅ぼすのは、身も心も熱くこがれる炎のような女性‥‥。\\c【アーレス】神官のことか。炎といえば‥‥フレアか。\\c【ウィル】私を滅ぼしにきます‥‥。\\c【アーレス】‥‥‥‥。\\c【ウィル】彼女の心はかわき、他人を信じられぬ可哀相なひと‥‥。\\c【ウィル】心に深い深い傷をおっているために、他人を憎むことしかできない哀れなひと‥‥。\\c【ウィル】でも、彼女の心の奥底では、自分を理解し、愛してくれるひとを追い求めています‥‥。\\c【アーレス】そんなバカな。あの非情な女が、愛を語るなどと‥‥。\\c【ウィル】私がたとえ滅ぼされても‥‥かたきなどと考えないで下さい。\\c【アーレス】‥‥なぜだ。\\c【ウィル】私の‥‥最後の望みです。\\c【アーレス】なぜ、そんな平静でいられる。君は滅ぼされると予感しているのだろう。\\c【ウィル】はい。\\c【アーレス】しかもその相手を‥‥許せと君は言う。おれには理解できない。ヤツを殺し、おれは勝たなければならん。\\c【ウィル】真の勝利とは、いったい何を言うのでしょう‥‥。\\c【アーレス】‥‥‥‥。\\c【ウィル】力は、より大きな力となって、アーレスさまの身にふりかかることでしょう。\\c【ウィル】もしも、あの方に身内がいればどうなさいますか？\\c【アーレス】フレアに、身内が？\\c【ウィル】アーレスさまが力の勝利を得られれば、今度はその方が、逆にアーレスさまをかたきとしてねらうことでしょう。\\c【アーレス】‥‥‥‥。\\c【ウィル】憎しみは、さらなる憎しみを生み出すだけなのです‥‥。\\c【ウィル】憎しみに満たされ、他人を信じられぬ疑心で満たされた心を、アーレスさまの大いなる慈愛でつつみ‥‥。\\c【ウィル】かたくなに閉じられた心を開かせて、アーレスさまの妻とすることこそ真の勝利なのだと想われませんか。\\c【アーレス】フレアを‥‥おれの妻にだって？　バカな、考えられないことだ！\\c【ウィル】アーレスさま‥‥みんなの願いは、１つなのだと知って下さい。\\c【アーレス】神官と、おれたち人間は、別だ。\\c【ウィル】‥‥そのうち、全てを知るときがくるでしょう。\\c【アーレス】知りたくもないな。神の独善など。\\c",
-  "en": "",
+  "en": "[Will] Before long, I will be destroyed...\\c[Ales] What!?\\c[Will] But please do not grieve... To vanish is the beginning of a new birth.\\c[Ales] What are you saying, Will...? Do you mean you're going to die?\\c[Will] No. To vanish is the beginning of a new birth.\\c[Ales] (Will... What is she talking about?)\\c[Will] The one who will destroy me is a woman like a flame, burning with longing in body and soul...\\c[Ales] You mean a priest. If it's flame... Flare?\\c[Will] She will come to destroy me...\\c[Ales] ...\\c[Will] Her heart has run dry. She is a poor, sad person who cannot trust others...\\c[Will] She carries such a deep, deep wound in her heart that all she can do is hate others. She is to be pitied...\\c[Will] But deep down in her heart, she is searching for someone who will understand her and love her...\\c[Ales] That's absurd. That heartless woman, talking about love...?\\c[Will] Even if I am destroyed... please do not think of revenge.\\c[Ales] ...Why not?\\c[Will] It is... my last wish.\\c[Ales] How can you be so calm? You have a feeling you're going to be destroyed, don't you?\\c[Will] Yes.\\c[Ales] And you're telling me to forgive... the one who does it. I can't understand that. I have to kill her, and I have to win.\\c[Will] What is true victory, I wonder...?\\c[Ales] ...\\c[Will] Force will become a greater force, and come down upon you, Ales-sama.\\c[Will] What would you do if she had family?\\c[Ales] Flare, have family?\\c[Will] If you win a victory by force, Ales-sama, then they in turn will hunt you down for revenge.\\c[Ales] ...\\c[Will] Hatred only gives birth to more hatred...\\c[Will] Her heart is filled with hatred, and with doubt that lets her trust no one. Wrap it in your great compassion, Ales-sama...\\c[Will] Open that tightly closed heart, and make her your wife. Do you not think that is the true victory?\\c[Ales] Make Flare... my wife? Ridiculous. It's unthinkable!\\c[Will] Ales-sama... Please know that everyone has one and the same wish.\\c[Ales] The priests and we humans are different.\\c[Will] ...In time, the day will come when you know everything.\\c[Ales] I don't even want to know. Not about God's self-righteousness.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -507,9 +507,9 @@
    3306
   ],
   "jp": "【ウィル】これは、マーサさまの願いでもあるのです。\\c【アーレス】‥‥マーサの‥‥‥‥。\\c【ウィル】はい。\\c【アーレス】マーサを殺したフレアを、おれは許すことはできん。\\c",
-  "en": "",
+  "en": "[Will] This is Masa-sama's wish, too.\\c[Ales] ...Masa's...\\c[Will] Yes.\\c[Ales] Flare killed Masa. I can't forgive her.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -520,9 +520,9 @@
    3324
   ],
   "jp": "【ウィル】アーレスさま‥‥。\\c【アーレス】なんだ。\\c",
-  "en": "",
+  "en": "[Will] Ales-sama...\\c[Ales] What?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -533,9 +533,9 @@
    3338
   ],
   "jp": "【ウィル】アーレスさまは、マーサさまのために、まだ泣いていないのですね。\\c【アーレス】え‥‥。\\c【ウィル】いつも心の奥深くに悲しみをしまいこみ、焼きつける憎悪によってそれを押さえこんでいた。\\c【アーレス】剣士は、泣かん。\\c【ウィル】では少しだけお泣き下さい。そして許してあげて下さい。全てを。\\c【アーレス】おれは‥‥許すことなど‥‥。\\c【ウィル】マーサさまのために。あの方もそれを望まれます。\\c【アーレス】（‥‥マーサ。）\\c【アーレス】（おれを育て、おれのために生きた女‥‥‥‥。）\\c【アーレス】（おれは彼女に何もできなかった‥‥。）\\c【アーレス】（わがままを言い、剣を振りまわし、猛獣を狩るていどのこのおれを‥‥。）\\c【アーレス】（‥‥世界で一番愛してると言ってくれた女。）\\c【ウィル】男の方が、他人のために泣くことは、決して恥ずかしいことではありません。\\c【アーレス】だが‥‥。\\c【ウィル】アーレス‥‥愛してるわ。\\c",
-  "en": "",
+  "en": "[Will] Ales-sama, you have not yet cried for Masa-sama, have you?\\c[Ales] Huh...?\\c[Will] You have always shut your sorrow away deep in your heart, and held it down with burning hatred.\\c[Ales] A swordsman doesn't cry.\\c[Will] Then please cry, only a little. And please forgive. Forgive everything.\\c[Ales] I can't... forgive...\\c[Will] For Masa-sama's sake. She would wish for it, too.\\c[Ales] (...Masa.)\\c[Ales] (The woman who raised me, who lived for me...)\\c[Ales] (I couldn't do anything for her...)\\c[Ales] (All I ever did was get my own way, swing my sword around and hunt wild beasts. And even so...)\\c[Ales] (...she told me she loved me more than anyone in the world.)\\c[Will] When a man cries for someone else, it is never anything to be ashamed of.\\c[Ales] But...\\c[Will] Ales... I love you.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -546,9 +546,9 @@
    3346
   ],
   "jp": "【アーレス】マーサ‥‥！\\c",
-  "en": "",
+  "en": "[Ales] Masa...!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -559,9 +559,9 @@
    3424
   ],
   "jp": "【クエイク】ふわぁぁぁ‥‥。\\c",
-  "en": "",
+  "en": "[Quake] Yaaawn...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -572,9 +572,9 @@
    3436
   ],
   "jp": "【クエイク】よく寝たぜ‥‥ん、なんだアーレス、目の下赤いぜ。寝不足か？\\c【クエイク】ははあ、女２人とのザコ寝に、ときめいちまったってことだな。\\c",
-  "en": "",
+  "en": "[Quake] Slept like a log... Hm? What's this, Ales? Ya got red under your eyes. Didn't get enough sleep?\\c[Quake] Ha, I get it. Ya were so excited about the trip, ya lay there wide awake like a little kid.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -585,9 +585,9 @@
    3452
   ],
   "jp": "【アクア】おろか者。アーレスはおぬしとは違う。のう、アーレス。\\c【クエイク】あんだと。ったく、昨晩はおめぇに脳天をくしざしにされる夢をみたんだよな‥‥。\\c【アクア】わしだって、おぬしにムチで‥‥。\\c【クエイク】ムチで？　なにされたんだよ。\\c【アクア】おろかもの！　そんなことを婦女子に言わせるでない！\\c【クエイク】婦女子ってガラかよ‥‥洗濯板みてぇな胸しやがって。\\c【アクア】うぬぬ！\\c【アーレス】おれの目の下が赤いのは、たぶん寝不足だ。きみたちのせいじゃない。単に寝付けなかっただけだ。\\c【アクア】‥‥行くのじゃな。メイルストロームへ。\\c【アーレス】ああ。風の神殿は、砂の神殿の先、だったな。\\c【アクア】うむ。\\c【アーレス】ウィル。\\c",
-  "en": "",
+  "en": "[Aqua] You fool. Ales isn't like you. Isn't that right, Ales?\\c[Quake] What was that? Sheesh, and last night I dreamed ya ran a skewer through my skull...\\c[Aqua] Well, I dreamed that you had a ladle, and you...\\c[Quake] A ladle? What'd I do with it?\\c[Aqua] You fool! Don't make a lady relive your cooking!\\c[Quake] A lady, huh...? Ya don't even come up to my belt.\\c[Aqua] Grrr!\\c[Ales] If my eyes are red, it's probably lack of sleep. It's not because of you two. I just couldn't drift off.\\c[Aqua] ...So you're going, my boy. To Maelstrom.\\c[Ales] Yeah. The wind temple is past the sand temple, right?\\c[Aqua] It is.\\c[Ales] Will.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -598,9 +598,9 @@
    3468
   ],
   "jp": "【ウィル】はい。\\c【アーレス】昨晩の、その‥‥君の予感は、今日なのか。\\c【ウィル】はい。\\c【アーレス】そうか‥‥。\\c",
-  "en": "",
+  "en": "[Will] Yes?\\c[Ales] What you said last night... that feeling you had. Is it today?\\c[Will] Yes.\\c[Ales] I see...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -611,9 +611,9 @@
    3476
   ],
   "jp": "【クエイク】どうしたんでぇ、アーレス。\\c【アーレス】いやなんでもない。行こう、メイルストロームへ。\\c",
-  "en": "",
+  "en": "[Quake] What's the matter, Ales?\\c[Ales] No, it's nothing. Let's go. To Maelstrom.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -624,9 +624,9 @@
    3552
   ],
   "jp": "【クエイク】おわぁぁ！\\c【クエイク】おい、アーレス。おめぇ、ほんとにおれを、つけてんじゃねぇだろうな。\\c【クエイク】ったく‥‥おれは忙しい。\\c",
-  "en": "",
+  "en": "[Quake] Whoooa!\\c[Quake] Hey, Ales. Ya ain't really followin' me around, are ya?\\c[Quake] Sheesh... I'm a busy man.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -637,9 +637,9 @@
    3628
   ],
   "jp": "【声】よう。\\c",
-  "en": "",
+  "en": "[Voice] Yo.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -650,9 +650,9 @@
    3644
   ],
   "jp": "【クエイク】疲れたかい。\\c【アーレス】それなりにな。\\c【クエイク】どうだ、剣を振りまわすより、充実した時間だったろう。\\c【アーレス】そんなことは比較はできん。だが、充実していないということじゃない。\\c【クエイク】まわりくどいな、へへっ。ま、疲れたが、いい汗かいたってところだな。\\c【アーレス】想像するのは自由だ。\\c【クエイク】賃金だ。とっとけ。\\c【アーレス】‥‥こんなに？\\c【クエイク】労働に、みあった対価だろう。\\c【アーレス】おれの同郷の男に、渡してやってくれ。\\c【クエイク】ほう、仲間のために力を貸してやったってわけかい。\\c【アーレス】おれが子供のころ、彼に世話になったこともあった。そのときの借りを返すだけだ。\\c【クエイク】ま、いいだろう。で、どうだい？\\c【アーレス】‥‥？\\c【クエイク】こっちは、イケるくちかい？\\c【アーレス】こっちとは、どっちだ。\\c【クエイク】かーっ、まだやったことねぇってんじゃ、ないだろうな。\\c【アーレス】‥‥‥‥。\\c【クエイク】酒だよ、酒。わが友にして、伴侶（はんりょ）なるも、おれを熱く燃えさせ、決して別れられぬ‥‥その酒だ。\\c【アーレス】単なるノンベェか。\\c【クエイク】言ってくれるな。おめぇ、泊まるところあんのか？\\c【アーレス】大地がおれの寝床だ。\\c【クエイク】かぁー、つまり風来坊の、宿なしってことかい。\\c【アーレス】‥‥そうとも言う。\\c【クエイク】しょうがねぇな。どうだい、今晩はおれのところで寝ていけ。\\c【アーレス】‥‥‥‥。\\c【クエイク】酒もある。食いもんもある。雨をしのげる家もある。\\c【アーレス】ほどこしをしようっていうのか。\\c【クエイク】気にさわるってーなら、そうじゃない。\\c【アーレス】じゃあ、何だ。\\c【クエイク】ま、言ってみれば、すいきょうってやつだな。\\c",
-  "en": "",
+  "en": "[Quake] Tired?\\c[Ales] Somewhat.\\c[Quake] So? Wasn't that time better spent than swingin' a sword around?\\c[Ales] You can't compare the two. But I'm not saying it was badly spent.\\c[Quake] Talk about beatin' around the bush, heh heh. Well, let's say you're tired, but ya worked up a good sweat.\\c[Ales] You're free to imagine what you like.\\c[Quake] Here's your pay. Take it.\\c[Ales] ...This much?\\c[Quake] It's a fair price for the work ya did.\\c[Ales] Give it to the man from my village.\\c[Quake] Oh? So ya lent a hand for a buddy's sake, did ya?\\c[Ales] He looked after me at times when I was a child. I'm just paying back what I owe him.\\c[Quake] Well, fair enough. So, how about it?\\c[Ales] ...?\\c[Quake] Ya partake of this here?\\c[Ales] This what?\\c[Quake] Aw, man, don't go tellin' me ya never tried it.\\c[Ales] ...\\c[Quake] Drink, man, drink! My friend, my better half, the one who sets me on fire and won't ever let me go... That's drink for ya.\\c[Ales] So you're just a drunk.\\c[Quake] Aw, don't say that. Ya got a place to stay?\\c[Ales] The earth is my bed.\\c[Quake] Oh, man. So you're a drifter without a roof over your head.\\c[Ales] ...You could put it that way.\\c[Quake] Can't be helped, then. How about it? Sleep at my place tonight.\\c[Ales] ...\\c[Quake] There's drink. There's food. There's a house to keep the rain off.\\c[Ales] Are you offering me charity?\\c[Quake] If that rubs ya the wrong way, then nah, it ain't that.\\c[Ales] Then what is it?\\c[Quake] Well, I guess ya could call it a whim.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -663,9 +663,9 @@
    3684
   ],
   "jp": "【クエイク】変わってるな、おめえ、よ。\\c【アーレス】‥‥そうか。\\c【クエイク】酒やってる席で、そばに剣を置くやつがあるか。おれはよ、いつ斬られるかって、ビクビクしてるぜ。\\c",
-  "en": "",
+  "en": "[Quake] You're an odd one, y'know.\\c[Ales] ...Am I?\\c[Quake] Who keeps a sword next to him when he's drinkin' with somebody? I'm sittin' here shakin', wonderin' when I'm gonna get cut down.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -676,9 +676,9 @@
    3698
   ],
   "jp": "【クエイク】え、恐ぇ剣士さんよ。\\c【アーレス】斬られるようなことを、したのか。\\c【クエイク】おめぇの考えはわからねぇからな。もしかしたら、\\b1ヘ\\b0をこいただけで斬られるかもしれん。\\c【アーレス】\\b1へ\\b0をしたくらいでは、斬らん。\\c【クエイク】じゃあ、どういうときに斬るんだい。\\c【アーレス】おれか、おれの守るべき者に、害をなそうとしたときだ。\\c【クエイク】ほう。害をなすときってのは、死ぬようなめにあうってことかい。\\c【アーレス】それもふくまれる。\\c【クエイク】じゃあ、よ。おれの\\b1へ\\b0が、おめぇの三半規管を刺激して、呼吸困難におちいって、死にそうになったらどうする。\\c【アーレス】何の話だ。\\c【クエイク】おれの\\b1へ\\b0の話よ。\\c【アーレス】‥‥‥‥。\\c【クエイク】へっへっ、そう恐い顔をすんな。おめぇ、よ。\\c【アーレス】あいにく冗談にはなれてない。\\c【クエイク】そうらしいな。ずいぶんと、疲れる生き方をしてるみてぇじゃねぇか。\\c【アーレス】神官や、神を相手にケンカをうれば、あんたもこうなる。\\c【クエイク】ほう、神官や神に、ケンカ、ねえ。\\c【アーレス】‥‥おどろかんのだな。\\c【クエイク】世の中にゃ、いろんなヤツらがいる。神を盲信する者もいれば、疑問に思うやつだっている。\\c【アーレス】（‥‥面白い男だ‥‥‥‥。）\\c",
-  "en": "",
+  "en": "[Quake] Huh, Mr. Scary Swordsman?\\c[Ales] Have you done something to get cut down for?\\c[Quake] There ain't no tellin' what goes on in your head. For all I know, ya might cut me down just for lettin' out a \\b1fart\\b0.\\c[Ales] I wouldn't cut a man down for a \\b1fart\\b0.\\c[Quake] Then when do ya cut a man down?\\c[Ales] When he tries to do harm to me, or to those I have to protect.\\c[Quake] Oh? And by harm, ya mean somethin' that could kill ya?\\c[Ales] That's included.\\c[Quake] Then, y'know, what if my \\b1fart\\b0 rattles your inner ear, and ya can't breathe, and you're about to drop dead? What do ya do then?\\c[Ales] What are you talking about?\\c[Quake] I'm talkin' about my \\b1fart\\b0.\\c[Ales] ...\\c[Quake] Heh heh, don't make such a scary face, y'know.\\c[Ales] Sorry, but I'm not used to jokes.\\c[Quake] Looks that way. Seems to me ya live your life in a real tirin' way.\\c[Ales] Pick a fight with the priests, and with God, and you'd end up like this, too.\\c[Quake] Oh? A fight with the priests and God, huh?\\c[Ales] ...You're not surprised.\\c[Quake] It takes all kinds to make a world. There's folks who believe in God blindly, and there's guys who have their doubts.\\c[Ales] (...He's an interesting man...)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -690,9 +690,9 @@
    3828
   ],
   "jp": "【アーレス】‥‥戻ってきてしまった。\\c【アーレス】おれの行くべき場所は、聖者の墓地だったはずだ‥‥。\\c",
-  "en": "",
+  "en": "[Ales] ...I've ended up back here.\\c[Ales] The place I'm supposed to be going is the Cemetery of the Saints...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -703,9 +703,9 @@
    3764
   ],
   "jp": "【アーレス】これで‥‥最後か。\\c【アーレス】何だか、身体がガタガタになりそうだ‥‥。\\c【アーレス】だけど‥‥不思議と不快じゃない。\\c【アーレス】あの男の言うとおりだというのか‥‥。\\c【アーレス】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Ales] Is this... the last one?\\c[Ales] I feel like my body's about to fall apart...\\c[Ales] But... it's strange. It doesn't feel bad.\\c[Ales] Are you telling me that man was right...?\\c[Ales] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -717,9 +717,9 @@
    3876
   ],
   "jp": "アーレスは「\\b1\\i15\\b0」を手に入れた。\\w60\\s\\h",
-  "en": "",
+  "en": "Ales obtained the \\b1\\i15\\b0.\\w60\\s\\h",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -730,9 +730,9 @@
    3788
   ],
   "jp": "【アーレス】これで最後のはずだ。墓地まで運んでしまおう。\\c",
-  "en": "",
+  "en": "[Ales] This should be the last one. Let's get it to the cemetery.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -743,9 +743,9 @@
    3860
   ],
   "jp": "【アーレス】よし‥‥２回目だ。手早くやってしまおう。\\c",
-  "en": "",
+  "en": "[Ales] All right... Second trip. Let's get it done quickly.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -756,9 +756,9 @@
    3884
   ],
   "jp": "【アーレス】‥‥さすがに、２度目ともなると、重さを感じるな。\\c【アーレス】だがあと２回だ‥‥運んでしまおう。\\c",
-  "en": "",
+  "en": "[Ales] ...By the second time around, I'm really starting to feel the weight.\\c[Ales] But there are only two more trips to go... Let's get it over with.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -769,9 +769,9 @@
    3970
   ],
   "jp": "【男】さっ、ここに来な。\\c",
-  "en": "",
+  "en": "[Man] All right, come on over here.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -782,9 +782,9 @@
    3990
   ],
   "jp": "【男】どっこらしょい！\\c【アーレス】‥‥‥‥。\\c【男】で、どうだい？\\c【アーレス】なにがだ。\\c【男】体力勝負の男の仕事‥‥するつもりだろ。\\c【アーレス】男の仕事‥‥？\\c【男】石切りと、その運ぱんだ。\\c【アーレス】‥‥おれは剣士だ。物運びの仕事はしない。\\c【男】このご時世に、仕事をえり好みするってーのか。\\c【アーレス】どの時世かは知らんが、おれは剣士だ。\\c【男】すると、なにか。人を斬って金をかせぐか。\\c【アーレス】おれの剣は、人を斬るためにあるのではない。\\c【男】では、何を斬る？\\c【アーレス】人間に害をなすものだ。\\c【男】ふぅん‥‥ま、それはそれとして、だ。\\c【アーレス】‥‥‥‥。\\c【男】あのヒゲのオッチャンの、親戚なんだろ。おめえ、よ。\\c【アーレス】ヒゲの‥‥親戚？　ウルからきた彼のことか。\\c【男】おう、そんなこと言ってたな。確か、全滅した集落から来たとかなんとか‥‥。\\c【アーレス】（まちがいない‥‥。）\\c【アーレス】（確かにウル出身ということでは、親戚みたいなものだ。）\\c【男】剣をさした若ぇのが来たら、面倒みてやってくれって、言われてるんだよ。\\c【アーレス】（善意はわかるが、よけいなことだ‥‥しょうがないな。）\\c【男】ヒゲのオッチャンはよくがんばってくれてるがな、なにせ歳が歳だから能率が悪ぃ。\\c【アーレス】‥‥‥‥。\\c【男】運ぱん作業に遅れがでてるってわけだ。そこに、おめぇよ。\\c【アーレス】‥‥わかった。ウル出身の者を、むげにもできぬ。\\c【男】話、はえぇじゃねぇか。よし、おめぇは体力ありそうだから、このでっけぇ石を運んでくれ。\\c【アーレス】どこにだ。\\c【男】シー・アークを出て山道を登ってくと、森の中に\\b1聖者の墓地\\b0って墓地がある。\\c【アーレス】わかった。墓石というわけだな。\\c【男】勘がいいな。で、頼めるかい？\\c【アーレス】石はいくつ運べばいい？\\c【男】そうだな‥‥とりあえず、３つほど運んでもらおうか。\\c【アーレス】こ、この大きな石を‥‥３つ。\\c【男】フフン、無理ならいいんだぜ。\\c【アーレス】やろう。そのかわり、ウル出身の者は十分に休ませてやってくれ。\\c【男】仲間想いだな、おめぇ、よ。\\c【アーレス】当たり前だ。おれが子供のころから知ってる男だ。\\c【男】フン‥‥。\\c",
-  "en": "",
+  "en": "[Man] Heave-ho!\\c[Ales] ...\\c[Man] So, how about it?\\c[Ales] How about what?\\c[Man] A real man's job, all muscle... Ya came to do it, didn't ya?\\c[Ales] A man's job...?\\c[Man] Cuttin' stone, and haulin' it.\\c[Ales] ...I'm a swordsman. I don't haul things for a living.\\c[Man] You're gonna be picky about work, in times like these?\\c[Ales] I don't know what times you mean, but I'm a swordsman.\\c[Man] So what, then? Ya make your money cuttin' people down?\\c[Ales] My sword isn't for cutting people down.\\c[Man] Then what do ya cut?\\c[Ales] Anything that does harm to humans.\\c[Man] Huh... Well, be that as it may.\\c[Ales] ...\\c[Man] You're related to that old guy with the beard, ain't ya?\\c[Ales] Beard...? Related...? You mean the man who came from Ul?\\c[Man] Yeah, he said somethin' like that. Came from some village that got wiped out, or whatever it was...\\c[Ales] (That's him, all right...)\\c[Ales] (Well, we're both from Ul. I suppose that makes us something like family.)\\c[Man] He asked me, if a young guy with a sword on his belt shows up, to look after him.\\c[Ales] (I know he means well, but I didn't need that... Oh, well.)\\c[Man] The old guy with the beard's workin' his tail off for me, but he's gettin' on in years, so it's slow goin'.\\c[Ales] ...\\c[Man] So the haulin's fallin' behind. And that's where you come in, y'know.\\c[Ales] ...All right. I can't turn my back on someone from Ul.\\c[Man] Now you're talkin'. Right, ya look like ya got some muscle on ya, so I'll have ya haul these great big stones.\\c[Ales] Where to?\\c[Man] Go outta Sea Arc and up the mountain road, and there's a graveyard in the forest called the \\b1Cemetery of the Saints\\b0.\\c[Ales] I see. So they're gravestones.\\c[Man] Ya catch on quick. So, will ya do it?\\c[Ales] How many stones do I have to carry?\\c[Man] Let's see... For now, how about three of 'em?\\c[Ales] Th-Three... of these big stones?\\c[Man] Hah, if it's too much for ya, just say so.\\c[Ales] I'll do it. In return, let the man from Ul get plenty of rest.\\c[Man] Ya really care about your buddies, y'know that?\\c[Ales] Of course. I've known him since I was a child.\\c[Man] Hmph...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -795,9 +795,9 @@
    4018
   ],
   "jp": "【男】マジメなヤツには、十分な賃金を払うがな、結果をだせねぇやつにはきびしいぜ。\\c【アーレス】望むところだ。\\c【男】おれは別のところに運ばなくちゃならん。おめぇの働きぶりがよければ、正式にやとってやろう。\\c【アーレス】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Man] I pay a hard worker good money. But I'm tough on a guy who can't get results.\\c[Ales] That suits me fine.\\c[Man] I gotta do some haulin' someplace else. If ya work out all right, I'll hire ya on for good.\\c[Ales] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -808,9 +808,9 @@
    4026
   ],
   "jp": "【男】ま、がんばってくれよ。\\c",
-  "en": "",
+  "en": "[Man] Well, give it your best shot.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -821,9 +821,9 @@
    4034
   ],
   "jp": "【アーレス】‥‥おれが困っていたとき、彼は助けてくれたこともある。\\c【アーレス】同じ集落の出身としては、助けなければならないだろう‥‥。\\c【アーレス】それにしても‥‥大きな石だ。\\c",
-  "en": "",
+  "en": "[Ales] ...He's helped me when I was in trouble before.\\c[Ales] We come from the same village. I have to help him...\\c[Ales] But still... that's one big stone.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -834,9 +834,9 @@
    4046
   ],
   "jp": "アーレスは「\\b1\\i15\\b0」を手に入れた。\\w60\\s\\h【アーレス】こいつを‥‥墓地にまで運べばいいんだな。\\c【アーレス】３回か‥‥ふう。\\c",
-  "en": "",
+  "en": "Ales obtained the \\b1\\i15\\b0.\\w60\\s\\h[Ales] So I just have to get this... all the way to the cemetery.\\c[Ales] Three trips, huh...? Whew.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -847,9 +847,9 @@
    4092
   ],
   "jp": "おめぇ、神にケンカをうって‥‥",
-  "en": "",
+  "en": "So ya picked a fight with God...",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -860,9 +860,9 @@
    4100
   ],
   "jp": "なんのためによ、生きて‥‥",
-  "en": "",
+  "en": "What're ya livin' for...",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -873,9 +873,9 @@
    4108
   ],
   "jp": "これから、どうするつもりだい‥‥",
-  "en": "",
+  "en": "What're ya gonna do now...",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -886,9 +886,9 @@
    4138
   ],
   "jp": "【クエイク】おめぇ、神にケンカをうって、どうするつもりだ。\\c【アーレス】こっちが望んだわけじゃない。最低限度の自衛だ。\\c【クエイク】ほう、最低限度の、自衛、ねぇ。\\c【アーレス】そうだ。\\c【クエイク】両方が望まない戦いなんて、ありえねぇよな。戦いってのは、いつも両方が望んで起きるもんだ。\\c【アーレス】おれは望んじゃいない。ふりかかる火のこをはらっているだけだ。\\c【クエイク】ほう、つまり、おめぇさんはやむを得ず、神さまと戦ってるってわけか。\\c【アーレス】トゲのある言い方だ。\\c【クエイク】真実を言ってるだけさ。おめぇは、しかたなく戦ってるってわけだ。\\c【アーレス】‥‥そうだ。\\c【クエイク】んで、しかたなく相手を殺すってことだな。\\c【アーレス】自衛のためだ。\\c【クエイク】へへっ、楽しいなぁ。\\c【アーレス】‥‥なにがだ。\\c【クエイク】アーレス、おめぇはわかりやすいってことだよ。\\c【アーレス】おれには意味がわからん。\\c【クエイク】つまりだ、おめぇは人類の歴史の縮図、そのものってことだ。\\c【アーレス】なんだと。\\c【クエイク】怒るな、怒るな。酒の席のざれごとよ。\\c【アーレス】‥‥‥‥。\\c【クエイク】昔も今も、人間ってやつは変わらねぇもんでな。必ず戦いのときにこう言う。「しかたなかった」ってな。\\c【アーレス】それが悪いというのか。\\c【クエイク】悪かねぇ。おめぇにも、おめぇの言い分があるだろうよ。\\c【アーレス】‥‥‥‥。\\c【クエイク】だが、結果として人類の歴史は争いがたえねぇことになる。その「しかたなかった」によってな。\\c【アーレス】そうじゃない。\\c【クエイク】じゃない、じゃねぇ。おめぇ、いま言ったじゃねぇか。しかたないんだと。\\c【アーレス】‥‥‥‥。\\c【クエイク】ま、こういうときは、ググっとやるに限るぜ。そら。\\c【アーレス】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Quake] So ya picked a fight with God. What are ya gonna do about it?\\c[Ales] It's not like I wanted it. It's the bare minimum of self-defense.\\c[Quake] Oh? The bare minimum of self-defense, huh?\\c[Ales] That's right.\\c[Quake] There's no such thing as a fight neither side wants. A fight always happens 'cause both sides want it.\\c[Ales] I don't want it. I'm only brushing off the sparks that fall on me.\\c[Quake] Oh? So what you're sayin' is, you're fightin' God 'cause ya got no choice?\\c[Ales] There's a barb in the way you say that.\\c[Quake] I'm only tellin' it like it is. You're fightin' 'cause it can't be helped.\\c[Ales] ...That's right.\\c[Quake] And so ya kill the other guy 'cause it can't be helped.\\c[Ales] It's self-defense.\\c[Quake] Heh heh, this is fun.\\c[Ales] ...What is?\\c[Quake] You're easy to figure out, Ales. That's what I'm sayin'.\\c[Ales] I don't see what you mean.\\c[Quake] What I mean is, you're the whole history of mankind, shrunk down to one guy.\\c[Ales] What did you say?\\c[Quake] Easy, easy, don't get mad. It's just drinkin' talk.\\c[Ales] ...\\c[Quake] People don't change, then or now. When there's a fight, they always say the same thing. \"It couldn't be helped.\"\\c[Ales] Are you saying that's wrong?\\c[Quake] It ain't wrong. I'm sure ya got your side of the story, too.\\c[Ales] ...\\c[Quake] But the way it turns out, the fightin' never ends, all through the history of mankind. All thanks to that \"It couldn't be helped.\"\\c[Ales] That's not how it is.\\c[Quake] Don't gimme \"not how it is\". Ya just said it yourself. That it can't be helped.\\c[Ales] ...\\c[Quake] Well, at times like this, the best thing is to knock one back. Here.\\c[Ales] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -899,9 +899,9 @@
    4202
   ],
   "jp": "【クエイク】なんのために、よ、生きてるんだい、アーレスは。\\c【アーレス】真義のためだ。\\c【クエイク】真義、ねぇ。むずかしい言葉だ。どういう意味か、教えてくれるかい。\\c【アーレス】真実の意義だ。おれは神のやろうとしていることに、疑問をいだいてる。\\c【クエイク】ほほう。それで？\\c【アーレス】その真意をきき、なにをやろうとしているのかを理解し、だがそれでも納得できなければ‥‥。\\c【クエイク】神を斬るか。\\c【アーレス】そうだ。\\c【クエイク】斬れると思ってるのかい？　逆におめぇが死ぬかもしれねぇぜ。\\c【アーレス】わからん。だが、それが戦いというものだろうが。\\c【クエイク】‥‥‥‥。\\c【アーレス】‥‥‥‥‥‥。\\c【クエイク】どうあっても、神と戦うってわけか。\\c【アーレス】戦いは結果にすぎん。神と会って真意を聞くことが、おれの目的だ。\\c【クエイク】ほう‥‥真意を聞く、か。それがおめぇの、生きがいってわけだな。\\c【アーレス】マーサをうしなったときに、おれはおれの人生に責務をかした。\\c【クエイク】どんな責務だい。\\c【アーレス】マーサの死ぬ意義を見つけだしてやると。\\c【クエイク】運命なんじゃねぇのか。\\c【アーレス】運命という言葉で、納得しろというのか。\\c【クエイク】だって、よ。誰もがいつかは死ぬんだぜ。\\c【アーレス】死ぬのが早すぎた。\\c【クエイク】早く死ぬやつだっている。\\c【アーレス】神官に殺された。\\c【クエイク】殺されて早死にするヤツだって、大勢いるぜ。\\c【アーレス】だが、殺したヤツが許されるわけじゃない。\\c【クエイク】殺したヤツにも、言い分があるだろう。\\c【アーレス】正当な理由なく、人命をうばっていいはずはない。\\c【クエイク】じゃあ、アーレス。おめぇが神を殺すのも、許されるわけじゃねぇってことだよな。\\c【アーレス】‥‥‥‥。\\c【クエイク】殺したヤツが、許されるわけじゃねぇって言うんだから、よ。\\c【アーレス】おれには、神を斬る正当な理由がある。\\c【クエイク】同じことを、神さまが言ってるかもしれねぇな。\\c【アーレス】そんなこと、おれは知らん。\\c【クエイク】向こうも、おめぇの都合など知らんだろう。\\c【アーレス】‥‥‥‥。\\c【クエイク】もともと人間の命は、神がはぐくんだって話だぜ。\\c【アーレス】だから、命は生みの親のものというのか。\\c【クエイク】そういうたとえも、あるってことよ。\\c【アーレス】その理屈だと、自分の子供を殺してもよいということになるな。\\c【クエイク】人間が人間をさばくことのごう慢を、おれは言ってるのさ。\\c【アーレス】神だけが、人をさばけるということか。\\c【クエイク】おれが言ってるのは、一般論よ。そう考えるヤツが、世の中には多いってことだな。\\c【アーレス】納得できぬ者も、少なくとも１人はここにいる。\\c【クエイク】そうして憎しみを胸にいだき、生きる死ぬの殺し合いをするわけか。疲れる生き方だ。\\c【アーレス】おれの生き方だ。\\c【クエイク】誰もとめやしねぇよ。だが、その生き方はマーサって女も望んだのかな。\\c【アーレス】‥‥‥‥。\\c【アーレス】（マーサが望むこと‥‥？）\\c【アーレス】（おれの今の生き方を、マーサが望んでいたのだろうか‥‥。）\\c【アーレス】（考えてもみなかったが‥‥。）\\c【アーレス】‥‥‥‥。\\c【クエイク】結構、悩むじゃねぇか、え？\\c【アーレス】違う。迷っただけだ。\\c【クエイク】ま、そういうことにしてやるか。さ、もっと飲めや。\\c",
-  "en": "",
+  "en": "[Quake] What are ya livin' for, y'know, Ales?\\c[Ales] For verity.\\c[Quake] Verity, huh? That's a fancy word. Mind tellin' me what it means?\\c[Ales] The meaning behind the truth. I have my doubts about what God is trying to do.\\c[Quake] Ho-ho. And?\\c[Ales] I'll ask what God really intends, and understand what it is God is trying to do. And if I still can't accept it...\\c[Quake] Ya cut God down?\\c[Ales] That's right.\\c[Quake] Ya think ya can? Could be you're the one who ends up dead.\\c[Ales] I don't know. But that's what a fight is.\\c[Quake] ...\\c[Ales] ...\\c[Quake] So you're gonna fight God, no matter what.\\c[Ales] The fight is only a result. My goal is to meet God and ask what God really intends.\\c[Quake] Oh...? To ask what God really intends, huh? So that's what ya live for.\\c[Ales] When I lost Masa, I laid a duty on my life.\\c[Quake] What kinda duty?\\c[Ales] To find the meaning in Masa's death.\\c[Quake] Maybe it was just fate.\\c[Ales] You want me to accept it because of a word like \"fate\"?\\c[Quake] Well, y'know, everybody dies sometime.\\c[Ales] She died too soon.\\c[Quake] There's folks who die young.\\c[Ales] She was killed by a priest.\\c[Quake] There's plenty of folks who get killed and die young, too.\\c[Ales] That doesn't mean the one who killed her is forgiven.\\c[Quake] The one who killed her's gotta have a side of the story, too.\\c[Ales] Nobody has the right to take a human life without a just reason.\\c[Quake] Well then, Ales. That means ya won't be forgiven for killin' God, either.\\c[Ales] ...\\c[Quake] I mean, you're the one who says a killer ain't forgiven, y'know.\\c[Ales] I have a just reason to cut God down.\\c[Quake] Could be God's sayin' the very same thing.\\c[Ales] That's no concern of mine.\\c[Quake] And I bet your reasons are no concern of God's.\\c[Ales] ...\\c[Quake] The way they tell it, it was God who nurtured human life in the first place.\\c[Ales] So a life belongs to the parent who gave birth to it?\\c[Quake] I'm just sayin', ya could look at it that way.\\c[Ales] By that logic, it'd be all right to kill your own child.\\c[Quake] What I'm talkin' about is how arrogant it is for humans to go judgin' humans.\\c[Ales] So only God can judge people?\\c[Quake] I'm talkin' in general here. There's a lotta folks in this world who think that way.\\c[Ales] And there's at least one person right here who can't accept it.\\c[Quake] So ya hold that hatred in your chest, and it's kill or be killed. That's a tirin' way to live.\\c[Ales] It's my way to live.\\c[Quake] Nobody's stoppin' ya. But I wonder, is that the way this Masa woman wanted ya to live?\\c[Ales] ...\\c[Ales] (What Masa would want...?)\\c[Ales] (Did Masa want me to live the way I'm living now...?)\\c[Ales] (I never even thought about it...)\\c[Ales] ...\\c[Quake] Got ya worryin' over it pretty good, huh?\\c[Ales] No. I just hesitated.\\c[Quake] Well, we'll leave it at that. C'mon, drink up.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -912,9 +912,9 @@
    4266
   ],
   "jp": "【クエイク】これから、どうするつもりだい。\\c【アーレス】神に会う‥‥ヒック。\\c【クエイク】へへっ、まわってきたな。夜もふけてきたしな。\\c【アーレス】少し、身体が熱い。\\c【クエイク】興奮してたからな、おめえ、顔を真っ赤にして熱弁をふるってたぜ。\\c【アーレス】顔が赤いのは、酔いがまわったからだ。\\c【クエイク】おめぇ、歳いくつだ。\\c【アーレス】‥‥１８だ。\\c【クエイク】若ぇな。今にも死にに行くような人生送るにゃ、ちと早すぎるぜ。\\c【アーレス】人の一生は、その者が決めるべきだ。これはおれが選んだ道、後悔はしない。\\c【クエイク】覚悟はできてるってことか。\\c【アーレス】そう考えてもいい。\\c【クエイク】ふうん。\\c【アーレス】‥‥クエイク。今度はおれにきかせてくれ。\\c【クエイク】おれの身長か？\\c【アーレス】‥‥クエイク、おまえは砂の神官のことを知ってるだろう。\\c【クエイク】なぜ、そう思う？\\c【アーレス】おまえの言葉には、神官の考えがふくまれすぎる。\\c【クエイク】ほう、それでおれが、神官のもとで働くやつかもしれねぇってわけか。\\c【アーレス】そうだ。違うというのか。\\c【クエイク】もう１つの可能性もあるぜ。\\c【アーレス】それは何だ。\\c【クエイク】実はな。おれがその神官さまってわけだ。\\c【アーレス】‥‥‥‥。\\c【クエイク】‥‥‥‥‥‥。\\c【アーレス】少し、酔いがまわったようだ。\\c【クエイク】よくたえたな。\\c【アーレス】なにをだ。\\c【クエイク】剣に、手がのびかかっていたぜ。\\c【アーレス】むえきな殺生はせぬ。\\c【クエイク】おれが、砂の神官でもか？\\c【アーレス】酒の席だ。ざれごとも出る。\\c【クエイク】本気だったら、いま斬るかい。\\c【アーレス】‥‥‥‥。\\c【クエイク】安心しろ。おれは砂の神官じゃねぇ。\\c【アーレス】わかってる。おれの前にいるのは、単なる酔っぱらいだ。\\c【クエイク】言ってくれるじゃねぇか。本当にそうなのに、よ。\\c【アーレス】じゃあ、砂の神官さまにきくがな。\\c【クエイク】おう。何でもきいてくれ。\\c【アーレス】砂漠には、どうやって入ればいい。どうやったら、神官は会ってくれるろら。\\c【クエイク】は？\\c【アーレス】す、すまぬ‥‥舌がうまく動かん。どうやったら、神官は会ってくれるんだ。\\c【クエイク】あのな、おれが神官だったら、言うわけねぇだろ。剣をもった恐ぇ剣士さまによ。\\c【アーレス】おまえは神官じゃない。だから心配する必要もない。\\c【クエイク】そうだった。ま、特別に教えてやろう。\\c【アーレス】教えられてやろう‥‥ヒック。\\c【クエイク】この近くの墓地によ。婆さんが住んでるんだが。\\c【アーレス】それは効率がいいな。いつ死んでも大丈夫だ。\\c【クエイク】おめぇ、ずいぶん酔ってるな。\\c【アーレス】酔ってない。冗談を言ってるだけだ。\\c【クエイク】その婆さんが、砂漠への入り方を知ってるぜ‥‥。\\c【アーレス】そうか。その婆さんに、棺おけへの入り方を教えればいいんだな。\\c【クエイク】おめぇ、そろそろヤバくねぇか。\\c【アーレス】うっ‥‥気持ちわるい。\\c【クエイク】もしかして、酒を飲んだこと‥‥。\\c【アーレス】‥‥ない。\\c【クエイク】かぁぁ、まったく、よ。\\c【アーレス】続きだ。棺おけへの入り方だったな。\\c【クエイク】その婆さんの住みかってのが、一風変わっててな。\\c【アーレス】棺おけか。\\c【クエイク】この酔っぱらいが。\\c【アーレス】続きを早く言え。\\c",
-  "en": "",
+  "en": "[Quake] What are ya gonna do now?\\c[Ales] Meet God... *hic*.\\c[Quake] Heh heh, it's kickin' in, huh? Well, it's gettin' late, too.\\c[Ales] I feel a little hot.\\c[Quake] Ya got all worked up, that's why. Ya were makin' speeches with your face bright red.\\c[Ales] My face is red because of the drink.\\c[Quake] How old are ya?\\c[Ales] ...Eighteen.\\c[Quake] That's young. Kinda early to be livin' like you're marchin' off to die any minute.\\c[Ales] A person's life is for that person to decide. This is the road I chose. I won't regret it.\\c[Quake] So you're ready for whatever comes.\\c[Ales] You can take it that way.\\c[Quake] Huh.\\c[Ales] ...Quake. Now it's my turn to ask you something.\\c[Quake] How tall I am?\\c[Ales] ...Quake, you know about the sand priest, don't you?\\c[Quake] What makes ya think so?\\c[Ales] There's too much of a priest's thinking in the things you say.\\c[Quake] Oh? So ya figure I could be some guy who works for the priest.\\c[Ales] That's right. Are you saying I'm wrong?\\c[Quake] There's one other possibility, y'know.\\c[Ales] What's that?\\c[Quake] Truth is, I'm the priest himself.\\c[Ales] ...\\c[Quake] ...\\c[Ales] I think I'm a little drunk.\\c[Quake] Nice job holdin' back.\\c[Ales] Holding back what?\\c[Quake] Your hand was goin' for your sword.\\c[Ales] I don't kill without need.\\c[Quake] Even if I'm the sand priest?\\c[Ales] We're drinking. People say silly things.\\c[Quake] And if I meant it, would ya cut me down right now?\\c[Ales] ...\\c[Quake] Relax. I ain't the sand priest.\\c[Ales] I know. The man in front of me is just a drunk.\\c[Quake] Look who's talkin'. And here I really am him, y'know.\\c[Ales] Then let me ask you something, Mr. Sand Priest.\\c[Quake] Sure. Ask me anything.\\c[Ales] How do I get into the desert? How do I get the priesht to shee me?\\c[Quake] Huh?\\c[Ales] S-Sorry... My tongue isn't working right. How do I get the priest to see me?\\c[Quake] Look, if I was the priest, there's no way I'd tell ya. Not a scary swordsman with a sword on him.\\c[Ales] You're not the priest. So you have nothing to worry about.\\c[Quake] Oh, right. Well, I'll make an exception and let ya in on it.\\c[Ales] I'll make an exception and let you let me in on it... *hic*.\\c[Quake] In the graveyard near here, y'know, there's this old lady livin' there.\\c[Ales] That's efficient. She can die any time, no trouble at all.\\c[Quake] You're pretty drunk, ain't ya?\\c[Ales] I'm not drunk. I'm only telling jokes.\\c[Quake] That old lady knows how to get into the desert...\\c[Ales] I see. So I just have to teach that old lady how to get into a coffin.\\c[Quake] Ain't it about time ya called it quits?\\c[Ales] Urgh... I feel sick.\\c[Quake] Don't tell me ya never had a drink...\\c[Ales] ...Never.\\c[Quake] Aw, man, you're somethin' else, y'know that?\\c[Ales] Go on. You were telling me how to get into a coffin.\\c[Quake] The place that old lady lives in is kinda peculiar.\\c[Ales] Is it a coffin?\\c[Quake] Ya lousy drunk.\\c[Ales] Hurry up and go on.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -925,9 +925,9 @@
    4274
   ],
   "jp": "【クエイク】婆さんの住みかに行くにはな、２つの石が必要なのよ。\\c【アーレス】２つの‥‥石棺だな。\\c【クエイク】石だ。１つを\\b1\\i7\\b0、もう１つを\\b1\\i8\\b0と呼んでる。\\c【アーレス】\\i7に‥‥\\i8‥‥。\\c【クエイク】だが、そのうちの１つは、砂の神殿にある。\\c【アーレス】砂の神殿に？\\c【クエイク】そうだ。\\c【アーレス】おかしいぞ、それは。\\c【クエイク】どう、おかしい。\\c【アーレス】砂の神殿に行くには、砂漠に入らなければならん。砂漠に入るには、婆さんに会わなくてはならん。\\c【クエイク】うむ。\\c【アーレス】婆さんに会うためには、石が必要だ。石は砂の神殿にある‥‥どうどうめぐりだ。\\c【クエイク】そういやそうだ。がっはっは、誰がこんなこと、考えたんだろうな。\\c【アーレス】なめるなよ、クエイク。おれは頭に来たから、寝る。\\c【クエイク】おう。ゆっくりと寝な。\\c",
-  "en": "",
+  "en": "[Quake] To get to the old lady's place, ya need two stones.\\c[Ales] Two stone... coffins.\\c[Quake] Stones. One's called the \\b1\\i7\\b0, and the other one's called the \\b1\\i8\\b0.\\c[Ales] The \\i7... and the \\i8...\\c[Quake] But one of 'em is in the sand temple.\\c[Ales] In the sand temple?\\c[Quake] Yep.\\c[Ales] There's something wrong with that.\\c[Quake] Wrong how?\\c[Ales] To get to the sand temple, I have to go into the desert. To get into the desert, I have to meet the old lady.\\c[Quake] Uh-huh.\\c[Ales] To meet the old lady, I need the stones. And the stone is in the sand temple... It just keeps going in circles.\\c[Quake] Now that ya mention it, you're right. Gah ha ha, I wonder who came up with that one.\\c[Ales] Don't mess with me, Quake. Now I'm angry, so I'm going to sleep.\\c[Quake] Sure thing. Sleep tight.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -938,9 +938,9 @@
    4288
   ],
   "jp": "【アーレス】ｚｚｚｚｚｚｚ‥‥。\\c【クエイク】けっ、寝ちまいやがったぜ‥‥しょうがねぇな。\\c【クエイク】こんなヤツに、アクアがぞっこんになっちまうとはな‥‥。\\c【クエイク】どうにも女心はわからねぇ‥‥。\\c【クエイク】しょうがねぇ、もうちょっと見物すっか。\\c",
-  "en": "",
+  "en": "[Ales] Zzzzzzz...\\c[Quake] Tch, he went and fell asleep on me... What am I gonna do with ya?\\c[Quake] To think Aqua would go and put all her faith in a guy like this...\\c[Quake] I sure don't get what goes on in that head of hers...\\c[Quake] Oh, well. Guess I'll sit back and watch a little longer.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -951,9 +951,9 @@
    4306
   ],
   "jp": "【アーレス】ど、どこだ、ここは‥‥。\\c【アーレス】おれは、何をして‥‥剣はどこだ！？\\c【アーレス】あれ、ある‥‥‥。\\c【アーレス】‥‥何も、異状はなさそうだ。\\c【アーレス】つまりおれは、昨晩ここで寝てしまったということか。\\c【アーレス】‥‥毛布がかけてある。\\c【アーレス】いったい、ここはどこだ。\\c",
-  "en": "",
+  "en": "[Ales] Wh-Where am I...?\\c[Ales] What was I doing...? Where's my sword!?\\c[Ales] Oh, there it is...\\c[Ales] ...Nothing seems to be wrong.\\c[Ales] So I must have fallen asleep here last night.\\c[Ales] ...Someone put a blanket over me.\\c[Ales] Where in the world is this?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -964,9 +964,9 @@
    4350
   ],
   "jp": "【アーレス】シー・アーク‥‥。\\c【アーレス】そうだ。おれはシー・アークへやってきていたんだ‥‥。\\c【アーレス】そこで、妙な作業をして、そして‥‥。\\c【声】いよう。\\c",
-  "en": "",
+  "en": "[Ales] Sea Arc...\\c[Ales] That's right. I'd come to Sea Arc...\\c[Ales] And I did some strange work here, and then...\\c[Voice] Yo.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -977,9 +977,9 @@
    4368
   ],
   "jp": "【アーレス】クエイク‥‥昨晩は世話になった。\\c【クエイク】なんの。おめえと話すのは、結構楽しかったぜ。\\c【アーレス】少し、頭が痛い。\\c【クエイク】どうだい、今日も石運び、やってみるかい？\\c【アーレス】いや‥‥あれは嫌いではないが、おれの本業ではない。\\c【クエイク】確かにそうかもしれねぇな‥‥。\\c【アーレス】それよりも、昨晩の話だ。\\c【クエイク】ん？\\c【アーレス】婆さんの住みかに行くのに、２つの石が必要らしいな。\\c【クエイク】さあ、何のことかな。\\c【アーレス】‥‥２つの石がなければ、婆さんには会えない。だがそのうちの１つは、砂の神殿にある。\\c【クエイク】酔ってたくせに、よく覚えてんなぁ。\\c【アーレス】この、どうどうめぐりを、どうすれば解決できるんだ。\\c【クエイク】悪いが、おれは物覚えが悪ぃんでな。忘れちまった。\\c【クエイク】フッ、今度会うときも、また楽しく飲みたいもんだな‥‥。\\c",
-  "en": "",
+  "en": "[Ales] Quake... Thanks for looking after me last night.\\c[Quake] Don't mention it. I had a pretty good time talkin' with ya.\\c[Ales] My head hurts a little.\\c[Quake] How about it? Wanna try haulin' stones again today?\\c[Ales] No... I don't dislike it, but it isn't my real work.\\c[Quake] Yeah, could be you're right...\\c[Ales] More importantly, about what you said last night.\\c[Quake] Hm?\\c[Ales] It seems I need two stones to get to the old lady's place.\\c[Quake] Gee, I wonder what ya mean.\\c[Ales] ...Without the two stones, I can't meet the old lady. But one of them is in the sand temple.\\c[Quake] For a guy that drunk, ya sure remember it well.\\c[Ales] It just keeps going in circles. How do I solve it?\\c[Quake] Sorry, but I got a bad memory. It's gone clean outta my head.\\c[Quake] Heh, next time we meet, I'd like to have another good drink with ya...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -990,9 +990,9 @@
    4380
   ],
   "jp": "【アーレス】‥‥‥‥。\\c【アーレス】今度会うとき、か‥‥。\\c",
-  "en": "",
+  "en": "[Ales] ...\\c[Ales] Next time we meet, huh...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

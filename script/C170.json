@@ -1196,9 +1196,9 @@
    5616
   ],
   "jp": "【アイ】ヴィレッジとかいう場所より、マシね。\\c【カスミ】ああ。人の息づかいは感じる。\\c【ウィル】生活感でしょうか。\\c【カスミ】かもな。\\c",
-  "en": "",
+  "en": "[Ai] It's better than that Village place, anyway.\\c[Kasumi] Yeah. You can feel there's people breathin' here.\\c[Will] Do you mean that it feels lived in?\\c[Kasumi] Could be.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1209,9 +1209,9 @@
    5804
   ],
   "jp": "【ラーライラ】ここに、宣教師イーがいるのでしょうか。\\c【スィー】わからないわ。とりあえず、足で探すしか、なさそうだもの。\\c【ラーライラ】はい。\\c",
-  "en": "",
+  "en": "[Lalaila] Is the missionary Ii here, I wonder?\\c[Sui] I don't know. It looks like all we can do for now is search on foot.\\c[Lalaila] Yes.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1222,9 +1222,9 @@
    5826
   ],
   "jp": "【ラーライラ】スィーさま、ここに何か用事でもあるのですか。\\c【スィー】少し、なつかしくてね。\\c",
-  "en": "",
+  "en": "[Lalaila] Sui-sama, do you have some business here?\\c[Sui] It just takes me back a little.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1235,9 +1235,9 @@
    5882
   ],
   "jp": "【ティティ】なつかしかホームグランドに帰ってきよったとですね。\\c【スィー】イーって、神出鬼没じゃない。とりあえず、ここも探してみましょう。\\c【ティティ】はい。\\c",
-  "en": "",
+  "en": "[Titi] Well, here I am, back on my dear old home ground.\\c[Sui] Ii pops up all over the place, you know. Let's try looking here, too.\\c[Titi] Yep.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1248,9 +1248,9 @@
    5938
   ],
   "jp": "【タツタ】おまえら、ここの詰め所を急襲したんだって？\\c【スィー】まあね。お色気大作戦よっ。\\c【タツタ】ったく、信じられねぇヤツらだよな‥‥見習わなくっちゃよ。\\c",
-  "en": "",
+  "en": "[Tatsuta] I hear you guys raided the guardhouse here?\\c[Sui] You could say that. With Operation Charm Offensive!\\c[Tatsuta] Sheesh, you guys are unbelievable... I oughta take notes.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1261,9 +1261,9 @@
    6080
   ],
   "jp": "【ティティ】あの‥‥詰め所は、こん先、右ですけん。\\c【ラーライラ】スィーさまは、様子を見にきたのよ。あらゆることに気を配っているの。\\c【スィー】‥‥本当かしら？\\c【ラーライラ】は？\\c【スィー】いえいえ。オッホン。ＴＶの前のみんな、いい？　詰め所はこの先の右よ。\\c【ティティ】誰に言いよるとですかね。興味深かです。\\c",
-  "en": "",
+  "en": "[Titi] Um... The guardhouse is up ahead, on the right.\\c[Lalaila] Sui-sama came to see how things are. She pays attention to everything.\\c[Sui] ...Do I really?\\c[Lalaila] Pardon?\\c[Sui] Oh, nothing, nothing. Ahem. Everybody in front of the TV, are you listening? The guardhouse is up ahead, on the right!\\c[Titi] Now who d'you reckon she's talkin' to? Fascinatin'.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1274,9 +1274,9 @@
    6184
   ],
   "jp": "【タツタ】とりあえず、無事にこれたな。ここまででいいだろ。\\c【スィー】ふぅん、けっこう紳士的じゃない。\\c【タツタ】あたりまえだろ。女を助けねぇで、なにが男でぃ！\\c【スィー】（へぇ‥‥。）\\c【タツタ】間違っても、詰め所を急襲なんてこと、しねぇ方がいいぜ。\\c【スィー】そうね‥‥。\\c【タツタ】こわもての暑苦しい野郎が、ウヨウヨしてやがる。\\c【スィー】ありがとう。ご忠告は感謝するわ。意外にやさしいのね。\\c【タツタ】じゃあな。\\c【スィー】ねぇ、タツタ。あなたはどうするの？\\c【タツタ】オイラは、リリィを探さなきゃなんねぇ。たった１人の妹だしな‥‥。\\c【スィー】ふぅん。ねぇ、旧首都って言ったけど‥‥。\\c【タツタ】なあ、おい。\\c【スィー】え？\\c【タツタ】あまり乳デカくすっと、肩こるぜぃ。\\c",
-  "en": "",
+  "en": "[Tatsuta] Well, we made it here in one piece. This is far enough, right?\\c[Sui] Hmm, you're quite the gentleman, aren't you?\\c[Tatsuta] 'Course I am! What kinda man doesn't help a lady?!\\c[Sui] (Well, well...)\\c[Tatsuta] Whatever ya do, don't go tryin' to raid the guardhouse or nothin'.\\c[Sui] Right...\\c[Tatsuta] It's crawlin' with big, sweaty guys with scary mugs.\\c[Sui] Thank you. I appreciate the warning. You're nicer than I thought.\\c[Tatsuta] See ya.\\c[Sui] Say, Tatsuta. What are you going to do?\\c[Tatsuta] I gotta find Lily. She's the only sister I've got...\\c[Sui] Hmm. Listen, you said the old capital, but...\\c[Tatsuta] Hey, by the way.\\c[Sui] Yes?\\c[Tatsuta] Go easy on the milk, Milky. You'll get a bellyache.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1287,9 +1287,9 @@
    6196
   ],
   "jp": "【スィー】‥‥やっぱ、可愛くないわ。\\c",
-  "en": "",
+  "en": "[Sui] ...I knew it. Not cute at all.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1300,9 +1300,9 @@
    6208
   ],
   "jp": "\\b1タツタ\\b0が仲間からはずれた。\\c",
-  "en": "",
+  "en": "\\b1Tatsuta\\b0 left the party.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1313,9 +1313,9 @@
    6316
   ],
   "jp": "【兵士】んんんーーーっ。\\c【兵士】おまえは‥‥女だな。関所を突破しようとしたのは、男だった。\\c【兵士】しかし、あの関所を開けるとは思わなかったがな‥‥フン。\\c【兵士】つまり結論を言うと、おまえは関所突破犯ではないということだ。さっさと行ってしまえ。\\c",
-  "en": "",
+  "en": "[Soldier] Hmmmmm...\\c[Soldier] You're... a woman. The one who tried to break through the checkpoint was a man.\\c[Soldier] Never thought he'd actually get it open, though... Hmph.\\c[Soldier] So, in conclusion, you are not the checkpoint breaker. Now get out of here.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1326,9 +1326,9 @@
    6324
   ],
   "jp": "【スィー】行ってしまえって‥‥自分で行ってしまったわ。\\c【スィー】それにしても、兵士が多いわね‥‥気をつけないと。\\c",
-  "en": "",
+  "en": "[Sui] \"Get out of here\", he says... And then he's the one who leaves.\\c[Sui] There sure are a lot of soldiers, though... I'd better be careful.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1339,9 +1339,9 @@
    6420
   ],
   "jp": "【スィー】静かな街だわ‥‥。\\c【ラーライラ】はい。スィーさま、お気をつけ下さい。\\c【スィー】ここに、知識人と呼ばれるプロフェッサーがいるのかしら‥‥？\\c【ラーライラ】わかりません‥‥。\\c",
-  "en": "",
+  "en": "[Sui] What a quiet town...\\c[Lalaila] Yes. Sui-sama, please be careful.\\c[Sui] I wonder if that professor they call \"the savant\" is here...\\c[Lalaila] I do not know...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

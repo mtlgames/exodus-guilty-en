@@ -429,9 +429,9 @@
    2980
   ],
   "jp": "【フレア】‥‥アーレス。\\c【アーレス】フレア。大丈夫だったのか。\\c【フレア】きさま‥‥私が寝てるあいだに、何をした！？\\c【アーレス】何をした？\\c【フレア】顔を‥‥見たなっ。\\c【アーレス】それがどうしたんだ。\\c【フレア】見たのか、見てないのかっ。\\c【アーレス】いや、見ていない。\\c【フレア】‥‥そ、そうか‥‥くっ。\\c",
-  "en": "",
+  "en": "[Flare] ...Ales.\\c[Ales] Flare. You're all right?\\c[Flare] You... What did you do to me while I slept!?\\c[Ales] What did I do?\\c[Flare] My face... You saw it!\\c[Ales] What about it?\\c[Flare] Did you see it or did you not!?\\c[Ales] No, I didn't.\\c[Flare] ...I-I see... Ngh.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
    2992
   ],
   "jp": "【アーレス】フレア！\\c",
-  "en": "",
+  "en": "[Ales] Flare!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -455,9 +455,9 @@
    3008
   ],
   "jp": "【フレア】身体が‥‥痛い。胸が、苦しい‥‥。\\c【アーレス】‥‥‥‥。\\c【アーレス】（フレアは苦しんでいる‥‥。）\\c【アーレス】（あの呪文とやらのせいか‥‥？）\\c【アーレス】（術者の体力を、相当うばうという話だった‥‥。）\\c【フレア】苦し‥‥い‥‥身体が、熱い‥‥。\\c【アーレス】こういうとき、どうすればいいんだ。\\c【アーレス】女の介抱なんて、おれ、したことない‥‥。\\c【アーレス】服を取ればいいのか？\\c【フレア】苦しいから‥‥ダメ‥‥‥。\\c【アーレス】どっちなんだ。\\c【フレア】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Flare] My body... it hurts. My chest... I can't breathe...\\c[Ales] ...\\c[Ales] (Flare's in pain...)\\c[Ales] (Is it because of that spell...?)\\c[Ales] (She did say it robs the caster of a lot of strength...)\\c[Flare] It hurts... I'm... burning up...\\c[Ales] What am I supposed to do at a time like this?\\c[Ales] I've never nursed a woman before...\\c[Ales] Should I take off some of these clothes?\\c[Flare] I can't breathe, so... don't...\\c[Ales] Well, which is it?\\c[Flare] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -468,9 +468,9 @@
    3026
   ],
   "jp": "【アーレス】フレア‥‥。\\c【フレア】うっ‥‥。\\c【アーレス】大丈夫か。楽になったか？\\c【フレア】‥‥‥‥。\\c【アーレス】くそっ、失神か。しょうがない、このマスクも‥‥\\sはっ。\\c【アーレス】‥‥‥‥。\\c\\b1【フレア】顔を‥‥見たなっ。\\b0\\c【アーレス】‥‥‥‥。\\c【アーレス】フレアは、深い傷をおっているという‥‥。\\c【アーレス】こんな状況で見たら、よけい彼女を傷つける‥‥。\\c【アーレス】フレア‥‥取るぞ。だが君の顔を見たからと言って、おれの感情が変わるということは‥‥。\\c【フレア】‥‥‥‥。\\c【アーレス】フッ‥‥失神してる人間に、なにおれは言い訳しているんだ。\\c【アーレス】取るぞ。\\c",
-  "en": "",
+  "en": "[Ales] Flare...\\c[Flare] Nngh...\\c[Ales] Are you all right? Is that any better?\\c[Flare] ...\\c[Ales] Damn, she's passed out. No choice, then. This mask has to come off, too...\\s Ah.\\c[Ales] ...\\c\\b1[Flare] My face... You saw it!\\b0\\c[Ales] ...\\c[Ales] They say Flare carries a deep scar...\\c[Ales] If I look at her now, like this, I'll only hurt her more...\\c[Ales] Flare... I'm taking it off. But seeing your face isn't going to change how I feel about...\\c[Flare] ...\\c[Ales] Heh... Listen to me, making excuses to someone who's out cold.\\c[Ales] I'm taking it off.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -481,9 +481,9 @@
    3048
   ],
   "jp": "【アーレス】‥‥これは‥‥。\\c【アーレス】どういうことだ‥‥何ともなってないじゃないか。\\c【アーレス】フレア‥‥。\\c",
-  "en": "",
+  "en": "[Ales] ...This is...\\c[Ales] What's going on...? There's nothing wrong with it at all.\\c[Ales] Flare...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -494,9 +494,9 @@
    3068
   ],
   "jp": "【アーレス】なんて‥‥奇麗なんだ。\\c【アーレス】こんな女性が‥‥なぜ‥‥。\\c",
-  "en": "",
+  "en": "[Ales] She's... so beautiful.\\c[Ales] Why would... a woman like this...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -507,9 +507,9 @@
    3180
   ],
   "jp": "【クエイク】ちっ‥‥相変わらず、かたっくるしい所だぜ。\\c【クエイク】本ばっか読んで、何が楽しいのかね‥‥。\\c【アクア】メイルストロームは、知識の神殿じゃ。それに、あの女は教養とやらを大切にするらしい。\\c【クエイク】けっ‥‥神官はよ、腕っぷしだぜ。\\c【アクア】そうか。それはよかったな。\\c【クエイク】ぜんっぜん、よく聞こえねぇぞ。\\c【アクア】うむ。このジュースはなかなかいけるのう。\\c【クエイク】おめぇ、おれの言うこと、ぜんっぜん聞いてねぇだろう。\\c【アクア】不必要な情報は聞き流すことにしておる。\\c【クエイク】相変わらずだな‥‥それにしても、おれら２人を待たせて、ながながと水浴びたぁやってくれるぜ。\\c【アクア】うーん、このジュースはおいしいのう。\\c【クエイク】おい、いいかげんにしろっ。あのざんこく女が来るぞ。\\c【声】ざんこくとは、ずいぶんね。\\c",
-  "en": "",
+  "en": "[Quake] Tch... This place is as stuffy as ever.\\c[Quake] Books, books, books. What's the fun in that...?\\c[Aqua] Maelstrom is the temple of knowledge. And that woman, I'm told, sets great store by what she calls culture.\\c[Quake] Bah... With a priest, y'know, it's all about the muscle.\\c[Aqua] Is that so? How nice for you.\\c[Quake] I can't hear a dang word you're sayin'.\\c[Aqua] Mm. This juice is really quite good.\\c[Quake] You ain't heard a single word I said, have ya?\\c[Aqua] I make it a rule to let needless information go in one ear and out the other.\\c[Quake] Same as ever, ain't ya...? Still, she's got some nerve, keepin' the two of us waitin' while she takes her sweet time bathin'.\\c[Aqua] Mmm, what delicious juice.\\c[Quake] Hey, knock it off already! That cruel woman's gonna be here any second.\\c[Voice] \"Cruel\"? That is hardly kind.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -520,9 +520,9 @@
    3212
   ],
   "jp": "【クエイク】おい、なに考えてんだ。ウィンディ、よ。\\c【ウィンディ】あなたがさいそくするから、早く来たのだけど。\\c【クエイク】けっ、そんな色じかけに惑わされるおれじゃあ‥‥おいアクア、いつまでジョロジョロ飲んでやがる。\\c",
-  "en": "",
+  "en": "[Quake] Hey, what're ya thinkin', Windy, comin' out like that!?\\c[Windy] You were the one rushing me, so I came quickly.\\c[Quake] Bah, I ain't the kinda guy who falls for cheap tricks like... Hey, Aqua, how long ya gonna sit there slurpin'!?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -533,9 +533,9 @@
    3226
   ],
   "jp": "【アクア】ウィンディ、このジュースはいけるぞ。\\c【ウィンディ】それはどうも。\\c【クエイク】ウィンディ、何か服を着ろ。服を。\\c【ウィンディ】あら、着ていいのかしら？\\c【クエイク】‥‥‥‥。\\n【アクア】おろかもの。そこでなぜだまる。\\c【クエイク】だって、おめぇ、よ。\\c【アクア】着がえながら、われらの言うことを聞いてもらおう。\\c【ウィンディ】わかったわ‥‥。\\c",
-  "en": "",
+  "en": "[Aqua] Windy, this juice is very good.\\c[Windy] Why, thank you.\\c[Quake] Windy, put somethin' on. Clothes. Now.\\c[Windy] Oh? Are you sure you want me to?\\c[Quake] ...\\n[Aqua] You fool. Why do you go quiet at that?\\c[Quake] Well, I mean, y'know...\\c[Aqua] You can listen to what we have to say while you dress.\\c[Windy] Very well...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -546,9 +546,9 @@
    3240
   ],
   "jp": "【クエイク】フレアのことは、知ってるよな。\\c【ウィンディ】ええ。母なる心がくださった、最後のチャンスを棒にふったおろか者ね。\\c【クエイク】そんなことを、聞いてんじゃねぇ。\\c【ウィンディ】じゃあ、何かしら。\\c【クエイク】おれたちの考えは、もう伝えてあるはずだ。\\c【ウィンディ】そうね‥‥ここへやってきた勇気には、敬意を表するわ。\\c【クエイク】んだと、このう。\\c【アクア】クエイクはだまっておれ。わしが話す。\\c【クエイク】わあったよ‥‥。\\c【アクア】フレアをどうするつもりじゃ。\\c【ウィンディ】あのおろか者は、名誉ある死よりも、ちじょくにまみれた生を選んだ。\\c【アクア】死に、名誉もクソもないわ。\\c【ウィンディ】神官らしからぬ言い分ね。\\c【アクア】‥‥‥‥。\\c【クエイク】フレアも、ふびんな女だぜ‥‥。\\c【アクア】あやつが傷ついているのは顔ではない。心だということに気づかないのじゃ。\\c【クエイク】子供のころに受けたしうちが、心の奥底にまだ根付いてやがる。\\c【アクア】フレアは、自分の顔がみにくく焼けただれていると、思いこんでおる。そしてそうなった原因を、すべて人間へ転換させておる。\\c【クエイク】母なる心に、思いこまされているんだ。\\c【アクア】そうじゃな‥‥母なる心の呪いじゃ。アーレス、みごと心を開かせてみろ。\\c",
-  "en": "",
+  "en": "[Quake] Ya heard about Flare, right?\\c[Windy] Yes. The fool who threw away the last chance the Mother Heart gave her.\\c[Quake] That ain't what I'm askin'.\\c[Windy] Then what are you asking?\\c[Quake] We already let ya know where we stand.\\c[Windy] So you did... I will pay my respects to your courage in coming here.\\c[Quake] Why, you...!\\c[Aqua] Quake, you keep quiet. I'll do the talking.\\c[Quake] All right, all right...\\c[Aqua] What do you mean to do with Flare?\\c[Windy] That fool chose a life steeped in disgrace over an honorable death.\\c[Aqua] Honor, in death? What utter rot.\\c[Windy] Those are hardly the words of a priestess.\\c[Aqua] ...\\c[Quake] Flare's a poor soul, too, y'know...\\c[Aqua] It isn't her face that is wounded. It's her heart, and she doesn't realize it.\\c[Quake] What they did to her when she was a kid's still got its roots way down in her heart.\\c[Aqua] Flare is convinced that her face is burned and hideous. And she lays all the blame for it on humans.\\c[Quake] It's the Mother Heart that's got her believin' it.\\c[Aqua] That's right... It's the Mother Heart's curse. Ales, let me see you open her heart.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -559,9 +559,9 @@
    3248
   ],
   "jp": "【ウィンディ】さて‥‥そろそろ、行きましょうか。\\c",
-  "en": "",
+  "en": "[Windy] Well, then... I think it is time I was going.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -572,9 +572,9 @@
    3270
   ],
   "jp": "【ウィンディ】あの子らを殺しに。\\c【アクア】気は変わらんらしいな。\\c【ウィンディ】アーレスとやらいう剣士を、目の前でゆっくりと殺し、それをフレアに見せてみるわ。\\c【クエイク】んだと、このう！\\c【ウィンディ】それでもなお、母なる心への忠誠を忘れていなければ、今回のことは見逃してあげましょう。\\c【アクア】アーレスと、フレアの両方を助けるという選択肢は？\\c【ウィンディ】ないわ、あの剣士が私を倒さぬ限りはね。ウフフ、もっともその可能性もゼロだけど。\\c【クエイク】アーレスだけでなく、フレアを殺すことになってもか。\\c【ウィンディ】むろんよ。\\c【クエイク】‥‥だったら、後ろに気をつけることだな。世間は危ねぇ。いつ誰におそわれるともわからねぇ。\\c【ウィンディ】フフ‥‥おどしているつもり。私とやるというの？\\c【クエイク】おれだけじゃねぇ。おれとアクア、そしてフレアとアーレスの４人を相手できるのかい。\\c【ウィンディ】いいわよ何人で来ても。いつでもいらっしゃい。\\c【アクア】クエイク、やめておけ。\\c【クエイク】だって、おめぇ、よ。\\c【アクア】ウィンディの自信は過信ではない。我らは黙って見るほかはない。\\c【クエイク】ちっ‥‥。\\c【ウィンディ】そう。あなたたちは、どこかでひっそりと観戦することね。\\c【ウィンディ】殺されないだけ、ありがたく思いなさい。\\c【ウィンディ】アーレス‥‥。\\c【ウィンディ】４神官の規律と契約をふみにじったきさまを、許しはしない。\\c",
-  "en": "",
+  "en": "[Windy] To kill those children.\\c[Aqua] You won't change your mind, I see.\\c[Windy] I shall kill this swordsman, this Ales, slowly, and I shall have Flare watch.\\c[Quake] Why, you...!\\c[Windy] If she still has not forgotten her loyalty to the Mother Heart after that, I will overlook what she has done.\\c[Aqua] And the choice of sparing both Ales and Flare?\\c[Windy] There is none, unless that swordsman defeats me. Hee hee, though the chance of that is zero.\\c[Quake] Even if it means killin' Flare along with Ales?\\c[Windy] Of course.\\c[Quake] ...Then ya better watch your back. It's a dangerous world out there. Never know who's gonna jump ya, or when.\\c[Windy] Heh... Is that supposed to be a threat? You would fight me?\\c[Quake] Not just me. Think ya can take on four of us? Me and Aqua, and Flare and Ales?\\c[Windy] I do not mind how many of you come. Any time you like.\\c[Aqua] Quake, leave it be.\\c[Quake] But, I mean, y'know...!\\c[Aqua] Windy isn't overconfident. She's simply right. All we can do is watch in silence.\\c[Quake] Tch...\\c[Windy] Yes. You two may watch from some quiet corner.\\c[Windy] Be grateful that I am not killing you as well.\\c[Windy] Ales...\\c[Windy] You have trampled the discipline and the covenant of the Four Priests, and I will not forgive you.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -585,9 +585,9 @@
    3310
   ],
   "jp": "【アーレス】フレアはとなりで眠っている‥‥楽になったみたいだ。\\c【アーレス】少し休むか‥‥とりあえず、ここから脱出することでも考えながら。\\c",
-  "en": "",
+  "en": "[Ales] Flare's asleep beside me... She seems to be feeling better.\\c[Ales] Maybe I'll rest a little... and think about how to get out of here while I'm at it.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -598,9 +598,9 @@
    3318
   ],
   "jp": "【アーレス】‥‥‥‥。\\c【アーレス】ここがもしかすると、ディーの言っていた迷いの森‥‥。\\c【アーレス】英雄がくちた森、か‥‥。\\c【アーレス】おれに出られるはずもない‥‥どうしたらいいのか。\\c【アーレス】フレアという女もせおい込んでしまった‥‥まったく、どうかしている。\\c【アーレス】本当に‥‥どうかしている。\\c【アーレス】なぜ‥‥。\\c",
-  "en": "",
+  "en": "[Ales] ...\\c[Ales] This could be the Wandering Woods Di was talking about...\\c[Ales] The forest where a hero rotted away...\\c[Ales] There's no way I can get out... What am I supposed to do?\\c[Ales] And now I've saddled myself with this woman, Flare... I must be out of my mind.\\c[Ales] I really must be... out of my mind.\\c[Ales] Why...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -611,9 +611,9 @@
    3360
   ],
   "jp": "【アーレス】あのとき、助けてしまったのか‥‥今でもおれにはわからない。\\c【アーレス】ウィルの言葉のせいか‥‥。\\c\\b1【ウィル】《私がたとえ滅ぼされても‥‥かたきなどと考えないで下さい。》\\b0\\c\\b1【ウィル】《私の‥‥最後の望みです。》\\b0\\c【アーレス】‥‥‥‥。\\c【アーレス】おれもどうかしてる。マーサを殺し、ウィルを殺した女を‥‥。\\c【アーレス】殺しても、殺したりないくらいのヤツを助け、一緒に絶壁から落ちるとはな。\\c【アーレス】‥‥‥‥。\\c【アーレス】だが、おれはあのとき‥‥。\\c【アーレス】フレアと一緒にならばと、一瞬だが思った。だからフレアの手をはなさずにいたのだ。\\c",
-  "en": "",
+  "en": "[Ales] Why did I save her back there...? Even now, I don't know.\\c[Ales] Was it because of what Will said...?\\c\\b1[Will] <Even if I am destroyed... please do not think of revenge.>\\b0\\c\\b1[Will] <It is... my last wish.>\\b0\\c[Ales] ...\\c[Ales] I really am out of my mind. The woman who killed Masa and killed Will...\\c[Ales] I could kill her and it still wouldn't be enough. And I save her, and fall off a cliff with her.\\c[Ales] ...\\c[Ales] But back there, I...\\c[Ales] Just for a moment, I thought I wouldn't mind, if it was with Flare. That's why I never let go of her hand.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -624,9 +624,9 @@
    3384
   ],
   "jp": "【アーレス】（フレア‥‥。）\\c【アーレス】（なぜ、あんなに美しいのに、自分の顔がみにくいなどと言うのだ。）\\c【アーレス】（わからぬ‥‥。）\\c",
-  "en": "",
+  "en": "[Ales] (Flare...)\\c[Ales] (She's so beautiful. Why does she say her face is ugly?)\\c[Ales] (I don't understand...)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -637,9 +637,9 @@
    3394
   ],
   "jp": "【アーレス】‥‥！？\\c",
-  "en": "",
+  "en": "[Ales] ...!?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -650,9 +650,9 @@
    3416
   ],
   "jp": "【アーレス】（誰だ‥‥！？）\\c【アーレス】（身体が‥‥動かぬ。）\\c【アーレス】（おれの剣‥‥剣はどこだっ。）\\c【アーレス】やめろぉぉぉぉっ！！\\c",
-  "en": "",
+  "en": "[Ales] (Who's there...!?)\\c[Ales] (I can't... move.)\\c[Ales] (My sword... Where's my sword!?)\\c[Ales] Stooooop!!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -663,9 +663,9 @@
    3438
   ],
   "jp": "【フレア】な、何をする！\\c【アーレス】おれを殺そうとしたな！\\c【フレア】違う！\\c【アーレス】じゃあ、何をしていた！\\c【フレア】たき火に、マキをくべようとしていただけだ‥‥。\\c【アーレス】‥‥‥‥。\\c【フレア】夜は冷える‥‥私は寒いのが苦手だ。\\c【アーレス】いや、おれのそばに近寄ったはずだ。\\c【フレア】それは‥‥少し、うなされていたようだから、様子を見に。\\c【アーレス】おれのそばに、しのびよるな。ケガをするぞ。\\c",
-  "en": "",
+  "en": "[Flare] Wh-What are you doing!?\\c[Ales] You tried to kill me!\\c[Flare] I did not!\\c[Ales] Then what were you doing!?\\c[Flare] I was only going to put more wood on the fire...\\c[Ales] ...\\c[Flare] The nights are cold... and I do not do well in the cold.\\c[Ales] No, you came up close to me.\\c[Flare] That was... You seemed to be having a bad dream, so I went to see if you were all right.\\c[Ales] Don't sneak up on me. You'll get hurt.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -676,9 +676,9 @@
    3456
   ],
   "jp": "【フレア】わかっている。私のみにくい顔を見てしまったからな‥‥。\\c【フレア】そばになど、近寄らせたくもない気持ちもわかるさ。\\c【アーレス】‥‥‥‥。\\c【フレア】フンどうだ、炎の神官の正体を見た気分は。不愉快すぎて声も出ないか。\\c【フレア】きさまの顔など２度と見たくないと、言ってみろ！　本心を言え！\\c【アーレス】おまえの顔は何ともないじゃないか。\\c【フレア】おまえの目はふしあなか！　このみにくく焼けただれた顔を見ても、まだ同じことが言えるかっ！\\c【アーレス】‥‥‥‥。\\c【フレア】今ならまだ、私を殺せるぞ。どうした、やらないのか？\\c【フレア】フッ‥‥いつか、私を殺さなかったことを後悔させてやる。\\c【フレア】そして、私がきさまのことを‥‥な、なにをする！\\c",
-  "en": "",
+  "en": "[Flare] I know. You have seen my ugly face, after all...\\c[Flare] I can well understand why you would not want me anywhere near you.\\c[Ales] ...\\c[Flare] Hmph. Well? How does it feel to have seen what the priestess of fire really is? Too disgusted to speak?\\c[Flare] Say you never want to see my face again! Say what you really think!\\c[Ales] There's nothing wrong with your face.\\c[Flare] Are you blind!? Look at this hideous, burned face, and say that again if you can!\\c[Ales] ...\\c[Flare] You can still kill me now. What is the matter? Will you not do it?\\c[Flare] Hah... One day I shall make you regret that you did not kill me.\\c[Flare] And then you, I will... Wh-What are you doing!?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -689,9 +689,9 @@
    3470
   ],
   "jp": "【アーレス】神官は、命を助けた者を憎むものなのか。\\c【フレア】わ、私は母なる心のしもべだ。命などは、お、おしくない。\\c【アーレス】では、命がいまあることに、不服なのか？\\c【フレア】‥‥‥‥。\\c【アーレス】おれは一度、おまえの命を助けた。そしておまえと命運をともにするとちかった。\\c【フレア】な、なにを、ざれごとを‥‥。\\c【アーレス】そんなおれを信じられぬか。\\c【フレア】バカな‥‥我々は敵同士だ。\\c【アーレス】そうだな。殺しあう敵同士だった。\\c【フレア】‥‥‥‥。\\c【アーレス】おまえの顔をおおう布を取ったとき、憎しみは消えた。戦いは終わったんだ。おれは胸がしめつけられた。\\c【フレア】あまりの、みにくさにか‥‥。\\c【アーレス】美しいと思った‥‥おれが美しいと思った女性は、マーサだけだった。\\c",
-  "en": "",
+  "en": "[Ales] Do priests always hate the people who save their lives?\\c[Flare] I-I am a servant of the Mother Heart. My life is n-nothing to me.\\c[Ales] So you're not happy that you're alive right now?\\c[Flare] ...\\c[Ales] I saved your life once. And I swore I'd share your fate.\\c[Flare] Wh-What foolish talk is this...?\\c[Ales] Can't you trust me, after that?\\c[Flare] Absurd... We are enemies.\\c[Ales] That's right. We were enemies, out to kill each other.\\c[Flare] ...\\c[Ales] When I took off the cloth that covered your face, the hate was gone. The fight was over. I felt my chest go tight.\\c[Flare] Because I was so very ugly...?\\c[Ales] I thought you were beautiful... Until then, the only woman I'd ever thought was beautiful was Masa.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -702,9 +702,9 @@
    3484
   ],
   "jp": "【フレア】う、ウソをつくな‥‥。\\c【アーレス】なぜウソをつく必要がある。\\c【フレア】そ、それはおまえが、私をはげまそうと‥‥。\\c【アーレス】なぜ、はげます必要があるのだ。\\c【フレア】そ、それは‥‥‥‥。\\c【アーレス】‥‥‥‥。\\c【フレア】‥‥そ、そんなに見つめないでくれ。\\c【アーレス】おまえはなぜ、自分の顔を憎んでいる。\\c【フレア】それは‥‥みにくく焼けただれた顔を好きな者など、誰もいない。\\c【アーレス】誰が、おまえの顔をみにくいと言ったのだ。\\c【フレア】母なる心が‥‥。\\c【アーレス】神が、しもべをみにくいと言うのか。\\c【フレア】‥‥‥‥。\\c【アーレス】もしかすると、おまえの顔は本当に焼けただれていて、おれが見えないだけなのかもしれん。\\c【フレア】そうだ。そうに決まっている。\\c【アーレス】だがなぜ、おまえのことが美しく見えるのだ？\\c【フレア】そ、そんなことは‥‥知らん。\\c【アーレス】おれは、おまえの心を見ているのかもしれない。\\c【フレア】心‥‥？\\c【アーレス】おまえの心は、野原を流れる川のようにすきとおっていて、母親のぬくもりのように暖かい。おれはそれを見ているのかもしれない。\\c【フレア】私の‥‥心‥‥？\\c【アーレス】外見を美しくかざっても、内面のみにくい者はそう見える。おまえはちょうど逆なのかもしれんな。\\c【フレア】バカを言うな。私は‥‥私の心は‥‥。\\c【アーレス】みにくいと思っているのか。\\c【フレア】‥‥なぜ、そんなことを言う。\\c【アーレス】わからん。おまえを助けたときのように、口が勝手に動いた。\\c",
-  "en": "",
+  "en": "[Flare] D-Do not lie to me...\\c[Ales] Why would I need to lie?\\c[Flare] B-Because you want to cheer me up...\\c[Ales] Why would I need to cheer you up?\\c[Flare] W-Well, that is...\\c[Ales] ...\\c[Flare] ...D-Don't stare at me like that.\\c[Ales] Why do you hate your own face?\\c[Flare] Because... nobody could ever like a hideous, burned face.\\c[Ales] Who told you your face was ugly?\\c[Flare] The Mother Heart...\\c[Ales] God calls her own servant ugly?\\c[Flare] ...\\c[Ales] Maybe your face really is burned, and I'm the one who can't see it.\\c[Flare] Yes. That must be it.\\c[Ales] Then why do you look beautiful to me?\\c[Flare] H-How should I... know that?\\c[Ales] Maybe I'm looking at your heart.\\c[Flare] My heart...?\\c[Ales] Your heart is as clear as a river running through a meadow, and as warm as a mother's arms. Maybe that's what I'm seeing.\\c[Flare] My... heart...?\\c[Ales] Dress up the outside all you like, if someone's ugly inside, it shows. Maybe you're just the opposite.\\c[Flare] Don't be a fool. I... My heart is...\\c[Ales] You think it's ugly?\\c[Flare] ...Why do you say such things?\\c[Ales] I don't know. It's like when I saved you. My mouth moved on its own.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -715,9 +715,9 @@
    3492
   ],
   "jp": "【フレア】アーレス、我々は敵同士なのだ。そんなざれごとは、忘れろ。\\c【アーレス】なぜだ。\\c【フレア】だって‥‥そうじゃないと私はおまえのことを‥‥。\\c【声】おい、そろそろいいかい。\\c【アーレス】誰だ！？\\c",
-  "en": "",
+  "en": "[Flare] Ales, you and I are enemies. Forget this foolish talk.\\c[Ales] Why?\\c[Flare] Because... if we aren't, then I... For you, I...\\c[Voice] Hey, are ya about done down there?\\c[Ales] Who's there!?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -728,9 +728,9 @@
    3510
   ],
   "jp": "【声】イチチチ‥‥枝が引っかかって‥‥降りられねぇ。\\c【アーレス】誰だ！　木の上に、誰かいるのか！？\\c【フレア】誰？\\c【アーレス】わからん。動けるようにしておけ。\\c【フレア】あ、ああ‥‥。\\c【声】ったくよう、いい雰囲気だったもんだから、なかなか出ていけなくて‥‥のわっ！\\c",
-  "en": "",
+  "en": "[Voice] Ow, ow, ow... I'm snagged on a branch... Can't get down.\\c[Ales] Who is it!? Is someone up in that tree!?\\c[Flare] Who is it?\\c[Ales] Don't know. Be ready to move.\\c[Flare] Y-Yes...\\c[Voice] Sheesh, you two were havin' such a nice moment, I couldn't find a good time to come out... Gwah!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -741,9 +741,9 @@
    3536
   ],
   "jp": "【フレア】だ、誰だ‥‥？\\c【アーレス】なんてこった‥‥ディーじゃないか！\\c【ディー】アチチチ‥‥。\\c【フレア】誰？\\c【アーレス】おれの知人だ。悪いヤツじゃない。\\c【フレア】そう‥‥。\\c【ディー】お２人さん、見てねぇで、助けてくれよう。頭がめりこんじまって‥‥くそうっ。\\c【アーレス】（ディーが来たとは‥‥。）\\c【アーレス】（もしかすると、この森の抜け方を知っているかも。）\\c",
-  "en": "",
+  "en": "[Flare] Wh-Who is that...?\\c[Ales] I don't believe it... It's Di!\\c[Di] Ow, ow, ow...\\c[Flare] Who?\\c[Ales] Someone I know. He's not a bad guy.\\c[Flare] I see...\\c[Di] Hey, you two, don't just stand there lookin', gimme a hand! My head's stuck in the ground... Dang it!\\c[Ales] (So Di's here...)\\c[Ales] (Maybe he knows the way out of this forest.)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -754,9 +754,9 @@
    3578
   ],
   "jp": "【ディー】アーレス、久しぶりだな。\\c【アーレス】ああ。\\c【ディー】へへっ、ちっと見ねぇうちに、そんな可愛い女の子をたぶらかしやがって。\\c【フレア】か、可愛い‥‥‥。\\c【ディー】アーレス、おめぇの、コレか？\\c【アーレス】小指をたてるな。\\c【ディー】どうなんだよ。\\c【アーレス】‥‥そんなところだ。\\c【フレア】アーレス‥‥。\\c【ディー】へへっ、やっぱそうか。おめぇ、もとはいいからな。もうちっと愛想よくなりゃ、女なんてごまんと寄ってくらぁ。\\c【フレア】女がごまんと、寄ってくる‥‥。\\c【ディー】おうよ。アーレスは昔から女受けはよかったみてぇだからな。言い寄る女も少なくない。\\c【アーレス】フレア、腕をつねらないでくれ。痛い。\\c【フレア】‥‥‥‥。\\c【ディー】へっへっへっ、彼女の気持ちも察してやんな、アーレス。ところでお嬢ちゃんの名前は？\\c【フレア】‥‥フレア。\\c【ディー】へぇ、あの炎の神官と同じ名前か。\\c【フレア】その神官が私だ。\\c【ディー】は？\\c【フレア】炎の豹のフレアだ。\\c【ディー】あ、あははは。またまた‥‥だよな？\\c【アーレス】本当だ。神官のフレアだ。\\c【ディー】‥‥‥‥。\\c【アーレス】‥‥‥‥。\\c【ディー】まぢ？\\c【アーレス】ああ。\\c【ディー】だ、だってよう‥‥な、なんでだ。何でおめぇと一緒に？　冗談だろ？\\c【アーレス】いや、冗談ではない。\\c【ディー】だってこの女は、おまえの‥‥。\\c【アーレス】おれはフレアと、そいとげることをちかった。\\c【ディー】じょじょじょ冗談！\\c【アーレス】本当だ。\\c【ディー】本気で、本気か？\\c【アーレス】ああ。\\c【フレア】わ、私はまだそんな返事は‥‥。\\c【アーレス】いやか？\\c【フレア】い、いやとか、いいとかの問題じゃない。\\c【アーレス】‥‥というわけで、フレアも了解ずみだ。\\c【フレア】何を言う！\\c【ディー】‥‥クックック‥‥がはははは！\\c【ディー】アーレス。おめぇ、いつか何かやると思ってたが、まさか神官をコマすとは思わなかったぞ。\\c【フレア】違うと言ってるのに‥‥。\\c【ディー】おめぇは、普通のヤツとは違う何かを持ってる。本当におめぇなら、神にだって会えるかもしれん。\\c【アーレス】そのつもりだ。\\c【ディー】がははは！　そうだった、そうだった！\\c【アーレス】ときに、ディー。わざわざおれを追って来た理由を聞こう。\\c【ディー】おうよ。やっと本題だな。\\c【アーレス】この森の脱出方法か。\\c【ディー】へっへっへー。おめぇも気づいてると思うが、ここは神が大自然にほどこした結界だ。\\c【アーレス】迷いの森、か‥‥。\\c【ディー】そのとおり。だが、ジジって婆さんの口を割らせてな。この盾を持ってきた。\\c",
-  "en": "",
+  "en": "[Di] Been a while, Ales.\\c[Ales] Yeah.\\c[Di] Heh heh, I take my eye off ya for a minute, and ya go and sweep a cute girl like that off her feet.\\c[Flare] C-Cute...\\c[Di] So, Ales, is she your... y'know?\\c[Ales] Stop wiggling your pinky at me.\\c[Di] Well, is she or ain't she?\\c[Ales] ...Something like that.\\c[Flare] Ales...\\c[Di] Heh heh, knew it. You've got the looks, lad. Be a wee bit friendlier, and the women'd come flockin' to ya by the thousands.\\c[Flare] Women... flocking by the thousands...\\c[Di] You bet. Sounds like the ladies always did take to Ales. Plenty of 'em come on to him, too.\\c[Ales] Flare, stop pinching my arm. It hurts.\\c[Flare] ...\\c[Di] Heh heh heh, think of the girl's feelings a little, Ales. So what's your name, missy?\\c[Flare] ...Flare.\\c[Di] Huh, same name as that fire priestess.\\c[Flare] I am that priestess.\\c[Di] Huh?\\c[Flare] I am Flare, the Leopard of Flame.\\c[Di] Ah, ah ha ha. Good one... You're jokin', right?\\c[Ales] It's true. She's Flare, the priestess.\\c[Di] ...\\c[Ales] ...\\c[Di] For real?\\c[Ales] Yeah.\\c[Di] B-But... Wh-Why? What's she doin' with you? This is a joke, ain't it?\\c[Ales] No, it's not a joke.\\c[Di] But this woman, she's the one who... your...\\c[Ales] I've sworn to spend the rest of my life with Flare.\\c[Di] Y-Y-Y-You're kiddin'!\\c[Ales] It's true.\\c[Di] Seriously? Like, seriously, seriously?\\c[Ales] Yeah.\\c[Flare] I-I have not given you any answer yet...\\c[Ales] You don't want to?\\c[Flare] I-It's not a matter of wanting to or not wanting to!\\c[Ales] ...So as you can see, Flare's agreed to it, too.\\c[Flare] I have not!\\c[Di] ...Heh heh heh... Gah ha ha ha!\\c[Di] Ales, I always figured you'd pull off somethin' big one day, but I never dreamed you'd go and bag a priestess!\\c[Flare] I told you, that's not it...\\c[Di] You've got somethin' the ordinary fella doesn't. If it's you, lad, I'll tell ya, you might really get to meet God.\\c[Ales] I intend to.\\c[Di] Gah ha ha! That's right, so ya do, so ya do!\\c[Ales] By the way, Di. Tell me why you came all this way after me.\\c[Di] Right ya are. Down to business at last.\\c[Ales] Is it about how to get out of this forest?\\c[Di] Heh heh heh. I reckon you've noticed already, but this place is a barrier God laid over nature itself.\\c[Ales] The Wandering Woods...\\c[Di] That's the one. But I got an old woman called Jiji to spill the beans. And I brought ya this shield.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -767,9 +767,9 @@
    3590
   ],
   "jp": "【アーレス】‥‥何なんだ、これは。\\c【ディー】この森を脱出する鍵だそうだ。使い方はおれもわからねぇ。\\c【アーレス】これが、この迷いの森を脱出する鍵‥‥。\\c【ディー】ああ。色々とためしてみたがな‥‥どうもよくわからん。\\c【アーレス】‥‥‥‥。\\c【ディー】もっと、近くで見てもいいぜ。\\c",
-  "en": "",
+  "en": "[Ales] ...What is this thing?\\c[Di] It's the key to gettin' out of this forest, they say. Don't ask me how to use it, though.\\c[Ales] This is the key to getting out of the Wandering Woods...\\c[Di] Yep. I tried all sorts of things with it... but I can't make heads or tails of it.\\c[Ales] ...\\c[Di] Go on, take a closer look if ya like.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -780,9 +780,9 @@
    3608
   ],
   "jp": "【アーレス】（ボタンのようなものがついている‥‥。）\\c【アーレス】（押すことができるようだな‥‥。）\\c【アーレス】（だが、盾の周囲に彫ってある模様はいったい何だ‥‥？）\\c【アーレス】（何か、押し方に意味があるのだろうか‥‥。）\\c",
-  "en": "",
+  "en": "[Ales] (There are things like buttons on it...)\\c[Ales] (Looks like they can be pressed...)\\c[Ales] (But what's this pattern carved around the rim of the shield...?)\\c[Ales] (Is there some meaning to the way you press them...?)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -793,9 +793,9 @@
    3662
   ],
   "jp": "【アーレス】（わからぬ‥‥。）\\c【ディー】こいつは、おめぇにあずけておくぜ。\\c【アーレス】わかった‥‥。\\c",
-  "en": "",
+  "en": "[Ales] (I don't get it...)\\c[Di] I'm leavin' this with you.\\c[Ales] All right...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -806,9 +806,9 @@
    3678
   ],
   "jp": "アーレスは「\\b1\\i11\\b0」を手に入れた。\\w60\\s\\h",
-  "en": "",
+  "en": "Ales obtained the \\b1\\i11\\b0.\\w60\\s\\h",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -819,9 +819,9 @@
    3690
   ],
   "jp": "【ディー】どうする、これから。\\c【アーレス】この\\b1\\i11\\b0を使って、ここを脱出する。\\c",
-  "en": "",
+  "en": "[Di] So what'll ya do now?\\c[Ales] I'll use this \\b1\\i11\\b0 to get us out of here.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -832,9 +832,9 @@
    3714
   ],
   "jp": "【ディー】よっこらしょっと。んで、できるのか？\\c【アーレス】考えてみる。\\c【ディー】よっしゃ。おともするぜ。へへっ、まるでアブラームさまが復活されたようだ。\\c",
-  "en": "",
+  "en": "[Di] Upsy-daisy. So, can ya do it?\\c[Ales] I'll think about it.\\c[Di] All righty. I'm comin' with ya. Heh heh, it's like Abrahm-sama's come back to life.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -845,9 +845,9 @@
    3730
   ],
   "jp": "\\b1ディー\\b0が仲間に加わった。\\c",
-  "en": "",
+  "en": "\\b1Di\\b0 joined the party.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -858,9 +858,9 @@
    3742
   ],
   "jp": "【フレア】以前、聞いたことがある。\\i11をかかげれば、隠された道はてらされ、どのようなめくらましも見破れると。\\c【フレア】神に選ばれし数字がわかれば、盾に光をともすことができる。\\c【フレア】残念ながら、私にはその数字はわからんが‥‥。\\c【アーレス】‥‥助けてくれるのか、フレア。\\c【フレア】ち、ちがう。アーレスを倒すのは私だ。こんなところで朽ち果ててもらっては困るだけだ。\\c",
-  "en": "",
+  "en": "[Flare] I have heard of this before. Hold the \\i11 aloft, and it will light the hidden path and see through any illusion.\\c[Flare] If you know the numbers chosen by God, you can kindle a light in the shield.\\c[Flare] Unfortunately, I do not know those numbers...\\c[Ales] ...Are you helping me, Flare?\\c[Flare] N-No. I am the one who will defeat you, Ales. I just can't have you rotting away in a place like this.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -871,9 +871,9 @@
    3750
   ],
   "jp": "【アーレス】ありがとう、フレア。\\c",
-  "en": "",
+  "en": "[Ales] Thank you, Flare.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -884,9 +884,9 @@
    3766
   ],
   "jp": "\\b1フレア\\b0が仲間に加わった。\\c【アーレス】（この盾を使えば、迷いの森から脱出できる‥‥。）\\c【アーレス】（問題は、盾の押し方か‥‥。）\\c",
-  "en": "",
+  "en": "\\b1Flare\\b0 joined the party.\\c[Ales] (With this shield, we can get out of the Wandering Woods...)\\c[Ales] (The question is how to press the buttons on it...)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -897,9 +897,9 @@
    3834
   ],
   "jp": "【アーレス】フレアは、まだ気を失っている‥‥。\\c",
-  "en": "",
+  "en": "[Ales] Flare's still unconscious...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -910,9 +910,9 @@
    3938
   ],
   "jp": "【アーレス】ここは‥‥。\\c【アーレス】痛っ。身体を少し打撲したようだ‥‥。\\c【アーレス】森の中‥‥助かったのか。\\c【アーレス】フレア！\\c",
-  "en": "",
+  "en": "[Ales] Where am I...?\\c[Ales] Ow. Feels like I've got a few bruises...\\c[Ales] We're in a forest... Did we make it?\\c[Ales] Flare!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -923,9 +923,9 @@
    3952
   ],
   "jp": "【アーレス】おい、大丈夫か。フレア。\\c【フレア】ん‥‥。\\c【アーレス】気を失ってるだけのようだ‥‥まだ生きてる。\\c【アーレス】とりあえず、命に別状は無さそうだが‥‥。\\c【アーレス】しかし、ここはいったい‥‥。\\c",
-  "en": "",
+  "en": "[Ales] Hey, are you all right? Flare.\\c[Flare] Mm...\\c[Ales] She's only passed out... She's still alive.\\c[Ales] Her life doesn't seem to be in danger, at least...\\c[Ales] But where on earth are we...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -936,9 +936,9 @@
    3974
   ],
   "jp": "【アーレス】どこなんだ、ここは。\\c",
-  "en": "",
+  "en": "[Ales] Where is this place?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

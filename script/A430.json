@@ -429,9 +429,9 @@
    2922
   ],
   "jp": "【フレア】ここで私は、ウィルを‥‥。\\c【アーレス】‥‥ああ。\\c【フレア】それでも私を許すというのか、アーレス。\\c【アーレス】ああ。\\c",
-  "en": "",
+  "en": "[Flare] It was here that I... that Will...\\c[Ales] ...Yeah.\\c[Flare] And still you say you forgive me, Ales?\\c[Ales] Yeah.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
    2972
   ],
   "jp": "【フレアの声】待ちわびたぞ！\\c【アクア】フレアの声じゃ。\\c【クエイク】待ちぶせか‥‥古風なヤツだ。\\c【フレア】クエイク、そしてアクア。裏切り者の２人には用はない。いにしえの契約により、手出しは無用。\\c【アーレス】フレア！　おれはここだ。逃げも隠れもしない！\\c",
-  "en": "",
+  "en": "[Flare's Voice] I have waited long for this!\\c[Aqua] That's Flare's voice.\\c[Quake] An ambush... How old-fashioned can ya get?\\c[Flare] Quake, and you, Aqua. I have no business with a pair of traitors. By the ancient covenant, you shall not interfere.\\c[Ales] Flare! I'm right here. I won't run and I won't hide!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -455,9 +455,9 @@
    2996
   ],
   "jp": "【フレア】アーレス‥‥きさまはやはり、あのとき殺しておくべきだった。\\c【アーレス】おれも、同じことを思っている。\\c【フレア】今ここで、決着をつけるか。おろかな剣士よ。\\c【アーレス】望むところだ。マーサのかたき、うたせてもらう！\\c【フレア】きけ！　砂と、水と、炎と、風の精霊よ‥‥。\\c【フレア】いにしえの盟約にしたがい、いむべき存在を、カナンと母なる心より遠ざけよ‥‥。\\c【フレア】トーラー・レヴィティークス・キル・エクソダース‥‥。\\c【アクア】いかん！　この呪文は！！\\c【クエイク】フレアの標的は‥‥ウィルだ！　アーレス！！\\c",
-  "en": "",
+  "en": "[Flare] Ales... I should have killed you that day after all.\\c[Ales] I was thinking the same about you.\\c[Flare] Shall we settle this here and now, foolish swordsman?\\c[Ales] Fine by me. I'll have my revenge for Masa!\\c[Flare] Hear me! Spirits of sand, of water, of flame, of wind...\\c[Flare] By our ancient pact, cast the one who must be shunned far from Canaan and from the Mother Heart...\\c[Flare] Torah, Leviticus, Kill, Exodus...\\c[Aqua] Oh, no! That spell is...!!\\c[Quake] It's Will! Flare's aimin' at Will! Ales!!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -468,9 +468,9 @@
    3024
   ],
   "jp": "【アーレス】ウィル！！！\\c【アクア】遅かったか‥‥。\\c【クエイク】あの禁呪を使うとは‥‥フレア、捨て身か。\\c",
-  "en": "",
+  "en": "[Ales] Will!!!\\c[Aqua] We're too late...\\c[Quake] She went and used that forbidden spell... Flare's puttin' her own life on the line.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -481,9 +481,9 @@
    3042
   ],
   "jp": "【アーレス】フレア‥‥ウィルは非情なきさまにさえ、人間の優しさを見いだし、情けをかけていた。\\c【アーレス】それをきさまは、ふみにじった！\\c【フレア】フッ、そのおろかさが、死をまねいたのだっ。甘い人間よ！\\c【アーレス】このおれの、\\b1覇王妖裂斬\\b0によって、きさまを斬る！\\c【フレア】人間がっ！　やってみろ！！\\c",
-  "en": "",
+  "en": "[Ales] Flare... Will saw human kindness even in someone as heartless as you. She felt for you.\\c[Ales] And you trampled all over it!\\c[Flare] Hah, it was that very foolishness that sealed her doom! Soft-hearted human!\\c[Ales] With this \\b1Overlord's Rending Slash\\b0, I'm cutting you down!\\c[Flare] You, a human? Try it, then!!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -494,9 +494,9 @@
    3052
   ],
   "jp": "【アーレス】うぉぉぉっ！！！\\c",
-  "en": "",
+  "en": "[Ales] Raaaaagh!!!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -507,9 +507,9 @@
    3102
   ],
   "jp": "【フレア】うわぁぁぁっ！！\\c",
-  "en": "",
+  "en": "[Flare] Aaaaaagh!!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -520,9 +520,9 @@
    3124
   ],
   "jp": "\\b1【ウィル】彼女の心はかわき、他人を信じられぬ可哀相なひと‥‥。\\b0\\c\\b1【ウィル】心に深い深い傷をおっているために、他人を憎むことしかできない哀れなひと‥‥。\\b0\\c【アーレス】《やめろ‥‥こんなのを思い出すんじゃない！》\\c\\b1【ウィル】でも、彼女の心の奥底では、自分を理解し、愛してくれるひとを追い求めています‥‥。\\b0\\c\\b1【ウィル】私がたとえ滅ぼされても‥‥かたきなどと考えないで下さい。\\b0\\c",
-  "en": "",
+  "en": "\\b1[Will] Her heart has run dry. She is a poor, sad person who cannot trust others...\\b0\\c\\b1[Will] She carries such a deep, deep wound in her heart that all she can do is hate others. She is to be pitied...\\b0\\c[Ales] <Stop... Don't remember this now!>\\c\\b1[Will] But deep down in her heart, she is searching for someone who will understand her and love her...\\b0\\c\\b1[Will] Even if I am destroyed... please do not think of revenge.\\b0\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -533,9 +533,9 @@
    3132
   ],
   "jp": "【アーレス】《こんなときに、思い出すなって言ってるんだ！》\\c",
-  "en": "",
+  "en": "[Ales] <I said don't remember it, not at a time like this!>\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -546,9 +546,9 @@
    3162
   ],
   "jp": "【フレア】‥‥‥‥。\\c【アーレス】‥‥‥‥。\\c【フレア】‥‥なぜ、手をさしのべた。\\c【アーレス】知らん。身体が勝手に動いた。\\c【フレア】はなせ！\\c【アーレス】ああ、できたらそうしたい。だが、身体がはなさん。\\c【フレア】恩を売ろうなどと思わぬことだな。きさまのその慢心が‥‥。\\c【アーレス】少し‥‥黙っててくれないか。手が、抜け落ちそうだ。\\c【フレア】‥‥‥‥。\\c【アーレス】フレア‥‥おれはきさまを殺したいほど憎んでいる。\\c【フレア】ならば、手をはなすがいい。\\c【アーレス】それができんから苦労してる。おまえも少しは手伝え。\\c【フレア】哀れみか！　私の心が傷ついてるから、同情心を出したというわけか。\\c【アーレス】‥‥‥‥。\\c【フレア】フン、人間どもに受ける哀れみなど、ありはしない。\\c【アーレス】‥‥夕べ、おれたちの話を聞いていたんだな。フレア。\\c【フレア】‥‥‥‥。\\c【アーレス】なぜ、その場でおれを殺さなかった。\\c【フレア】わ、私の目的は‥‥ウィルだからだ。きさまなど、殺す価値もない。\\c【アーレス】言ってることが、ずいぶん変わったな。\\c【フレア】‥‥‥‥。\\c【アーレス】くそっ‥‥おい、もう少ししっかりおれの手をつかめ。\\c【フレア】手が‥‥しびれてきて。\\c【アーレス】神官なんだろう。何とかしろ。\\c",
-  "en": "",
+  "en": "[Flare] ...\\c[Ales] ...\\c[Flare] ...Why did you reach out your hand?\\c[Ales] Don't know. My body moved on its own.\\c[Flare] Let go of me!\\c[Ales] Yeah, I'd like to. But my body won't let go.\\c[Flare] Do not imagine this puts me in your debt. That conceit of yours...\\c[Ales] Could you... be quiet for a bit? My arm's about to come off.\\c[Flare] ...\\c[Ales] Flare... I hate you enough to kill you.\\c[Flare] Then let go of my hand.\\c[Ales] I can't. That's the trouble. Help me out a little here.\\c[Flare] Is this pity!? My heart is wounded, so you felt sorry for me. Is that it?\\c[Ales] ...\\c[Flare] Hmph. I have no use for the pity of humans.\\c[Ales] ...You were listening to us last night, weren't you, Flare?\\c[Flare] ...\\c[Ales] Why didn't you kill me then and there?\\c[Flare] B-Because my target... was Will. You are not even worth killing.\\c[Ales] That's not what you were saying before.\\c[Flare] ...\\c[Ales] Damn... Hey, get a better grip on my hand.\\c[Flare] My hand... is going numb.\\c[Ales] You're a priestess, aren't you? Do something.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -559,9 +559,9 @@
    3170
   ],
   "jp": "【フレア】あの禁呪\\b1霊帝滅飛昇\\b0は、術者の体力を大幅にうばう‥‥。\\c【アーレス】なぜ、そんなのをおれの前で唱えたのだ。\\c【フレア】神の意志だ‥‥私は、それにしたがわねばならん。\\c【アーレス】おれに殺されるとは思わなかったのか。\\c【フレア】覚悟のうえだ‥‥。\\c【アーレス】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Flare] That forbidden spell, the \\b1Spirit Emperor's Ascension\\b0, robs the caster of most of her strength...\\c[Ales] Then why cast it in front of me?\\c[Flare] It was the will of God... I have no choice but to obey.\\c[Ales] Didn't it cross your mind that I might kill you?\\c[Flare] I was prepared for that...\\c[Ales] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -572,9 +572,9 @@
    3178
   ],
   "jp": "【フレア】はなせ。おまえを殺せなかったのは残念だがな‥‥哀れみを受けて死ぬよりは、覚悟の死をえらぶ。\\c【アーレス】フレア、きさまにはまだ言いたいことが山ほどある。簡単に死なせてたまるかっ。\\c【フレア】おまえも、落ちる。落ちれば、死ぬぞ！\\c【アーレス】本望だろう？\\c【フレア】ばっ‥‥。\\c【アーレス】もう‥‥手がもたん。フレア、最後に１つだけ教えてくれ。\\c【フレア】な、なんだ。\\c【アーレス】正直に答えてくれ。死ぬ前に１つくらい、本当のことを言ってもバチはあたらん。\\c【フレア】‥‥言え。\\c【アーレス】フレア。きさまの心はかわき、自分を理解し、愛してくれる者を追い求めているのか‥‥？\\c【フレア】な、何をバカな‥‥。\\c【アーレス】そのために、他人を憎むことしかできぬのか？\\c【フレア】‥‥‥‥。\\c【アーレス】答えろ。正直に。\\c【フレア】‥‥‥‥。\\c【アーレス】フレア。\\c【フレア】‥‥そうだ。\\c【アーレス】わかった‥‥おれがはなすのは、反対の手だ。\\c【フレア】なぜだ！　なぜ人間が私を助ける！！\\c",
-  "en": "",
+  "en": "[Flare] Let go. It is a shame I could not kill you... but I would sooner choose the death I was ready for than die an object of pity.\\c[Ales] Flare, I've still got a mountain of things to say to you. You don't get to die that easily.\\c[Flare] You will fall, too. And if you fall, you die!\\c[Ales] Isn't that what you want?\\c[Flare] You foo...\\c[Ales] My hand... won't hold much longer. Flare, tell me just one last thing.\\c[Flare] Wh-What is it?\\c[Ales] Answer me honestly. God won't punish you for telling one truth before you die.\\c[Flare] ...Ask.\\c[Ales] Flare. Has your heart run dry? Are you searching for someone who'll understand you and love you...?\\c[Flare] Wh-What nonsense...\\c[Ales] Is that why all you can do is hate others?\\c[Flare] ...\\c[Ales] Answer me. Honestly.\\c[Flare] ...\\c[Ales] Flare.\\c[Flare] ...Yes.\\c[Ales] All right... Then it's my other hand that's letting go.\\c[Flare] Why!? Why would a human save me!?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -585,9 +585,9 @@
    3202
   ],
   "jp": "【男Ａ】殺せ‥‥この魔女を、殺せ！\\c【男Ｂ】この女のために、神のさばきを受けてたまるものかっ。\\c【フレア】やめてよ‥‥ママをいじめないで！\\c【男Ｃ】この魔女が神官になるだと！？　そんなことをしたら、村の信仰が足りないと殺しに来る！\\c【男Ｄ】神をまつっていないと、密告されるに決まってる。\\c【男Ｅ】この魔女は、以前から神への信仰を説いていたからな‥‥。\\c【男Ａ】今ならまだ殺せる。我々は神などどうだっていいんだ。\\c【男Ｂ】神官になどさせてたまるものかっ。殺してしまえ！！\\c",
-  "en": "",
+  "en": "[Man A] Kill her... Kill this witch!\\c[Man B] I'm not facing God's Judgment on account of this woman!\\c[Flare] Stop it... Don't hurt my mama!\\c[Man C] This witch, a priestess!? Let that happen, and she'll be back to kill us all because the village lacks faith!\\c[Man D] She'll inform on us for not worshipping God. You know she will.\\c[Man E] This witch was always preaching about faith in God...\\c[Man A] We can still kill her now. What do we care about God, anyway?\\c[Man B] Like hell we'll let her be a priestess! Kill her!!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -598,9 +598,9 @@
    3224
   ],
   "jp": "【フレア】ママ‥‥ママーーっ！！\\c【フレア】いやっ、死なないでーーっ！！\\c【男Ａ】へへっ、魔女はもう死んだよ‥‥ママの首、見るか？\\c【フレア】ママぁぁぁっ！　いやぁぁぁっ！！\\c【男Ｂ】このガキはどうする？\\c【男Ｃ】確か、この魔女は炎の神官に任命された‥‥。\\c【男Ｄ】なら炎で焼いちまうのが慈悲ってもんだ。\\c【男Ａ】そうだ。一生消えぬ傷を顔にきざんでやろう。これは神の慈悲だ。ヒッヒッヒ。\\c",
-  "en": "",
+  "en": "[Flare] Mama... Mamaaa!!\\c[Flare] No! Don't die! Pleeease!!\\c[Man A] Heh heh, the witch is already dead... Want to see your mama's head?\\c[Flare] Mamaaaaa! Nooooo!!\\c[Man B] What do we do with the brat?\\c[Man C] This witch was named priestess of fire, wasn't she...?\\c[Man D] Then burning the kid with fire would be a mercy.\\c[Man A] That's right. Let's carve a scar on her face that'll never go away. Call it God's mercy. Hee hee hee.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -611,9 +611,9 @@
    3252
   ],
   "jp": "【フレア】はなして！　はなしてよう！！\\c【男Ａ】神の慈悲だ‥‥へっへっへ。\\c【男Ｂ】こんがりと、焼いてしまえ‥‥ヒッヒッヒ。\\c【フレア】きゃぁぁぁぁぁぁっ！！！！\\c",
-  "en": "",
+  "en": "[Flare] Let go! Let go of meee!!\\c[Man A] It's God's mercy... Heh heh heh.\\c[Man B] Burn her good and brown... Hee hee hee.\\c[Flare] Aaaaaaaaaah!!!!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -624,9 +624,9 @@
    3292
   ],
   "jp": "【フレア】このみにくい顔を‥‥。\\c【フレア】私を見る者はすべて、顔をしかめ、汚物を見る目をするのだ。\\c【フレア】このみにくい顔が、私は憎い。人間どもが、憎い！\\c【フレア】母なる心よ‥‥私は神官となり、おろかな人間をさばきます！\\c【フレア】そして、いつの日か人間どもを母なる心のもとから‥‥。\\c",
-  "en": "",
+  "en": "[Flare] This ugly face...\\c[Flare] All who look upon me grimace, and stare as if they were looking at filth.\\c[Flare] I hate this ugly face. I hate them. I hate humans!\\c[Flare] O Mother Heart... I shall become a priestess and pass judgment on these foolish humans!\\c[Flare] And one day, I shall drive humankind from the Mother Heart's side...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -637,9 +637,9 @@
    3336
   ],
   "jp": "【クエイク】とっさに、防御の呪文をかけておいてよかった。\\c【アクア】うむ。地面にたたきつけられて死ぬということは無いが‥‥。\\c【クエイク】アーレス、やっぱり助けちまったな。\\c【アクア】あやつに、人は殺せぬ。\\c【クエイク】ああ。だがそれが、あいつの弱点でもある。\\c【アクア】フレアの心を開かせることが、アーレスにできるのか‥‥。\\c【クエイク】フレアにゃ、大きな傷がある。誰もが認める、大きな傷だ。\\c【アクア】うむ。そしてそれを本人が気にしていることが、一番の問題じゃ。\\c【クエイク】そうだな。\\c【アクア】アーレス‥‥おぬしはフレアを殺さないばかりか、一緒に命運をともにする道をえらんだ。\\c【アクア】顔を見るのではないぞ。フレアの心を見るのじゃ。\\c",
-  "en": "",
+  "en": "[Quake] Good thing I threw a protection spell on 'em quick.\\c[Aqua] Mm. At least they won't die smashed against the ground, but...\\c[Quake] So Ales went and saved her after all.\\c[Aqua] That boy can't kill a person.\\c[Quake] Yep. But that's his weak spot, too.\\c[Aqua] Can Ales really get Flare to open her heart...?\\c[Quake] Flare's got a big scar. A big one, and nobody'd tell ya different.\\c[Aqua] Mm. And the fact that it troubles her so is the greatest problem of all.\\c[Quake] Sure is.\\c[Aqua] Ales... Not only did you spare Flare's life, you chose to share her fate.\\c[Aqua] Don't you look at her face, my boy. Look at her heart.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

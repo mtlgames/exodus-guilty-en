@@ -1191,9 +1191,9 @@
    5672
   ],
   "jp": "【ラーライラ】さきほどと、雰囲気が違います。\\c【ティティ】ザールの塔で操作しとったんが、関係しとるんですかね。\\c",
-  "en": "",
+  "en": "[Lalaila] The mood here is different from before.\\c[Titi] You reckon it's got to do with what we did at the Tower of Saar?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1204,9 +1204,9 @@
    5726
   ],
   "jp": "【ラーライラ】ミスティック・フォレストは‥‥どうしたら抜けられるのでしょうか。\\c【ティティ】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Lalaila] How does one get through... Mystic Forest?\\c[Titi] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1225,9 +1225,9 @@
    5822
   ],
   "jp": "【スィー】ミスティック・フォレストの入口だわ‥‥。\\c【ティティ】人をかどわかしよう迷いの森です‥‥。\\c",
-  "en": "",
+  "en": "[Sui] It's the entrance to Mystic Forest...\\c[Titi] The wandering woods that lead folks astray...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1238,9 +1238,9 @@
    5868
   ],
   "jp": "【スィー】なんなのかしら、この森は‥‥。\\c【ラーライラ】何か、化かされてるといいますか、そんな気がします。\\c【スィー】ええ‥‥そうね。\\c",
-  "en": "",
+  "en": "[Sui] What IS this forest...?\\c[Lalaila] I feel as though something is playing tricks on us.\\c[Sui] Yes... You're right.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1251,9 +1251,9 @@
    5884
   ],
   "jp": "【スィー】ど、どうしたの、ティティ。\\c【ティティ】私の、お父さん‥‥確かに、おるとです。\\c【スィー】ええっ！？　ライリーが、ティティの？\\c【ティティ】すんません、つっこめんとです。\\c【スィー】いいのよ‥‥ふぅ。ライリー、代わりに。\\c【ラーライラ】ティティ、詳しく話して下さい。\\c【ティティ】‥‥あそこで声がきこえようとです。あれは間違いなく、私の父が話しようたもんです。\\c【スィー】ちち？\\c【ティティ】それはもうやりました。\\c【スィー】場をなごますためよ。\\c【ティティ】こんな形で、父と出会うことになるなんて‥‥。\\c【スィー】姿は？\\c【ティティ】見えませんでした。\\c【スィー】声はするけど、姿は見えず‥‥というわけね。\\c【ティティ】はい‥‥お父さん‥‥。\\c【ラーライラ】すると、ここがうわさにきく\\b1ミスティック・フォレスト\\b0というわけですね。\\c【ティティ】だと思うとです。父の設計しようた、人をかどわかしよう\\b1迷いの森\\b0‥‥。\\c【スィー】どうやって、ここを抜ければいいというの？\\c【ティティ】‥‥わからんとです。今までで、何かヒントがありようたとも思うとですが。\\c【スィー】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Sui] Wh-What's wrong, Titi?\\c[Titi] My daddy... He's here. I'm sure of it.\\c[Sui] WHAT!? Laily is your daddy?\\c[Titi] Sorry. I ain't got a comeback in me just now.\\c[Sui] That's okay... Phew. Laily, take over for her.\\c[Lalaila] Titi, please tell us more.\\c[Titi] ...I heard a voice back there. And there ain't no mistakin' it, that was my father talkin'.\\c[Sui] Pop?\\c[Titi] We did that one already.\\c[Sui] I was just trying to lighten the mood.\\c[Titi] To think I'd meet my father again like this...\\c[Sui] Did you see him?\\c[Titi] No, I didn't.\\c[Sui] So there's a voice, but nobody to be seen...\\c[Titi] Right... Daddy...\\c[Lalaila] Then this must be the \\b1Mystic Forest\\b0 we have heard about.\\c[Titi] I reckon so. The \\b1wandering woods\\b0 my father designed to lead folks astray...\\c[Sui] How are we supposed to get through here?\\c[Titi] ...I don't know. Though I figure we might've come across some kinda hint before now.\\c[Sui] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1264,9 +1264,9 @@
    5984
   ],
   "jp": "【スィー】森、だわ‥‥。\\c【ティティ】ずっと、広がりようですね‥‥。\\c【スィー】こんなところに森なんて、おかしくない？\\c【ティティ】はい。おかしかです。\\c【スィー】ライリーは？\\c【ラーライラ】‥‥は。なんでしょうか。\\c【スィー】（ダメだわ、ライリーはまだ‥‥ふぅ。）\\c【ティティ】もしかすると、この森が‥‥。\\c【スィー】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Sui] It's... a forest...\\c[Titi] It just goes on and on...\\c[Sui] Isn't it strange to have a forest in a place like this?\\c[Titi] Yep. Mighty strange.\\c[Sui] What do you think, Laily?\\c[Lalaila] ...Oh. Yes, what is it?\\c[Sui] (It's no use. Laily still isn't... Phew.)\\c[Titi] You know, this forest just might be...\\c[Sui] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

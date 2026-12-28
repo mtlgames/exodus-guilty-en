@@ -322,9 +322,9 @@
    1502
   ],
   "jp": "【アイ】静かね‥‥。\\c【カスミ】ああ。\\c【アイ】ここに、本当にアルゲリーチさんがいるの？\\c【カスミ】いる。\\c【アイ】でも、誰もいないみたい‥‥。\\c【カスミ】そうだな。ゴーストタウンって感じだ。\\c【アイ】ちょっと、寒い‥‥。\\c【カスミ】（ここに、ファントムのヤツがいるんだろうか‥‥。）\\c【カスミ】（アルゲリーチ‥‥どこにいる！？）\\c",
-  "en": "",
+  "en": "[Ai] It's so quiet...\\c[Kasumi] Yeah.\\c[Ai] Is Argerich-san really here?\\c[Kasumi] She's here.\\c[Ai] But it doesn't look like there's anybody around...\\c[Kasumi] No, it doesn't. It's like a ghost town.\\c[Ai] I'm a little cold...\\c[Kasumi] (Is Phantom here somewhere...?)\\c[Kasumi] (Argerich... Where are you!?)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -335,9 +335,9 @@
    1526
   ],
   "jp": "【ホリニー】ええ‥‥そうです。どうやら彼は手に入れたようですね。\\c【ホリニー】はい。例の黙示録を‥‥。\\c【ホリニー】どうしますか？　このまま彼に‥‥ファントムと？\\c【ホリニー】真道カスミと、あのファントムをやり合わせるとおっしゃるんですか。\\c【ホリニー】これは‥‥いえ、異存はありません。\\c【ホリニー】が、あなたは親である以上に、ハンターなのですね。\\c【ホリニー】わかりました。ただ、タイミングがシビアですね。最悪の場合、ご子息と本の両方を失うことに‥‥え？\\c【ホリニー】なるほど‥‥そんな裏技がありましたか。\\c",
-  "en": "",
+  "en": "[Horini] Yes... That's right. It seems he's gotten hold of it.\\c[Horini] Yes. The apocalypse in question...\\c[Horini] What shall we do? Do we just let him go on... against Phantom?\\c[Horini] You're saying you want Kasumi Shindo and that Phantom to fight it out.\\c[Horini] Well, this is... No, I have no objection.\\c[Horini] But I see you're a hunter before you're a parent.\\c[Horini] Understood. The timing will be tight, though. At worst, you stand to lose both your son and the book... Pardon?\\c[Horini] I see... So there was a trick like that up your sleeve.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -348,9 +348,9 @@
    1548
   ],
   "jp": "【ホリニー】‥‥ええ。わかりました。\\c【ホリニー】ファントムと、真道カスミのやりあいを我々は‥‥。\\c",
-  "en": "",
+  "en": "[Horini] ...Yes. Understood.\\c[Horini] So while Phantom and Kasumi Shindo fight it out, we...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -361,9 +361,9 @@
    1588
   ],
   "jp": "【声】《どうしたというの？　ホリニー、返事をなさい。ホリニー‥‥。》\\c",
-  "en": "",
+  "en": "[Voice] <What is the matter? Horini, answer me. Horini...>\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -374,9 +374,9 @@
    1596
   ],
   "jp": "【誰か】おしゃべりな男め。電話の相手は、あの女か。\\c【誰か】フン、漁夫の利をねらっていたようだが‥‥フフフ。\\c【誰か】だがそうはいかん。アレを手に入れるのは、この私だ‥‥。\\c",
-  "en": "",
+  "en": "[Someone] A man who talks too much. So it was that woman on the other end of the line.\\c[Someone] Hmph. You meant to let us fight and walk off with the prize, did you...? Heh heh heh.\\c[Someone] But it will not go your way. The one who gets his hands on it will be me...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -387,9 +387,9 @@
    1616
   ],
   "jp": "【誰か】私だ‥‥ファントムだ。目的のブツは判明した。\\c【誰か】ターゲットは例の小僧‥‥真道カスミ。ヤツを血祭りにあげ、ブツを奪取する。\\c【誰か】小僧だが、なめてかかるな。あの真道マイカのこせがれだ。準備通り傭兵部隊をこちらへ派遣せよ。\\c【誰か】そう。１時間以内だ。万全の態勢でむかえうつ。Ｂ装備だ。\\c【誰か】ヤツは拳銃一丁‥‥装備は事前に確認ずみだ。今から新たな武器を取りに戻る時間などない。\\c【誰か】しかもこっちには、ヤツと相思相愛の女がいるからな‥‥いいエサになるだろう。\\c【誰か】ガキだが、決してなめるな。いいなっ。\\c",
-  "en": "",
+  "en": "[Someone] It is I... Phantom. The item we are after has been identified.\\c[Someone] The target is that boy... Kasumi Shindo. We will make a bloody example of him and seize the item.\\c[Someone] He is a boy, but do not take him lightly. He is that Maika Shindo's brat. Send the mercenary unit here, as arranged.\\c[Someone] Yes. Within the hour. We will be waiting for him, fully prepared. Equipment B.\\c[Someone] He has a single handgun... I have already confirmed his equipment. He has no time to go back for new weapons now.\\c[Someone] What is more, we have the woman he loves, and who loves him in return... She will make fine bait.\\c[Someone] He is a brat, but do not underestimate him. Is that clear?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -400,9 +400,9 @@
    1628
   ],
   "jp": "【誰か】フッ、漁夫の利をえるのは、この私のようだ。\\c【誰か】真道のこせがれを、泳がせておいたかいがあったというものだな‥‥フフッ。\\c【誰か】何もかも、私の読みどおりだ。あとは小僧が来るのを待つだけ‥‥フッフッフ。\\c",
-  "en": "",
+  "en": "[Someone] Heh. It seems the one who walks off with the prize will be me.\\c[Someone] It was well worth letting Shindo's brat run loose... Heh heh.\\c[Someone] Everything is just as I foresaw. Now I need only wait for the boy to come... Heh, heh, heh.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,9 +413,9 @@
    1656
   ],
   "jp": "【アイ】‥‥ねぇ、カスミ。どうするのよ。\\c【カスミ】とりあえず、家捜しと行くか。\\c",
-  "en": "",
+  "en": "[Ai] ...Hey, Kasumi. What are we going to do?\\c[Kasumi] For starters, let's search the place.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -426,9 +426,9 @@
    1760
   ],
   "jp": "【カスミ】もうここへ来る用事もねぇぜ‥‥。\\c【カスミ】ばあさんには、２度と来るなと言われたからな‥‥。\\c【カスミ】それが、この本を得た対価ってやつだ。\\c",
-  "en": "",
+  "en": "[Kasumi] I've got no more business here...\\c[Kasumi] The old lady told me never to come back...\\c[Kasumi] That's the price I paid for this book.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -439,9 +439,9 @@
    1858
   ],
   "jp": "【カスミ】どうやらこいつが、ファントムやあの女の追ってる本に違いねぇぜ‥‥。\\c【カスミ】エースはこっちの手にあるってわけだ‥‥へへっ、あとはどう手札を使うか、だが。\\c【カスミ】ったく、アルゲリーチのヤツ‥‥どこに行ったんだ。\\c【カスミ】まさか、どうにかされることはねぇと思うが‥‥。\\c【カスミ】だが、なぜこの本をみんなで狙う‥‥理由はわからねぇ。\\c【カスミ】あのウィルって子に、何か関係があるんだろうか‥‥。\\c【カスミ】ウィル‥‥どうにかなってなきゃいいが。\\c【カスミ】やべぇ、気になるじゃねぇか。一度、さらわれた前例があるしな‥‥。\\c【カスミ】‥‥どうする？\\c",
-  "en": "",
+  "en": "[Kasumi] This has gotta be the book Phantom and that woman are after...\\c[Kasumi] So I'm the one holding the ace... Heh heh. Now it's just a question of how I play my cards.\\c[Kasumi] Sheesh, that Argerich... Where'd she go?\\c[Kasumi] I can't imagine anything's happened to her, but...\\c[Kasumi] But why is everybody after this book...? I just don't get it.\\c[Kasumi] Has it got something to do with that girl, Will...?\\c[Kasumi] Will... I hope nothing's happened to her.\\c[Kasumi] Damn, now I'm worried. It's not like she's never been taken before...\\c[Kasumi] ...What do I do?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -452,9 +452,9 @@
    1954
   ],
   "jp": "【カスミ】おい、着いたぞ。おまえの村だ。故郷だぞ。\\c【男】‥‥‥‥。\\c【カスミ】おいっ、しっかりし‥‥。\\c【男】‥‥‥‥。\\c【カスミ】‥‥‥‥。\\c【男】‥‥‥‥。\\c【カスミ】勝手なオッサンだったぜ‥‥せめて本のありかを言ってから死ねってのは、不謹慎かな。\\c【カスミ】ま、ゆっくり休みな。静かなこの村でな。\\c【カスミ】かたきをとるとは約束できねぇが、ファントムは必ずオレがシメてやるからな。\\c【カスミ】ま、期待しないで待ってろよ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Hey, we're here. It's your village. You're home.\\c[Man] ...\\c[Kasumi] Hey! Stay with me, will y...\\c[Man] ...\\c[Kasumi] ...\\c[Man] ...\\c[Kasumi] Selfish old guy... \"At least tell me where the book is before you die.\" Is that in bad taste?\\c[Kasumi] Well, rest easy. Here in this quiet village of yours.\\c[Kasumi] I can't promise I'll avenge you, but I'm gonna make Phantom pay. Count on that.\\c[Kasumi] Just don't get your hopes up while you're waiting...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -465,9 +465,9 @@
    2150
   ],
   "jp": "【レイナ】こらっ、どこへ行っていたのっ。心配したのヨ！\\c【アイ】だって‥‥。\\c【レイナ】だってじゃないノ！\\c【アイ】はーい‥‥。\\c【レイナ】昨晩は？\\c【アイ】この家で、カスミと一緒に‥‥。\\c【レイナ】か、カスミ君と‥‥一晩ずっと一緒？\\c【アイ】やだお姉ちゃん。別に妙なことにはならなかったわよ。\\c【レイナ】‥‥本当？\\c【アイ】《カスミ、３割の約束。》\\c【カスミ】《おととい来やがれ。》\\c【アイ】熱く迫られちゃったけど。\\c【カスミ】てめっ。\\c【レイナ】‥‥か、カスミ君、本当？\\c【カスミ】いや迫ったのは事実だが‥‥。（ジョークで迫って、顔面に蹴りじゃ、わりあわねぇぜ。）\\c【レイナ】‥‥‥‥。\\c【カスミ】な、何か問題でも？\\c【レイナ】あ、あまり感心しないと思うワ。未成年が一晩２人きりなんてっ。\\c【アイ】そうそう、感心しないわよねー。\\c【カスミ】（にゃろ‥‥。）まあ、いちおう許婚ってことで‥‥。\\c【アイ】親が決めたことよね、お姉ちゃん。\\c【レイナ】そうよ。道徳的に問題あるのは確かだと思うワ。\\c【カスミ】はあ。（なんか、言ってること以前と違わねぇか？）\\c【レイナ】ケアしてちょうだい。あなたたち、まだ未成年なのヨ。\\c【カスミ】なにプリプリしてんだよ。アイに迫りなさいとか、前まで言ってたじゃんか。\\c【レイナ】そ、そんなこと‥‥言ってないわヨ！\\c【カスミ】そうだっけ？　確か‥‥。\\c【レイナ】カスミ君って、意外にほれっぽいのネ。どうせ湖でのことだって‥‥。\\c【カスミ】湖？　なんのこと？\\c【レイナ】ワッツ君の方が、ずっと男らしいワ！　優しいし‥‥ええ、そうヨ。\\c【カスミ】はあ？\\c【レイナ】アイ、ゴーホームよ！\\c【アイ】はあい‥‥。\\c",
-  "en": "",
+  "en": "[Reina] Hey! Where have you been!? I was worried sick!\\c[Ai] But...\\c[Reina] No buts about it!\\c[Ai] Okaaay...\\c[Reina] And last night?\\c[Ai] In this house, with Kasumi...\\c[Reina] W-with Kasumi-kun...? Together, all night long?\\c[Ai] Oh, Sis, please. Nothing funny happened.\\c[Reina] ...Really?\\c[Ai] <Kasumi, you promised me thirty percent.>\\c[Kasumi] <In your dreams.>\\c[Ai] He did come on to me pretty strong, though.\\c[Kasumi] Why, you...\\c[Reina] ...K-Kasumi-kun, is that true?\\c[Kasumi] Well, it's a fact that I came on to her, but... (It was a joke, and I got a kick in the face for it. Some deal.)\\c[Reina] ...\\c[Kasumi] I-is there a problem?\\c[Reina] I-I can't say I approve! Two minors, all alone together the whole night!\\c[Ai] That's right. We don't approve of that at ALL, do we?\\c[Kasumi] (Why, you little...) Well, she is my fiancee, technically...\\c[Ai] That's just something our parents decided. Right, Sis?\\c[Reina] That's right. It certainly is a problem, morally speaking!\\c[Kasumi] Uh-huh. (Isn't that kind of different from what she used to say?)\\c[Reina] Do be careful! You two are still minors!\\c[Kasumi] What are you so huffy about? You're the one who kept telling me to make a move on Ai.\\c[Reina] I-I never... I never said that!\\c[Kasumi] Didn't you? I'm pretty sure...\\c[Reina] You fall for people awfully easily, don't you, Kasumi-kun? I'll bet that time at the lake was just...\\c[Kasumi] The lake? What about it?\\c[Reina] Watts-kun is much more of a man than you! He's kind, and... Yes, he is!\\c[Kasumi] Huh?\\c[Reina] Ai, we are going home! Allons-y!\\c[Ai] Okaaay...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -486,9 +486,9 @@
    2182
   ],
   "jp": "【アイ】《昨夜のことは、許してあげる。でも、宝は３割よ！》\\c【カスミ】《顔洗って出直しな。》\\c【アイ】《きーーっ。》\\c",
-  "en": "",
+  "en": "[Ai] <I'll forgive you for last night. But I get thirty percent of the treasure!>\\c[Kasumi] <Go wash your face and try again.>\\c[Ai] <Grrrrr!>\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -499,9 +499,9 @@
    2198
   ],
   "jp": "【レイナ】‥‥早く、帰ってくるのヨ。浮気んぼうさん。\\c",
-  "en": "",
+  "en": "[Reina] ...Hurry home, now. You little two-timer.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -512,9 +512,9 @@
    2206
   ],
   "jp": "【カスミ】‥‥オレがいったい何をした。ちくしょう。\\c【カスミ】それに帰るって‥‥。\\c【カスミ】２人でさっさと行きやがって、残ったオレはどうしろっちゅうんだ。\\c",
-  "en": "",
+  "en": "[Kasumi] ...What the heck did I do? Damn it.\\c[Kasumi] And go home, she says...\\c[Kasumi] The two of them just took off without me. What am I supposed to do, stuck here all by myself?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -525,9 +525,9 @@
    2314
   ],
   "jp": "【男】このあたりをウロチョロするなと言ったはずだが。\\c【カスミ】全ての生命は、大地の女神に感謝せよ‥‥無論オレも賛成だぜ。\\c【男】‥‥‥‥。\\c【カスミ】ってわけでさ、遅れてもうしわけねぇ。\\c【男】\\b1ウィルの女神\\b0を信仰するというのか。\\c【カスミ】実在は疑問だが、趣旨は大いに賛同するね。\\c【男】‥‥プレイン・ヴィレッジは、かそが進んでいてな。人はほとんどいないぞ。\\c【カスミ】構わねぇぜ。もてなせと言うわけじゃねぇ。\\c【男】わしの家は左じゃ‥‥婆さんがおる。\\c",
-  "en": "",
+  "en": "[Man] I believe I told you not to go prowling around here.\\c[Kasumi] \"All life must give thanks to the goddess of the earth...\" I'm all for it myself, of course.\\c[Man] ...\\c[Kasumi] So, you know, sorry I'm late.\\c[Man] You mean to say you believe in the \\b1goddess Will\\b0?\\c[Kasumi] I've got my doubts about whether she exists, but I'm a big supporter of the general idea.\\c[Man] ...The people of Plein Village have been leaving, year after year. There's hardly anyone left.\\c[Kasumi] Fine by me. I'm not asking you to roll out the red carpet.\\c[Man] My house is on the left... My old woman's there.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -538,9 +538,9 @@
    2322
   ],
   "jp": "【アイ】ちょっと、カスミ。\\c",
-  "en": "",
+  "en": "[Ai] Hey, Kasumi.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -551,9 +551,9 @@
    2334
   ],
   "jp": "【カスミ】なんじゃい。\\c【アイ】なによ、いまの。\\c【カスミ】みんな大地の女神に感謝しろって、ありがたーい教訓だ。\\c【アイ】ウィルの女神ってなに？\\c【カスミ】女神なんじゃねぇの？\\c【アイ】なによっ、教えてくれたっていいじゃない！\\c",
-  "en": "",
+  "en": "[Kasumi] What now?\\c[Ai] What was all that about?\\c[Kasumi] Everybody oughta give thanks to the goddess of the earth. It's a veeery precious lesson.\\c[Ai] What's the goddess Will?\\c[Kasumi] A goddess, I'm guessing.\\c[Ai] Oh, you! Would it KILL you to tell me!?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -564,9 +564,9 @@
    2342
   ],
   "jp": "【カスミ】怒ると、シワがふえっぞ。\\c",
-  "en": "",
+  "en": "[Kasumi] Keep getting mad and you'll get more wrinkles.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -577,9 +577,9 @@
    2358
   ],
   "jp": "【カスミ】‥‥痛い。\\c",
-  "en": "",
+  "en": "[Kasumi] ...Ow.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

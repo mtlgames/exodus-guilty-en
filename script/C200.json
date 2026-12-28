@@ -1192,9 +1192,9 @@
    5644
   ],
   "jp": "【スィー】‥‥と、勇んで出てきたはいいけれど。\\c【スィー】あの関所の開け方、か‥‥どうしよう。\\c【スィー】関所のわきに、それっぽいボタンでもあれば、解決なのに‥‥。\\c【スィー】どうしよう‥‥。\\c",
-  "en": "",
+  "en": "[Sui] ...And so I set out, full of courage. But...\\c[Sui] How do you open that checkpoint...? What am I going to do?\\c[Sui] If there were just a likely-looking button beside the checkpoint, that would solve everything...\\c[Sui] What am I going to do...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1205,9 +1205,9 @@
    5652
   ],
   "jp": "【レイルル】ククク‥‥。\\c【スィー】そうよね。言っちゃったからには、やらないと‥‥。\\c",
-  "en": "",
+  "en": "[Reilulu] Kyu-kyu...\\c[Sui] You're right. I said I'd do it, so now I have to do it...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1218,9 +1218,9 @@
    5664
   ],
   "jp": "【兵士】何をやるのだ。\\c【スィー】きゃぁぁぁーーっ！\\c【兵士】なんだ、女か‥‥しかも子供ではないか。\\c【兵士】まったく、関所を突破するヤツがいるわ、凶悪２人組がシティから逃げるわ‥‥。\\c【兵士】給料は変わらないんだからな‥‥まったく。ほら、おまえも早く家へ帰れ。\\c",
-  "en": "",
+  "en": "[Soldier] Do what?\\c[Sui] Eeeeeek!\\c[Soldier] Oh, it's just a girl... Only a kid, at that.\\c[Soldier] Honestly, somebody breaks through the checkpoint, a vicious duo escapes from the City...\\c[Soldier] And my pay stays the same... Honestly. Go on, you hurry home, too.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1231,9 +1231,9 @@
    5672
   ],
   "jp": "【スィー】び、ビックリしたわ‥‥。\\c【スィー】でも、兵士たちの目的は、関所を突破した人みたいね‥‥良かった、結果的に陽動になってるわ。\\c【スィー】さっ、レイルル、ちゃちゃっとすましてしまいましょ！\\c",
-  "en": "",
+  "en": "[Sui] Th-That scared me...\\c[Sui] But it sounds like the soldiers are after whoever broke through the checkpoint... Good. It's turned out to be a diversion for us.\\c[Sui] Come on, Reilulu, let's get this over with, quick as a wink!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1244,9 +1244,9 @@
    5768
   ],
   "jp": "【スィー】ちょっとライリー、なに行ったり来たりしてるのよ。\\c【ラーライラ】テレビの前の人におたずね下さい‥‥。\\c",
-  "en": "",
+  "en": "[Sui] Hey, Laily, what are you walking back and forth for?\\c[Lalaila] Please ask the person in front of the television...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1257,9 +1257,9 @@
    5862
   ],
   "jp": "【スィー】なに、なに！？\\c【ラーライラ】爆発です。建物の中からです。\\c【スィー】事故でも起きたの？\\c【ラーライラ】わかりません‥‥ドアを蹴破りますか？\\c",
-  "en": "",
+  "en": "[Sui] What? What was that!?\\c[Lalaila] An explosion. From inside the building.\\c[Sui] Was there an accident?\\c[Lalaila] I do not know... Shall I kick down the door?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1270,9 +1270,9 @@
    5912
   ],
   "jp": "【ラーライラ】‥‥もう一度、ノックしてみましょう。\\c【スィー】ええ。\\c",
-  "en": "",
+  "en": "[Lalaila] ...Let us try knocking once more.\\c[Sui] Yes.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1283,9 +1283,9 @@
    5920
   ],
   "jp": "【ラーライラ】‥‥‥‥。\\c【スィー】いないみたい‥‥。\\c【ラーライラ】‥‥のようです。\\c",
-  "en": "",
+  "en": "[Lalaila] ...\\c[Sui] I guess nobody's home...\\c[Lalaila] ...So it would seem.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1297,9 +1297,9 @@
    5972
   ],
   "jp": "【スィー】‥‥‥‥。\\c【ラーライラ】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Sui] ...\\c[Lalaila] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1310,9 +1310,9 @@
    5964
   ],
   "jp": "【レイルル】クックック‥‥。\\c【スィー】ね、ライリー。\\c【ラーライラ】はい。\\c【スィー】ネコだわ。\\c【ラーライラ】‥‥のようです。\\c【スィー】ネコの手も借りたいけど‥‥ネコだわ。\\c【ラーライラ】はい。\\c【スィー】ここが、知識人と呼ばれた、プロフェッサーの家？\\c【ラーライラ】‥‥のようです。\\c【ラーライラ】とにかく、ノックでもしてみましょう。\\c",
-  "en": "",
+  "en": "[Reilulu] Kyu-kyu-kyu...\\c[Sui] Hey, Laily.\\c[Lalaila] Yes.\\c[Sui] It's a cat.\\c[Lalaila] ...So it would seem.\\c[Sui] I did say I'd take help from a cat, but... it's a cat.\\c[Lalaila] Yes.\\c[Sui] And this is the house of the Professor, the one they call a savant?\\c[Lalaila] ...So it would seem.\\c[Lalaila] In any case, let us try knocking.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1323,9 +1323,9 @@
    5980
   ],
   "jp": "【レイルル】クックック‥‥。\\c【スィー】いないのかしら。\\c【ラーライラ】‥‥のようです。\\c【スィー】ライリー、冷たい。\\c【ラーライラ】性格みたいです。\\c",
-  "en": "",
+  "en": "[Reilulu] Kyu-kyu-kyu...\\c[Sui] I wonder if nobody's home.\\c[Lalaila] ...So it would seem.\\c[Sui] Laily, you're so cold.\\c[Lalaila] It's just how I am.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

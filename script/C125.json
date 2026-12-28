@@ -1191,9 +1191,9 @@
    5712
   ],
   "jp": "【スィー】‥‥ここは。\\c【ティティ】転移した先、では？\\c【ラーライラ】どこへ転移させられたんでしょうか。\\c【スィー】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Sui] ...Where are we?\\c[Titi] The place we got transferred to, I reckon?\\c[Lalaila] Where could it have transferred us?\\c[Sui] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1204,9 +1204,9 @@
    5762
   ],
   "jp": "この場所を出る",
-  "en": "",
+  "en": "Leave this place",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1217,9 +1217,9 @@
    5770
   ],
   "jp": "転移の扉を使う",
-  "en": "",
+  "en": "Use the transfer door",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

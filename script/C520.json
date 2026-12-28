@@ -1191,9 +1191,9 @@
    5584
   ],
   "jp": "【兵士】何てことだ‥‥いったい、なんだって虎牢関がまた‥‥。\\c【兵士】ザザンさまがお怒りになるぞ！\\c",
-  "en": "",
+  "en": "[Soldier] What a disaster... How on earth did Tiger Gate get opened again...?\\c[Soldier] Zazan-sama is going to be furious!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1204,9 +1204,9 @@
    5722
   ],
   "jp": "【ラーライラ】兵士が、遠くで叫んでいます。\\c【スィー】タツタ、気をつけてくれればいいけど‥‥。\\c",
-  "en": "",
+  "en": "[Lalaila] Soldiers are shouting in the distance.\\c[Sui] I just hope Tatsuta's being careful...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1217,9 +1217,9 @@
    5744
   ],
   "jp": "【ティティ】兵士が、どなりちらしようとですよ。\\c【スィー】引っかき回すのはいいけど、捕まったりしたら‥‥。\\c",
-  "en": "",
+  "en": "[Titi] Them soldiers are hollerin' their heads off.\\c[Sui] It's fine if he stirs things up, but if he gets caught...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1230,9 +1230,9 @@
    5790
   ],
   "jp": "【兵士】なんだ、きさまら！\\c【スィー】違います、違います。ええと、１階ホールの隊長さんのご依頼で、お花を届けに‥‥。\\c【兵士】なんだ、隊長の命令か‥‥あの人の装飾クセは有名だからな。\\c【スィー】そうですねぇ。\\c【兵士】‥‥‥‥。\\c【スィー】（ドキッ、ドキッ‥‥。）\\c【兵士】いいだろう。だが今はガキが侵入したという話なのでな、早々に立ち去るんだぞ。\\c【スィー】はい。それはもう。\\c",
-  "en": "",
+  "en": "[Soldier] Who the heck are you people?!\\c[Sui] No, no, it's not what you think! Um, the captain in the first-floor hall asked us to deliver some flowers...\\c[Soldier] Oh, captain's orders... Well, everybody knows about him and his decorating.\\c[Sui] They certainly do.\\c[Soldier] ...\\c[Sui] (Ba-dump, ba-dump...)\\c[Soldier] Very well. But there's word of a brat on the loose in here, so be on your way, and quickly.\\c[Sui] Yes. Oh, yes, of course.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1243,9 +1243,9 @@
    5798
   ],
   "jp": "【スィー】ふぅ‥‥心臓に悪いわ。\\c",
-  "en": "",
+  "en": "[Sui] Whew... My poor heart can't take this.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1256,9 +1256,9 @@
    5816
   ],
   "jp": "【ラーライラ】タツタが敵を引きつけていなかったら‥‥。\\c【スィー】危なかったわ。\\c【ラーライラ】しかしとてつもない大きさですね、この虎牢関という建造物は。\\c【スィー】それだけ、王室の要所だったのかもしれないわ。\\c【ラーライラ】何のためでしょうか。\\c【スィー】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Lalaila] If Tatsuta were not drawing the enemy away...\\c[Sui] We'd have been in trouble.\\c[Lalaila] Still, what a tremendous size this Tiger Gate is.\\c[Sui] It must have been that important a place to the royal family.\\c[Lalaila] For what purpose, I wonder?\\c[Sui] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1269,9 +1269,9 @@
    5838
   ],
   "jp": "【ティティ】タツタの陽動が功を奏してるとです。\\c【スィー】ホントに‥‥。\\c【ティティ】こんだけの工賃、どんだけの市民が暮らせるお金がかかりようとですかね。\\c【スィー】そうね‥‥毎年、いえ毎日、人は確実に死んでいっている。\\c【ティティ】けど、虎牢関を製作する費用をそちらへあてようたら、ずいぶん人々が生きながらえようですよ。\\c【スィー】ええ‥‥私の身内がしでかした不始末だもの。きっといつか、つみ取ってみせるわ。\\c【ティティ】スィーさんなら、きっとできますとね。\\c",
-  "en": "",
+  "en": "[Titi] Tatsuta's diversion is workin' like a charm.\\c[Sui] It really is...\\c[Titi] All the labor that went into this place... How many townsfolk d'y'all reckon could've lived on that money?\\c[Sui] I know... Every year... No, every single day, people are dying.\\c[Titi] If they'd put what it cost to build Tiger Gate toward that instead, a whole lot of folks would've lived longer.\\c[Sui] Yes... It's my own family who made this mess. Someday I'll put an end to it. I swear I will.\\c[Titi] If anybody can, Sui-san, it's you.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -429,9 +429,9 @@
    3000
   ],
   "jp": "【ジジ】ふぇ、ふぇ‥‥アーレス、来たね。\\c【ジジ】あのディーとかいう男は、おまえさんの知り合いかい？\\c【ジジ】いきなり愛の告白をされたと思ったら、あつく抱かれてしまったじゃないのよ‥‥ふぇ、ふぇ、てれるわ。\\c【ジジ】抱きながら「迷いの森について教えろ」だからねぇ。ふぇ、ふぇ。げんきんな男さね‥‥。\\c【ジジ】アーレス、いい仲間に恵まれたね‥‥大切におしよ、彼らを。\\c【ジジ】なに、\\b1\\i10\\b0の秘密はなにかって？\\c【ジジ】そいつは教えられん。おぬしが、自分で道を切り開くはずだろう。\\c【ジジ】それからね。台座にはめこんだ２つの石、\\b1\\i7\\b0と、\\b1\\i8\\b0は返してもらったよ。\\c【ジジ】あたしももう歳だ‥‥ひっそりと、生きていきたいのさ。\\c【ジジ】この知識を、後世の者に伝えてね‥‥。\\c【ジジ】\\i8はあたしが、\\i7は砂の神殿に埋めるさ‥‥。\\c【ジジ】ずっと未来で、それが掘り起こされるかもしれんがね‥‥。\\c",
-  "en": "",
+  "en": "[Jiji] Heh, heh... So you've come, Ales.\\c[Jiji] That man, Di or whatever he's called, is he a friend of yours?\\c[Jiji] Out of the blue he tells me he loves me, and the next thing I know, he's got me in a great big hug... Heh, heh, I'm blushing.\\c[Jiji] And in the middle of it, it's \"Tell me about the Wandering Woods\". Heh, heh. That man knows what he's after...\\c[Jiji] You've been blessed with good friends, Ales... Take good care of them.\\c[Jiji] What's that? You want to know the secret of the \\b1\\i10\\b0?\\c[Jiji] That I can't tell you. You're the one who has to open up your own road, aren't you?\\c[Jiji] And another thing. Those two stones you set in the pedestal, the \\b1\\i7\\b0 and the \\b1\\i8\\b0, I've taken them back.\\c[Jiji] I'm getting on in years... I just want to live out my days in peace and quiet.\\c[Jiji] And pass on what I know to those who come after...\\c[Jiji] I'll bury the \\i8 myself, and the \\i7 goes in the Temple of Sand...\\c[Jiji] Far, far in the future, somebody just might dig them up...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
    3146
   ],
   "jp": "【クエイク】だぁぁぁっ、おめぇ、ぜったいおれをつけてんな‥‥。\\c【クエイク】もう、がまんならねぇ。おれは、逃げるぞ。\\c",
-  "en": "",
+  "en": "[Quake] Gaaah! You're followin' me, ain't ya...? I know ya are!\\c[Quake] That's it, I can't take no more. I'm runnin' for it!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -455,9 +455,9 @@
    3246
   ],
   "jp": "【アーレス】‥‥かすかだが、海のかおりがしてくる。\\c【アーレス】シー・アークが近いのかもしれない‥‥。\\c",
-  "en": "",
+  "en": "[Ales] ...It's faint, but I can smell the sea.\\c[Ales] Sea Arc might be close by...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

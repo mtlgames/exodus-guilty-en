@@ -611,7 +611,7 @@
    3900
   ],
   "jp": "【門番】アーレスか、おかえり‥‥\\sん、どうしたんだ？　うかない顔をして。\\c【門番】えっ、プレン・アークが‥‥崩壊したって？\\c【門番】そんなバカな‥‥おれは一度行ったことがある。緑に囲まれた美しい集落だったのに。\\c【門番】まさか、神のさばきってやつなのか‥‥。\\c【門番】恐ろしい‥‥なぜ神はそんなことをなさるのだ。\\c【門番】だがしかし、私は最後までこの門を守ってみせるぞ。\\c【門番】アーレス‥‥おまえもがんばってくれ。\\c",
-  "en": "[Gatekeeper] Ales? Welcome back...\\s Hm, what's wrong? Why the long face?\\c[Gatekeeper] What? Plen Arc has... fallen?\\c[Gatekeeper] That can't be... I went there once. It was a beautiful village, with green all around it.\\c[Gatekeeper] Don't tell me this is that God's Judgment...\\c[Gatekeeper] How horrible... Why would God do such a thing?\\c[Gatekeeper] Even so, I shall guard this gate to the very end.\\c[Gatekeeper] Ales... You do your best, too.\\c",
+  "en": "[Gatekeeper] Ales? Welcome back...\\s Hm, what's wrong? Why the long face?\\c[Gatekeeper] What? Plen Arc has... fallen?\\c[Gatekeeper] That can't be... I went there once. It was a beautiful village, with green all around it.\\c[Gatekeeper] Don't tell me this is what they call God's Judgment...\\c[Gatekeeper] How horrible... Why would God do such a thing?\\c[Gatekeeper] Even so, I shall guard this gate to the very end.\\c[Gatekeeper] Ales... You do your best, too.\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -637,7 +637,7 @@
    4000
   ],
   "jp": "【門番】アーレス、おかえり。\\c【門番】プレン・アークの方はどうだった？\\c【門番】えっ、まだ行ってない‥‥？\\c【門番】がんばってくれよ‥‥おまえだけが頼りなんだ。\\c【門番】ウィルという女の子を、早く見つけだしてくれ。\\c",
-  "en": "[Gatekeeper] Welcome back, Ales.\\c[Gatekeeper] How were things at Plen Arc?\\c[Gatekeeper] Huh? You haven't gone yet...?\\c[Gatekeeper] Do your best, will you...? You're the only one we can count on.\\c[Gatekeeper] Hurry and find that girl, Will.\\c",
+  "en": "[Gatekeeper] Welcome back, Ales.\\c[Gatekeeper] How were things at Plen Arc?\\c[Gatekeeper] Huh? You haven't gone yet...?\\c[Gatekeeper] Do your best, will you...? You're the only one we can count on.\\c[Gatekeeper] Hurry and find that girl named Will.\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -663,7 +663,7 @@
    4062
   ],
   "jp": "【アーレス】マーサ‥‥だ、大丈夫なのか、身体は。\\c【マーサ】ええ。愛するあなたの目に、まだ元気な私のすがたを焼きつけておきたかった。\\c【アーレス】（包帯まではずして‥‥大丈夫なわけが。）\\c【マーサ】私の身体は大丈夫。心配しないで。ね？\\c【アーレス】マーサ‥‥。\\c【アーレス】（大丈夫なわけがない。だがおれにはどうすることもできない‥‥。）\\c【アーレス】（神にしか、マーサを助けられないというのか‥‥。）\\c【マーサ】そんな顔をしないで。まるで今にも私が死んでしまいそう。\\c【アーレス】‥‥‥‥。\\c【マーサ】あなたに、いいものを渡しておくわ。\\c【アーレス】‥‥おれに？\\c【マーサ】これよ。\\c",
-  "en": "[Ales] Masa... A-Are you all right? Should you be up?\\c[Masa] Yes. I wanted to burn the sight of me, while I am still well, into the eyes of the one I love.\\c[Ales] (She even took off her bandages... There's no way she's all right.)\\c[Masa] I am all right. Don't worry about me. Please?\\c[Ales] Masa...\\c[Ales] (There's no way she's all right. But there's nothing I can do...)\\c[Ales] (Is God the only one who can save Masa...?)\\c[Masa] Don't make that face. Anyone would think I was about to die.\\c[Ales] ...\\c[Masa] I have something good to give you.\\c[Ales] ...Me?\\c[Masa] Here it is.\\c",
+  "en": "[Ales] Masa... A-Are you all right? Should you be up?\\c[Masa] Yes. I wanted the one I love to remember me like this, while I'm still well.\\c[Ales] (She even took off her bandages... There's no way she's all right.)\\c[Masa] I am all right. Don't worry about me. Please?\\c[Ales] Masa...\\c[Ales] (There's no way she's all right. But there's nothing I can do...)\\c[Ales] (Is God the only one who can save Masa...?)\\c[Masa] Don't make that face. Anyone would think I was about to die.\\c[Ales] ...\\c[Masa] I have something good to give you.\\c[Ales] ...Me?\\c[Masa] Here it is.\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -702,7 +702,7 @@
    4106
   ],
   "jp": "【マーサ】アーレス‥‥その目に、私を焼きつけて。そして、必ずウィルに伝えて。\\c",
-  "en": "[Masa] Ales... Burn the sight of me into your eyes. And promise me you will give Will my message.\\c",
+  "en": "[Masa] Ales... Remember me just like this. And promise me you will give Will my message.\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -741,9 +741,9 @@
    4144
   ],
   "jp": "アーレスは、二度と後ろをふりかえることはありませんでした。おそらくマーサは、アーレスとふたたび会うことがないということも知っていたのです。\\n\\n今生の別れと知るからこそ、あの身体でここへ見送りにきたのでしょう。マーサの「待っている」という言葉が、アーレスの心にしみわたりました。\\c胸をかきむしりたい衝動に、アーレスはおそわれます。\\nだが、そんなマーサの気づかいに報いるには、未練がましく振り向かずに旅立つこと、そう思ったのでした。\\cマーサはアーレスの後ろ姿を、いつまでも、いつまでも、見守っていました。\\n\\n彼の身体が見えなくなっても、彼が歩みさっていった方向を、じっと、愛する者を見続けていたのです。\\cこうして、アーレスはウル・アークを旅立ちました。\\n神の唄のウィルという女性を探し出すために‥‥‥。\\c",
-  "en": "",
+  "en": "Ales never once looked back. Perhaps Masa, too, knew that she would not see Ales again. She must have known this was their last farewell. Why else would she have come to see him off in such a state? Masa's words, \"I'll be waiting,\" sank deep into Ales's heart.\\cAles was seized by an urge to claw at his own chest. But he felt that the only way to repay Masa's kindness was to set out without a lingering glance behind him.\\cMasa watched over Ales as he walked away, on and on, for the longest time. Even when he was gone from sight, she went on gazing steadily in the direction he had taken, looking after the one she loved.\\cAnd so Ales left Ul Arc behind, to search for a woman named Will, a Song of God...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -754,9 +754,9 @@
    4212
   ],
   "jp": "【門番】そういえば、さっき聞いたよ‥‥このウルをみんな退去するそうだ。\\c【門番】おれはできる限りのこって、この門を守っていたいが‥‥。\\c【門番】マーサさま自らの命令だからな‥‥。\\c【門番】アーレス、おまえはどうするんだい？\\c【門番】ちゃんと、マーサさまと話し合ってきたらどうだ？\\c",
-  "en": "",
+  "en": "[Gatekeeper] Come to think of it, I just heard... They say everyone's going to clear out of Ul.\\c[Gatekeeper] Me, I'd like to stay as long as I can and guard this gate, but...\\c[Gatekeeper] It's an order from Masa-sama herself, so...\\c[Gatekeeper] What are you going to do, Ales?\\c[Gatekeeper] Why don't you go and have a proper talk with Masa-sama?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -767,9 +767,9 @@
    4252
   ],
   "jp": "【左の門番】マーサさまの住んでる家は、戻って方向キーの下だぜ‥‥。\\c",
-  "en": "",
+  "en": "[Left Gatekeeper] Masa-sama's house? Turn back and press Down on the directional buttons...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -780,9 +780,9 @@
    4284
   ],
   "jp": "【左の門番】どうしたんだよ‥‥井戸の水を持って。\\c【左の門番】マーサさまにあげるために、くんできたんだろう？\\c【左の門番】マーサさまの住んでる家は、集落の奥だぜ‥‥。\\c【左の門番】‥‥って、アーレスはそこに住んでるんじゃないか。おれに言わせるなよ。\\c",
-  "en": "",
+  "en": "[Left Gatekeeper] What's up...? What are you doing with that well water?\\c[Left Gatekeeper] You drew it to take to Masa-sama, didn't you?\\c[Left Gatekeeper] Masa-sama's house is at the far end of the village...\\c[Left Gatekeeper] ...Wait, you live there, Ales. Don't make me tell you that.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

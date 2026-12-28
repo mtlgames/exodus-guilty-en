@@ -1191,9 +1191,9 @@
    5640
   ],
   "jp": "【兵士】賞金首がこわしたコントローラ、まだ復旧できんのか‥‥ふぅ。\\c【兵士】ザザンさまは、お城を出発し、北西の監視塔へ行くそうだが‥‥。\\c【兵士】そのときに、虎牢関へ立ち寄るに決まっておるからなぁ‥‥。\\c【兵士】わしの首が飛ばなければいいが‥‥ふぅ。\\c",
-  "en": "",
+  "en": "[Soldier] They still can't fix the controls those wanted criminals broke...? Phew.\\c[Soldier] I hear Zazan-sama has left the castle and is headed for the watchtower in the northwest...\\c[Soldier] And he's bound to stop by Tiger Gate on the way...\\c[Soldier] I just hope it's not my head that rolls... Phew.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1204,9 +1204,9 @@
    5764
   ],
   "jp": "【スィー】やったわ、あのフィールドがなくなっている。\\c【ラーライラ】スィーさま、お気をつけ下さい。\\c【スィー】大丈夫よライリー。さっ、早く‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Sui] We did it! That field is gone.\\c[Lalaila] Sui-sama, please be careful.\\c[Sui] It's fine, Laily. Come on, hurry...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1217,9 +1217,9 @@
    5776
   ],
   "jp": "【スィー】きゃっ！\\c【兵士】くおらっ、きさまら、なぜここにいる！？\\c【スィー】わ、私たちは花屋で、お花をそえに‥‥。\\c【兵士】フィールドが解除されてる‥‥きさまらの仕業か！？\\c【スィー】ち、違います。\\c【兵士】怪しいヤツらめ。こっちへ来い！\\c【スィー】（さすがに、ここまでくると、ゴマかせないわ‥‥。）\\c【ラーライラ】《スィーさま‥‥突破するしかありません。》\\c【スィー】《そうね‥‥目の前の兵士を蹴散らして、走るわよ。》\\c【ティティ】《私、運動系はようできんとです‥‥。》\\c【ラーライラ】《なら、捕まって拷問ね。》\\c【ティティ】《喜んで走りようですぅぅ。》\\c【他の兵士】侵入者を捕まえたぞーっ。\\c【兵士】なに、本当かっ。\\c【ラーライラ】‥‥！？\\n【スィー】（タツタ‥‥！？）\\c【他の兵士】リリーヌさまが、あっさり捕まえたらしいぞ！\\c【兵士】おう、しめるときはしめるものだな‥‥さすがはリリーヌさま。\\c【他の兵士】\\b1\\i31\\b0は、念のためリリーヌさまにあずけろと、隊長の命令だ。\\c【兵士】うむ、わかった。奥の獅子のパネルにはまってるアレだな‥‥よし、おまえらは見逃してやる。\\c【兵士】だが、いつまでもうろついているんじゃないぞ。花をそえたら、とっとと帰れ。\\c",
-  "en": "",
+  "en": "[Sui] Eek!\\c[Soldier] Hey, you there! What are you lot doing in here!?\\c[Sui] W-We're florists. We came to lay some flowers...\\c[Soldier] The field's been shut off... Was that your doing!?\\c[Sui] N-No, sir.\\c[Soldier] A suspicious bunch if I ever saw one. Come with me!\\c[Sui] (Now that we've come this far, I can't talk my way out of it...)\\c[Lalaila] <Sui-sama... We have no choice but to break through.>\\c[Sui] <I know... We'll knock down the soldier in front of us and run for it.>\\c[Titi] <I ain't no good at anything athletic...>\\c[Lalaila] <Then you will be caught and tortured.>\\c[Titi] <I'd be plumb delighted to ruuun!>\\c[Another Soldier] We've caught the intruder!\\c[Soldier] What, really?\\c[Lalaila] ...!?\\n[Sui] (Tatsuta...!?)\\c[Another Soldier] Lilean-sama caught him, just like that!\\c[Soldier] Ha, she comes through when it counts... That's Lilean-sama for you.\\c[Another Soldier] Captain's orders: the \\b1\\i31\\b0 is to be left with Lilean-sama, just to be safe.\\c[Soldier] Right, got it. That thing set in the lion panel in the back, eh... All right, I'll let you lot off.\\c[Soldier] But don't go hanging around here forever. Lay your flowers and go straight home.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1230,9 +1230,9 @@
    5796
   ],
   "jp": "【ラーライラ】スィーさま‥‥。\\c【スィー】タツタ、捕まってしまったようね。\\c【ラーライラ】私‥‥スィーさま、私。\\c【スィー】落ちつきなさい。兵士は「捕まった」と言ったわ。殺されたわけじゃない。\\c【ティティ】けど、なして殺さんでおくっちゃろうか。\\c【スィー】確かにそうね‥‥。\\c【ティティ】虎牢関に侵入して暴れようたら、そく殺されようても文句は言えんところですけん。\\c【スィー】殺さずに捕まえる理由がある、ということね。\\c【ラーライラ】リリーヌが来ているということは、視察ではありえません。\\c【ティティ】タツタは、今度は敵に、おとりとして使われようとですか。\\c【スィー】私たちがここにいるというの、多分わかってるんだわ。\\c【ティティ】おびきよせる、ちゅうわけですか。\\c【スィー】そうね‥‥そういうこと。\\c【ラーライラ】いかがなさいますか。\\c【スィー】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Lalaila] Sui-sama...\\c[Sui] It looks like they've caught Tatsuta.\\c[Lalaila] I... Sui-sama, I...\\c[Sui] Calm down. The soldier said \"caught\". That doesn't mean they've killed him.\\c[Titi] But why'd they go and leave him alive, I wonder?\\c[Sui] That's a good question...\\c[Titi] If you sneak into Tiger Gate and raise a ruckus, you can't rightly complain if they kill you on the spot.\\c[Sui] So they have some reason to catch him and not kill him.\\c[Lalaila] If Lilean is here, this cannot be a mere inspection.\\c[Titi] So now it's the enemy's turn to use Tatsuta as a decoy?\\c[Sui] They probably know that we're in here.\\c[Titi] So they're lurin' us in, is what you're sayin'.\\c[Sui] Yes... That's exactly it.\\c[Lalaila] What shall we do?\\c[Sui] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1243,9 +1243,9 @@
    5852
   ],
   "jp": "【スィー】この先には行かない方が、いいような気がする‥‥。\\c【ラーライラ】私も危険だと思います。\\c",
-  "en": "",
+  "en": "[Sui] I have a feeling we'd better not go any farther...\\c[Lalaila] I think it is dangerous, too.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1256,9 +1256,9 @@
    5910
   ],
   "jp": "【ティティ】なんですかね、こげな‥‥。\\c【スィー】ティティ、だめ！\\c【ティティ】ビクッ。急に大きな声を出さんといて下さいよう。\\c【スィー】この先には行かない方が、いいような気がする。\\c【ティティ】‥‥？\\c【ラーライラ】私もスィーさまの意見に賛成です。この先は妙です。\\c【ティティ】この、光ってるフィールドみたく見えようもんが‥‥。\\c",
-  "en": "",
+  "en": "[Titi] Now what in the world is this here...\\c[Sui] Titi, don't!\\c[Titi] Yipe! Don't go shoutin' all of a sudden like that!\\c[Sui] I have a feeling we'd better not go any farther.\\c[Titi] ...?\\c[Lalaila] I agree with Sui-sama. Something is strange up ahead.\\c[Titi] You mean this thing that looks like a glowin' field...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

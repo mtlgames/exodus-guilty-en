@@ -421,9 +421,9 @@
    2898
   ],
   "jp": "アーレスは\\b1\\i3\\b0を、彫像にかけた。\\c",
-  "en": "",
+  "en": "Ales hung the \\b1\\i3\\b0 on the statue.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -434,9 +434,9 @@
    2910
   ],
   "jp": "\\b1\\i3\\b0が失くなりました。\\c",
-  "en": "",
+  "en": "The \\b1\\i3\\b0 is gone.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

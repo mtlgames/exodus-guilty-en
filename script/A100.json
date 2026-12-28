@@ -429,9 +429,9 @@
    2938
   ],
   "jp": "【フレア】‥‥仕方なかったんだ。母なる心の勅命だった。\\c【ウィンディ】後悔はしていないわ。私は今でも同じ命令がくだれば、同じことをするつもりよ。\\c",
-  "en": "",
+  "en": "[Flare] ...I had no choice. It was a direct command from the Mother Heart.\\c[Windy] I have no regrets. If the same order were given to me now, I would do the same thing again.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
    3066
   ],
   "jp": "【男】よく出会う‥‥これも神のおぼしめしというわけか。\\c【男】若ぇの、よく見ろこの惨状を‥‥。\\c【男】プレン・アークにふりかかったわざわいは、さらに近隣をも巻き込んでいくだろう‥‥。\\c【男】悲しいことだがな‥‥これも神の意志らしい。\\c【男】さてと‥‥早く、マーサに会って話をしたいものだが‥‥。\\c【男】おまえ、マーサという名前に心当たりは‥‥あるわけねぇよな。\\c",
-  "en": "",
+  "en": "[Man] We keep on meetin'... Must be God's own plan, eh?\\c[Man] Take a good look, lad. Look at all this ruin...\\c[Man] The calamity that came down on Plen Arc's gonna drag in the villages all around it, too...\\c[Man] It's a sad thing... but I'm told that's God's will as well.\\c[Man] Well, now... I'd like to hurry up and have a talk with Masa...\\c[Man] Say, does the name Masa mean anythin' to ya...? Nah, course it don't.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -455,9 +455,9 @@
    3074
   ],
   "jp": "【男】また会えたらいいな‥‥おめぇはなぜか気になる。\\c",
-  "en": "",
+  "en": "[Man] Hope we meet again... There's somethin' about ya, and I can't put my finger on it.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -468,9 +468,9 @@
    3178
   ],
   "jp": "【アーレス】‥‥女の子はいない、か。\\c【アーレス】話を聞きたかったが‥‥‥‥。\\c【アーレス】プレン・アークが全滅ということは‥‥ウィルという女性も‥‥。\\c【アーレス】いや、あの子がウィルという可能性もあるはずだ。\\c【アーレス】マーサのためにも、おれはあきらめない。\\c【アーレス】プレン・アークの外に‥‥行ってみるか？\\c",
-  "en": "",
+  "en": "[Ales] ...No sign of the girl, huh?\\c[Ales] I wanted to hear what she had to say...\\c[Ales] If all of Plen Arc was wiped out... then that woman, Will, must be...\\c[Ales] No. There's still a chance that girl is Will.\\c[Ales] I'm not giving up. For Masa's sake.\\c[Ales] Maybe I should try... outside Plen Arc?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -481,9 +481,9 @@
    3268
   ],
   "jp": "【アーレス】ダメだな‥‥全滅だ。\\c【アーレス】人っこ１人、いない‥‥。\\c【アーレス】建物はほとんどたおれて‥‥風化してる。\\c【アーレス】石のあちこちが、焼けただれてるみたいだ‥‥。\\c【アーレス】しゃく熱の炎で焼かれ、暴風にみまわれたというところか‥‥。\\c【アーレス】これが、神のやることなのか‥‥このざんこくな仕打ちが。\\c【アーレス】これでは、ウィルという女性を探すことなんて‥‥不可能だ。\\c",
-  "en": "",
+  "en": "[Ales] It's no good... They're all gone.\\c[Ales] There's not a single soul here...\\c[Ales] Most of the buildings have fallen... and worn away.\\c[Ales] The stones look scorched all over...\\c[Ales] Burned by a white-hot fire, then hit by a violent windstorm. That must be it...\\c[Ales] Is this what God does...? Something this cruel?\\c[Ales] Finding that woman, Will, in all this... It's impossible.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -494,9 +494,9 @@
    3276
   ],
   "jp": "コトッ‥‥。\\n【アーレス】‥‥誰だ！？\\c",
-  "en": "",
+  "en": "Clunk...\\n[Ales] ...Who's there!?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -507,9 +507,9 @@
    3288
   ],
   "jp": "【アーレス】き、君は‥‥？\\c",
-  "en": "",
+  "en": "[Ales] Wh-Who are you...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -520,9 +520,9 @@
    3296
   ],
   "jp": "【アーレス】あ、待ってくれ！\\c【アーレス】たった１人の生き残りみたいだ‥‥会って話をしたい。\\c",
-  "en": "",
+  "en": "[Ales] Ah, wait!\\c[Ales] She seems to be the one and only survivor... I want to find her and talk to her.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

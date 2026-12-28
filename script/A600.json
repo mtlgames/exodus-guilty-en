@@ -429,9 +429,9 @@
    2910
   ],
   "jp": "【アーレス】（鏡が割られてる‥‥フレアの部屋かもしれない。）\\c【アーレス】（しかもこの‥‥。）\\c【アーレス】‥‥相変わらず、すごい熱気だな。\\c【フレア】これで、も‥‥温度はさげて‥‥る。\\c【アーレス】しゃべるな。\\c【フレア】ベッドに‥‥寝かせて‥‥。\\c【アーレス】ああ。\\c",
-  "en": "",
+  "en": "[Ales] (The mirror's been smashed... This could be Flare's room.)\\c[Ales] (And on top of that...)\\c[Ales] ...It's still incredibly hot in here.\\c[Flare] I did... bring the heat... down...\\c[Ales] Don't talk.\\c[Flare] Lay me... on the bed...\\c[Ales] Right.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
    2934
   ],
   "jp": "【フレア】あぁぁ‥‥生命の源が私にそそぎこまれる‥‥。\\c【アーレス】良かった。もう今にも死んでしまうのではないかと思っていた。\\c【フレア】私もそう思った‥‥恐かった。\\c【アーレス】‥‥‥‥。\\c【フレア】今まで死など恐れたことはなかった‥‥だけど、アーレスと永遠に会えなくなると思ったとき、耐えようもない恐怖がおそってきた。\\c【アーレス】ああ。\\c【フレア】アーレス‥‥私を許してくれるのか。おまえの母親を殺した、この私を。\\c【アーレス】マーサはみずから死を選んだ。それはみずからの死をもって神へ言う何かがあったからだ。\\c【フレア】そう言っていた。マーサは、私を殺してくださいと‥‥そう頼んだのだ。\\c【アーレス】マーサならそう言う。\\c【フレア】私はウィルにも、禁呪をほどこした‥‥もうアーレスはウィルに会うことはできない。\\c【アーレス】ウィルは、フレアを憎むなと言った。おまえを愛することは、ウィルの遺言にしたがうことだ。\\c【フレア】だけど私は、アーレスの大切なものをうばったのだ‥‥どのようなつぐないもできぬ。\\c【アーレス】今、おれが一番大切な人は、目の前にいる。\\c【フレア】アーレス‥‥\\sあっ。\\c",
-  "en": "",
+  "en": "[Flare] Ahh... The source of life is flowing into me...\\c[Ales] Good. I thought you were going to die any minute.\\c[Flare] So did I... I was scared.\\c[Ales] ...\\c[Flare] I have never been afraid of death before... But when I thought I would never see you again, Ales, I felt a terror I could not bear.\\c[Ales] Yeah.\\c[Flare] Ales... Do you forgive me? I killed your mother.\\c[Ales] Masa chose her own death. There was something she wanted to say to God by dying.\\c[Flare] That is what she told me. \"Please kill me\"... Masa asked me to do it.\\c[Ales] That sounds like Masa.\\c[Flare] I cast the forbidden spell on Will, too... You can never see her again, Ales.\\c[Ales] Will told me not to hate you, Flare. Loving you is keeping to Will's last wish.\\c[Flare] But I took away what was precious to you, Ales... Nothing I do can ever make up for it.\\c[Ales] The person most precious to me now is right in front of me.\\c[Flare] Ales...\\s Ah.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -455,9 +455,9 @@
    2962
   ],
   "jp": "【アーレス】フレア、おまえはおれを助けてくれた。\\c【フレア】身体が勝手に動いていたんだ‥‥。\\c【アーレス】それでいいんだ。\\c【フレア】うん‥‥。\\c【アーレス】おれは神のもとへ行く‥‥。\\c【フレア】やめて‥‥。\\c【アーレス】なぜとめる。\\c【フレア】それは‥‥私がアーレスを‥‥。\\c【アーレス】フレア、だからこそいま、おまえといるこの瞬間を、強く心にきざみつけておきたいんだ。\\c【フレア】あ、アーレス‥‥。\\c【アーレス】そしておれは、必ずおまえのもとに戻ってくる。必ずだ。夫として約束しよう。\\c【フレア】うん‥‥アーレス、これを。\\c",
-  "en": "",
+  "en": "[Ales] Flare, you saved me.\\c[Flare] My body moved on its own...\\c[Ales] That's all it needs to be.\\c[Flare] Yes...\\c[Ales] I'm going to God...\\c[Flare] Don't...\\c[Ales] Why stop me?\\c[Flare] Because... Ales, I...\\c[Ales] Flare, that's exactly why I want to carve this moment with you deep into my heart.\\c[Flare] A-Ales...\\c[Ales] And I'll come back to you. No matter what. I promise you that, as your husband.\\c[Flare] Yes... Ales, take this.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -468,9 +468,9 @@
    2974
   ],
   "jp": "【アーレス】指輪、か‥‥。\\c【フレア】炎のエレメントがやどっている。今のアーレスには必要なものだ。\\c【アーレス】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Ales] A ring...\\c[Flare] The element of fire dwells in it. You need it now, Ales.\\c[Ales] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -481,9 +481,9 @@
    2990
   ],
   "jp": "アーレスは「\\b1\\i4\\b0」を手に入れた。\\w60\\s\\h",
-  "en": "",
+  "en": "Ales obtained the \\b1\\i4\\b0.\\w60\\s\\h",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -494,9 +494,9 @@
    3002
   ],
   "jp": "【フレア】いま、このとき、この瞬間を深く心にきざみつけて。\\c【アーレス】ああ。\\c【フレア】私を‥‥全身で感じてほしい‥‥。\\c【アーレス】フレア‥‥。\\c",
-  "en": "",
+  "en": "[Flare] Carve this time, this very moment, deep into your heart.\\c[Ales] I will.\\c[Flare] I want you to feel me... with your whole being...\\c[Ales] Flare...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

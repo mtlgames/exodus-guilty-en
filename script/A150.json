@@ -434,9 +434,9 @@
    2930
   ],
   "jp": "【ウィンディ】ここで、アーレスとアクアが出会ったと聞いたけど。\\c【アーレス】ああ。彼女が急流に身を投げるように見えたのでね。助けに入って、逆に助けられた。\\c【ウィンディ】なぜ、そんなことをしたの。\\c【アーレス】考えるより先に、行動に出ることがある。おれはそれにしたがうときが多い。\\c【ウィンディ】‥‥野性的な男ね。\\c",
-  "en": "",
+  "en": "[Windy] I am told this is where you and Aqua first met, Ales.\\c[Ales] Yeah. It looked to me like she was throwing herself into the rapids. I went in to save her, and she saved me instead.\\c[Windy] Why did you do such a thing?\\c[Ales] Sometimes I act before I think. More often than not, I go along with it.\\c[Windy] ...What a wild man you are.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -447,9 +447,9 @@
    3022
   ],
   "jp": "【クエイク】だぁぁぁぁぁぁっ！！\\c【クエイク】\\i7は、わたさねぇったら、わたさねぇんだ。\\c【クエイク】ったく、どうどうめぐりで、もう少し悩みやがれ。\\c",
-  "en": "",
+  "en": "[Quake] Gaaaaaaah!!\\c[Quake] I ain't givin' ya the \\i7! I said I ain't, and I ain't!\\c[Quake] Sheesh. Keep goin' in circles and sweat over it a while longer!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -460,9 +460,9 @@
    3106
   ],
   "jp": "【アーレス】川の流れは、静かだ‥‥。\\c",
-  "en": "",
+  "en": "[Ales] The river's calm...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -473,9 +473,9 @@
    3144
   ],
   "jp": "【アーレス】あれ‥‥川の流れが、静かだ。\\c【アーレス】川底が見えてる‥‥これだったら、向こう岸へわたれそうだ。\\c",
-  "en": "",
+  "en": "[Ales] Huh... The river's calm.\\c[Ales] I can see the bottom... Looks like I could cross to the other side now.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -486,9 +486,9 @@
    3218
   ],
   "jp": "【アーレス】相変わらず、流れがすごい‥‥とてもわたっていけない。\\c【アーレス】なぜ、あの女の子は大丈夫だったんだろうか‥‥？\\c",
-  "en": "",
+  "en": "[Ales] The current's as fierce as ever... There's no way I can get across.\\c[Ales] So why wasn't that girl swept away...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -499,9 +499,9 @@
    3246
   ],
   "jp": "【アーレス】ん‥‥。\\c【アーレス】これは‥‥川に流れていたというツボだ。\\c【アーレス】ツボか‥‥何かの役に立つかもしれない。\\c",
-  "en": "",
+  "en": "[Ales] Hm...?\\c[Ales] This is... the pot that was floating down the river.\\c[Ales] A pot, huh...? It might come in handy for something.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -513,9 +513,9 @@
    3844
   ],
   "jp": "アーレスは「\\b1\\i12\\b0」を手に入れた。\\w60\\s\\h",
-  "en": "",
+  "en": "Ales obtained the \\b1\\i12\\b0.\\w60\\s\\h",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -526,9 +526,9 @@
    3380
   ],
   "jp": "【アーレス】さっきの人はもう‥‥\\sん？\\c【アーレス】なんだ‥‥何をやってる。\\c",
-  "en": "",
+  "en": "[Ales] That person from before is already...\\s Hm?\\c[Ales] What's going on...? What's she doing?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -539,9 +539,9 @@
    3400
   ],
   "jp": "【アーレス】女の子が、川に‥‥た、立ってる！？\\c【アーレス】いったいなにを‥‥\\sあっ！！\\c",
-  "en": "",
+  "en": "[Ales] There's a girl in the river... She's st-standing in it!?\\c[Ales] What in the world is she...\\s Ah!!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -552,9 +552,9 @@
    3418
   ],
   "jp": "【アーレス】決壊‥‥！？\\c【アーレス】おい！　逃げるんだっ！！\\c【アーレス】‥‥くそっ、聞こえてないぞ。\\c",
-  "en": "",
+  "en": "[Ales] The water's broken through...!?\\c[Ales] Hey! Get out of there!!\\c[Ales] ...Damn it, she can't hear me.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -565,9 +565,9 @@
    3426
   ],
   "jp": "【アーレス】おい！　バカなまねはやめろ！！\\c【アーレス】早く逃げるんだ！　そのままだと死ぬぞ！！\\c【アーレス】ダメだ‥‥まにあわん！！\\c",
-  "en": "",
+  "en": "[Ales] Hey! Don't be stupid!!\\c[Ales] Get out of there, now! You'll die if you stay there!!\\c[Ales] It's no good... I won't make it in time!!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -578,9 +578,9 @@
    3482
   ],
   "jp": "【声】なんとも‥‥おどろいた男じゃの。\\c【声】身をていして‥‥死ににくるとは。\\c【アーレス】（ん‥‥。）\\c【アーレス】（なんだ‥‥誰の声だ‥‥。）\\c【声】いつまで寝ておる。おぬしは五体満足、無病息災じゃ。\\c【アーレス】（誰だ‥‥？）\\c",
-  "en": "",
+  "en": "[Voice] Well, now... What an astonishing man.\\c[Voice] To throw himself in... just to come and die.\\c[Ales] (Ngh...)\\c[Ales] (What...? Whose voice is that...?)\\c[Voice] How long do you mean to sleep, eh? You're all in one piece, and fit as a fiddle.\\c[Ales] (Who is it...?)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -591,9 +591,9 @@
    3502
   ],
   "jp": "【女の子】まったく‥‥勇気と無謀をはき違えるでないぞ、おぬし。\\c【アーレス】君は‥‥確か、自殺しようとしていた子か。\\c【女の子】誰が自殺じゃ。まったくもっておろかな男よ。\\c【アーレス】‥‥どうして、助かった？\\c【女の子】わしは泳ぎが得意なのでな。無謀なおぬしをつれ、こうして岸まではい上がってきたのじゃ。\\c【アーレス】無謀は君の方だ。いったい何をやっていたんだ、あんな場所で。\\c【女の子】よけいなお世話じゃ。おぬしを助けるのに一苦労したのだぞ。\\c【アーレス】‥‥おれは、君に助けられたのか。\\c【女の子】そうじゃ。山へ救助にいって、二重遭難するようなものよ。\\c【アーレス】だが結果的に、おれも君も生きてる。\\c【女の子】おろか者。結果のみを見ていたら、長生きできぬぞ。\\c【アーレス】君みたいな小さな子に、説教されるとはな。\\c【女の子】不満か？\\c【アーレス】いや、そのとおりだ。おれは時々無謀なことをするらしい。わかってる。\\c【女の子】自己分析ができているだけ、他のおろか者よりはマシなようじゃな。\\c【アーレス】あまり女のひざまくらというのに、なれてなくてね。そろそろ‥‥\\sうっ。\\c【女の子】まだ、ダメじゃ。もうしばらく、横になっておれ。\\c【アーレス】さっきから、おかしな言葉づかいだ、君は。\\c【女の子】気に入らぬか？\\c【アーレス】いや。なぜか、耳に心地いい。\\c【女の子】フフフ‥‥おかしなヤツじゃな。おぬしなぜ、あんな危険なまねを？\\c【アーレス】押し寄せる水に向かって、平然と立ってる君ほどじゃない。\\c【女の子】自分が死ぬとは思わなかったか。\\c【アーレス】思うよりも先に、身体が動いていた。\\c【女の子】ほう、思うよりも、先に。\\c【アーレス】このあいだも、いやなヤツの前で剣を抜こうとした。おかげで殺されかけた。\\c【女の子】世には面白い男がおるものじゃ。\\c【アーレス】‥‥なぜ、こんなことを君に話してるんだろうな、おれは。\\c【女の子】年の功というものじゃな。\\c【アーレス】おれよりも、ぜんぜん年下じゃないか‥‥名は？\\c【女の子】おろか者。名をたずねるときは、まず自分からじゃ。\\c【アーレス】‥‥すまん。おれは‥‥。\\c【女の子】アーレスじゃな。\\c【アーレス】‥‥？\\c【女の子】知っておる。大地の剣士アーレスといえば、ウルやプレンで名をはせておる。\\c【アーレス】君みたいな小さな子にも知られて光栄だ。今度は君の番だな。\\c【女の子】フフ‥‥もう、動けるのではないか？\\c【アーレス】え‥‥？　ああ、そういえば。\\c【女の子】まだ、わしのヒザの上がよいか？\\c【アーレス】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Girl] Goodness me... Don't you go mistaking recklessness for courage, my boy.\\c[Ales] You're... the kid who was trying to drown herself, right?\\c[Girl] Who was drowning, eh? What a perfectly foolish man.\\c[Ales] ...How come I'm alive?\\c[Girl] I happen to be a good swimmer. I took your reckless self in tow and climbed up here onto the bank.\\c[Ales] You're the reckless one. What were you doing out there, anyway?\\c[Girl] That's none of your business. Saving you was hard work, I'll have you know.\\c[Ales] ...You saved me?\\c[Girl] I did. You're like a man who climbs a mountain to rescue someone and ends up needing rescue himself.\\c[Ales] But as a result, you and I are both alive.\\c[Girl] You fool. Look at nothing but results, and you won't live long.\\c[Ales] Never thought I'd get a lecture from a little kid like you.\\c[Girl] Any complaints?\\c[Ales] No. You're right. I can be reckless sometimes. I know that.\\c[Girl] Well, you know yourself, at least. That puts you a cut above the other fools.\\c[Ales] I'm not used to having someone nurse me like this. I should get...\\s Urgh.\\c[Girl] Not yet. You lie there a little longer.\\c[Ales] You've been talking in a funny way this whole time.\\c[Girl] Don't you like it?\\c[Ales] No, it's fine. It's easy on the ears, somehow.\\c[Girl] Heh heh heh... What a funny fellow. Why did you do something so dangerous, my boy?\\c[Ales] Not as dangerous as standing there, perfectly calm, with all that water rushing at you.\\c[Girl] Didn't it occur to you that you might die?\\c[Ales] My body moved before I could think.\\c[Girl] Oho, before you could think.\\c[Ales] The other day, too, I went to draw my sword on someone I can't stand. It almost got me killed.\\c[Girl] The world does have some amusing men in it.\\c[Ales] ...I wonder why I'm telling you all this.\\c[Girl] That's the wisdom of age for you.\\c[Ales] You're a lot younger than I am... What's your name?\\c[Girl] You fool. When you ask someone's name, you give your own first.\\c[Ales] ...Sorry. I'm...\\c[Girl] Ales, isn't it?\\c[Ales] ...?\\c[Girl] I know who you are. Ales, the Swordsman of the Earth, is quite a famous name in Ul and Plen.\\c[Ales] I'm honored that even a little kid like you has heard of me. Now it's your turn.\\c[Girl] Heh heh... Can't you move by now?\\c[Ales] Huh...? Oh. Now that you mention it.\\c[Girl] Or does that head of yours still need its pillow, eh?\\c[Ales] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -604,9 +604,9 @@
    3530
   ],
   "jp": "【女の子】ほおを赤らめて‥‥意外にウブじゃの。\\c【アーレス】なれてないだけだ。マーサのヒザ以外、頭をのせたことがない。\\c【女の子】恋人か。\\c【アーレス】母親だ。もうすぐ死ぬ。\\c【女の子】‥‥これは、おぬしのか？\\c",
-  "en": "",
+  "en": "[Girl] Your face has gone all red... You're shyer than you look.\\c[Ales] I'm just not used to it. Nobody but Masa has ever looked after me.\\c[Girl] Your sweetheart?\\c[Ales] My mother. She doesn't have long to live.\\c[Girl] ...Is this yours?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -617,9 +617,9 @@
    3544
   ],
   "jp": "【アーレス】これは‥‥。\\c【女の子】流れが強いと、妙なものが流れてくる。\\c【アーレス】‥‥‥‥。\\c【アーレス】（そういえば、向こう岸で誰かが‥‥。）\\c【アーレス】（何かが流れたから、拾っておいてくれとか、なんとか‥‥。）\\c",
-  "en": "",
+  "en": "[Ales] That's...\\c[Girl] When the current is strong, odd things come floating down.\\c[Ales] ...\\c[Ales] (Come to think of it, someone on the other side...)\\c[Ales] (...was saying something about something getting washed away, and to pick it up for them...)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -630,9 +630,9 @@
    3570
   ],
   "jp": "【アーレス】‥‥もう人はいないみたいだ。\\c【アーレス】何かを頼んでいたようだったが‥‥。\\c",
-  "en": "",
+  "en": "[Ales] ...Looks like there's nobody there anymore.\\c[Ales] They seemed to be asking me for something...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -643,9 +643,9 @@
    3612
   ],
   "jp": "【向こう岸の人】おーーーい‥‥！\\c【向こう岸の人】聞こえるかぁぁぁーーっ！\\c【アーレス】ん‥‥？　向こう岸に、誰かいるぞ。\\c【アーレス】なにか、叫んでいるようだが‥‥。\\c【向こう岸の人】そっちに‥‥が流れて‥‥。\\c【アーレス】‥‥聞こえない。川の音が大きすぎるんだ。\\c【向こう岸の人】頼むから‥‥拾っておいて‥‥‥‥。\\c【向こう岸の人】‥‥！　‥‥‥‥！！\\c【アーレス】よく聞き取れない‥‥何かを頼んでるようだったが。\\c",
-  "en": "",
+  "en": "[Person Across the River] Heeeeey...!\\c[Person Across the River] Can you heeeear meee!?\\c[Ales] Hm...? There's someone on the other side.\\c[Ales] They're shouting something, but...\\c[Person Across the River] My... got washed... your way...\\c[Ales] ...I can't hear. The river's too loud.\\c[Person Across the River] Please... pick it up... for me...\\c[Person Across the River] ...! ...!!\\c[Ales] I can't make it out... Sounded like they were asking me for something.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -656,9 +656,9 @@
    3652
   ],
   "jp": "【アーレス】流れがはげしい‥‥とても先には進めない。\\c",
-  "en": "",
+  "en": "[Ales] The current's too strong... There's no way I can go any farther.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -669,9 +669,9 @@
    3684
   ],
   "jp": "【アーレス】急流だな‥‥とても向こう岸にわたれそうもない。\\c【アーレス】なるほど‥‥こいつが水の神官の、結界ってやつか。\\c",
-  "en": "",
+  "en": "[Ales] What a torrent... There's no way I can get to the other side.\\c[Ales] I see... So this is the water priest's barrier.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -682,9 +682,9 @@
    3726
   ],
   "jp": "おれのではないから、いらない",
-  "en": "",
+  "en": "It's not mine. I don't need it.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -695,9 +695,9 @@
    3734
   ],
   "jp": "いちおうもらっておく",
-  "en": "",
+  "en": "I'll take it, just in case.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -708,9 +708,9 @@
    3762
   ],
   "jp": "【アーレス】おれのではないから、いらない。\\c【女の子】そうか‥‥それでは、そのへんに捨ておくか。\\c",
-  "en": "",
+  "en": "[Ales] It's not mine. I don't need it.\\c[Girl] I see... Then I'll just toss it down over there.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -722,9 +722,9 @@
    3866
   ],
   "jp": "【アーレス】あ‥‥そういえば君とは、プレン・アークで。\\c【女の子】わしは、アクアじゃ。いちおう礼を言っておく。\\c【アーレス】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Ales] Ah... Now I remember. I saw you in Plen Arc.\\c[Girl] I am Aqua. You have my thanks, for what it's worth.\\c[Ales] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -736,9 +736,9 @@
    3874
   ],
   "jp": "【アクア】また会おうぞ、若き剣士よ。\\c",
-  "en": "",
+  "en": "[Aqua] We shall meet again, young swordsman.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -750,9 +750,9 @@
    3882
   ],
   "jp": "【アーレス】‥‥行ってしまった。\\c【アーレス】彼女はウィルではなかった‥‥。\\c【アーレス】ということは、やはりウィルは‥‥。\\c【アーレス】どうすればいいのだ、これから。\\c",
-  "en": "",
+  "en": "[Ales] ...She's gone.\\c[Ales] So she wasn't Will...\\c[Ales] Then Will really must be...\\c[Ales] What am I supposed to do now?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -763,9 +763,9 @@
    3828
   ],
   "jp": "【アーレス】いちおうもらっておく。\\c【女の子】そうか‥‥それではわたしておくぞ。\\c",
-  "en": "",
+  "en": "[Ales] I'll take it, just in case.\\c[Girl] I see... Then here you are.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

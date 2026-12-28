@@ -429,9 +429,9 @@
    2940
   ],
   "jp": "【アーレス】この川は少し流れがはやい。あしもとに‥‥。\\c【フレア】あっ‥‥。\\c",
-  "en": "",
+  "en": "[Ales] The current's a little fast in this stream. Watch your...\\c[Flare] Ah...!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
    2948
   ],
   "jp": "【アーレス】大丈夫か‥‥。\\c",
-  "en": "",
+  "en": "[Ales] Are you all right...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -455,9 +455,9 @@
    2964
   ],
   "jp": "【アーレス】さ、手を。\\c【フレア】ありがとう、アーレス。\\c",
-  "en": "",
+  "en": "[Ales] Here, give me your hand.\\c[Flare] Thank you, Ales.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -468,9 +468,9 @@
    2978
   ],
   "jp": "【ウィンディ】（アーレスは育て親を殺されたわ‥‥。）\\c【ウィンディ】（だけど育て親を殺した女に、手をさしのべている‥‥。）\\c【ウィンディ】（なぜ‥‥？）\\c【ウィンディ】（フレアに差し出すのは手ではなく、剣のはず‥‥。）\\c【ウィンディ】（何かが、狂っている‥‥。）\\c【ウィンディ】（母なる心の、何かが‥‥？）\\c【ウィンディ】（アーレスは、母なる心と、何を話そうとしているのか‥‥。）\\c【ウィンディ】（わからない。私には‥‥‥‥。）\\c",
-  "en": "",
+  "en": "[Windy] (Ales had the woman who raised him taken from him...)\\c[Windy] (And yet he holds out his hand to the very woman who killed her...)\\c[Windy] (Why...?)\\c[Windy] (It should not be his hand he holds out to Flare. It should be his sword...)\\c[Windy] (Something has gone wrong...)\\c[Windy] (Something in the Mother Heart...?)\\c[Windy] (What does Ales mean to say to the Mother Heart...?)\\c[Windy] (I do not know. It is beyond me...)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -481,9 +481,9 @@
    3056
   ],
   "jp": "【女性】アーレス‥‥ディーから聞いたわ。\\c【女性】神官を次々と仲間にしているんですってね‥‥。\\c【女性】あなたなら‥‥私たちを救うことができるかもしれない。\\c【女性】わたしたちを、平和な地へみちびいておくれ。\\c【女性】マーサもきっと、それを望んでいるはずさ‥‥。\\c【女性】私はシー・アークで、この子と一緒に暮らすことにするよ‥‥。\\c【女性】この子を元気いっぱいに育て上げるのが、私の使命なんだからね‥‥。\\c【女性】アーレス、あなたはあなたのできることをおやり。\\c",
-  "en": "",
+  "en": "[Woman] Ales... Di told me all about it.\\c[Woman] I hear you've been winning over the priests, one after another...\\c[Woman] Maybe you... Maybe you really can save us.\\c[Woman] Please, lead us to a land of peace.\\c[Woman] I'm sure that's what Masa wants, too...\\c[Woman] I'm going to live in Sea Arc, together with this little one...\\c[Woman] Raising this child to be healthy and full of life, that's my mission...\\c[Woman] Ales, you go and do what only you can do.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -494,9 +494,9 @@
    3140
   ],
   "jp": "【アーレス】ここか‥‥アクアが言っていた小川というのは。\\c【アーレス】ここをこえれば、シー・アークはまもなくという話だが‥‥。\\c",
-  "en": "",
+  "en": "[Ales] So this is it... The stream Aqua told me about.\\c[Ales] She said Sea Arc isn't far once I'm across...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

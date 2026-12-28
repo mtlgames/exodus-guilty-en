@@ -1191,9 +1191,9 @@
    5682
   ],
   "jp": "【ラーライラ】涙、流してる‥‥。\\c【ラーライラ】ネーネが死んだときでさえ、流れなかった涙‥‥。\\c【ラーライラ】私‥‥悲しんでる。\\c【ラーライラ】言えなかったの‥‥。\\c【ラーライラ】タツタのすべてを受け入れようと思った、あのときでさえ‥‥。\\c【ラーライラ】なぜ‥‥？\\c",
-  "en": "",
+  "en": "[Lalaila] I am crying...\\c[Lalaila] Even when Nene died, I shed no tears...\\c[Lalaila] I am... grieving.\\c[Lalaila] I could not say it...\\c[Lalaila] Not even then, when I had made up my mind to accept everything about Tatsuta...\\c[Lalaila] Why...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1204,9 +1204,9 @@
    5690
   ],
   "jp": "【ラーライラ】タツタが死んだのは、私のせいだわ‥‥。\\c【ラーライラ】私がタツタを殺した‥‥。\\c【ラーライラ】愛してると言えなかった‥‥。\\c【ラーライラ】私と一緒にいてと、言えなかった‥‥。\\c",
-  "en": "",
+  "en": "[Lalaila] It is my fault that Tatsuta died...\\c[Lalaila] I killed Tatsuta...\\c[Lalaila] I could not tell him that I love him...\\c[Lalaila] I could not tell him to stay with me...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1217,9 +1217,9 @@
    5698
   ],
   "jp": "【ラーライラ】言わなかったの！\\c",
-  "en": "",
+  "en": "[Lalaila] I did not say it!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1230,9 +1230,9 @@
    5732
   ],
   "jp": "【スィー】ライリーのせいじゃないわ。\\c【ラーライラ】スィーさまが、いまここで死ねと言えば、私は死にます。\\c【スィー】こらっ。\\c【ラーライラ】スィーさま‥‥。\\c【スィー】リリィは、何かの意志の語りべにすぎなかった‥‥私はそう思えるの。\\c【ラーライラ】何かの‥‥意志？\\c【スィー】リリィが口にした\\b1母なる心\\b0‥‥。\\c【ラーライラ】ザールを破壊した悪魔‥‥リリィは、その呪縛にとらえられていたというのですか。\\c【スィー】そしてタツタは、その意志にひかれた。きっと。\\c【ラーライラ】スィーさま‥‥私‥‥‥‥。\\c【スィー】ライリーって、タマネギむいてるときくらいだもの。泣くの。\\c【ラーライラ】‥‥‥‥。\\c【スィー】いいのよ。\\c【ラーライラ】スィーさま！\\c",
-  "en": "",
+  "en": "[Sui] It's not your fault, Laily.\\c[Lalaila] If you told me to die here and now, Sui-sama, I would die.\\c[Sui] Hey, stop that.\\c[Lalaila] Sui-sama...\\c[Sui] Lily was only the storyteller for some other will... That's how it seems to me.\\c[Lalaila] Some other... will?\\c[Sui] The \\b1Mother Heart\\b0 that Lily spoke of...\\c[Lalaila] The devil that destroyed Saar... Are you saying Lily was caught in its spell?\\c[Sui] And Tatsuta was drawn to that will. I'm sure of it.\\c[Lalaila] Sui-sama... I...\\c[Sui] The only time you ever cry, Laily, is when you're peeling onions.\\c[Lalaila] ...\\c[Sui] It's all right.\\c[Lalaila] Sui-sama!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1243,9 +1243,9 @@
    5756
   ],
   "jp": "【スィー】ゆっくりと、たっぷりと、泣きなさい‥‥。\\c【スィー】ライリー‥‥少しつかれていたものね。\\c【スィー】出会いの数だけ別れもあるの。\\c【スィー】わかっているけれど‥‥別れの時はつらいものね。\\c【スィー】いつかは別れるとわかっている。一生、一緒にいることはできない。\\c【スィー】最後に人は、必ず１人になるの‥‥さびしくても。\\c【スィー】リリィは、それがイヤだったのね‥‥。\\c【スィー】誰もがリリィになる。ライリーだって‥‥私だって‥‥。\\c【スィー】\\b1母なる心\\b0‥‥ザールをほろぼした悪魔。\\c【スィー】ザザンの目的も、ひょっとしたら‥‥‥‥。\\c【スィー】少し考えなくちゃならないわ‥‥。\\c【スィー】ゆっくりと‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Sui] Take your time, and cry as much as you need to...\\c[Sui] Laily... You've been a little tired, haven't you?\\c[Sui] There are as many partings as there are meetings.\\c[Sui] We know that, and still... it hurts when the time comes to part.\\c[Sui] We know that someday we'll have to say goodbye. Nobody can stay together their whole life long.\\c[Sui] In the end, everyone is left alone... no matter how lonely it is.\\c[Sui] Lily couldn't bear that, could she...?\\c[Sui] Anyone could become Lily. Even Laily... Even me...\\c[Sui] The \\b1Mother Heart\\b0... The devil that destroyed Saar.\\c[Sui] What Zazan is after, too, might just be...\\c[Sui] I need to think for a while...\\c[Sui] Slowly... and carefully...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1256,9 +1256,9 @@
    5796
   ],
   "jp": "【スィー】魔法が、とけたのね。\\c【ティティ】今まで見えんかったものが、見えるようになりよう‥‥リリィがそうしとったのかも。\\c",
-  "en": "",
+  "en": "[Sui] The spell is broken.\\c[Titi] Now we can see what we couldn't see before... Maybe it was Lily that made it that way.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1269,9 +1269,9 @@
    5828
   ],
   "jp": "【ティティ】結局、あの女の子は何だったとですか‥‥。\\c【スィー】うん‥‥。\\c【ティティ】やはり、世に言いようところの、ゆうれ‥‥。\\c【スィー】ティティ、もういいわ。\\c【ティティ】はあ。でも科学的には興味深かです。\\c【スィー】‥‥‥‥。\\c【スィー】（誰もがリリィになる。ライリーだって‥‥私だって‥‥。）\\c【スィー】（\\b1母なる心\\b0‥‥ザールをほろぼした悪魔。）\\c【スィー】（そういえば、ネーネが死ぬ間際に言っていなかった‥‥？）\\c【スィー】（旧世界を滅ぼした悪魔を、ザザンは復活させようとしていると‥‥。）\\c【スィー】（私のこの\\i30をうばって‥‥。）\\c【スィー】（知識の扉を開けるという\\i30‥‥知識の扉とはなに？）\\c【スィー】（リリィがこの地にしばられたのは、それに関係することなの‥‥。）\\c【ティティ】‥‥そう思われんとですか、スィーさん。\\c【スィー】え、なに？\\c【ティティ】もう、きいといて下さいよう。つまり、ザールでのことは、ひょっとするとザザンさえも予想せんかったことではなかろうかって。\\c【スィー】ザザンが予想しなかったこと？\\c【ティティ】はい。最初はザザンのしかけようたワナかと思いようたですが、リリィの存在はある存在の確認に役立ったとです。\\c【スィー】というと？\\c【ティティ】つまり、すっごく突拍子もないことかもしれんとですが‥‥。\\c【スィー】言って。\\c【ティティ】ザザンが復活させんとしとる悪魔がおるとして、ですね。\\c【スィー】うん。\\c【ティティ】その悪魔が、フッと意識が戻りようたとき、この世界に何らかの干渉をしてくるかもしれんと。\\c【スィー】それが、ザールの崩壊ということ‥‥。\\c【ティティ】わからんとですが、そげに考えるとつじつまがあうとですよ。リリィという子供は、その想念にとらえられようたのだと。\\c【スィー】むつかしいわね。リリィは、神さまと言ったわ。\\c【ティティ】そのへん疑問はありようとです。旧世界が滅びたんは、神と悪魔が交戦しよったからだと。\\c【スィー】ええ、そう言われているわ。\\c【ティティ】悪魔といいようは、例えばザザンが復活させんとしとる何かだとしといて。\\c【スィー】神はどこにいるのか、ということね。\\c【ティティ】はい。もしかすると‥‥‥‥。\\c【スィー】なに。\\c【ティティ】ええ、またまた突拍子もない仮説で恐縮ではあるとですが。\\c【スィー】言って。\\c【ティティ】神と悪魔といいようも、もともと一つの‥‥。\\c【ラーライラ】もう、やめて下さい。\\c【ティティ】ラーライラさん。\\c【ラーライラ】ごめんなさい‥‥少し、考えたいことがあるんです。\\c【ティティ】んもう、どうしたとですか。ボーっとして。しっかりしとってくださぶぶぶぶぶ。\\c【ティティ】なにするとですか、スィーさん。人の口を引っぱりようて！\\c【スィー】ライリー‥‥もう少し、休みなさいね。\\c【ラーライラ】はい‥‥。\\c",
-  "en": "",
+  "en": "[Titi] So what WAS that little girl, when all's said and done...?\\c[Sui] Hmm...\\c[Titi] I s'pose she was what folks'd call a gho...\\c[Sui] Titi, that's enough.\\c[Titi] Uh, sure. Scientifically, though, it's fascinatin'.\\c[Sui] ...\\c[Sui] (Anyone could become Lily. Even Laily... Even me...)\\c[Sui] (The \\b1Mother Heart\\b0... The devil that destroyed Saar.)\\c[Sui] (Come to think of it, didn't Nene say something just before she died...?)\\c[Sui] (That Zazan is trying to bring back the devil that destroyed the old world...)\\c[Sui] (By taking this \\i30 from me...)\\c[Sui] (The \\i30, which is supposed to open the Door of Knowledge... But what IS the Door of Knowledge?)\\c[Sui] (Lily was bound to this place... Does that have something to do with it...?)\\c[Titi] ...Don't you think so, Sui-san?\\c[Sui] Huh? What?\\c[Titi] Aw, you gotta listen to me! What I'm sayin' is, maybe what happened in Saar was somethin' not even Zazan saw comin'.\\c[Sui] Something Zazan didn't expect?\\c[Titi] Yep. At first I had it down as one of Zazan's traps, but Lily bein' here helped confirm that a certain somethin' exists.\\c[Sui] Meaning?\\c[Titi] Well, this might sound just plain outlandish, but...\\c[Sui] Tell me.\\c[Titi] Let's say there's a devil Zazan's tryin' to bring back to life.\\c[Sui] Okay.\\c[Titi] When that devil comes to for just a second, it might meddle with this world some way or other.\\c[Sui] And that would be the fall of Saar...\\c[Titi] I can't say for sure, but look at it that way, and it all fits. That child Lily got caught up in its thoughts.\\c[Sui] This is hard. But Lily said it was God.\\c[Titi] I've got my doubts 'bout that part. They say the old world was destroyed 'cause God and the devil went to war.\\c[Sui] Yes, that's what they say.\\c[Titi] Now, let's say this \"devil\" is that whatever-it-is Zazan's tryin' to bring back.\\c[Sui] Then where is God? That's the question, isn't it?\\c[Titi] Yep. It just might be...\\c[Sui] What?\\c[Titi] Well, I'm sorry to say it's another one of my outlandish theories.\\c[Sui] Tell me.\\c[Titi] God and the devil, as we call 'em, might've started out as one and the same...\\c[Lalaila] Please stop it.\\c[Titi] Lalaila-san.\\c[Lalaila] I am sorry... There is something I would like to think about.\\c[Titi] Aw, what's got into you? You're a million miles away. Pull yourself togethbbbbbb...\\c[Titi] What're you doin', Sui-san? Stretchin' a body's mouth like that!\\c[Sui] Laily... Get a little more rest, okay?\\c[Lalaila] Yes...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1282,9 +1282,9 @@
    5846
   ],
   "jp": "【ラーライラ】（スィーさま、ありがとうございます。）\\c【ラーライラ】（私、スィーさまのためなら、この命さえ‥‥。）\\c【ラーライラ】（タツタ‥‥いいでしょ。）\\c【ラーライラ】（私はあなたを引き留める愛情がたりなかった‥‥。）\\c【ラーライラ】（その愛情を、すべて、スィーさまのために‥‥。）\\c【ラーライラ】（あの方のために、私は‥‥‥‥。）\\c",
-  "en": "",
+  "en": "[Lalaila] (Thank you, Sui-sama.)\\c[Lalaila] (For your sake, Sui-sama, I would give even my life...)\\c[Lalaila] (Tatsuta... You don't mind, do you?)\\c[Lalaila] (I did not have enough love to keep you here...)\\c[Lalaila] (All of that love, I will give for Sui-sama...)\\c[Lalaila] (For her sake, I will...)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1295,9 +1295,9 @@
    5870
   ],
   "jp": "【タツタ】死ねる、っていうのかい。オイラがリリィにそうしたように。\\c【ラーライラ】ええ、そうよ。\\c【タツタ】うらやましいや。へへ。\\c【ラーライラ】ううん、ちがうの。タツタへの愛情も本当。\\c【タツタ】またまた。\\c【ラーライラ】私は、スィーさまに命を差し上げる。あの方が生きのびて民を幸せにしてくれるから。\\c【タツタ】オイラはリリィと一緒に行くよ。ラーライラは来ないのかい？\\c【ラーライラ】ごめんね。\\c【タツタ】しゃあねぇな。オイラは孤児だが、母親は感じる。ラーライラ以上に。\\c【ラーライラ】母親‥‥？\\c【タツタ】ああ。この世界に大きく横たわる‥‥ラーライラ、母さんが言ってたぜ。\\c【ラーライラ】なんて？\\c【タツタ】自己犠牲は、生命の中でももっとも崇高なものだって。それができるなら、一つだけ願いをかなえるって。\\c【ラーライラ】私の願いは、一つだけ。\\c【タツタ】それはなんだい。\\c【ラーライラ】みんなが仲良く、平和に、子供をはぐくみ、自然をいつくしみ‥‥。\\c【ラーライラ】幸せに暮らせる世界‥‥スィーさまが創られる世界。\\c【タツタ】そっか‥‥じゃ、母さんに言っておくよ。\\c【ラーライラ】うん。タツタ。\\c【タツタ】だけど、厳しい試練を課せられるかもしれねぇぜ。\\c【ラーライラ】スィーさまのためなら‥‥。\\c【タツタ】ちぇっ、やけるぜ。\\c【ラーライラ】ううん、タツタのためにも。\\c【タツタ】オイラのこと忘れねぇでくれよ。\\c【ラーライラ】忘れない。ぜったい。\\c【タツタ】リリィのこと、嫌いにならねぇでくれ。あいつ、寂しかったんだ。\\c【ラーライラ】うん、わかる。私もスィーさまがいなければ、ダメになってしまうわ。\\c【タツタ】もう行かなきゃ‥‥ライリー。\\c【ラーライラ】スィーさまと、あなただけよ。そう呼んでいいのは。\\c【タツタ】愛してる。\\c【ラーライラ】うん。\\c【タツタ】じゃあな‥‥おまえの願い、母さんにきかせるから。\\c",
-  "en": "",
+  "en": "[Tatsuta] You'd die for her, ya mean? Like I did for Lily?\\c[Lalaila] Yes. I would.\\c[Tatsuta] Lucky her. Heheh.\\c[Lalaila] No, it isn't like that. My love for you is real, too, Tatsuta.\\c[Tatsuta] Aw, go on.\\c[Lalaila] I will give my life to Sui-sama. Because she will live on, and make her people happy.\\c[Tatsuta] I'm goin' with Lily. Ain't ya comin', Lalaila?\\c[Lalaila] I'm sorry.\\c[Tatsuta] Guess it can't be helped. I'm an orphan, but I can feel my mother. More than you can, Lalaila.\\c[Lalaila] Your mother...?\\c[Tatsuta] Yeah. She's lyin' there, huge, all through this world... Lalaila, Mother told me somethin'.\\c[Lalaila] What did she say?\\c[Tatsuta] That self-sacrifice is the noblest thing in all of life. And if you can do that, she'll grant you just one wish.\\c[Lalaila] I have only one wish.\\c[Tatsuta] What is it?\\c[Lalaila] A world where everyone gets along in peace, raising their children, cherishing nature...\\c[Lalaila] A world where they can live happily... The world that Sui-sama will create.\\c[Tatsuta] I see... Then I'll tell Mother for ya.\\c[Lalaila] Yes. Thank you, Tatsuta.\\c[Tatsuta] But she might put ya through a real hard trial.\\c[Lalaila] If it is for Sui-sama...\\c[Tatsuta] Tch, now I'm jealous.\\c[Lalaila] No, it is for you, too, Tatsuta.\\c[Tatsuta] Don't forget about me, okay?\\c[Lalaila] I won't forget. Not ever.\\c[Tatsuta] Don't hate Lily, either. She was just lonely.\\c[Lalaila] I know. Without Sui-sama, I would fall to pieces, too.\\c[Tatsuta] I gotta go now... Laily.\\c[Lalaila] Only you and Sui-sama may call me that.\\c[Tatsuta] I love you.\\c[Lalaila] Yes.\\c[Tatsuta] So long... I'll make sure Mother hears your wish.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1308,9 +1308,9 @@
    6058
   ],
   "jp": "【スィー】ライリー！\\c【ラーライラ】う‥‥スィーさま。\\c【スィー】酸の海へ入ったのね‥‥待って、いま手当をするわ。\\c【ラーライラ】大丈夫です‥‥ブーツが思いのほか丈夫でした。\\c【スィー】いったい何があったの？\\c【ラーライラ】タツタが、あの少女に‥‥‥‥うっ。\\c【スィー】あの子は、やっぱり‥‥。\\c【ラーライラ】確信はありませんが、間違いなくタツタの‥‥。\\c【スィー】生きていたというの、あの子は？\\c【ラーライラ】それすらわかりません。最初は何かの仕掛けかと思いました‥‥。\\c【スィー】（あの子が‥‥タツタの妹‥‥。）\\c【スィー】（リリィ‥‥？）\\c【スィー】（そんなことが、ありえるの‥‥。）\\c【スィー】タツタは？\\c【ラーライラ】連れて行かれました。彼女は催眠術のようなものを使っていて‥‥私を‥‥。\\c【スィー】ティティ、ライリーの手当を。\\c【ティティ】はい。応急手当ですが。\\c",
-  "en": "",
+  "en": "[Sui] Laily!\\c[Lalaila] Ugh... Sui-sama.\\c[Sui] You went into the acid sea... Hold on, I'll treat you right away.\\c[Lalaila] I am all right... My boots were sturdier than I expected.\\c[Sui] What on earth happened?\\c[Lalaila] That girl, she took Tatsuta... Ngh.\\c[Sui] So that girl really is...\\c[Lalaila] I have no proof, but there is no mistake. She is Tatsuta's...\\c[Sui] You mean she was alive?\\c[Lalaila] I do not even know that. At first I thought it was some kind of trick...\\c[Sui] (That girl... is Tatsuta's little sister...)\\c[Sui] (Lily...?)\\c[Sui] (Can such a thing really happen...?)\\c[Sui] Where's Tatsuta?\\c[Lalaila] She took him away. She was using something like hypnosis... On me...\\c[Sui] Titi, take care of Laily's wounds.\\c[Titi] Sure thing. It'll only be first aid, though.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1321,9 +1321,9 @@
    6078
   ],
   "jp": "【スィー】タツタは、リリィのことを‥‥？\\c",
-  "en": "",
+  "en": "[Sui] And Tatsuta, does he think Lily is...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1334,9 +1334,9 @@
    6090
   ],
   "jp": "【ラーライラ】あの表情は‥‥タツタはもしかすると、リリィと‥‥。\\c【スィー】ダメよ、そんなの！\\c【ラーライラ】はい。\\c【スィー】なぜとめなかったの！　ライリー！\\c【ラーライラ】私はとめました。リリィの死が事実であると受け止めねば‥‥。\\c【スィー】バカ、そんなんじゃないわ！\\c【ラーライラ】す、スィーさま‥‥。\\c【スィー】ライリー、あなたしかタツタは助けられないのよ。あなたが、タツタを必要としない限り！\\c【ラーライラ】で、でも私は‥‥。\\c【スィー】タツタの心の支えは、リリィ、あの子だけだった。でもあなたによってタツタは変わったわ。\\c【ラーライラ】‥‥はい。\\c【スィー】生きる糧を、彼にあたえたのは、ライリー、あなたよ。\\c【ラーライラ】‥‥‥‥。\\c【スィー】あなたはタツタと約束したのでしょう。一緒にいたいと言ったのでしょう？\\c【ラーライラ】私は‥‥‥‥。\\c【スィー】彼を、こちら側へ戻せるのは、ライリー、あなただけだわ。\\c【ラーライラ】はい‥‥。\\c【スィー】愛してると言うのよ。\\c【ラーライラ】で、でも‥‥。\\c【スィー】でなければ、タツタはリリィと死ぬわ。\\c【ラーライラ】スィーさま‥‥。\\c【スィー】心から、愛してると言うのよ。タツタを想うの。わかる？\\c【ラーライラ】はい。わかりました。\\c",
-  "en": "",
+  "en": "[Lalaila] The look on his face... I fear that Tatsuta may be going to... with Lily...\\c[Sui] No! He can't!\\c[Lalaila] Yes.\\c[Sui] Why didn't you stop him, Laily!?\\c[Lalaila] I did try to stop him. I told him he had to accept that Lily's death is a fact...\\c[Sui] You fool, that's not what I mean!\\c[Lalaila] S-Sui-sama...\\c[Sui] Laily, you're the only one who can save Tatsuta. And nobody can, unless you need him!\\c[Lalaila] B-But I...\\c[Sui] That girl, Lily, was all Tatsuta had to hold on to. But he changed, because of you.\\c[Lalaila] ...Yes.\\c[Sui] You're the one who gave him something to live for, Laily.\\c[Lalaila] ...\\c[Sui] You made Tatsuta a promise, didn't you? You told him you wanted to be together, didn't you?\\c[Lalaila] I...\\c[Sui] Laily, you're the only one who can bring him back to our side.\\c[Lalaila] Yes...\\c[Sui] Tell him you love him.\\c[Lalaila] B-But...\\c[Sui] If you don't, Tatsuta will die with Lily.\\c[Lalaila] Sui-sama...\\c[Sui] Tell him you love him, from the bottom of your heart. Think of Tatsuta. Do you understand?\\c[Lalaila] Yes. I understand.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1355,9 +1355,9 @@
    6182
   ],
   "jp": "【ティティ】行き止まりになりようとです。道はなかですよ\\c【スィー】海が生きていれば、向こう岸まですぐなのに‥‥。\\c【ティティ】泳いでわたれようかもしれんとですね。\\c【スィー】真っ紅な海‥‥。\\c【ティティ】酸化しようて、死の海になりようです。\\c【スィー】いったい、なんでこんな風になっちゃったのかな‥‥。\\c【ティティ】生まれた頃からこうやったけん、別に不思議じゃなかけど。\\c【スィー】でも、千年前は、こうじゃなかったそうよ。\\c【ティティ】きいたことありようとです。まだ青かったといいようとですね。\\c【スィー】こんな場所で、大地震に会ってなくなった方たちは、やりきれないでしょうね。\\c【ティティ】怨念がこもっとりそうな場所ですね‥‥。\\c【スィー】だから、寒かったりして。\\c【ティティ】やめてほしかとですぅ、私、そげな‥‥。\\c【声】ウフフ‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Titi] Well, it's a dead end. There ain't no road.\\c[Sui] If the sea were still alive, we could cross to the other side in no time...\\c[Titi] Reckon we might even have swum it.\\c[Sui] The sea's so red...\\c[Titi] It went and oxidized. Turned into a sea of death.\\c[Sui] How did it ever end up like this...?\\c[Titi] It's been this way since I was born, so it don't seem strange to me.\\c[Sui] But they say it wasn't like this a thousand years ago.\\c[Titi] I've heard tell of that. Folks say it was still blue back then.\\c[Sui] Imagine being caught in a huge earthquake and dying in a place like this. Those poor people must never have found any peace.\\c[Titi] It does seem like the kinda place where grudges'd hang in the air...\\c[Sui] Maybe that's why it's so cold.\\c[Titi] Now don't you start. I can't abide that sorta thing...\\c[Voice] Hee hee...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1368,9 +1368,9 @@
    6190
   ],
   "jp": "【スィー】今の、ティティ？\\c【ティティ】いいえ。\\c",
-  "en": "",
+  "en": "[Sui] Titi, was that you?\\c[Titi] Nope.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1381,9 +1381,9 @@
    6202
   ],
   "jp": "【スィー】気のせいかもね。\\c【ティティ】ですね。\\c",
-  "en": "",
+  "en": "[Sui] Maybe I imagined it.\\c[Titi] Reckon so.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1394,9 +1394,9 @@
    6210
   ],
   "jp": "【声】ウフフ‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Voice] Hee hee...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1407,9 +1407,9 @@
    6218
   ],
   "jp": "【スィー】ティティ？\\c【ティティ】違います。\\c【スィー】じゃあ、誰？\\c【ティティ】スィーさんの後ろに立っとる方、でしょうか。\\c【スィー】ええっ！？\\c",
-  "en": "",
+  "en": "[Sui] Titi?\\c[Titi] Wasn't me.\\c[Sui] Then who was it?\\c[Titi] The one standin' right behind you, maybe, Sui-san?\\c[Sui] WHAT!?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1420,9 +1420,9 @@
    6230
   ],
   "jp": "【少女】ウフフフ‥‥。\\c【スィー】あなた‥‥誰？\\c【少女】ウフフフ‥‥。\\c",
-  "en": "",
+  "en": "[Girl] Hee hee hee...\\c[Sui] Who... are you?\\c[Girl] Hee hee hee...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1433,9 +1433,9 @@
    6242
   ],
   "jp": "【ティティ】迷子でしょうか。\\c【スィー】こんな廃虚に、女の子の迷子？　考えられないわ。\\c【ティティ】じゃあ、誰がおったとですかね。\\c【スィー】‥‥‥‥。\\c【ティティ】タツタの妹さんだったり‥‥なんてこつ、あるわけなかですよね。\\c【スィー】‥‥‥‥。\\c【ティティ】‥‥‥‥。\\c【ティティ】まさか。\\n【スィー】まさか。\\c",
-  "en": "",
+  "en": "[Titi] You reckon she's lost?\\c[Sui] A lost little girl, in ruins like these? I can't imagine it.\\c[Titi] Then who was that we saw?\\c[Sui] ...\\c[Titi] Maybe it was Tatsuta's little sister... Nah, there ain't no way.\\c[Sui] ...\\c[Titi] ...\\c[Titi] It couldn't be.\\n[Sui] It couldn't be.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

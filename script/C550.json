@@ -1191,9 +1191,9 @@
    5636
   ],
   "jp": "【兵士】ザザンさまは、神経質すぎるのだ‥‥。\\c【兵士】虎牢関をここまでカンペキに閉鎖せずとも‥‥。\\c【兵士】タウン・ギルドの開かずの扉に、また‥‥おっと、これは機密事項だった。\\c【兵士】壁に耳あり‥‥だからな。いつ誰にきかれてるとも限らん。\\c",
-  "en": "",
+  "en": "[Soldier] Zazan-sama worries too much, if you ask me...\\c[Soldier] Did he really have to seal off Tiger Gate THIS tight...?\\c[Soldier] And now that door in Town Guild, the one that never opens, has gone and... Oops. That's classified.\\c[Soldier] The walls have ears, as they say... You never know who might be listening.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1212,9 +1212,9 @@
    5732
   ],
   "jp": "【ラーライラ】時間的に、あとどのくらい余裕があるんでしょうか。\\c【スィー】ザザンが、ジーナ＝イー城からここへ来るまでの時間ね‥‥。\\c",
-  "en": "",
+  "en": "[Lalaila] How much time do we have left, I wonder?\\c[Sui] Until Zazan gets here from Gina Ii Castle, you mean...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1225,9 +1225,9 @@
    5778
   ],
   "jp": "【スィー】本当に‥‥虎牢関自体が、静まり返ったみたいだわ。\\c【ラーライラ】スィーさま、お気をつけ下さい。\\c",
-  "en": "",
+  "en": "[Sui] It really is... It's as if all of Tiger Gate has gone dead silent.\\c[Lalaila] Sui-sama, please be careful.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1238,9 +1238,9 @@
    5836
   ],
   "jp": "【ラーライラ】遠くで、兵士が叫んでいますが‥‥。\\c【スィー】まだ、タツタは捕まっていないみたいね‥‥。\\c",
-  "en": "",
+  "en": "[Lalaila] I hear soldiers shouting in the distance...\\c[Sui] Then they haven't caught Tatsuta yet...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1251,9 +1251,9 @@
    5858
   ],
   "jp": "【ティティ】兵士が、どなりちらしようとですね。\\c",
-  "en": "",
+  "en": "[Titi] Those soldiers are hollerin' up a storm.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1264,9 +1264,9 @@
    5896
   ],
   "jp": "【スィー】どこまで続くのかしら‥‥この廊下。\\c",
-  "en": "",
+  "en": "[Sui] How far does it go...? This hallway, I mean.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1277,9 +1277,9 @@
    5914
   ],
   "jp": "【ラーライラ】とてつもない大きさですね、この虎牢関という建造物は。\\c【スィー】それだけ、王室の要所だったのかもしれないわ。\\c【ラーライラ】何のためでしょうか。\\c【スィー】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Lalaila] It is an enormous structure, this Tiger Gate.\\c[Sui] It must have been that important a place to the royal family.\\c[Lalaila] Important for what, I wonder?\\c[Sui] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1290,9 +1290,9 @@
    5936
   ],
   "jp": "【ティティ】こんだけの工賃、どんだけの市民ば養っとけるくらいの金かけようとですかね。\\c【スィー】そうね‥‥毎年、いえ毎日、人は確実に死んでいっている。\\c【ティティ】けど、虎牢関ば作りよった費用をそげんに使うとけば、ずいぶんの人々が生きのびられよったとですよ。\\c【スィー】ええ‥‥私の身内がしでかした不始末だもの。きっといつか、つみ取ってみせるわ。\\c【ティティ】スィーさんなら、きっとできようとですよ。\\c",
-  "en": "",
+  "en": "[Titi] All the money they sank into buildin' this... How many folks d'you reckon that could've fed?\\c[Sui] I know... Every year... No, every single day, people are dying.\\c[Titi] And if they'd spent what Tiger Gate cost on them instead, a whole heap of folks could've gone on livin'.\\c[Sui] Yes... It's my own family who made this mess. Someday I'll put an end to it. I swear I will.\\c[Titi] If anybody can do it, Sui-san, it's you.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

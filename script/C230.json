@@ -1191,9 +1191,9 @@
    5610
   ],
   "jp": "【兵士】くおらっ、おまえたち‥‥\\sん？\\c【リリーヌ】おつとめご苦労。\\c【兵士】こ、こ、これはっ、り、り、り‥‥。\\c【リリーヌ】声をふせなさい。\\c【兵士】はっ、し、しかしリリーヌさまは、ざ、ザザンさまにその‥‥。\\c【リリーヌ】あれは擬態（ぎたい）よ。スィーたちの目をくらますための。\\c【兵士】は‥‥？\\c【リリーヌ】私はいま隠密の特殊任務を遂行中なの。黙って私をとおしなさい。\\c【兵士】は、し、しかし、このことは私の上司にその‥‥。\\c【リリーヌ】隠密の、特殊任務、なのよ。ザザンさまに直接報告するのかい？\\c【兵士】い、いえ！　どうぞ、お通り下さい！\\c",
-  "en": "",
+  "en": "[Soldier] Hey! You lot...\\s Hm?\\c[Lilean] Keep up the good work.\\c[Soldier] Y-Y-You're... L-L-Li...\\c[Lilean] Keep your voice down.\\c[Soldier] Yes, ma'am! B-But Lilean-sama, I heard that Z-Zazan-sama, er, had you...\\c[Lilean] That was camouflage. To throw Sui and her friends off the scent.\\c[Soldier] Huh...?\\c[Lilean] I'm carrying out a special covert mission. Keep your mouth shut and let me through.\\c[Soldier] Y-Yes, ma'am. B-But I'd have to, er, tell my superior about this...\\c[Lilean] A special. Covert. Mission. Or would you like to report to Zazan-sama in person?\\c[Soldier] N-No, ma'am! Please, go right on through!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1204,9 +1204,9 @@
    5634
   ],
   "jp": "【カスミ】大したもんだな。手慣れている。\\c【リリーヌ】ここはさほど重要な場所ではなくなったからよ。城や虎牢関は、こうはいかない。\\c",
-  "en": "",
+  "en": "[Kasumi] Not bad at all. You've done this before.\\c[Lilean] That's only because this place doesn't matter so much anymore. It won't go this smoothly at the castle or Tiger Gate.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1217,9 +1217,9 @@
    5642
   ],
   "jp": "【カスミ】城や、虎牢関、ね‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] The castle and Tiger Gate, huh...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1230,9 +1230,9 @@
    5742
   ],
   "jp": "【アイ】ねぇ、あそこ、また変なヨロイを着た人たちがいるわ。\\c【カスミ】やべぇな‥‥今は会いたくねぇぞ。\\c【アイ】どうするの？\\c【カスミ】戻るしかねぇだろ。あいつらと遊んでるヒマはねぇ。\\c",
-  "en": "",
+  "en": "[Ai] Hey, look over there. It's more of those people in the weird armor.\\c[Kasumi] Uh-oh... I don't wanna run into them right now.\\c[Ai] What do we do?\\c[Kasumi] Only thing we can do is turn back. I got no time to play with those guys.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1243,9 +1243,9 @@
    5854
   ],
   "jp": "【ティティ】こ、こげんとこまで来よってから‥‥。\\c【ティティ】体力の無駄づかいですけん‥‥腹減ったとですぅ。\\c",
-  "en": "",
+  "en": "[Titi] C-Comin' all the way back out here...\\c[Titi] It's a plain waste of energy... I'm hungry.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

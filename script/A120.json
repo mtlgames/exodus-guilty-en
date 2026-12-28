@@ -429,9 +429,9 @@
    3046
   ],
   "jp": "【男】流浪の剣士、か‥‥めずらしいな。\\c【男】へっ、そんな長い剣を、抜けんのかい？\\c【男】おっとっと、そんな殺気をはらまないでくれよ‥‥へっ、おわびにいいことを教えよう。\\c【男】この先の川は、わたれねぇぜ‥‥。\\c【男】北西に位置する水の神殿\\b1アクアマリン\\b0‥‥。\\c【男】アクアマリンを支配するのが水の神官だ。この先は言ってみりゃ、神官の結界ってやつさ。\\c【男】引き返すんだな‥‥若ぇの。\\c【男】おっと、南にゃもっと恐いのがあるぜ‥‥気をつけるんだな。\\c【男】えっ、オレが誰だって？\\c【男】しがねぇ冒険者さ‥‥じゃあ、先を急ぐんでな。\\c",
-  "en": "",
+  "en": "[Man] A wanderin' swordsman, eh...? Don't see many of those.\\c[Man] Heh. Can ya even draw a sword that long?\\c[Man] Whoa, whoa, no need to look so murderous... Heh, I'll make it up to ya. Here's somethin' good to know.\\c[Man] The river up ahead? Ya can't cross it...\\c[Man] Off to the northwest is the Temple of Water, \\b1Aquamarine\\b0...\\c[Man] And the one who rules Aquamarine is the water priest. What's up ahead is the priest's barrier, ya might say.\\c[Man] Better turn back... lad.\\c[Man] Oh, and there's somethin' even scarier down south... so you watch yourself.\\c[Man] Eh? Who am I?\\c[Man] Just a two-bit adventurer... Well, I'm in a hurry, so I'll be off.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
    3058
   ],
   "jp": "【アーレス】‥‥この先に、結界、か。\\c",
-  "en": "",
+  "en": "[Ales] ...A barrier up ahead, huh?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

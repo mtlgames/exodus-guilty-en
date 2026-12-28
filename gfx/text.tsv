@@ -1,0 +1,104 @@
+file	kind	English
+SYS256.256	sysmenu	Switch Hero|Options|(Load)|Cancel|(Save)
+SAVEREGN.TIO	places	from script/EXE.json
+ITEM.GTZ	flat	Use item|Cancel
+SUJIGAME.TIO	flat	Select|Cancel|Finish
+KANABASE.TIO	board	What am I?
+KANA.TIO	keys	Del|OK
+KANAFONT.GTZ	typed	A-Z
+A010B.BGG	card	Three days later...
+A140C.BGG	card	Temple of Flame|Flame Tongue
+A170C.BGG	card	Temple of Water|Aquamarine
+A410B.BGG	card	Temple of Sand|Heavy Quake
+A420B.BGG	card	Temple of Sand|Heavy Quake
+A540B.BGG	card	Temple of Wind|Maelstrom
+A620B.BGG	card	Temple of the Mother Heart|Gina Ii
+C070B.BGG	card	Gina Ii Castle
+C490D.BGG	card	Tiger Gate
+G0005B.EVC	card	2000 A.D.|Southern Europe
+TITLE64K.64K	logo	subtitle removed
+TITOP64K.64K	logo	subtitle removed
+LOAD64K.64K	logo	subtitle removed
+SAVE64K.64K	logo	subtitle removed
+OPT64K.64K	logo	subtitle removed
+FBGLOGO.BGG	glow	Produced by
+FBGURL.BGG	glow	Produced by
+FLOGO.BGG	glow	Produced by
+G0001.EVC	keep	developer's alpha note, only START.SBN (unused debug menu) shows it
+G0001B.EVC	keep	developer's alpha note, only START.SBN (unused debug menu) shows it
+G0001C.EVC	keep	developer's alpha note, only START.SBN (unused debug menu) shows it
+G0003.EVC	keep	handwritten placeholder that no script or code names
+G0020.EVC	keep	handwritten placeholder that no script or code names
+G0003B.WIZ	keep	transition mask of the unused G0003 placeholder
+S01_001.STF	credit	Planning & Producer
+S01_002.STF	credit	Hiroyuki Kanno
+S02_001.STF	credit	Scenario & Game Design
+S02_002.STF	credit	Hiroyuki Kanno
+S03_001.STF	credit	Original Art|Character Design
+S03_002.STF	credit	Nao Tajima
+S04_001.STF	credit	Music
+S04_002.STF	credit	Ryuichi Sato|Mio Kumagai
+S05_001.STF	credit	Programming
+S05_002.STF	credit	Jiro Hirano
+S06_001.STF	credit	Storyboards
+S06_002.STF	credit	Nao Tajima|Hiroyuki Kanno
+S07_001.STF	credit	Animation Director
+S07_002.STF	credit	Nao Tajima
+S07_003.STF	credit	Key Animation
+S07_004.STF	credit	Ken Otsuka|Makoto Yamada|Kazuto Nakazawa|Hirotoshi Sano|Yasuhiro Irie||Nao Tajima
+S08_001.STF	credit	In-Between Check
+S08_002.STF	credit	XEBEC
+S08_003.STF	credit	In-Between Animation
+S08_004.STF	credit	Yumiko Komiyama|Tomohisa Yagyu|Yoshiko Terada|Miyuki Yano|Kimiko Hoshi|Anime Spot|XEBEC|Bing
+S09_001.STF	credit	Animation Scanning
+S09_002.STF	credit	Bing|Takao Kishida|Yuichi Masuda
+S09_003.STF	credit	Digital Paint
+S09_004.STF	credit	Tomomi Ozaki|Bing|Yuichi Masuda|Shunsuke Ogasawara|Arata Hirai|Takao Kishida|Noriko Takahashi
+S10_001.STF	credit	Backgrounds
+S10_002.STF	credit	Baku Production|Masanori Nishiyama|Osamu Honda|Rie Honda|Takao Shimizu|Kunio Kanejima|Ichiro Nakano
+S10_003.STF	credit	Production Assistance
+S10_004.STF	credit	Tomoharu Komiyama
+S11_001.STF	credit	Background Scanning
+S11_002.STF	credit	Bing|Shunsuke Ogasawara|Takao Kishida
+S11_003.STF	credit	Photography
+S11_004.STF	credit	Yuichi Masuda
+S12_001.STF	credit	Sound Effects
+S12_002.STF	credit	Norihiro Kanae
+S12_003.STF	credit	Assistant Director
+S12_004.STF	credit	Koji Kanno
+S12_005.STF	credit	Firearms Advisor
+S12_006.STF	credit	Arms Magazine
+S13_001.STF	credit	Executive Producer
+S13_002.STF	credit	Takayuki Kamikura
+S14_001.STF	credit	Supervisor
+S14_002.STF	credit	Seiji Tashiro
+S14_003.STF	credit	Main Producer
+S14_004.STF	credit	Toshinori Ueno
+S14_005.STF	credit	Producer
+S14_006.STF	credit	Tatsuya Suzuki
+S15_001.STF	credit	Publicity
+S15_002.STF	credit	Masahiro Takahashi|Keigo Uda
+S15_003.STF	credit	Promotion
+S15_004.STF	credit	Nobuhiro Nakano|Yoshikazu Watanabe
+S15_005.STF	credit	Marketing
+S15_006.STF	credit	Kaichiro Mitsuzawa|Junichi Matsumoto|Masataka Hara
+S16_001.STF	credit	Promotional Artwork
+S16_002.STF	credit	Duplex
+S16_003.STF	credit	Promotional Film
+S16_004.STF	credit	Fabrica|Masayuki Kato
+S16_005.STF	credit	Title Logo Design
+S16_006.STF	credit	T-Head Design|Tomoki Nakagawa
+S17_001.STF	credit	Promotion Design|Publicity Supervisor
+S17_002.STF	credit	Hiroyuki Kanno
+S18_001.STF	credit	Test Play
+S18_002.STF	credit	Yoshitaka Shirai|Osamu Suzuki|Katsuhisa Noguchi|Hiroyuki Hoshino|Koichi Naruse|Asaki Nakagoshi|Yuichi Kawaguchi
+S19_001.STF	credit	Special Thanks
+S19_002.STF	credit	Takashi Sakaguchi|Tatsuo Fukamichi|Takashi Kumagai|Yutaka Takagi|Yoshio Shimizu|Hiromi Matsuo|Miki|Takashi Noto (Bing)|RPG Magazine
+S1B_001.STF	credit	Animation|Production Supervisor
+S1B_002.STF	keep	digi ANIME corporation logo, already in Latin letters
+S20_001.STF	credit	Published by
+S20_002.STF	credit	Imagineer Co., Ltd.|Imadio Division
+S21_001.STF	credit	Director
+S21_002.STF	credit	Hiroyuki Kanno
+S22_001.STF	credit	Produced by
+S22_002.STF	credit	Abel Co., Ltd.

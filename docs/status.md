@@ -2,18 +2,22 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate. Batches and graphics work have not started.
-- **Done:** Phase 5 (2026-12-28). `python -X utf8 tools/marker_check.py` passed. It builds the marker disc,
-  cold-boots the title, tours the measured layouts, verifies the keyboard and card, and runs boxes.py.
-  22,536 marker slots, 23 groups, zero width problems. Shots in `work/qa/boxes/`, limits in `docs/boxes.tsv`.
-  The BIN in build/ is a diagnostic build. Default build and --identity still reproduce the Japanese disc.
-- **Earlier:** Phases 0–4 passed. See `docs/re/README.md`, `docs/re/debug.md` and `docs/re/script.md`.
-  The 273 scripts have 23,573 slots and 3,339 owners. The EXE has 233 strings including 40 official item names.
-- **Next:** Prepare the glossary, wrapping, batch tools and briefs before dispatch. Use the native ASCII font,
-  50 columns × 3 rows for dialogue. Books allow ten lines but only 240 glyphs total. See `docs/re/text-renderer.md`.
-  Preserve the save lookup aliases, fixed copies and item substitutions. Keep comparison keys out of prose batches.
-  Coordinate the four riddles with `tools/markers.py` and the keyboard graphics. Follow `docs/re/graphics.md`
-  for survey rows and the planned runtime movie captions. Use codex for independent review and story checks.
-- **Open bugs:** No blocking marker defects. Recheck old Japanese saves, long backlog scrolling, actual English
-  load sizes and all graphics in later QA. The tour samples layouts, not all strings. Movie speech needs review.
+- **Phase:** 6. Translate: script translated, reviews and story pass running. Check: `python -X utf8 tools/translate_check.py`.
+- **Done:** English for the 273 scripts and the EXE (in `script/`, checked by `tools/batches.py lint`), glossary, synopsis, scene notes
+  (`docs/story/`), 103 redrawn images (`tools/gfx.py`, `gfx/text.tsv`), 24 movie captions (`gfx/movies.tsv`).
+- **How phase 6 works:** `batches.py pairs` files are in `work/review/pNN.txt`; `tools/review.py batch|story` runs codex; read the
+  report, `tools/review_fixes.py REPORT --out F.tsv`, delete rows you reject (reason in `docs/review-waived.tsv`), `tools/repl.py F.tsv`.
+  Then `batches.py chapters`, `qa_gate.py init`, `review.py story`, `qa_gate.py verdict` per chapter, fixes the same way.
+- **Earlier:** phases 0–5 passed. See `docs/re/README.md`, `docs/re/debug.md`, `docs/re/script.md`, `docs/re/text-renderer.md`.
+- **Next (phase 7):** put the English into the build. Notes gathered while translating:
+  - `wrap.encode(en, box)` makes a slot's bytes; `gfx.edit(name, data)` makes an image's bytes. Neither is called by `tools/build.py` yet.
+  - Movie captions need a runtime overlay that also covers the Japanese ones (`docs/re/graphics.md`). Movies without captions: check for speech.
+  - Credits images change width and x in their header (centred at 479): check that the engine honours it.
+  - EXE strings longer than their slots need relocation; fixed copies at 0xC14 (14 bytes), 0xC24 (24), 0x29C8 (11). The save title line is
+    `E.G. (00) %s%s %s %s `; "Present" has 7 letters for a 6-byte field (0x8003A324). Check old Japanese saves still load.
+  - Password entry stops at 6 letters (0x800430B0): allow 8 for MOUNTAIN. Unused keyboard cells (rows 3–6) are blank but selectable: disable.
+  - Look at in play: board puzzle squares (B468, B469), rank hint C990_0078, sentence pieces printed in a row (HEISI_0004–0007,
+    C330_0152–0158, C490_0171–0178, C570_0143–C600_0143, C690_0169/0170), long pages A010_0033–0042, A040_0090/0091, A310_0052, A330_0082,
+    split-screen call B050_0046, book title box B010_0021/0022.
+- **Open bugs:** none known in the build (it is still Japanese). All graphics and load sizes need checking in later QA.
 - **Waiting on the user:** nothing blocking.

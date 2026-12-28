@@ -1191,9 +1191,9 @@
    5624
   ],
   "jp": "【アイ】ねぇ、あそこの岩影に倒れているの‥‥。\\c【カスミ】しょうがねぇな‥‥おい！\\c",
-  "en": "",
+  "en": "[Ai] Hey, over there, in the shadow of that rock. Isn't that someone lying...\\c[Kasumi] Oh, for... Hey!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1204,9 +1204,9 @@
    5644
   ],
   "jp": "【リリーヌ】なぜ、私に構う‥‥ついてくるんじゃないよ。\\c【カスミ】強がるな。今にもぶっ倒れそうだぜ。\\c【リリーヌ】私のこの、電撃ウィップで‥‥うっ。\\c",
-  "en": "",
+  "en": "[Lilean] Why do you bother with me...? Don't follow me.\\c[Kasumi] Quit actin' tough. You look like you're gonna keel over any second.\\c[Lilean] One taste of my Shock Whip and you'll... Ugh...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1217,9 +1217,9 @@
    5652
   ],
   "jp": "【カスミ】うぉっと！　おい、大丈夫か？\\c",
-  "en": "",
+  "en": "[Kasumi] Whoa! Hey, you okay?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1230,9 +1230,9 @@
    5668
   ],
   "jp": "【リリーヌ】私に‥‥構うなっ！\\c",
-  "en": "",
+  "en": "[Lilean] I said... leave me be!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1243,9 +1243,9 @@
    5680
   ],
   "jp": "【カスミ】しょうがねぇな‥‥ガンコ女め。\\c",
-  "en": "",
+  "en": "[Kasumi] Oh, for... Stubborn as a mule, that woman.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1256,9 +1256,9 @@
    5692
   ],
   "jp": "【アイ】まるでカスミみたい。\\c【カスミ】あんだと。\\c【アイ】どうするのよ、あの女性‥‥。\\c【カスミ】ま、あのままだと、行き倒れは間違いねぇな。\\c【ウィル】かといって、このまま私たちのほどこしを受けるとも思えません。\\c【アイ】ガンコ者は、ガンコ者にまかせましょ。\\c",
-  "en": "",
+  "en": "[Ai] Sounds just like you, Kasumi.\\c[Kasumi] Say what?\\c[Ai] So what are you going to do about her...?\\c[Kasumi] Well, leave her like that and she's gonna drop dead on the road. No two ways about it.\\c[Will] And yet I do not think she would accept our charity as things are.\\c[Ai] It takes a mule to handle a mule, I say.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1269,9 +1269,9 @@
    5700
   ],
   "jp": "【カスミ】‥‥そこでなぜオレを指さす。\\c",
-  "en": "",
+  "en": "[Kasumi] ...And why are you pointing at me?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1282,9 +1282,9 @@
    5832
   ],
   "jp": "【タツタ】おい、なにやってんだよ、スィー。\\c【ティティ】虎牢関、放っとくとですか？\\c【スィー】そ、そうよね‥‥いい、わかった？\\c【スィー】虎牢関を開けるのが私たちの目的ですからね。\\c【ティティ】誰に言いようとですかね‥‥。\\c",
-  "en": "",
+  "en": "[Tatsuta] Hey, Sui, what're ya doin'?\\c[Titi] We just gonna leave Tiger Gate be?\\c[Sui] R-Right, of course not... Okay, is that clear?\\c[Sui] Our goal is to open Tiger Gate, got it?\\c[Titi] Now who's she talkin' to, I wonder...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1295,9 +1295,9 @@
    5924
   ],
   "jp": "【ティティ】道が、ふたまたに分かれようとです。\\c【ラーライラ】スィーさま、どちらへ進みますか？\\c【スィー】確か、南へ下ると\\b1聖地\\b0、西へ行くと‥‥。\\c【ティティ】\\b1虎牢関\\b0って関所がありよったとです。\\c【スィー】そうね。どっちへ進もうかしら‥‥。\\c",
-  "en": "",
+  "en": "[Titi] Looks like the road splits in two here.\\c[Lalaila] Sui-sama, which way shall we go?\\c[Sui] If I remember right, south takes us down to the \\b1Holy Land\\b0, and west takes us...\\c[Titi] To that checkpoint called \\b1Tiger Gate\\b0.\\c[Sui] Right. Now, which way should we go...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

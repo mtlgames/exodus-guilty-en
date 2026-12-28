@@ -1191,9 +1191,9 @@
    5600
   ],
   "jp": "【アイ】あ、何か街が見えてきたわ。ゴハン！\\c【カスミ】色気より食い気、だな。\\c【アイ】あによっ。\\c",
-  "en": "",
+  "en": "[Ai] Oh, I can see some kind of town! Food!\\c[Kasumi] With you, dinner beats romance every time, huh?\\c[Ai] What's THAT supposed to mean?!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1204,9 +1204,9 @@
    5680
   ],
   "jp": "【タツタ】こっから見ると、さすがにでけぇな。\\c【スィー】タツタは、タウン・ギルドに住んでるんじゃないの？\\c【タツタ】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Tatsuta] From here, ya can really tell how big it is.\\c[Sui] Don't you live in Town Guild, Tatsuta?\\c[Tatsuta] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1217,9 +1217,9 @@
    5760
   ],
   "jp": "【スィー】‥‥ライリーも心配だけど、今はあっちの方が気になるわ。\\c【スィー】タウンに戻る前に、行くところがあるんじゃないかしら？\\c",
-  "en": "",
+  "en": "[Sui] ...I'm worried about Laily, too, but right now I'm more curious about what's over there.\\c[Sui] Isn't there somewhere I should go before I head back to Town?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1230,9 +1230,9 @@
    5840
   ],
   "jp": "【ラーライラ】見えてきました。\\c【スィー】あれが、タウン・ギルド、か‥‥。\\c【ラーライラ】シティより、ずいぶん小さいですね。\\c【スィー】ええ。人が住んでいるのかしら‥‥。\\c",
-  "en": "",
+  "en": "[Lalaila] I can see it now.\\c[Sui] So that's Town Guild...\\c[Lalaila] It is much smaller than the City.\\c[Sui] Yes. I wonder if anyone lives there...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -244,9 +244,9 @@
    1172
   ],
   "jp": "【カスミ】よし、今度こそ\\i20を使うぞ‥‥。\\c【カスミ】水辺において、レバーを引くだけで圧縮空気が送り込まれるんだ。\\c",
-  "en": "",
+  "en": "[Kasumi] Okay, this time I'm really gonna use the \\i20...\\c[Kasumi] You just set it down at the water's edge and pull the lever, and it fills up with compressed air.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,9 +257,9 @@
    1180
   ],
   "jp": "【声】ねぇ、なにそれ。\\c",
-  "en": "",
+  "en": "[Voice] Hey, what's that?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,9 +270,9 @@
    1196
   ],
   "jp": "【カスミ】どわっ！\\c【アイ】なになに？　なにしてんの？\\c【カスミ】ばっ‥‥湖の方を見るんじゃねぇ！\\c",
-  "en": "",
+  "en": "[Kasumi] Whoa!\\c[Ai] What, what? What are you doing?\\c[Kasumi] Hey...! Don't look at the lake!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -283,9 +283,9 @@
    1236
   ],
   "jp": "【アイ】な、なにこれ‥‥ど、どうなってんの！？\\c【アイ】ご、ゴムボートになっちゃった‥‥しかもエンジンまでついてる。\\c【カスミ】（あちゃ‥‥一番見られたくないヤツに。）\\c【アイ】カスミ！\\c【カスミ】なんでい。\\c【アイ】あれ、なに？\\c【カスミ】ボートだな。\\c【アイ】何でカスミがボートなんて持ってんのーよ！\\c【カスミ】それはだな‥‥そうそう、リヒテルのオッサンに借りたんだよ。\\c【アイ】リヒテルさん？　なんで。\\c【カスミ】それは‥‥秘密だ。男同士の約束だしな。\\c【アイ】‥‥‥‥。\\c【カスミ】（よし、半分信じた。あとは押せる。）\\c【アイ】だって、リヒテルさん‥‥。\\c【カスミ】あー、どうしても知りたいときは、リヒテルのオッサンにきいてくれ。オレからは、何も言えない。\\c【アイ】ンもう、ズルいわよ。\\c【カスミ】何がズルいんだよ。\\c【アイ】私も、宝探し、したいのっ。\\c【カスミ】はあ？\\c【アイ】いま、発掘現場の方じゃ、みんなその話でもちきりだもの。何でもプロが来るんですって！\\c【カスミ】ジョーンズ博士って名前かもな。ムチ持って、悪漢とわたりあうんだ。\\c【アイ】それじゃ映画よ。\\c【カスミ】‥‥で、なにやってんだよ、アイ。\\c【アイ】カスミこそ、なに突っ立ってるのよ。\\c【カスミ】オレは‥‥用事がある。\\c【アイ】ふぅん。あのボートで、どうするの？\\c【カスミ】おまえな、ボートっつったら、湖の上を走らせるもんに決まってる。\\c【アイ】へぇ、あのボート、沖まで出られるんだ。\\c【カスミ】当たり前だ。\\c【アイ】でも、何かみすぼらしいわよね。カスミが１人のるだけで、沈んじゃいそう。\\c【カスミ】バカにすんな。\\i20はな、木材の２０倍の浮力があるんだ。レスラーが２人のったって大丈夫‥‥はっ。\\c【アイ】ふぅん、レスラーが２人のって、大丈夫なんだ。へぇ。\\c【カスミ】アイはダメだぞ。体重１００キロ以上はおことわりだ。\\c【アイ】そんなにあるわけないでしょ！\\c",
-  "en": "",
+  "en": "[Ai] Wh-what IS that...? Wh-what's going on!?\\c[Ai] I-it turned into a rubber boat... It's even got an engine on it.\\c[Kasumi] (Oh, great... Of all the people to see it.)\\c[Ai] Kasumi!\\c[Kasumi] What?\\c[Ai] What's that?\\c[Kasumi] Looks like a boat.\\c[Ai] And why do YOU have a BOAT!?\\c[Kasumi] That's, uh... Oh, yeah. I borrowed it from that Richter guy.\\c[Ai] From Richter-san? Why?\\c[Kasumi] That's... a secret. It's a promise between men, see.\\c[Ai] ...\\c[Kasumi] (Good, she half believes it. Now I just gotta push it through.)\\c[Ai] But Richter-san is...\\c[Kasumi] Ahem, if you absolutely have to know, go ask that Richter guy. My lips are sealed.\\c[Ai] Oh, you! That's not fair.\\c[Kasumi] What's not fair about it?\\c[Ai] I want to hunt for treasure TOO!\\c[Kasumi] Say what?\\c[Ai] It's all anybody's talking about over at the dig site. They say a real pro is coming!\\c[Kasumi] Maybe he goes by Dr. Jones. Carries a whip, tangles with the bad guys.\\c[Ai] That's a movie.\\c[Kasumi] ...So, what are you up to, Ai?\\c[Ai] What are YOU up to, standing around like that?\\c[Kasumi] I've got... things to do.\\c[Ai] Hmm. And what are you going to do with that boat?\\c[Kasumi] Listen, you. When a guy's got a boat, he's gonna take it out on the lake. What else?\\c[Ai] Ooh, so that boat can go all the way out on the water.\\c[Kasumi] 'Course it can.\\c[Ai] It looks kind of shabby, though. I'll bet it'd sink with just you in it, Kasumi.\\c[Kasumi] Don't you knock it. A \\i20's got twenty times the buoyancy of wood. You could put two pro wrestlers in there and... Uh-oh.\\c[Ai] Hmm. So it's safe with two pro wrestlers in it. Is THAT so?\\c[Kasumi] Not with you, though. No passengers over 220 pounds.\\c[Ai] I do NOT weigh that much!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -296,9 +296,9 @@
    1244
   ],
   "jp": "【カスミ】だが、レイナさんが心配するからな、やっぱり女は‥‥お、おい！　どこへ行く！？\\c【アイ】早く手伝いなさいよ、女の子１人にボートこがせる気？\\c【カスミ】（あんにゃろ、完全に行く気だ‥‥ったく、しょうがない。）\\c【アイ】カスミ！　１人じゃ、重い！\\c",
-  "en": "",
+  "en": "[Kasumi] But Reina-san's gonna worry, and a girl really shouldn't... H-hey! Where are you going!?\\c[Ai] Hurry up and help! Are you going to make a girl row the boat all by herself?\\c[Kasumi] (Why, that little... She's dead set on going. Sheesh, no way out of it now.)\\c[Ai] Kasumi! It's too heavy for me!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -309,9 +309,9 @@
    1286
   ],
   "jp": "【カスミ】よし、\\i20を使って、沖の方まで‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Okay, let's use the \\i20 and head out onto the lake...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -322,9 +322,9 @@
    1302
   ],
   "jp": "【レイナ】ヘロウ‥‥カスミ君。\\c【カスミ】どわぁぁぁっ！！　こここ、これは\\i20じゃないし、７つ道具の１つでもねぇぞ。\\c【レイナ】はあ？　ホワット？\\c【カスミ】いやなんでもない。落ち着けオレ。\\c【レイナ】フフ、カスミ君は相変わらず元気ネ。\\c【カスミ】レイナさんは、元気ないね。\\c【レイナ】そう？　ぜんっぜん、ノープロブレム。大丈夫ヨ。\\c【カスミ】（ぜんぜん大丈夫そうじゃねぇぞ‥‥。）\\c【カスミ】（リヒテルが、ハンターを呼んだってことか‥‥。）\\c【カスミ】（そうとうこたえてるみたいだな‥‥。）\\c【カスミ】（そりゃそうか‥‥自分が今まで否定してきたものが、自分のかわりになるってんだ。）\\c【カスミ】（自分を否定されたに等しいわけだよな。）\\c",
-  "en": "",
+  "en": "[Reina] Hellooo... Kasumi-kun.\\c[Kasumi] Gwaaah!! Th-th-this isn't a \\i20, and it's not one of my seven tools, either!\\c[Reina] Huh? Pardon?\\c[Kasumi] No, it's nothing. Calm down, me.\\c[Reina] Hee hee. You're as full of pep as ever, Kasumi-kun!\\c[Kasumi] You're not, though, Reina-san.\\c[Reina] Moi? Not at aaall! Pas de probleme! I'm fine!\\c[Kasumi] (She doesn't look one bit fine to me...)\\c[Kasumi] (It's because Richter called in a hunter, huh...)\\c[Kasumi] (Looks like it's really getting to her...)\\c[Kasumi] (Well, no wonder... The very thing she's been against all this time is going to take her place.)\\c[Kasumi] (It's as good as being told she's worthless.)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -335,9 +335,9 @@
    1310
   ],
   "jp": "【レイナ】ちょっと、つかれちゃってネ‥‥ベリータイアド。\\c【カスミ】そっか。\\c【レイナ】ちょっと、座って、いい？\\c【カスミ】構わないよ。\\c",
-  "en": "",
+  "en": "[Reina] I'm just a little worn out... Tres, tres tired.\\c[Kasumi] I see.\\c[Reina] Can I... sit down for a bit?\\c[Kasumi] Be my guest.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -348,9 +348,9 @@
    1350
   ],
   "jp": "【レイナ】さっき、見られちゃったね。\\c【カスミ】ん？\\c【レイナ】元ダンナと‥‥。\\c【カスミ】気にしちゃいねぇよ。人生いろいろあらぁ。\\c【レイナ】フフ、カスミ君ってときどき何歳かわからなくなるネ。\\c【カスミ】ピチピチの１８歳だぜ。\\c【レイナ】ウフフ。\\c【カスミ】へへへ‥‥。\\c【レイナ】‥‥‥‥。\\c【カスミ】‥‥‥‥‥‥。\\c【レイナ】きかないのね。\\c【カスミ】話したくなったら、きくさ。\\c【レイナ】私、お役目ゴメンになっちゃいそう。\\c【カスミ】そんなことはないぜ。\\c【レイナ】だって、リヒテルさんが‥‥。\\c【カスミ】レイナさんを必要としてる人は、他にもたくさんいるさ。きっとその努力を認めてくれるよ。\\c【レイナ】はげましてくれてるのね。サンクス。\\c【カスミ】まあな。レイナさん、やっぱいつもニコニコしてないと、さまになんねぇぜ。オーイエー、とか。\\c【レイナ】クスクス‥‥１０年ぶりなのに、変わらないのネ。\\c【カスミ】レイナさんはずいぶん変わったぜ。\\c【レイナ】そう？\\c【カスミ】ああ。ずっときれいになった。\\c【レイナ】コーラ、大人をからかわないノ。アイに言ってあげテ。\\c【カスミ】（ちぇっ‥‥。）\\c【レイナ】今回の調査、リヒテルさんを説得してやっとお金を出していただいたノ‥‥。\\c【カスミ】どのくらいだい？\\c【レイナ】‥‥このくらい。\\c【カスミ】何だ、そのていどなら‥‥あわわ、すっげー金額だな。\\c【レイナ】学者は、いつもお金と研究のいたばさみなのヨ。\\c【カスミ】だろうな。特に考古学は金がかかりすぎる。\\c【レイナ】イエス。\\c【カスミ】かといって、資金集めをやってると、学会と営利企業のゆちゃくとか、くだらねぇツッコミが入るんだろう。\\c【レイナ】よ、よくわかるのネ。\\c【カスミ】ときにさ、レイナさん。\\c【レイナ】なに。\\c【カスミ】リヒテルのオッサンが呼び寄せたっていう、トレジャー・ハンターは誰かわかるかい？\\c【レイナ】女性の方ってきいてるわ‥‥。\\c【カスミ】女、か‥‥ランクは？　まさか５のダイアモンドということはねぇと思うが。\\c【レイナ】ランク？　なにそれ。\\c【カスミ】つまりランク１が最低で‥‥いや、そうだな、宝石の名前とかで、呼ばれてなかったかい？\\c【レイナ】そういえば、\\b1サファイア\\b0がどうとか‥‥。\\c【カスミ】（ランク３だ‥‥あなどれねぇ。ちっ。）\\c【レイナ】はあ‥‥少しつかれちゃった。\\c【カスミ】今日はもう、休めばいいじゃんか。\\c【レイナ】ううん、肉体的じゃなくて。精神的に、かな。\\c【カスミ】ムズいこと言うね。\\c【レイナ】私、専門バカでしょ。アイみたく、遊びも勉強もってわけにいかなくて‥‥うらやましいワ、妹が。\\c【カスミ】レイナさん、昔っからガリ勉タイプだったよな。\\c【レイナ】アイみたく、遊んでいても勉強できるって人間じゃなかったのよネ。\\c【カスミ】じゃあ、これから遊べばいいじゃん。\\c【レイナ】誰も遊んでくれないわヨ‥‥こんなオバサン。\\c【カスミ】まだ２７だろ？　青春はこれからさ。\\c【レイナ】ああっ、なんで私の歳知ってるノ！\\c【カスミ】そりゃ、事前調査を入念に‥‥じゃなくて、勘かな。\\c【レイナ】ふぅん。いい勘してるのネ。\\c【カスミ】きっと、春がくるさ。そうだな、ワッツさんなんか、いいんじゃない？\\c【レイナ】プッ‥‥ダメよ彼は。\\c【カスミ】なんで。\\c【レイナ】だって彼、アイにラブラブなんだもノ。\\c【カスミ】なんだぁ？　誰がそんなこと言ったんだよ。\\c【レイナ】アラ、私の研究室じゃ有名よ。\\c【カスミ】（ワッツさん、そんなにホレっぽかったのか‥‥。）\\c【レイナ】元ダンナとはもう切れてるし‥‥カスミ君、どう？\\c【カスミ】ど、どうって、なに。\\c【レイナ】ウフフ、私じゃダメ？\\c【カスミ】あのな‥‥子供をからかうんじゃねぇよ。\\c【レイナ】そうよね。アイと違って、オバンだもの。\\c【カスミ】オレがあとチョイ年上だったら、放っておかねぇんだけどな。\\c【レイナ】みえすいたお世辞でも嬉しいワ。\\c【カスミ】世辞じゃねぇよ。レイナさんには、アイにはない良さがあるはずさ。\\c【レイナ】ありがと‥‥カスミ君も、いいとこ結構あるわヨ。\\c【カスミ】だろ？\\c【レイナ】おっちょこちょいのトコとか。\\c【カスミ】言ったな、こんにゃろ。コチョコチョしてくれる。\\c【レイナ】だ、ダメよ‥‥ダメったら。\\c",
-  "en": "",
+  "en": "[Reina] You saw us before, didn't you?\\c[Kasumi] Hm?\\c[Reina] Me and my ex-husband...\\c[Kasumi] Doesn't bother me. Life's got its ups and downs.\\c[Reina] Hee hee. Sometimes I can't tell how old you are, Kasumi-kun!\\c[Kasumi] Eighteen, and fresh as a daisy.\\c[Reina] Hee hee hee.\\c[Kasumi] Heh heh heh...\\c[Reina] ...\\c[Kasumi] ...\\c[Reina] You're not going to ask, are you?\\c[Kasumi] When you feel like talking, I'll listen.\\c[Reina] It looks like I'm about to be out of a job.\\c[Kasumi] No way.\\c[Reina] But Richter-san is...\\c[Kasumi] There are plenty of other people who need you, Reina-san. They'll see how hard you've worked, I'm sure of it.\\c[Reina] You're trying to cheer me up, aren't you? Merci.\\c[Kasumi] Kind of, yeah. You're just not you unless you're all smiles, Reina-san. You know, \"Ooh la la!\" and all that.\\c[Reina] Hee hee... It's been ten years, and you haven't changed a bit!\\c[Kasumi] You've changed a lot, Reina-san.\\c[Reina] Have I?\\c[Kasumi] Yeah. You're a whole lot prettier.\\c[Reina] Now, now, no teasing the grown-ups! Go say that to Ai!\\c[Kasumi] (Tch...)\\c[Reina] You know, I had to talk Richter-san into this expedition before he finally put up the money...\\c[Kasumi] About how much?\\c[Reina] ...About this much.\\c[Kasumi] What, is that a... I mean, whoa! That's a ton of money!\\c[Reina] Scholars are always caught between their money and their research!\\c[Kasumi] I'll bet. And archaeology costs way too much to begin with.\\c[Reina] Oui.\\c[Kasumi] But if you go out raising funds, some idiot starts griping that academia's in bed with big business.\\c[Reina] Y-you really know your stuff!\\c[Kasumi] By the way, Reina-san.\\c[Reina] Yes?\\c[Kasumi] That treasure hunter the Richter guy sent for. Do you know who it is?\\c[Reina] I heard it's a woman...\\c[Kasumi] A woman, huh... What rank? I can't imagine she's a 5, a Diamond.\\c[Reina] Rank? What's that?\\c[Kasumi] Well, rank 1's the lowest, and... No, let's see. Did they call her by the name of a jewel or something?\\c[Reina] Now that you mention it, they said something about a \\b1Sapphire\\b0...\\c[Kasumi] (Rank 3... That's no pushover. Tch.)\\c[Reina] Haah... I'm a little tired.\\c[Kasumi] Why don't you just call it a day and get some rest?\\c[Reina] No, not my body. It's more... my spirit, I guess.\\c[Kasumi] That's deep.\\c[Reina] I only know my own field, you see. I can't play hard AND study hard, like Ai... I envy that sister of mine!\\c[Kasumi] You always were the bookworm type, Reina-san.\\c[Reina] I just wasn't one of those people who can have fun like Ai and still do well in school!\\c[Kasumi] So start having fun now.\\c[Reina] Nobody's going to have fun with me... Not with an old lady like this!\\c[Kasumi] You're only twenty-seven, right? The best years of your life are just starting.\\c[Reina] Aaah! How do you know how old I am!?\\c[Kasumi] Well, I did some careful advance research... I mean, call it a hunch.\\c[Reina] Hmm. That's some hunch you've got there!\\c[Kasumi] Spring will come for you, too, I'm sure of it. Let's see... How about Watts-san?\\c[Reina] Pfft... Oh, no, not him!\\c[Kasumi] Why not?\\c[Reina] Because he's head over heels for Ai!\\c[Kasumi] What the...? Who told you that?\\c[Reina] Oh, everyone in my lab knows all about it.\\c[Kasumi] (I never knew Watts-san fell for people that easily...)\\c[Reina] It's all over with my ex-husband... So how about you, Kasumi-kun?\\c[Kasumi] H-how about me, what?\\c[Reina] Hee hee. Won't I do?\\c[Kasumi] Hey, now... Don't go teasing the kids.\\c[Reina] I suppose not. I'm an old maid, not like Ai.\\c[Kasumi] If I were just a little bit older, I wouldn't leave you alone for a second.\\c[Reina] I can see right through that flattery, but it still makes me happy!\\c[Kasumi] It's not flattery. You've got good points that Ai hasn't got, Reina-san.\\c[Reina] Thank you... You've got quite a few good points yourself, Kasumi-kun!\\c[Kasumi] Don't I?\\c[Reina] Like what a klutz you are!\\c[Kasumi] Oh, now you've done it. Prepare to be tickled.\\c[Reina] N-no, don't... I said don't...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -361,9 +361,9 @@
    1364
   ],
   "jp": "【カスミ】‥‥！\\c【レイナ】ダメなの‥‥私‥‥‥。\\c【カスミ】（なんて目をしてやがる‥‥。）\\c【カスミ】（カラ元気だったってわけか‥‥ふぅ。）\\c【レイナ】私、どうしたらいいのかしラ‥‥。\\c【カスミ】つまんねぇことで思い悩むなよ。これで人生が終わりってわけじゃない。またやり直せばいいだろ。\\c【レイナ】カスミ君にはわからないのヨ。どれだけの思いをして、ここまできたのか‥‥それを！\\c【カスミ】大丈夫だ。\\c【レイナ】‥‥大丈夫なわけが‥‥‥。\\c【カスミ】要は、リヒテルのオッサンに、レイナさんの有用性を高く認めさせりゃいいってわけだ。\\c【レイナ】ええ‥‥バット‥‥。\\c【カスミ】つまり、そのトレジャー・ハンターってヤツよりも多くの成果をみせりゃ、どっちを取るか自明の理ってやつだろう。\\c【レイナ】そ、そうよね‥‥そうかも。\\c【カスミ】学術方面っていったって、実力社会には変わりねぇ。レイナさんの手腕を見せつけりゃいいってわけさ。だろ？\\c【レイナ】うん‥‥。\\c【カスミ】レイナさんには実績も実力もある。トレジャー・ハンターなんて荒くれよりも知性も教養もあるはずさ。\\c【レイナ】なんだか、やる気がわいてきた。\\c【カスミ】レイナさんならきっと大丈夫さ。な？\\c【レイナ】カスミ君に言われると、そんな気がしてくる‥‥センキュウ。私を元気づけてくれたのネ。\\c【カスミ】まあな。（レイナさんに帰られちゃ、オレがここにいる理由がなくなっちまうしな。）\\c",
-  "en": "",
+  "en": "[Kasumi] ...!\\c[Reina] Don't... I... I can't...\\c[Kasumi] (That look in her eyes...)\\c[Kasumi] (So all that cheerfulness was just an act... Phew.)\\c[Reina] What am I supposed to do...?\\c[Kasumi] Don't eat yourself up over something so dumb. It's not like your life's over. You can just start again, right?\\c[Reina] You don't understand, Kasumi-kun. You don't know what I went through to get this far... And now it's all...!\\c[Kasumi] It's gonna be okay.\\c[Reina] ...How could it possibly be okay...?\\c[Kasumi] All it comes down to is this: we just have to make that Richter guy see how valuable you are, Reina-san.\\c[Reina] Yes... But...\\c[Kasumi] I mean, show him better results than that treasure hunter does, and it's a no-brainer which one he'll pick.\\c[Reina] Th-that's true... Maybe you're right.\\c[Kasumi] Academia or not, it's talent that counts there, same as anywhere. So you just show off what you can do, Reina-san. Right?\\c[Reina] Okay...\\c[Kasumi] You've got the track record and you've got the talent. And I bet you've got more brains and class than some roughneck treasure hunter.\\c[Reina] You know, I'm starting to feel like I can do this.\\c[Kasumi] You'll be fine, Reina-san, I'm sure of it. Right?\\c[Reina] When you say it, Kasumi-kun, I start to believe it... Merci. You cheered me up!\\c[Kasumi] Yeah, well. (If they send Reina-san home, I've got no more reason to be here.)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -374,9 +374,9 @@
    1388
   ],
   "jp": "【レイナ】センキュウ、カスミ君‥‥。\\c",
-  "en": "",
+  "en": "[Reina] Merci, Kasumi-kun...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -387,9 +387,9 @@
    1400
   ],
   "jp": "チュッ。\\c",
-  "en": "",
+  "en": "Smooch.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -400,9 +400,9 @@
    1412
   ],
   "jp": "【レイナ】ホッペなら、いいよネ？\\c【カスミ】‥‥‥‥。\\c【レイナ】アイには、ナイショよ！\\c",
-  "en": "",
+  "en": "[Reina] The cheek doesn't count, does it?\\c[Kasumi] ...\\c[Reina] Don't tell Ai! It's our secret!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,9 +413,9 @@
    1424
   ],
   "jp": "【カスミ】やわらかい唇‥‥ブルンブルン、なに言ってるんだオレは。\\c【カスミ】ま、レイナさんにゃ、がんばってもらわんと、オレが困るのさ。\\c【カスミ】オレの言動は合理的だ。情にかまけるハンターなぞ、クソの役にもたちゃしねぇ。\\c【カスミ】ふぅ‥‥さっ、もう一度、アイテムを使おうぜ。今度こそ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Her lips were so soft... Gah, shake it off! What am I saying?\\c[Kasumi] Anyway, if Reina-san doesn't hang in there, I'm the one who's in trouble.\\c[Kasumi] Everything I say and do is strictly logical. A hunter who lets his feelings get in the way ain't worth crap.\\c[Kasumi] Phew... Okay, let's use that item one more time. For real this time...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -426,9 +426,9 @@
    1474
   ],
   "jp": "【カスミ】慌てるなって‥‥\\i20がてもとにあれば、いつでも湖にくりだせる。\\c【カスミ】しんちょうにいこうぜ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] What's the rush...? As long as I've got the \\i20 on hand, I can head out on the lake anytime.\\c[Kasumi] Let's play it safe...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -439,9 +439,9 @@
    1498
   ],
   "jp": "【カスミ】おいおいあわてるなよ‥‥。\\c【カスミ】とりあえず、いったん戻って出なおそう‥‥。\\c【カスミ】慌てるといいことなど１つもねぇ‥‥ま、これはオレの経験からだな。\\c",
-  "en": "",
+  "en": "[Kasumi] Whoa, whoa, what's the rush...?\\c[Kasumi] Let's go back for now and start over...\\c[Kasumi] Nothing good ever comes of rushing things... Well, that's just my own experience talking.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -465,9 +465,9 @@
    1548
   ],
   "jp": "【アイ】あれ‥‥お姉ちゃん、いないわ。\\c【カスミ】ああ。\\c【アイ】どこへ行ったのかしら‥‥。\\c",
-  "en": "",
+  "en": "[Ai] Huh...? Sis isn't here.\\c[Kasumi] Yeah.\\c[Ai] I wonder where she went...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -478,9 +478,9 @@
    1584
   ],
   "jp": "【カスミ】どこに行ったんだろう‥‥誰もいない。\\c",
-  "en": "",
+  "en": "[Kasumi] Where'd they go...? There's nobody here.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -491,9 +491,9 @@
    1620
   ],
   "jp": "【カスミ】‥‥あれ、レイナさんやアイがいねぇな。\\c【カスミ】ワッツさんも‥‥ここにいろって言ったのに。\\c【カスミ】ったく、どこをほっつき歩いてるんだ。\\c",
-  "en": "",
+  "en": "[Kasumi] ...Huh. Reina-san and Ai aren't here.\\c[Kasumi] Watts-san's gone, too... And I told them to stay put.\\c[Kasumi] Sheesh. Where the heck are they wandering around?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -504,9 +504,9 @@
    1728
   ],
   "jp": "【カスミ】ここには‥‥いないか。\\c【カスミ】ここだと思ったんだが‥‥。\\c【カスミ】あと、あのウィルが行きそうな場所といったら‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Not here... either, huh.\\c[Kasumi] I was sure it'd be here...\\c[Kasumi] Where else would that Will go...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -517,9 +517,9 @@
    1804
   ],
   "jp": "【カスミ】湖底にあった遺跡‥‥間違いなくオレは見た。\\c【カスミ】だが遺跡はオレの目的じゃねぇ。レイナさんは喜ぶかもしれねぇがな。\\c【カスミ】オレが必要なのは‥‥遺跡に関係するものだ。だが、事前調査とはだいぶ様子が変わってきたのも確かだ。\\c【カスミ】くそっ、\\i20も\\i21も、壊れちまったからな‥‥。\\c【カスミ】今は、もぐることができねぇ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] The ruins at the bottom of the lake... I saw them, no mistake about it.\\c[Kasumi] But ruins aren't what I'm after. Reina-san might be thrilled, though.\\c[Kasumi] What I need... is something connected to the ruins. But things sure are looking a lot different from my advance research.\\c[Kasumi] Damn it, the \\i20 and the \\i21 are both busted...\\c[Kasumi] I can't dive right now...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -530,9 +530,9 @@
    1880
   ],
   "jp": "【カスミ】こいつが、マリーン湖ってヤツか‥‥。\\c【カスミ】妙な雰囲気の湖だぜ‥‥。\\c【カスミ】湖の中から、神さまでも出てきそうな雰囲気じゃねぇか‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] So this is Lake Marine, huh...\\c[Kasumi] There's something weird in the air at this lake...\\c[Kasumi] Feels like God himself could come popping up out of the water...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -543,9 +543,9 @@
    1900
   ],
   "jp": "【カスミ】くそっ、\\i20でもあれば、沖へでていけたんだが‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Damn it, if I only had a \\i20 or something, I could've gone out on the lake...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

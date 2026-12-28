@@ -430,9 +430,9 @@
    2930
   ],
   "jp": "【アクア】よく来たな、アーレス。\\c【アーレス】アクア、いったい何をやってるんだ、こんなところで。\\c【アクア】‥‥おぬし、意外にニブいのか。\\c【アーレス】まさか水の神官が、君だなんてことは‥‥。\\c【アクア】そのまさかじゃ。おろかもの。\\c【アーレス】‥‥‥‥。\\c【アクア】神殿アクアマリンをつかさどり、水のエレメントを支配する神官とは、このわしのことじゃ。\\c【アーレス】だが‥‥まだ子供じゃないか。\\c【アクア】バカにするでない。言っておくがな、わしは４神官の中でもっとも年上なのじゃ。\\c【アーレス】‥‥‥‥。\\c【アクア】当然、おぬしよりもずっと長生きしておる。\\c【アーレス】‥‥‥‥。\\c【アクア】なんじゃその、みけんにシワをよせた妙な顔は。\\c【アーレス】この場合、しょうがないだろう。\\c【アクア】フフ、まあよい。それよりも大儀であったな。炎を持参したこと、評価しておるぞ。\\c【アーレス】やけどをおいながら、こんなことをして何の意味があるのか、疑問だったが。\\c【アクア】やけどは、もう治っておる。\\c【アーレス】あ‥‥いつのまに。\\c【アクア】そのていどのこと、わしにとっては朝飯前じゃ。\\c【アーレス】なぜ、おれに会ったんだ。\\c【アクア】うむ。\\c【アーレス】なぜ、君はおれにこんなことをする。なぜ君はプレン・アークのさばきに参加しなかったのだ。神の目的はいったい‥‥。\\c【アクア】これこれ、そうたくさん聞くでない。わしの口は１つしかないぞ。\\c【アーレス】‥‥‥‥。\\c【アクア】１つずつ、答えてやろう。何が聞きたいのじゃ。\\c【アーレス】答えてくれるのか。\\c【アクア】答えられることならな。\\c【アーレス】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Aqua] Welcome, Ales.\\c[Ales] Aqua, what in the world are you doing in a place like this?\\c[Aqua] ...You're slower than you look, my boy.\\c[Ales] Don't tell me the water priest is... you?\\c[Aqua] That is just what I'm telling you, you foolish man.\\c[Ales] ...\\c[Aqua] The priestess who presides over the temple Aquamarine and rules the element of water is none other than myself.\\c[Ales] But... you're still a child.\\c[Aqua] Don't you make fun of me. I'll have you know I am the oldest of all the Four Priests.\\c[Ales] ...\\c[Aqua] And I've lived a good deal longer than you, naturally.\\c[Ales] ...\\c[Aqua] What's that funny face for, with your brow all wrinkled up?\\c[Ales] Can you blame me?\\c[Aqua] Heh heh, never mind. More to the point, you've done well. You brought the fire, and I think highly of you for it.\\c[Ales] I did wonder what the point was of doing all this and getting burned for it.\\c[Aqua] Your burns are already healed.\\c[Ales] Ah... When did that happen?\\c[Aqua] A little thing like that is child's play to me.\\c[Ales] Why did you agree to see me?\\c[Aqua] Mm.\\c[Ales] Why are you doing all this for me? Why didn't you take part in the judgment of Plen Arc? What is God really after...?\\c[Aqua] Now, now, not so many questions at once. I've only the one mouth, you know.\\c[Ales] ...\\c[Aqua] I'll answer them one at a time. What do you want to ask?\\c[Ales] You'll answer me?\\c[Aqua] If it's something I can answer.\\c[Ales] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -443,9 +443,9 @@
    2958
   ],
   "jp": "君のことを‥‥",
-  "en": "",
+  "en": "About you...",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -456,9 +456,9 @@
    2966
   ],
   "jp": "おれに会った理由を‥‥",
-  "en": "",
+  "en": "Why you agreed to see me...",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -469,9 +469,9 @@
    2974
   ],
   "jp": "なぜプレン・アークの‥‥",
-  "en": "",
+  "en": "Why, at Plen Arc...",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -482,9 +482,9 @@
    2982
   ],
   "jp": "アザを持つ者のこと‥‥",
-  "en": "",
+  "en": "About those who bear the mark...",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -495,9 +495,9 @@
    2990
   ],
   "jp": "神の意志とはつまり‥‥",
-  "en": "",
+  "en": "So the will of God is...",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -508,9 +508,9 @@
    3024
   ],
   "jp": "【アーレス】君のことを教えてくれ。\\c【アクア】水の神官、アクアじゃ。知っておろう。\\c【アーレス】神官は、民を弾圧するものじゃないのか。\\c【アクア】弾圧するものもいる。しないものもいる。\\c【アーレス】なぜだ。\\c【アクア】アーレス、おまえは鳥や獣を食べるか？\\c【アーレス】た、食べるが‥‥。\\c【アクア】だが、食べずに暮らす者もいる。そういうことじゃ。\\c【アーレス】おれたちは、鳥や獣じゃない。そういうレベルの話じゃない。\\c【アクア】同じことじゃ。同じ神官とはいえ、わしとは違う考えを持つ者もおる。\\c【アーレス】じゃあ君は、おれたち人間のことをどう思ってるんだ。\\c【アクア】そうじゃな、おろかで救いようがない者たちじゃ。\\c【アーレス】‥‥‥‥。\\c【アクア】だが、だからこそ、手をさしのべねばならぬ。そう思っておる。\\c【アーレス】（アクア‥‥。）\\c【アーレス】（おれたちのことを、少しは理解してるんだろうか‥‥。）\\c【アーレス】（だが、神官の１人なんだ‥‥安心はまだできない。）\\c【アクア】フフ‥‥いいかげん、その妙な殺気をやめろ。獣のようじゃな。\\c【アーレス】いつ殺されてもおかしくない人間なんでな。おれは。\\c【アクア】そのようじゃ。そのうち、賞金でもかけられるかもしれんな。\\c【アーレス】風の神官が、アザをもつ者に、賞金をかけたようにか。\\c【アクア】ほう、よく知っておる。そのとおりじゃ。\\c【アーレス】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Ales] Tell me about yourself.\\c[Aqua] I am Aqua, the water priestess. As you well know.\\c[Ales] I thought priests were supposed to oppress the people.\\c[Aqua] Some do. Some do not.\\c[Ales] Why is that?\\c[Aqua] Ales, do you eat birds and beasts?\\c[Ales] Y-Yeah, I do, but...\\c[Aqua] And yet there are those who live without eating them. It's the same thing.\\c[Ales] We're not birds and beasts. It's not the same thing at all.\\c[Aqua] Oh, but it is. We may all be priests, but there are some who don't think as I do.\\c[Ales] Then what do you think of us humans?\\c[Aqua] Let me see. I think you're foolish creatures, quite beyond saving.\\c[Ales] ...\\c[Aqua] But that is the very reason someone must reach out a hand to you. So I believe.\\c[Ales] (Aqua...)\\c[Ales] (Maybe she does understand us, at least a little...)\\c[Ales] (But she's still one of the priests... I can't let my guard down yet.)\\c[Aqua] Heh heh... Now stop glaring daggers at me. You're like some wild animal.\\c[Ales] I'm a man who could be killed at any moment.\\c[Aqua] So it seems. Before long, they may even put a price on your head.\\c[Ales] The way the wind priest put a price on anyone with the mark?\\c[Aqua] Oho, you're well informed. Just so.\\c[Ales] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -521,9 +521,9 @@
    3112
   ],
   "jp": "【アーレス】おれに会った理由を教えてくれ。\\c【アクア】覚えておるか、わしを川で助けようとしたことを。\\c【アーレス】ああ。\\c【アクア】ああいうバカ者がおるというのが、新鮮でな。\\c【アーレス】身体が勝手に動いただけだ。\\c【アクア】だが、凡人にはなかなかできぬことじゃ。\\c【アーレス】‥‥‥‥。\\c【アクア】おぬしは言ってみれば、迷子の獅子の子じゃな。\\c【アーレス】迷子の‥‥獅子の子？\\c【アクア】手をさしのべると、いかくするくせに、さびしくてしかたがない迷子の獅子じゃ。\\c【アーレス】（けなされてるのか。おれは‥‥。）\\c【アクア】興味がわいてな。会って話を聞きたくなった。\\c【アーレス】そのわりに、炎を持ってこいだの、無理難題を。\\c【アクア】おぬしがどれほどわしに会いたがっておるのか。口だけではわからぬ。その想いの強さを見たかった。\\c【アーレス】伝わったってわけか。\\c【アクア】安心するのは早い。全てはおぬしの話を聞いてからじゃ。\\c【アーレス】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Ales] Tell me why you agreed to see me.\\c[Aqua] Do you remember how you tried to save me in the river?\\c[Ales] Yeah.\\c[Aqua] It was refreshing to find that such a fool exists.\\c[Ales] My body moved on its own, that's all.\\c[Aqua] Even so, it's not something an ordinary man could do.\\c[Ales] ...\\c[Aqua] You, my boy, are what I'd call a lost lion cub.\\c[Ales] A lost... lion cub?\\c[Aqua] Hold out a hand to him and he bares his teeth, when really he's so lonely he can hardly bear it. A lost little lion.\\c[Ales] (Is she insulting me...?)\\c[Aqua] You caught my interest. I wanted to meet you and hear what you had to say.\\c[Ales] And yet you gave me an impossible task, like bringing you fire.\\c[Aqua] Words alone couldn't tell me how badly you wanted to meet me. I wished to see how strong that feeling was.\\c[Ales] And I got it across?\\c[Aqua] Don't breathe easy just yet. I'll decide everything once I've heard you out.\\c[Ales] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -534,9 +534,9 @@
    3200
   ],
   "jp": "【アーレス】なぜプレン・アークのさばきに参加しなかったのだ。\\c【アクア】なぜだと思う？\\c【アーレス】知らないから聞いてる。\\c【アクア】それもそうじゃな。あははは。\\c【アーレス】‥‥‥‥。\\c【アクア】４神官が全員でやらずとも、プレン・アークをほろぼすことはできると思ってな。\\c【アーレス】ああ。ほろぼすだけなら、神官１人で十分という話だ。\\c【アクア】フフ、気づきおったか。意外にするどいのう。\\c【アーレス】意外はよけいだ。さばきに参加しない、何か別の理由があったのではないか。\\c【アクア】別の理由とは？\\c【アーレス】おれが聞いてる。\\c【アクア】わしは知らぬな。\\c【アーレス】じゃあ代わりに答えよう。仲間割れだ。\\c【アクア】フフ。神官が仲間割れか。それはすごい想像じゃの。\\c【アーレス】ちがうというのか。\\c【アクア】なるほど、それでわしを懐柔（かいじゅう）しに来おったか。\\c【アーレス】ちがう。おれが知りたいのは真実だ。\\c【アクア】真実は母なる心にしかない。\\c【アーレス】おれは、君の心が知りたいんだ！\\c【アクア】‥‥‥‥。\\c【アーレス】‥‥‥‥。\\c【アクア】面と向かわれ、心が知りたいなどと言われたら、てれるではないか。おぬしも罪な男よの。\\c【アーレス】教えてくれ。たのむ。\\c【アクア】わしは‥‥プレン・アークのさばきには、反対をしておったのじゃ。\\c【アーレス】‥‥なんだって！？\\c【アクア】２度も言わせるな。\\c【アーレス】だが、なぜ？\\c【アクア】母なる心のお考えは、わしには疑問に思えた。\\c【アーレス】か、神に疑問を‥‥神官が。\\c【アクア】そう驚くな。母なる心はかんだいじゃ。さばきに参加せずともよいとおっしゃられた。\\c【アーレス】‥‥‥‥。\\c【アクア】だがそれは、さばきが行われない、ということではない。\\c【アーレス】止めることは、しなかったのか。\\c【アクア】それはできぬ。わしは神官として、神の勅命にはしたがう。さばきに参加せずともよい、という命があればこそ。\\c【アーレス】だが、疑問は持った‥‥ということか。\\c【アクア】そうじゃ‥‥。\\c【アーレス】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Ales] Why didn't you take part in the judgment of Plen Arc?\\c[Aqua] Why do you think?\\c[Ales] I'm asking because I don't know.\\c[Aqua] Well, that's true enough. Ah ha ha!\\c[Ales] ...\\c[Aqua] I thought it could be destroyed well enough without all four of us priests lending a hand.\\c[Ales] Yeah. If all you want is to destroy it, they say one priest is plenty.\\c[Aqua] Heh heh, so you noticed. You're surprisingly sharp, eh?\\c[Ales] You can skip the \"surprisingly\". Wasn't there some other reason you didn't take part?\\c[Aqua] And what other reason would that be?\\c[Ales] I'm the one asking.\\c[Aqua] I wouldn't know.\\c[Ales] Then I'll answer for you. You priests have had a falling-out.\\c[Aqua] Heh heh. A falling-out among priests? What an imagination you have.\\c[Ales] Are you saying I'm wrong?\\c[Aqua] I see. So that's why you've come, eh? To win me over to your side.\\c[Ales] No. What I want is the truth.\\c[Aqua] The truth lies only with the Mother Heart.\\c[Ales] It's your heart I want to know about!\\c[Aqua] ...\\c[Ales] ...\\c[Aqua] Goodness me, such a speech, and right to my face. You could talk the fish out of the lake, my boy.\\c[Ales] Tell me. Please.\\c[Aqua] I... was against the judgment of Plen Arc.\\c[Ales] ...What!?\\c[Aqua] Don't make me say it twice.\\c[Ales] But why?\\c[Aqua] I had my doubts about what the Mother Heart had in mind.\\c[Ales] Y-You doubted God...? A priest?\\c[Aqua] Don't look so shocked. The Mother Heart is generous. She told me I need not take part in the judgment.\\c[Ales] ...\\c[Aqua] But that did not mean there would be no judgment.\\c[Ales] You didn't try to stop it?\\c[Aqua] That I cannot do. I am a priest, and I obey God's commands. I stayed out of it only because I was given leave to.\\c[Ales] But you did have doubts... Is that it?\\c[Aqua] It is...\\c[Ales] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -547,9 +547,9 @@
    3288
   ],
   "jp": "【アーレス】アザを持つ者のことは‥‥。\\c【アクア】選ばれし聖なる「杖の印」を持つ者じゃな。知っておる。風と炎の神官が探索中じゃ。\\c【アーレス】見つかったのか？\\c【アクア】１人はな。\\c【アーレス】ウィルのことか。\\c【アクア】そうじゃ。\\c【アーレス】彼女は死んだ。神のさばきによって。\\c【アクア】いや、生きておる。\\c【アーレス】なんだって！？　ど、どこにいるんだ？\\c【アクア】砂の神官の元におる。砂の神官は、さばきには間接的に参加したのじゃ。\\c【アーレス】（ウィルが‥‥まだ、生きてる。）\\c【アーレス】（しかも砂の神官のところに‥‥。）\\c【アーレス】（マーサの言づてを、伝えられる‥‥。）\\c【アクア】もう１人が、まだじゃ。見つからぬ。\\c【アーレス】（マーサのことを、知らないのか‥‥？）\\c【アクア】だが、その方がよいのかもしれぬ。\\c【アーレス】どういうことだ。\\c【アクア】見つかれば、ウィルともども母なる心の御前に連れていかれるじゃろう。\\c【アーレス】そこで、交わる‥‥。\\c【アクア】よく知っておるの。そのとおりじゃ。\\c【アーレス】その結果、どうなるんだ？\\c【アクア】‥‥‥‥。\\c【アーレス】言ってくれ。\\c【アクア】人間は‥‥全て死にたえるじゃろう。\\c",
-  "en": "",
+  "en": "[Ales] About those who bear the mark...\\c[Aqua] The chosen ones, who bear the holy \"mark of the staff\". I know of them. The priests of wind and fire are searching for them now.\\c[Ales] Have they found them?\\c[Aqua] One of them, yes.\\c[Ales] You mean Will.\\c[Aqua] I do.\\c[Ales] She's dead. God's Judgment killed her.\\c[Aqua] No, she is alive.\\c[Ales] What!? Wh-Where is she?\\c[Aqua] With the sand priest. The sand priest did have a part in the judgment, if only indirectly.\\c[Ales] (Will is... still alive.)\\c[Ales] (And she's with the sand priest, of all people...)\\c[Ales] (I can give her Masa's message...)\\c[Aqua] It's the other one we haven't got. She is nowhere to be found.\\c[Ales] (She doesn't know about Masa...?)\\c[Aqua] But perhaps it's better that way.\\c[Ales] What do you mean?\\c[Aqua] If she is found, she'll be taken before the Mother Heart, together with Will.\\c[Ales] And there, the two of them come together...\\c[Aqua] You're well informed. Just so.\\c[Ales] And what happens then?\\c[Aqua] ...\\c[Ales] Tell me.\\c[Aqua] Humans... will die out, every last one.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -560,9 +560,9 @@
    3300
   ],
   "jp": "【アーレス】！？\\c【アーレス】（ウィルと、マーサが一緒になると‥‥人間が、全て死ぬ？）\\c【アーレス】（そんなバカな‥‥。）\\c",
-  "en": "",
+  "en": "[Ales] !?\\c[Ales] (If Will and Masa are brought together... every human dies?)\\c[Ales] (That's insane...)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -573,9 +573,9 @@
    3396
   ],
   "jp": "【アーレス】神の意志とはつまり‥‥人間の絶滅か。\\c【アクア】‥‥‥‥。\\c【アーレス】どうなんだ。\\c【アクア】そう、見える。\\c【アーレス】ちがうというのか？\\c【アクア】わからぬ。だから、さばきには参加しなかった。\\c【アーレス】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Ales] So the will of God is... the extinction of humanity?\\c[Aqua] ...\\c[Ales] Well?\\c[Aqua] So it would seem.\\c[Ales] Are you saying it isn't?\\c[Aqua] I do not know. That's why I took no part in the judgment.\\c[Ales] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -586,9 +586,9 @@
    3404
   ],
   "jp": "【アクア】母なる心の考えはわしにはわからぬ。だが絶大なる信頼はよせておる。\\c【アーレス】それが、人間の絶滅を意味してもか。\\c【アクア】必要があれば、そうする。\\c【アーレス】なっ‥‥。\\c【アクア】だが、本当にそれでよいのか、十分に考えることも必要じゃ。少なくともわしはそう思っておる。\\c【アーレス】‥‥マーサはもう死んだ。\\c【アクア】知っておる。気の毒じゃった。\\c【アーレス】いや、そういう意味じゃない。聖なる印とやらを持つ人間が、少なくとも１人はこの世から消えたということだ。\\c【アクア】なんじゃと‥‥なるほど、そういうことかっ！\\c【アーレス】ああ。マーサは神の真意を知った。いままさに、アクアが言ったそのことを知ったんだ。そのために‥‥。\\c【アクア】精いっぱいの抵抗をした‥‥ということじゃな。\\c【アーレス】‥‥神の意志がたとえ人間の絶滅であっても、おれは人間としてその意志にはしたがえん。\\c【アクア】道理じゃな。何もしないのは、自殺と同じことじゃ。\\c【アーレス】‥‥‥‥。\\c【アクア】どうする、これから。母なる心に戦いでもいどむか、おぬし。\\c【アーレス】おれは神に会ってその真意を聞くという目的があった。それが説得に変わったところで影響はない。\\c【アクア】なるほど。母なる心を説得しにいくか‥‥だが、説得できなかったそのときは？\\c【アーレス】そのときは‥‥。\\c【アクア】どうするのじゃ。\\c【アーレス】人間として‥‥神を、斬る。\\c【アクア】‥‥‥‥。\\c【アーレス】アクア、おれに協力してくれ。\\c【アクア】なんじゃと。\\c【アーレス】おれに協力してくれと、頼んだのだ。\\c【アクア】母なる心を斬ると言った男に、協力などできぬわ。顔を洗って出直してこい。\\c【アーレス】真意を聞き、それが誤っていれば説得をする。戦いではない。\\c【アクア】だが、みずからの考えに反すればそれを斬るか。独善的な男じゃ。\\c【アーレス】斬らねばおれが死ぬ。これは対等なものだ。独善ではない。\\c【アクア】母なる心と対等だと‥‥フフフ、やはりおぬしは面白い男じゃ。\\c【アーレス】頼む。\\c【アクア】わしは、母なる心の忠実なるしもべじゃ。\\c【アーレス】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Aqua] What the Mother Heart is thinking, I cannot say. But I trust her completely.\\c[Ales] Even if it means the extinction of humanity?\\c[Aqua] If it must be done, I will do it.\\c[Ales] Wha...\\c[Aqua] But one must also think long and hard about whether that is truly right. That is what I believe, at least.\\c[Ales] ...Masa's already dead.\\c[Aqua] I know. It was a great pity.\\c[Ales] No, that's not what I mean. I mean that at least one of the people with this holy mark is gone from this world.\\c[Aqua] What's that...? I see. So that's what it was!\\c[Ales] Yeah. Masa found out what God really intended. The very thing you just told me. And because of that, she...\\c[Aqua] She fought back with all the strength she had... eh?\\c[Ales] ...Even if it's the will of God that humanity dies out, I'm human. I can't go along with it.\\c[Aqua] That stands to reason. To do nothing would be no different from killing yourselves.\\c[Ales] ...\\c[Aqua] What will you do now, my boy? Challenge the Mother Heart to a fight?\\c[Ales] My goal was to meet God and ask what she really intends. If that turns into changing her mind, it makes no difference to me.\\c[Aqua] I see. So you'll go and talk the Mother Heart round... But what if you can't?\\c[Ales] Then...\\c[Aqua] Then what?\\c[Ales] Then, as a human being... I'll cut God down.\\c[Aqua] ...\\c[Ales] Aqua, help me.\\c[Aqua] What did you say?\\c[Ales] I asked you to help me.\\c[Aqua] Help a man who's just said he'd cut down the Mother Heart? I can do no such thing. Go and soak your head, and then come back.\\c[Ales] I'll ask what she really intends, and if it's wrong, I'll try to change her mind. It's not a fight.\\c[Aqua] But if it doesn't suit your own ideas, you'll cut her down. What a self-righteous man you are.\\c[Ales] If I don't, I die. That makes us even. It's not self-righteous.\\c[Aqua] You, even with the Mother Heart...? Heh heh heh. You really are an amusing man, my boy.\\c[Ales] Please.\\c[Aqua] I am the faithful servant of the Mother Heart.\\c[Ales] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -599,9 +599,9 @@
    3412
   ],
   "jp": "【アクア】フフ、だがおぬしがわが主との会見を、のぞむことに異論はない。\\c【アーレス】すまない、アクア。\\c【アクア】じゃが、おぬしが母なる心に害をなすそのときは、全力でそれを阻止するであろう。わしの命にかえてもな。\\c【アーレス】十分だ。\\c",
-  "en": "",
+  "en": "[Aqua] Heh heh. But I've no objection to your seeking an audience with my mistress.\\c[Ales] Thank you, Aqua.\\c[Aqua] However, should you ever try to harm the Mother Heart, I will stop you with everything I have. Even if it costs me my life.\\c[Ales] That's good enough for me.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -612,9 +612,9 @@
    3420
   ],
   "jp": "【アクア】なぜじゃろうな‥‥おぬしを見てると、不安でしょうがない。\\c【アーレス】神を斬ると言ったからか。\\c【アクア】いや‥‥さきほど迷子の獅子の子と言った、あれじゃよ。\\c【アーレス】‥‥？\\c【アクア】フラフラと、おなかをすかして放浪し、いつ死ぬともわからぬ、放浪の獅子の子‥‥それがおまえじゃ。\\c【アーレス】手をさしのべたくなるってことか。\\c【アクア】じゃが、たいていの場合は、かみつかれるものじゃ。\\c【アーレス】かみつく相手はきちんと選ぶさ。君にかみつきたくない。\\c【アクア】そうじゃな。おぬしと殺しあう‥‥などということにならぬことを、神に祈ろう。\\c【アーレス】おれもだ‥‥いまだけ、神に祈る。\\c【アクア】フフフ‥‥それでは、これをおぬしにわたしておく。\\c",
-  "en": "",
+  "en": "[Aqua] I wonder why it is... Just looking at you makes me terribly uneasy.\\c[Ales] Because I said I'd cut God down?\\c[Aqua] No... It's what I said before, about the lost lion cub.\\c[Ales] ...?\\c[Aqua] A stray little lion, tottering about on an empty stomach, who might drop dead at any time... That's you, my boy.\\c[Ales] And it makes you want to hold out a hand?\\c[Aqua] Though more often than not, one gets bitten for it.\\c[Ales] I'm careful about who I bite. I don't want to bite you.\\c[Aqua] Good. I shall pray to God that you and I never have to... try to kill each other.\\c[Ales] So will I... Just this once, I'll pray to God.\\c[Aqua] Heh heh heh... Well then, let me give you this.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -625,9 +625,9 @@
    3436
   ],
   "jp": "【アーレス】な、なんて格好をしてるんだ。\\c【アクア】そんなに恥ずかしがるな。わしがてれる。\\c【アーレス】その‥‥持ってる石はなんだ。\\c",
-  "en": "",
+  "en": "[Ales] Wh-What's with the grand entrance?\\c[Aqua] Don't gape at me like that. You'll make me lose my place.\\c[Ales] That... stone you're holding. What is it?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -638,9 +638,9 @@
    3450
   ],
   "jp": "【アクア】これは、水の精霊の魔力が封じ込められておる。これをおぬしに貸そう。\\c【アーレス】おれに？　なぜ？\\c【アクア】これは、わしの心じゃ。おぬしが困難に直面したときなど、その宝石を天高くかかげよ。\\c【アーレス】この宝石を‥‥使うのか。\\c【アクア】さすれば、わしの心がそれに答えるじゃろう。だが、むやみやたらに使うでないぞ。\\c【アーレス】アクアの心を、知ることができるということか。\\c【アクア】恥ずかしいことを言うでない。その\\i1はな、おぬしの目的に、いつか必要になる。\\c【アーレス】おれの、目的‥‥？\\c【アクア】母なる心に、会うのではなかったのか？\\c【アーレス】そのために、必要というわけか。\\c【アクア】さっ。\\c【アーレス】‥‥わかった。借りておく。\\c",
-  "en": "",
+  "en": "[Aqua] The magic of the Spirit of Water is sealed inside it. I'll lend it to you.\\c[Ales] To me? Why?\\c[Aqua] This is my heart. Whenever you find yourself in difficulty, hold this jewel up high to the heavens.\\c[Ales] I should... use this jewel?\\c[Aqua] Do so, and my heart will answer. But don't you go using it for every little thing.\\c[Ales] So it lets me know what's in your heart, Aqua.\\c[Aqua] Don't say such embarrassing things. That \\i1, you see, is something you'll need one day for your goal.\\c[Ales] For my... goal?\\c[Aqua] Weren't you going to meet the Mother Heart?\\c[Ales] And I need this to do it?\\c[Aqua] Here.\\c[Ales] ...All right. I'll borrow it.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -651,9 +651,9 @@
    3466
   ],
   "jp": "アーレスは「\\b1\\i1\\b0」を手に入れた。\\w60\\s\\h",
-  "en": "",
+  "en": "Ales obtained the \\b1\\i1\\b0.\\w60\\s\\h",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -664,9 +664,9 @@
    3494
   ],
   "jp": "【アーレス】アクア、君はどうするんだ。\\c【アクア】わしはしばらく、この神殿で考えることとしよう。\\c【アーレス】‥‥わかった。じゃまはしない。\\c【アクア】西にずっと歩いていけば、そのうち集落に着く。少し道のりは長いが、おぬしなら大丈夫じゃろう。\\c【アーレス】西の集落というと‥‥シー・アークか。\\c【アクア】うむ。西の小川をこえるとわかれ道があるが、道なりに進めばよい。聖者の墓地をこえれば、シー・アークじゃ。\\c【アーレス】小川をこえ、道なりに進み、聖者の墓地をこえればいいんだな。\\c【アクア】シー・アーク近くの大砂漠には、砂の神殿が建っておる。神官\\b1クエイク\\b0は、ひとすじなわではいかんぞ。\\c【アーレス】どんなヤツなんだ。\\c【アクア】そうじゃな‥‥一言でいえば、ぶこつな男じゃ。\\c",
-  "en": "",
+  "en": "[Ales] What are you going to do, Aqua?\\c[Aqua] I believe I'll stay here in the temple for a while, and think.\\c[Ales] ...Okay. I won't get in your way.\\c[Aqua] Keep walking west, and in time you'll come to a village. It's a bit of a long road, but you'll manage, my boy.\\c[Ales] A village in the west... Sea Arc?\\c[Aqua] Mm. There's a fork once you're over the stream to the west, but just keep following the road. Past the Cemetery of the Saints lies Sea Arc.\\c[Ales] Over the stream, follow the road, and past the Cemetery of the Saints. Got it.\\c[Aqua] The Temple of Sand stands in the great desert near Sea Arc. And its priest, \\b1Quake\\b0, is no easy customer.\\c[Ales] What's he like?\\c[Aqua] Let me see... In a word, rough. A man who's rough around the edges.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -677,9 +677,9 @@
    3578
   ],
   "jp": "【男】アクアが、\\i1をわたしたか‥‥水の神官の証を。\\c【男】アクアは慎重で人見知りする神官だ。そのアクアをして、信頼させるヤツとは‥‥。\\c【男】‥‥大地の剣士、アーレスか。\\c【男】アクアを懐柔する男だ。どれほどの男か、見てみたいものだな。\\c【男】口だけの男でないことを、母なる心に祈ろう‥‥。\\c【男】つまらぬ男であれば‥‥。\\c【男】‥‥大地の、鉄ついを！\\c",
-  "en": "",
+  "en": "[Man] So Aqua handed over the \\i1... The proof of the water priest.\\c[Man] Aqua's a cautious one, and shy of strangers. For a man to win the trust of a priest like that...\\c[Man] ...Ales, the Swordsman of the Earth, huh?\\c[Man] A man who can win Aqua over. I'd like to see just how much of a man he is.\\c[Man] I'll pray to the Mother Heart that he's not all talk...\\c[Man] And if he turns out to be a worthless man...\\c[Man] ...then down comes the iron hammer of the earth!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -690,9 +690,9 @@
    3586
   ],
   "jp": "【男】楽しみに待ってることとしよう‥‥。\\c",
-  "en": "",
+  "en": "[Man] I'll be waiting. I'm looking forward to it...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

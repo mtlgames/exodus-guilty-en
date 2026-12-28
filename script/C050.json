@@ -375,9 +375,9 @@
    1756
   ],
   "jp": "【男】おや、お嬢さんたちお二人で、どこかにおでかけン？\\c【男】別に怪しい者じゃないわよン。\\c【男】私は\\b1宣教師のイー\\b0。各地を放浪し、教えを説いてる宣教師でごじゃる。\\c【イー】え、何を布教してるのかってン？\\c【イー】破滅の美学に決まってるでごじゃるよン。\\c【イー】このままこの世界はほろびてしまうのか‥‥そんなことを考えるのが好きなのでごじゃるよン。\\c【イー】かつての旧世界は、\\b1神と悪魔\\b0が戦ったために滅びたと言われてるわン。\\c【イー】世界を滅ぼすほどの戦い‥‥いったいなんだったのでしょ。\\c【イー】それを考えると夜も眠れなくて、こうして布教してるんでごじゃるのよン。\\c【イー】シティ・ギルドは、あまり布教のしがいがなかったでごじゃるよン。みんな悲観論者ばっかりでン。\\c【イー】え、しゃべり方がおかしいでごじゃるか？　まるでオカマみたいン？\\c【イー】ほっといてちょうだい。ちなみに、私はある色のついた短剣を集めてるのでごじゃるよン。\\c【イー】短剣自体に興味はないの。短剣によって得られるモノに興味があるのよン。\\c【イー】え、何のことかわからないって？\\c【イー】今はわからなくていいの。そんな短剣を手に入れたら、私に教えてねン。\\c【イー】さ、これから北のタウン・ギルドにでも行こうかしらン。\\c",
-  "en": "",
+  "en": "[Man] Hellooo, darlings! Are you two young ladies off somewhere, all by yourselves?\\c[Man] Oh, there's nothing suspicious about little old meee.\\c[Man] 'Tis I, \\b1Ii the missionary\\b0! I wander from land to land, my dears, spreading the word.\\c[Ii] Hmm? And what word would that beee?\\c[Ii] Why, the aesthetics of ruin, darlings! What else?\\c[Ii] Will this world simply perish, just like thiiis...? 'Tis the sort of thing I do so love to ponder, my dears.\\c[Ii] They say the old world perished because \\b1God and the devil\\b0 went to war, you knooow.\\c[Ii] A battle grand enough to destroy the world... Whatever could it have been?\\c[Ii] The thought of it keeps me up at night, my dears, and so here I am, spreading the wooord.\\c[Ii] City Guild was hardly worth the sermon, I must say. Nothing but pessimists, the whole lot of theeem.\\c[Ii] Hmm? I have a funny way of talking? Do I sound a touch theatricaaal?\\c[Ii] Well, leave me be! By the by, I happen to be collecting daggers, my dears. Daggers of certain colooors.\\c[Ii] The daggers themselves don't interest me. 'Tis what one can get with them that does, darlings.\\c[Ii] Hmm? You haven't a clue what I'm talking about?\\c[Ii] You needn't understand just yet. If you ever get hold of a dagger like that, do let me knooow.\\c[Ii] Now then, perhaps I'll be off to Town Guild, up nooorth.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -388,9 +388,9 @@
    1764
   ],
   "jp": "【イー】じゃ、また会えるといいでごじゃるわねン。\\c",
-  "en": "",
+  "en": "[Ii] Ta-ta, then! I do hope we shall meet again, my deeears.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -401,9 +401,9 @@
    1852
   ],
   "jp": "【ラーライラ】なんか、シティ・ギルドにまで戻ってしまいましたが。\\c【スィー】そ、そうね。なんで戻っちゃったのかしら。\\c【ラーライラ】逆方向です。方向キーの下を押してください。\\c【スィー】ライリー、言ってる意味がよくわからないんだけど‥‥。\\c",
-  "en": "",
+  "en": "[Lalaila] Somehow, we have come all the way back to City Guild.\\c[Sui] S-So we have. I wonder why we came back.\\c[Lalaila] This is the wrong direction. Please press Down on the directional buttons.\\c[Sui] Laily, I have no idea what you're talking about...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

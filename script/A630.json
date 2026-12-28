@@ -421,9 +421,9 @@
    2898
   ],
   "jp": "\\b1【声】鍵を持つ者よ‥‥。\\b0\\c\\b1【声】なんじの名は‥‥。\\b0\\c【アーレス】‥‥アーレスだ。大地の剣士アーレス。\\c\\b1【声】なんじは何を望むのか‥‥。\\b0\\c【アーレス】真理を。神の真意を。\\c\\b1【声】なんじはこの大いなる大地を愛せるか‥‥。\\b0\\c【アーレス】愛する。この剣にちかって。\\c\\b1【声】なんじは許された‥‥大いなる意志の前へ‥‥。\\b0\\c",
-  "en": "",
+  "en": "\\b1[Voice] You who hold the key...\\b0\\c\\b1[Voice] What is your name...?\\b0\\c[Ales] ...Ales. Ales, Swordsman of the Earth.\\c\\b1[Voice] What is it you wish for...?\\b0\\c[Ales] The truth. What God truly intends.\\c\\b1[Voice] Can you love this great earth...?\\b0\\c[Ales] I love it. I swear by this sword.\\c\\b1[Voice] You are permitted... Go now before the great will...\\b0\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

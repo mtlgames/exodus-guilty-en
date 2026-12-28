@@ -1191,9 +1191,9 @@
    5576
   ],
   "jp": "【カスミ】‥‥静かだな。\\c【アイ】もう、稼働することもないんでしょうね‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] ...It's quiet.\\c[Ai] I guess it'll never run again...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1205,9 +1205,9 @@
    5876
   ],
   "jp": "【声】《ミスティック・フォレスト、電源シャットダウン。》\\c【声】《電源シャットダウンにつき、ラ・ムーの活動は停止します。》\\c【声】《オペレータは退避して下さい‥‥。》\\c",
-  "en": "",
+  "en": "[Voice] <Mystic Forest: power shutdown.>\\c[Voice] <Due to power shutdown, La Mu will now cease operation.>\\c[Voice] <Operators, please evacuate...>\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1221,9 +1221,9 @@
    6830
   ],
   "jp": "【声】《ザールの塔、ミスティック・フォレスト、コントロールは‥‥現在できません。》\\c",
-  "en": "",
+  "en": "[Voice] <Tower of Saar. Control of Mystic Forest is... currently unavailable.>\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1237,9 +1237,9 @@
    6848
   ],
   "jp": "【声】《ラ・ムー、コントロールセンター、オペレータの人数が足りません‥‥。》\\c",
-  "en": "",
+  "en": "[Voice] <La Mu Control Center. Insufficient number of operators...>\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1253,9 +1253,9 @@
    6870
   ],
   "jp": "【声】《ラ・ムー、コントロールセンターに、フォー・オペレータが必要です‥‥。》\\c",
-  "en": "",
+  "en": "[Voice] <La Mu Control Center. Four operators are required...>\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1269,9 +1269,9 @@
    6888
   ],
   "jp": "【声】《現在、ザール防御機構は無効。ラ・ムーにより解除されています。》\\c",
-  "en": "",
+  "en": "[Voice] <Saar defense system is currently disabled. It has been released by La Mu.>\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1285,9 +1285,9 @@
    6910
   ],
   "jp": "【声】《現在、ザール防御機構は有効。侵入不可となっています。》\\c",
-  "en": "",
+  "en": "[Voice] <Saar defense system is currently active. Entry is not possible.>\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1298,9 +1298,9 @@
    5818
   ],
   "jp": "【スィー】静かだわ‥‥。\\c【ラーライラ】もう稼働することもないのでしょうね‥‥。\\c",
-  "en": "",
+  "en": "[Sui] It's so quiet...\\c[Lalaila] I suppose it will never run again...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1311,9 +1311,9 @@
    5948
   ],
   "jp": "【声】《ザールの塔、ミスティック・フォレスト、コントロールは‥‥現在可能です。》\\c【声】《ミスティック・フォレスト、電源をシャットダウンしますか？》\\c【ティティ】どげんしようとですか、スィーさん。\\c【スィー】ミスティック・フォレストを無効化しない限り、先には進めない‥‥。\\c【ラーライラ】とるべき道は１つですね。\\c【スィー】やってちょうだい。\\c【ティティ】はい。\\c",
-  "en": "",
+  "en": "[Voice] <Tower of Saar. Control of Mystic Forest is... currently available.>\\c[Voice] <Shut down power to Mystic Forest?>\\c[Titi] What do you wanna do, Sui-san?\\c[Sui] Unless we disable Mystic Forest, we can't go any farther...\\c[Lalaila] Then there is only one path to take.\\c[Sui] Do it, please.\\c[Titi] Yes, ma'am.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1324,9 +1324,9 @@
    5972
   ],
   "jp": "【声】《ミスティック・フォレスト、電源シャットダウンしました。》\\c【声】《電源シャットダウンしました。》\\c【声】《電源シャットダウンにつき、ラ・ムーの活動は停止します。》\\c【声】《オペレータは退避して下さい‥‥。》\\c",
-  "en": "",
+  "en": "[Voice] <Mystic Forest: power has been shut down.>\\c[Voice] <Power has been shut down.>\\c[Voice] <Due to power shutdown, La Mu will now cease operation.>\\c[Voice] <Operators, please evacuate...>\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1337,9 +1337,9 @@
    6048
   ],
   "jp": "【ティティ】これで、よかとですかね？\\c【スィー】ええ、大丈夫‥‥なはずだけど。\\c",
-  "en": "",
+  "en": "[Titi] That oughta do it, right?\\c[Sui] Yes, it's fine... At least, it should be.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1351,9 +1351,9 @@
    6808
   ],
   "jp": "【声】《ザールの塔、ミスティック・フォレスト、コントロールは‥‥現在可能です。》\\c【声】《ミスティック・フォレスト、電源をシャットアウトしますか？》\\c",
-  "en": "",
+  "en": "[Voice] <Tower of Saar. Control of Mystic Forest is... currently available.>\\c[Voice] <Shut down power to Mystic Forest?>\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1364,9 +1364,9 @@
    6374
   ],
   "jp": "【ラーライラ】この場へ来るのは、つらいです‥‥今はまだ。\\c",
-  "en": "",
+  "en": "[Lalaila] It is painful for me to come here... It's still too soon.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1377,9 +1377,9 @@
    6452
   ],
   "jp": "【スィー】う‥‥。\\c【ティティ】アタタタ‥‥。\\c【スィー】頭、うっちゃったわ‥‥。\\c【ティティ】エネルギー、凄かとです‥‥はう。\\c【ラーライラ】タツタ、きいて。\\c",
-  "en": "",
+  "en": "[Sui] Ugh...\\c[Titi] Ow, ow, ow...\\c[Sui] I hit my head...\\c[Titi] That's some powerful energy... Hoo.\\c[Lalaila] Tatsuta, listen to me.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1390,9 +1390,9 @@
    6460
   ],
   "jp": "【ラーライラ】お願いよ。\\c",
-  "en": "",
+  "en": "[Lalaila] I'm begging you.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1403,9 +1403,9 @@
    6468
   ],
   "jp": "【タツタ】ラーライラ‥‥ダメだ。もう。\\c【ラーライラ】そんなことないわ。\\c",
-  "en": "",
+  "en": "[Tatsuta] Lalaila... It's no good. Not anymore.\\c[Lalaila] That's not true.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1416,9 +1416,9 @@
    6490
   ],
   "jp": "【タツタ】ラーライラも、きいただろう、リリィの言葉を。\\c【ラーライラ】ええ、きいたわ。\\c【タツタ】なら、わかるはずだ。\\c【ラーライラ】わかるわ。彼女がここにいてはいけない人だということが。\\c【タツタ】リリィは、さびしがっているんだ。\\c【ラーライラ】だからといって、生きているあなたが、犠牲になる必要があるというの。\\c【タツタ】オイラは、リリィに何もしてやれなかった‥‥それがくやしくてたまらない。\\c【ラーライラ】タツタ、目をさまして。あなたは生きてる人間よ。\\c【タツタ】リリィも人間だ。\\c【ラーライラ】過去形だわ。\\c【タツタ】そんなことを言わないでくれ、ラーライラ。リリィが悲しむ。\\c【ラーライラ】タツタ‥‥。\\c【タツタ】ラーライラはさっき言ったよな。リリィがここにいてはいけないと。\\c【ラーライラ】ええ‥‥。\\c【タツタ】なぜ、リリィはここにいるんだと思う？\\c【ラーライラ】‥‥‥‥。\\c【タツタ】リリィは、その想いによってこの地にとらえられている。\\b1母なる心\\b0が、そう言うんだと。\\c【ラーライラ】母なる心‥‥？\\c【タツタ】この地に、炎の雨をふらせ、滅ぼした神さまさ‥‥。\\c【ラーライラ】そんなのはいないわ。神じゃない。神じゃないの。\\c【タツタ】神さまなんて、オイラはどうだっていいんだ。問題は、だ。\\c【タツタ】オイラしか、リリィを助けられねぇってことだ。\\c【ラーライラ】タツタ‥‥。\\c【タツタ】リリィと一緒に行く。\\c",
-  "en": "",
+  "en": "[Tatsuta] You heard what Lily said too, didn't ya, Lalaila?\\c[Lalaila] Yes, I heard.\\c[Tatsuta] Then you gotta understand.\\c[Lalaila] I do understand. I understand that she must not be here.\\c[Tatsuta] Lily's lonely.\\c[Lalaila] And does that mean you have to sacrifice yourself, when you are alive?\\c[Tatsuta] I never did a single thing for Lily... It eats me up so bad I can't stand it.\\c[Lalaila] Tatsuta, wake up. You are a living person.\\c[Tatsuta] Lily's a person, too.\\c[Lalaila] She was.\\c[Tatsuta] Don't say that, Lalaila. You'll make Lily sad.\\c[Lalaila] Tatsuta...\\c[Tatsuta] You said it yourself just now, Lalaila. That Lily must not be here.\\c[Lalaila] Yes...\\c[Tatsuta] So why do ya think she IS here?\\c[Lalaila] ...\\c[Tatsuta] It's her feelings that keep her trapped in this place. That's what the \\b1Mother Heart\\b0 says, she told me.\\c[Lalaila] The Mother Heart...?\\c[Tatsuta] The god that made it rain fire here and wiped it all out...\\c[Lalaila] There is no such thing. That is no god. It's not a god.\\c[Tatsuta] I don't give a hoot about gods. Here's what matters.\\c[Tatsuta] I'm the only one who can save Lily.\\c[Lalaila] Tatsuta...\\c[Tatsuta] I'm goin' with her.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1429,9 +1429,9 @@
    6508
   ],
   "jp": "【ラーライラ】タツタ、だめ‥‥。\\c【タツタ】オイラの、兄としてやってやれる最後のことさ‥‥へへっ。\\c【スィー】ライリー、言うのよっ。ライリー！\\c【ラーライラ】タツタ、行かないで。\\c【タツタ】ラーライラ‥‥ダメだ。さもないと、おまえたちが無事じゃすまねぇ。\\c【ラーライラ】イヤ。そんなの。約束したじゃない。\\c【タツタ】次の人生があったら、そんときにまた、な‥‥。\\c【ラーライラ】私、あなたのことを‥‥。\\c",
-  "en": "",
+  "en": "[Lalaila] Tatsuta, don't...\\c[Tatsuta] It's the last thing I can do for her as her big brother... Heheh.\\c[Sui] Laily, say it! LAILY!\\c[Lalaila] Tatsuta, don't go.\\c[Tatsuta] Lalaila... I can't stay. If I do, you guys won't get outta here in one piece.\\c[Lalaila] No. I won't have it. You promised me.\\c[Tatsuta] If there's a next life, then we'll do it then, okay...?\\c[Lalaila] Tatsuta, I...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1442,9 +1442,9 @@
    6524
   ],
   "jp": "【リリィ】お兄ちゃん。\\c",
-  "en": "",
+  "en": "[Lily] Big brother.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1455,9 +1455,9 @@
    6546
   ],
   "jp": "【タツタ】リリィ。ごめんな、待たせちまって。\\c【リリィ】ううん、少しだけ。寒かったけど、恐くなかったわ。\\c【タツタ】オイラがずっとついててやるよ。どこまでも。\\c【リリィ】嬉しい、お兄ちゃん‥‥。\\c【タツタ】抱きあえば、寒くない。一緒にいれば、心細くない。\\c【リリィ】うん‥‥。\\c【タツタ】熱くねぇかな、海はよ。\\c【リリィ】ちょっとだけ。あとは、身体が軽くなる。\\c【タツタ】そっか。へへっ、そいつはいいや。一度、軽くなってみたかった。\\c【リリィ】お兄ちゃん‥‥やっと一緒になれた。\\c【タツタ】どうなるんだい、オイラは。\\c【リリィ】母なる心と、一緒になるの。私とお兄ちゃんは、ずっとずっと、一緒になるの‥‥。\\c【タツタ】そうかい。おまえはもう、ここにいなくていいんだな。\\c【リリィ】うん。一緒になるの‥‥母なる心と‥‥。\\c【タツタ】リリィ、おまえの言うことが本当なら、死は終わりじゃない。\\c【リリィ】そう。はじまりなの。\\c",
-  "en": "",
+  "en": "[Tatsuta] Lily. Sorry I kept ya waitin'.\\c[Lily] It's okay, it was only a little while. It was cold, but I wasn't scared.\\c[Tatsuta] I'll stay right by your side from now on. Wherever ya go.\\c[Lily] I'm so happy, big brother...\\c[Tatsuta] If we hug each other tight, we won't be cold. If we're together, we won't be lonesome.\\c[Lily] Uh-huh...\\c[Tatsuta] Think the sea's gonna burn?\\c[Lily] Just a little. After that, your body gets all light.\\c[Tatsuta] Yeah? Heheh, sounds good to me. I always wanted to try bein' light.\\c[Lily] Big brother... We're finally together.\\c[Tatsuta] What's gonna happen to me?\\c[Lily] You'll become one with the Mother Heart. You and me, big brother, we'll be together for ever and ever...\\c[Tatsuta] That so? Then you don't have to be here anymore.\\c[Lily] Uh-huh. We'll be together... with the Mother Heart...\\c[Tatsuta] Lily, if what you're sayin' is true, then dyin' isn't the end.\\c[Lily] That's right. It's the beginning.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1476,9 +1476,9 @@
    6568
   ],
   "jp": "【ラーライラ】タツタ、私あなたを‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Lalaila] Tatsuta, I... you...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1489,9 +1489,9 @@
    6582
   ],
   "jp": "【タツタ】（ききたくねぇぜ‥‥決心がにぶるじゃねぇか。）\\c【タツタ】（ったくよ‥‥。）\\c【タツタ】（ラーライラ‥‥少しだけしか、一緒にいられなかったけどよ‥‥。）\\c",
-  "en": "",
+  "en": "[Tatsuta] (I don't wanna hear it... You're gonna make me lose my nerve.)\\c[Tatsuta] (Sheesh...)\\c[Tatsuta] (Lalaila... We only got to be together for a little while, but...)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1502,9 +1502,9 @@
    6616
   ],
   "jp": "【タツタ】（オイラ、おまえのこと‥‥。）\\c【リリィ】お兄ちゃん‥‥。\\c【タツタ】ん。\\c【リリィ】なみだ‥‥。\\c【タツタ】あ‥‥やべ‥‥。\\c【タツタ】何で泣いてんだろう、オイラ‥‥。\\c【タツタ】ごめん、リリィ。\\c【リリィ】うん‥‥。\\c【タツタ】やっぱオイラ‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Tatsuta] (Lalaila, I...)\\c[Lily] Big brother...\\c[Tatsuta] Hm?\\c[Lily] You're crying...\\c[Tatsuta] Ah... Aw, shoot...\\c[Tatsuta] What am I cryin' for...?\\c[Tatsuta] Sorry, Lily.\\c[Lily] It's okay...\\c[Tatsuta] I guess I really do...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1515,9 +1515,9 @@
    6914
   ],
   "jp": "【ティティ】興味深かですねぇ。\\c【スィー】何のことを言っているの。\\c【ティティ】ここではミスティック・フォレストのコントロールができようとですよ。\\c【スィー】ティティのお父さまの‥‥？\\c【ティティ】そうみたいです。どこにおるんかはわからんとですが。\\c【スィー】ミスティック・フォレストのコントロールをすると、どうなるの？\\c【ティティ】今はできんとですよ。フォー・オペレータが必要、といいようみたいですけん。\\c【スィー】フォー・オペレータって？\\c【ティティ】４人のオペレータ、といいようとですね。\\c【スィー】どういう意味？\\c【ティティ】実はようわからんとです‥‥シュン。しかし、凄か設備ですねぇ。\\c【スィー】ティティ、そんなにゴソゴソやらないで。危ないわ。\\c【ティティ】あっ。\\c【スィー】ちょっとぉ！\\c",
-  "en": "",
+  "en": "[Titi] Fascinatin'.\\c[Sui] What is?\\c[Titi] This here's where you can control Mystic Forest.\\c[Sui] The one your father...?\\c[Titi] Seems like it. I still don't know where he's got to, though.\\c[Sui] What happens if you control Mystic Forest?\\c[Titi] Can't do it just now. It's sayin' \"Four operators are required.\"\\c[Sui] Meaning what?\\c[Titi] Meanin' operators, and four of 'em.\\c[Sui] But what does THAT mean?\\c[Titi] Truth is, I ain't rightly sure... Aww. Still, this is some mighty fine equipment.\\c[Sui] Titi, don't go poking around in there like that. It's dangerous.\\c[Titi] Oops.\\c[Sui] Hey, come ON!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1528,9 +1528,9 @@
    6926
   ],
   "jp": "【ティティ】スィーさん、これを見ちゃってん。何か本が置いてありよったとですよ。\\c【スィー】本‥‥？\\c",
-  "en": "",
+  "en": "[Titi] Sui-san, come take a look at this. There was some kinda book lyin' here.\\c[Sui] A book...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1541,9 +1541,9 @@
    6938
   ],
   "jp": "【ティティ】むつかしか字ですね。\\c【スィー】あの\\i37と、同じタイプだわ。\\c【ティティ】すると、何かの手がかりになりようとですかね。\\c【スィー】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Titi] That's some mighty hard writin'.\\c[Sui] It's the same kind as that \\i37.\\c[Titi] Then maybe it'll turn out to be a clue to somethin'.\\c[Sui] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1554,9 +1554,9 @@
    6950
   ],
   "jp": "スィーは「\\b1\\i38\\b0」を手に入れた。\\w60\\s\\h",
-  "en": "",
+  "en": "Sui obtained the \\b1\\i38\\b0.\\w60\\s\\h",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1567,9 +1567,9 @@
    6958
   ],
   "jp": "【スィー】ザザンの目的と、何か関係があるのかしら‥‥。\\c【ティティ】どげんですかね。興味深いもんではあるとですが。\\c",
-  "en": "",
+  "en": "[Sui] Does this have something to do with what Zazan is after...?\\c[Titi] Hard to say. It's a fascinatin' thing, though.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

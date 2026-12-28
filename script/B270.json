@@ -252,9 +252,9 @@
    1232
   ],
   "jp": "【男】‥‥ん、またおまえか。\\c【男】調査団とやらがマリーン湖へひんぱんに出向いて、うるさくてかなわん。\\c【男】女神の杖をぼうとくするおろか者め‥‥。\\c【男】おまえも、とっとと帰るんだぞ。\\c",
-  "en": "",
+  "en": "[Man] ...Hm? You again?\\c[Man] That expedition or whatever it is keeps traipsing out to Lake Marine, and I can't stand the racket.\\c[Man] Fools, defiling the staffs of the goddess...\\c[Man] You clear off home too, and be quick about it.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,9 +265,9 @@
    1244
   ],
   "jp": "【カスミ】‥‥いよいよ、あの湖に興味がわいてくるな。\\c【カスミ】何か、ある。確証はねぇが、オレの勘がそうささやくんだ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] ...Now I'm really getting interested in that lake.\\c[Kasumi] There's something there. I've got no proof, but that's what my gut's whispering...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

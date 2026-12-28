@@ -429,9 +429,9 @@
    2906
   ],
   "jp": "【アーレス】池の中に階段がある‥‥。\\c【アーレス】先へ進めそうだ‥‥いや、先へ進むしかない。\\c",
-  "en": "",
+  "en": "[Ales] There are stairs inside the pool...\\c[Ales] Looks like I can go on... No, going on is all I can do.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
    2954
   ],
   "jp": "【アーレス】中央に、大きな池がある広場だ‥‥。\\c",
-  "en": "",
+  "en": "[Ales] An open space with a big pool in the middle...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -455,9 +455,9 @@
    3176
   ],
   "jp": "【アーレス】‥‥広場だ。\\c【アーレス】中央に、大きな池があるようだが‥‥。\\c",
-  "en": "",
+  "en": "[Ales] ...An open space.\\c[Ales] Looks like there's a big pool in the middle...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

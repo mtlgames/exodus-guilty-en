@@ -434,9 +434,9 @@
    2994
   ],
   "jp": "【アーレス】水の神殿内だ。先に行けるようだが‥‥。\\c",
-  "en": "",
+  "en": "[Ales] I'm inside the Temple of Water. Looks like I can go on ahead...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -447,9 +447,9 @@
    3048
   ],
   "jp": "【アーレス】どういう仕掛けなんだ‥‥？\\c【アーレス】全てが、すきとおっている‥‥。\\c【アーレス】水の神殿、か‥‥なるほど、納得できるな。\\c",
-  "en": "",
+  "en": "[Ales] How does this place work...?\\c[Ales] Everything's transparent...\\c[Ales] The Temple of Water, huh...? Yeah, I can believe it.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

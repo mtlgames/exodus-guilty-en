@@ -429,9 +429,9 @@
    2950
   ],
   "jp": "【アーレス】もう、何年も昔のような感じがする‥‥。\\c【アーレス】そういえば、フレアと最初に会ったのもここだったな‥‥。\\c【フレア】‥‥うん。\\c",
-  "en": "",
+  "en": "[Ales] It already feels like years and years ago...\\c[Ales] Come to think of it, this is where I first met you, too, Flare...\\c[Flare] ...Yeah.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
    3018
   ],
   "jp": "【アクア】まだ、未練があるのか、アーレス。\\c【アーレス】いや何でもない‥‥行こう。\\c",
-  "en": "",
+  "en": "[Aqua] Still can't let go of the place, eh, Ales?\\c[Ales] No, it's nothing... Let's go.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -455,9 +455,9 @@
    3084
   ],
   "jp": "【アーレス】まさか、また戻ってくることになろうとはな‥‥。\\c【アーレス】マーサ‥‥ウィルを連れてきた。そして、マーサの言葉を伝えるよ。\\c",
-  "en": "",
+  "en": "[Ales] I never thought I'd be coming back here...\\c[Ales] Masa... I've brought Will. And I'm going to give her your message.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -468,9 +468,9 @@
    3220
   ],
   "jp": "【アーレス】おれはもう、マーサと会うことはない‥‥。\\c【アーレス】ここへ戻ってくることもないだろう‥‥神に会うまでは。\\c",
-  "en": "",
+  "en": "[Ales] I won't be seeing Masa anymore...\\c[Ales] And I won't be coming back here, either... Not until I've met God.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -481,9 +481,9 @@
    3264
   ],
   "jp": "【アーレス】マーサ！\\c【アーレス】やめろフレア！！\\c",
-  "en": "",
+  "en": "[Ales] Masa!\\c[Ales] Stop it, Flare!!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -494,9 +494,9 @@
    3272
   ],
   "jp": "【フレア】神の意志なり！　神の唄のマーサ、おまえを処刑する！！\\c【フレア】ケイ・アールト・ムーン・フレイム‥‥‥‥。\\c【フレア】天上に燃えさかる、炎の精霊よ、いにしえの契約にもとづき、森羅万象を焼きつくせ！\\c【アーレス】やめろぉぉぉっ！！\\c",
-  "en": "",
+  "en": "[Flare] It is the will of God! Masa, Song of God, I hereby execute you!!\\c[Flare] Kei Aalt Moon Flame...\\c[Flare] O spirits of flame that blaze in the heavens, by our ancient covenant, burn all creation to ash!\\c[Ales] Stooooop!!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -507,9 +507,9 @@
    3308
   ],
   "jp": "【アーレス】マーサ‥‥バカな！\\c【アーレス】そんなバカな‥‥マーサ‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Ales] Masa... No!\\c[Ales] No, this can't be... Masa...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -520,9 +520,9 @@
    3320
   ],
   "jp": "【アーレス】きっさま‥‥。\\c【アーレス】殺してやる‥‥殺してやる！\\c【フレア】処刑は終わった。きさまに用などない。\\c",
-  "en": "",
+  "en": "[Ales] You...\\c[Ales] I'll kill you... I'll kill you!\\c[Flare] The execution is over. I have no business with the likes of you.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -533,9 +533,9 @@
    3328
   ],
   "jp": "【アーレス】待てっ！　きさまを絶対に‥‥。\\c",
-  "en": "",
+  "en": "[Ales] Wait! I swear I'll...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -546,9 +546,9 @@
    3340
   ],
   "jp": "【男】やめるんじゃ、アーレス。\\c【アーレス】なんだと！　ヤツがマーサを‥‥おれは許せん！\\c【男】バカ者！　マーサの気づかいを無駄にするつもりかっ！\\c【アーレス】ま、マーサの‥‥気づかい？\\c【男】マーサが、みずからの命１つで、この集落の者たちの命を救ったのだぞ。\\c【アーレス】なんだって‥‥。\\c【男】本来なら皆殺しでもおかしくなかった。だがマーサがみずからの命を差しだし‥‥くっ、アーレス、おまえだけが悲しいと思うな。\\c【アーレス】マーサが‥‥みずから‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Man] Stop this, Ales.\\c[Ales] What!? She just... Masa... I can't let her get away with it!\\c[Man] You fool! Do you mean to throw away what Masa did for us!?\\c[Ales] Wh-What Masa... did for us?\\c[Man] Masa gave her own life to save everyone in this village.\\c[Ales] What...?\\c[Man] By rights, they could have slaughtered us all. But Masa offered up her own life... Urgh. Ales, don't you think you're the only one who's grieving.\\c[Ales] Masa did that... herself...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -559,9 +559,9 @@
    3356
   ],
   "jp": "【フレア】フフ‥‥まるで獣のような目をしている。\\c【アーレス】‥‥‥‥。\\c【フレア】剣を抜きたくば抜くがいい。だがその結果どういうことになるか、十分な想像力を働かせるのだな。\\c【アーレス】（マーサが、みずからの命１つで‥‥。）\\c【アーレス】（集落の人たちを助けた‥‥。）\\c【アーレス】（ここでおれが暴走したら、マーサの命がムダになるというのか‥‥。）\\c【アーレス】（マーサの死が、無駄に‥‥くそっ！）\\c【フレア】フフフ‥‥それでいい。これは神の意志なのだからな。\\c",
-  "en": "",
+  "en": "[Flare] Heh heh... You have the eyes of a beast.\\c[Ales] ...\\c[Flare] If you wish to draw your sword, then draw it. But do use what imagination you have, and consider what will come of it.\\c[Ales] (Masa gave her own life...)\\c[Ales] (She saved the people of the village...)\\c[Ales] (If I lose control here, Masa's life will have been wasted...?)\\c[Ales] (Masa's death, for nothing... Damn it!)\\c[Flare] Heh heh heh... That is better. For this is the will of God.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -572,9 +572,9 @@
    3364
   ],
   "jp": "【フレア】フフフ‥‥アハハハハハ。\\c",
-  "en": "",
+  "en": "[Flare] Heh heh heh... Ah ha ha ha ha ha!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -585,9 +585,9 @@
    3372
   ],
   "jp": "【アーレス】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Ales] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -598,9 +598,9 @@
    3384
   ],
   "jp": "【男】すまぬ、アーレス‥‥わしをなぐってもよいぞ。\\c【アーレス】いや、いい。おれは、マーサの死をムダにしたくなかっただけだ。\\c【男】そうか‥‥。\\c【アーレス】もう、ウルも終わりだな‥‥。\\c【男】そうじゃな。わしも、もうシー・アークへ旅立とうと思っておる。ではな。\\c",
-  "en": "",
+  "en": "[Man] Forgive me, Ales... You can hit me, if you like.\\c[Ales] No, it's all right. I just didn't want Masa's death to be for nothing.\\c[Man] I see...\\c[Ales] So this is the end of Ul, too...\\c[Man] Aye, it is. I'm thinking of setting out for Sea Arc myself. Farewell, then.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -611,9 +611,9 @@
    3396
   ],
   "jp": "【アーレス】ウル・アークに、人がいなくなる‥‥。\\c【アーレス】おれの故郷に、人が誰もいなくなるというわけか‥‥。\\c【アーレス】おれはもう、誰も頼る人間がいなくなる‥‥。\\c【アーレス】ウィルって女性を捜したところで、もう‥‥。\\c【アーレス】マーサ‥‥くそっ。\\c【声】なに、しけた面してんだよ、え？\\c【アーレス】‥‥だれだ！？\\c",
-  "en": "",
+  "en": "[Ales] There'll be no one left in Ul Arc...\\c[Ales] My home, and not a single person in it...\\c[Ales] There's no one left for me to turn to...\\c[Ales] Even if I look for this woman, Will, what's the...\\c[Ales] Masa... Damn it.\\c[Voice] What's with the long face, eh?\\c[Ales] ...Who's there!?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -624,9 +624,9 @@
    3404
   ],
   "jp": "【声】いよっこらしょっと‥‥‥‥ふぅ。\\c【アーレス】‥‥？\\c【声】いやあ、こえぇ姉ちゃんが出てくるもんだから‥‥まったく、隠れるのに、苦労したぜ。\\c【アーレス】この声は‥‥。\\c",
-  "en": "",
+  "en": "[Voice] Heave-ho, and up we get... Whew.\\c[Ales] ...?\\c[Voice] Hoo boy, that's one scary lass that showed up... I had a devil of a time keepin' out of sight, I'll tell ya.\\c[Ales] That voice...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -637,9 +637,9 @@
    3420
   ],
   "jp": "【ディー】ふぅ、ひでぇ目にあいそうだったぜ。おめぇがアーレスだってな。マーサから‥‥。\\c【アーレス】きさまっ！\\c",
-  "en": "",
+  "en": "[Di] Whew, that was nearly the end of me. So you're Ales, are ya? Masa told me...\\c[Ales] You!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -650,9 +650,9 @@
    3452
   ],
   "jp": "【ディー】いいパンチだぜい。しかしいきなりなぐるか、若ぇの。\\c【アーレス】きさまのせいだろうが！\\c【ディー】マーサのことかい？\\c【アーレス】そうだ。\\c【ディー】そいつぁ、ちがうぜ。マーサを殺したのはフレアって恐ぇ女だ。おれじゃねぇ。\\c【アーレス】おまえが、各地で神をぼうとくするようなまねをしてきたから‥‥。\\c【ディー】おいおい、いつから神官のかたをもつようになったんだ、え？\\c【アーレス】‥‥‥‥。\\c【ディー】そいつぁ逆恨みってもんだぜ、若ぇの。\\c【アーレス】なに！\\c【ディー】おれは各地で、神の意志に疑問をなげかけてきただけだ。なぜおれらを弾圧するんだって。そいつはおまえさんも同じはずだぜ。\\c【アーレス】くっ‥‥しかし。\\c【ディー】しかしもクソもねぇんだよ。おれらは弾圧を黙ってうけるほどデキちゃいねぇ。\\c【ディー】理由があんならそいつをきいて、いい方向へ改善する努力ってーやつをする必要が、あるんじゃあねぇのかい。\\c【アーレス】‥‥‥‥。\\c【ディー】おれはそのために、今は亡きアブラームさまの意志をつぎ、各地をほうろうして調べてたってわけでな。\\c【アーレス】アブラームの意志を‥‥。\\c【ディー】マーサに、そのことを伝えたとたん‥‥これさ。\\c【アーレス】‥‥‥‥。\\c【ディー】確かに、目ぇつけられたのは、おれの手落ちかもしれん。だが誰かがやらにゃあならん。\\c【アーレス】いったい、何を調べてたんだ。\\c【ディー】少しは落ちついたかい？\\c【アーレス】ああ。さっきは悪かった。なぐったりして。\\c【ディー】気に入ったよ、若ぇの。マーサは残念だった。だが、あれで良かったのかもしれん。\\c【アーレス】マーサが死んで‥‥良かっただと！？\\c【ディー】いちいちかみつくなよ。話を聞く気、あんのか。\\c【アーレス】聞く。\\c【ディー】んじゃ、かしをかえようぜ。\\c【アーレス】中で聞こう。\\c【ディー】わかった。\\c",
-  "en": "",
+  "en": "[Di] That's a fine punch ya got. But who opens with a punch, lad?\\c[Ales] This is your fault!\\c[Di] Ya mean Masa?\\c[Ales] That's right.\\c[Di] Now that's where you're wrong. It was that scary woman Flare who killed Masa. It wasn't me.\\c[Ales] It's because you went all over the land blaspheming against God...\\c[Di] Whoa, whoa. Since when are you on the priests' side, eh?\\c[Ales] ...\\c[Di] That's what they call takin' it out on the wrong man, lad.\\c[Ales] What!?\\c[Di] All I've done is go around askin' questions about the will of God. Like, why are we bein' ground down? You've been askin' the same thing yourself.\\c[Ales] Urgh... But...\\c[Di] But nothin', damn it. We ain't such saints that we'll take a beatin' and keep our mouths shut.\\c[Di] If there's a reason for it, then don't we need to hear it, and put in some work to turn things around for the better?\\c[Ales] ...\\c[Di] That's why I carried on the late Abrahm-sama's mission, driftin' all over the land, lookin' into things.\\c[Ales] Abrahm's mission...\\c[Di] And the minute I told Masa about it... this happens.\\c[Ales] ...\\c[Di] Sure, maybe it was my blunder, lettin' 'em get their eye on me. But somebody's gotta do it.\\c[Ales] What exactly were you looking into?\\c[Di] Cooled down a bit, have ya?\\c[Ales] Yeah. Sorry about before. For hitting you.\\c[Di] I like ya, lad. It's a shame about Masa. But maybe it was for the best.\\c[Ales] Masa's dead... and that's for the best!?\\c[Di] Quit bitin' my head off every time. Do ya wanna hear this or not?\\c[Ales] I'll listen.\\c[Di] Then let's take this someplace else.\\c[Ales] We'll talk inside.\\c[Di] Right ya are.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -663,9 +663,9 @@
    3488
   ],
   "jp": "【アーレス】ここに来るのはよそう‥‥。\\c【アーレス】心がしめつけられるだけだ‥‥。\\c",
-  "en": "",
+  "en": "[Ales] I should stop coming here...\\c[Ales] It only makes my heart ache...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -676,9 +676,9 @@
    3540
   ],
   "jp": "【男】アーレス‥‥久しぶりじゃの。\\c【男】ひとまわりくらい、大きくなったのではないか？\\c【男】おう、そうじゃ。子連れのおなごなら、もう旅だったぞ。\\c【男】あの男に、安全な道を教えてもらったらしいがの‥‥どこへ行っても神からは逃れられんわい。\\c【男】なに、マーサの容態？\\c【男】うむ。ハッキリ言って、気力でもっておる。\\c【男】あの男の話はよほどショックだったらしい‥‥。\\c【男】なに、眼帯の男は何者かと？\\c【男】知らんのか。やつは、英雄\\b1アブラーム\\b0の従者だった男じゃよ‥‥。\\c【男】名を\\b1ディー\\b0という‥‥。\\c【男】各地でいろいろなことを調べてたらしいがの‥‥何を調べようが神に立ち向かえるはずがない。\\c【男】そんなことをして‥‥バチが当たらねばよいのだがの。\\c【男】ディーはもうウルを出たよ‥‥今度はどこへ行くつもりなのか。\\c【男】マーサには会っていくのか？　もうあとがないぞ。\\c【男】なに、約束‥‥？　ウィルを見つけるまで会わない？\\c【男】だが、プレン・アークは‥‥そんなことはわかっておるか。\\c【男】それもよかろうて‥‥おぬしとマーサで決めたことじゃからな。\\c【男】マーサはもうじき‥‥アーレス、覚悟はしておくことじゃ。\\c",
-  "en": "",
+  "en": "[Man] Ales... It's been a while.\\c[Man] Well, haven't you grown!\\c[Man] Oh, that's right. If it's the woman with the child you're after, she's already left.\\c[Man] I hear that man told her a safe road to take... But wherever you go, there's no escaping God.\\c[Man] What's that? How is Masa?\\c[Man] Hmm. To be frank, sheer will is all that's keeping her going.\\c[Man] What that man told her seems to have been quite a shock...\\c[Man] What? Who is the man with the eyepatch?\\c[Man] You don't know? Why, he used to be the attendant of the hero \\b1Abrahm\\b0...\\c[Man] His name is \\b1Di\\b0...\\c[Man] They say he's been going all over, looking into all sorts of things... But whatever he looks into, there's no standing up to God.\\c[Man] Doing a thing like that... I only hope he isn't punished for it.\\c[Man] Di's already left Ul... I wonder where he means to go this time.\\c[Man] Will you be seeing Masa before you go? She hasn't much time left.\\c[Man] What, a promise...? You won't see her until you find Will?\\c[Man] But Plen Arc is... Well, I suppose you know that.\\c[Man] Perhaps that's as it should be... It's what you and Masa decided between you.\\c[Man] It won't be long now for Masa... Ales, you'd best prepare yourself.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -689,9 +689,9 @@
    3620
   ],
   "jp": "【女性】あぁ、アーレス‥‥。\\c【女性】プレン・アークは恐ろしいことになってしまって‥‥。\\c【女性】マーサには私が話した。彼女も、ショックを受けていたわ‥‥。\\c【女性】炎で焼いたあとに、暴風で建物を根こそぎ倒していった‥‥。\\c【女性】炎の神官と、風の神官のせいにちがいないって、マーサも言っていたわ。\\c【女性】えっ、彼女に直接会って話す？\\c【女性】ダメよアーレス、マーサとの約束を忘れてしまったの？\\c【女性】気持ちはわかるわ‥‥でも、マーサだってつらいのよ。\\c【女性】でも、マーサからの言づてがあるわ。よく聞いて‥‥いい？\\c【女性】プレン・アーク崩壊の理由は、神の意志によるもの‥‥でもウィルはどこかに連れ去られたに違いない。\\c【女性】神の御心を知るためにも、彼女をなんとしても捜しなさい‥‥そう言っていたわ。\\c【女性】がんばって‥‥私も、なんとかシー・アークまでたどりついてみせる。\\c【女性】でも、プレン・アーク西の急流をなんとかしないと‥‥。\\c【女性】アーレスががんばっているんですもの‥‥私もなんとかするわ。\\c",
-  "en": "",
+  "en": "[Woman] Oh, Ales...\\c[Woman] What's happened to Plen Arc is just dreadful...\\c[Woman] I was the one who told Masa. It was a shock to her, too...\\c[Woman] First they burned it with fire, then they tore the buildings up by the roots with a raging wind...\\c[Woman] Masa said so, too. It has to be the work of the fire priestess and the wind priest.\\c[Woman] What? You want to see her and talk to her yourself?\\c[Woman] You can't, Ales. Have you forgotten your promise to Masa?\\c[Woman] I understand how you feel... But it's hard on Masa, too, you know.\\c[Woman] She did leave a message for you, though. Listen carefully... All right?\\c[Woman] Plen Arc fell by the will of God... But Will must have been carried off somewhere.\\c[Woman] You must find her, whatever it takes, if only to learn what is in God's heart... That's what she said.\\c[Woman] Good luck... I'll make it to Sea Arc somehow, too. You'll see.\\c[Woman] But something has to be done about those rapids west of Plen Arc...\\c[Woman] If you're doing your best, Ales... then I'll manage somehow, too.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -703,9 +703,9 @@
    3724
   ],
   "jp": "【アーレス】‥‥もう、マーサの部屋には行かない方がいい。\\c【アーレス】おれ自身が、そう約束したのだから。\\c",
-  "en": "",
+  "en": "[Ales] ...I'd better not go to Masa's room anymore.\\c[Ales] I'm the one who made that promise.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -716,9 +716,9 @@
    3834
   ],
   "jp": "【アーレス】おれに聞かれちゃ、マズい話なのか？\\c【女性】バカね、マーサのけじめよ。\\c【アーレス】‥‥‥‥。\\c【女性】彼女、いちおうウル・アークの代表だから。\\c【女性】育ての親だから、人前ではあなたに、必要以上に厳しくするのよ。\\c【アーレス】わかってるさ。で、容態ってどういうことなんだ。\\c【女性】そうね‥‥おー、よしよし。\\c【アーレス】子供か‥‥いいもんだな。\\c【女性】あなたの子を産んでくれる女性、いないの？\\c【アーレス】そんなのはいない。\\c【女性】毎日、毎日、剣をふりまわして。たまには女の子に花束でも持っていくのね。\\c【アーレス】剣は自分と、この集落を守るためだ。他人を傷つけるためじゃない。\\c【女性】わかってるわ。あなたはまだその剣で、一度も斬ったことがない。\\c【アーレス】人に害をなす獣をのぞいては。\\c【女性】そのほおの傷が、なによりのあかしだものね‥‥おー、よちよち。\\c【アーレス】‥‥‥‥。\\c【女性】この子に、未来はあるのかしら‥‥。\\c【アーレス】未来‥‥？\\c【女性】気を落とさずに聞いてちょうだい。\\c【アーレス】引っかかる言い方だ。\\c【女性】そうね‥‥でも、こう言う他ないもの。\\c【アーレス】‥‥容態、悪いのか？\\c【女性】今日は気分、いいみたい。\\c【アーレス】そうか。よかった。\\c【女性】今日は、よ。\\c",
-  "en": "",
+  "en": "[Ales] Is it something I'm not supposed to hear?\\c[Woman] Silly. It's just Masa's way of doing things properly.\\c[Ales] ...\\c[Woman] She does speak for all of Ul Arc, after all.\\c[Woman] And because she raised you, she's harder on you than she needs to be when people are watching.\\c[Ales] I know that. So what's this about her condition?\\c[Woman] Well... There, there, sweetie.\\c[Ales] A child... It must be nice.\\c[Woman] Isn't there a woman who'd have your children?\\c[Ales] There's no one like that.\\c[Woman] Day in, day out, swinging that sword around. You should try taking a girl a bouquet once in a while.\\c[Ales] The sword's for protecting myself and this village. It's not for hurting people.\\c[Woman] I know. You've never once cut anyone with that sword.\\c[Ales] Except for beasts that harm people.\\c[Woman] That scar on your cheek is the best proof of it... There, there, sweetie pie.\\c[Ales] ...\\c[Woman] I wonder if this little one has a future...\\c[Ales] A future...?\\c[Woman] Try not to lose heart when you hear this.\\c[Ales] I don't like the sound of that.\\c[Woman] No... But there's no other way to say it.\\c[Ales] ...Is she in a bad way?\\c[Woman] She seems to be feeling well today.\\c[Ales] I see. That's good.\\c[Woman] Today, I said.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -729,9 +729,9 @@
    3842
   ],
   "jp": "【アーレス】‥‥‥‥。\\c【女性】もって、数日というところね。\\c【アーレス】数日？　もって？　なにが？\\c【女性】‥‥アーレス。気持ちはわかるけど、事実よ。\\c【アーレス】ばっ‥‥。\\c【女性】バカなことを言うつもりないわ。本当。\\c【アーレス】‥‥‥‥。\\c【女性】ほらほら、そんな顔をしないの。坊やがビックリしているじゃない。\\c【アーレス】じょ、冗談だろう？\\c【女性】マーサも、わかっているわ。\\c【アーレス】もって数日ってことを？\\c【女性】そう。\\c【アーレス】‥‥‥‥。\\c【女性】アーレス、マーサがあれだけ明るくきぜんとした態度をとっているのよ。\\c【女性】義理とはいえ、息子のあなたがそんなんで、どうするの。\\c【赤ん坊】アーン‥‥アーン！\\c【女性】おーヨチヨチ。ごめんなちゃいね。\\c【アーレス】‥‥マーサが、もってあと数日‥‥。\\c【女性】聞いたでしょう？　プレン・アークのことは‥‥。\\c【アーレス】南の集落のことか。なんでも、神のさばきがくだされたって、もっぱらのうわさだ。\\c【女性】ここも、そうなるかもね。\\c【アーレス】おれが、そんなことはさせない。\\c【女性】神官には、誰もさからえないわ。まして、神になど‥‥。\\c【アーレス】‥‥‥‥。\\c【女性】私、ウル・アークを出るわ。\\c【アーレス】見捨てるのか、マーサを。\\c【女性】マーサがそうしなさいと言ったのよ。\\c【アーレス】‥‥‥‥。\\c【女性】アーレスが、あのとき‥‥。\\c",
-  "en": "",
+  "en": "[Ales] ...\\c[Woman] A few days, I'd say, at the most.\\c[Ales] A few days? At the most? What is?\\c[Woman] ...Ales. I know how you feel, but it's the truth.\\c[Ales] Don't be...\\c[Woman] I'm not being ridiculous. It's true.\\c[Ales] ...\\c[Woman] Now, now, don't make that face. You're scaring my little boy.\\c[Ales] Y-You're joking, right?\\c[Woman] Masa knows, too.\\c[Ales] That she's got a few days at the most?\\c[Woman] Yes.\\c[Ales] ...\\c[Woman] Ales, look how cheerful and firm Masa is being about it.\\c[Woman] You may not be her blood, but you're her son. What good will it do if you fall apart like this?\\c[Baby] Waah... Waaah!\\c[Woman] There, there, sweetie. Mommy's sorry.\\c[Ales] ...Masa has... only a few days left...\\c[Woman] You've heard, haven't you? About Plen Arc...\\c[Ales] The village to the south? The talk is all about how God's Judgment came down on it.\\c[Woman] The same may happen here.\\c[Ales] I won't let it.\\c[Woman] No one can defy the priests. Let alone God...\\c[Ales] ...\\c[Woman] I'm leaving Ul Arc.\\c[Ales] You're abandoning Masa?\\c[Woman] It was Masa who told me to.\\c[Ales] ...\\c[Woman] Ales, if that night you had...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -742,9 +742,9 @@
    3898
   ],
   "jp": "【女性】炎の神官に剣を抜いていたら、この集落は全滅していたわ。\\c【アーレス】‥‥！\\c【女性】マーサの命１つで、私たち民の命が助かったのよ。こんなこと、言いたくはなかったけど。\\c【アーレス】‥‥‥‥。\\c【女性】‥‥ずっと西の方に、シー・アークという素晴らしい集落があるそうよ。\\c【アーレス】シー・アーク？\\c【女性】ウルのように緑にかこまれ、そして海に面した素晴らしい場所。\\c【アーレス】‥‥‥‥。\\c【女性】そこを統治している砂の神官は、穏健な方とうかがっているわ。そこへ移り住むつもり。\\c【アーレス】そうか‥‥。\\c【女性】もう、ほとんどの人たちが、ここを退去すると思うわ。\\c【女性】私は別にいい。でも、この子の未来まで私たちの犠牲にしたくないの。\\c【アーレス】わかる。\\c【女性】ありがとう、アーレス。\\c【女性】もう終わったみたいね‥‥会合も。ほとんどの人たちがここを退去するという確認ね。\\c【アーレス】‥‥‥‥。\\c【女性】アーレス、あなたはどうするの？\\c【アーレス】おれは‥‥マーサのそばにいる。\\c【女性】そう‥‥最後の孝行をしてあげなさい。\\c",
-  "en": "",
+  "en": "[Woman] ...drawn your sword on the fire priestess, this whole village would have been wiped out.\\c[Ales] ...!\\c[Woman] Masa saved us all at the cost of her own life. I didn't want to have to say it, but...\\c[Ales] ...\\c[Woman] ...They say there's a wonderful village far to the west, called Sea Arc.\\c[Ales] Sea Arc?\\c[Woman] A wonderful place, surrounded by green like Ul, and looking out on the sea.\\c[Ales] ...\\c[Woman] I hear the priest of sand who governs it is a moderate sort. I mean to go and live there.\\c[Ales] I see...\\c[Woman] I think nearly everyone will be leaving here.\\c[Woman] I don't mind for myself. But I don't want to sacrifice this child's future for our sake.\\c[Ales] I understand.\\c[Woman] Thank you, Ales.\\c[Woman] It sounds like they've finished... the meeting, I mean. It was to confirm that nearly everyone will be leaving.\\c[Ales] ...\\c[Woman] What will you do, Ales?\\c[Ales] I'm... staying with Masa.\\c[Woman] I see... Be a good son to her, this one last time.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -755,9 +755,9 @@
    3906
   ],
   "jp": "【アーレス】‥‥マーサの命は、もってあと数日‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Ales] ...Masa has only a few days left to live...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -768,9 +768,9 @@
    3990
   ],
   "jp": "【アーレス】おれが、マーサと一緒に住んでいる家だ‥‥。\\c【アーレス】さ、マーサにこの水を飲ませてやろう。\\c",
-  "en": "",
+  "en": "[Ales] This is the house where Masa and I live...\\c[Ales] Right. Let's get Masa to drink this water.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

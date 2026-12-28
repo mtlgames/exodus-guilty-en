@@ -429,9 +429,9 @@
    2976
   ],
   "jp": "【ディー】アーレス‥‥おれはここで待ち、様子を見ていよう。\\c【ディー】何かあれば、おまえにそく伝えるからな。\\c【ディー】《風の神官には、まだ気を許すなよ。》\\c",
-  "en": "",
+  "en": "[Di] Ales... I'll wait here and keep an eye on things.\\c[Di] If anything happens, I'll let ya know right away.\\c[Di] <Don't go trustin' that wind priestess just yet.>\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
    2992
   ],
   "jp": "\\b1ディー\\b0が仲間からはずれた。\\c",
-  "en": "",
+  "en": "\\b1Di\\b0 left the party.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -455,9 +455,9 @@
    3004
   ],
   "jp": "【ウィンディ】行きましょう‥‥。\\c",
-  "en": "",
+  "en": "[Windy] Let us be going...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -468,9 +468,9 @@
    3020
   ],
   "jp": "\\b1ウィンディ\\b0が仲間に加わった。\\c",
-  "en": "",
+  "en": "\\b1Windy\\b0 joined the party.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -481,9 +481,9 @@
    3032
   ],
   "jp": "【フレア】フレイム＝タンの火力は十分に弱まっている。\\c【フレア】神殿を先に進めば、プレン・アークの西へ出られるだろう。\\c【フレア】アーレス‥‥私は、どこまでもついていく。\\c",
-  "en": "",
+  "en": "[Flare] The flames at Flame Tongue have died down enough.\\c[Flare] If we go on through the temple, we should come out to the west of Plen Arc.\\c[Flare] Ales... I will follow you anywhere.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -495,9 +495,9 @@
    3700
   ],
   "jp": "\\b1フレア\\b0が再び仲間に加わった。\\c",
-  "en": "",
+  "en": "\\b1Flare\\b0 rejoined the party.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -508,9 +508,9 @@
    3106
   ],
   "jp": "【ディー】おわわっ‥‥身体が、勝手に浮いていくぞ！\\c【ディー】アーレス！\\c【アーレス】（‥‥メイルストロームか。）\\c【アーレス】（ウィンディに会い、４つの聖なる道具の１つを、なんとしてももらわなくては‥‥。）\\c",
-  "en": "",
+  "en": "[Di] Whoa, whoa... My body's floatin' up all on its own!\\c[Di] Ales!\\c[Ales] (...So this is Maelstrom.)\\c[Ales] (I have to see Windy and get one of the four holy tools from her, whatever it takes...)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -521,9 +521,9 @@
    3212
   ],
   "jp": "【アーレス】‥‥なんだ、この神殿は。\\c【ディー】く、空中に浮いてやがる！\\c【アーレス】これが‥‥風の神殿か。\\c【ディー】アーレス、大丈夫なのか。こんなとこに住む神官と戦って。\\c【アーレス】‥‥わからん。\\c",
-  "en": "",
+  "en": "[Ales] ...What is this temple?\\c[Di] I-It's floatin' in midair!\\c[Ales] So this is... the temple of wind.\\c[Di] Ales, are ya sure about this? Fightin' a priestess who lives in a place like that?\\c[Ales] ...I don't know.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -534,9 +534,9 @@
    3224
   ],
   "jp": "【フレア】アーレス‥‥いまならまだ、引き返せる。\\c【アーレス】‥‥‥‥。\\c【フレア】無理をしてウィンディと戦うことなどない。\\c【アーレス】すまぬ。おれは引かない。\\c【フレア】‥‥勝手にしろ！\\c",
-  "en": "",
+  "en": "[Flare] Ales... You can still turn back.\\c[Ales] ...\\c[Flare] You do not have to force yourself to fight Windy.\\c[Ales] I'm sorry. I'm not backing down.\\c[Flare] ...Then do as you please!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -547,9 +547,9 @@
    3240
   ],
   "jp": "\\b1フレア\\b0が仲間からはずれた。\\c",
-  "en": "",
+  "en": "\\b1Flare\\b0 left the party.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -560,9 +560,9 @@
    3248
   ],
   "jp": "【ウィンディの声】よく来たわね、おろかなる若き剣士よ。\\c【ウィンディの声】無謀と勇気をとりちがえるおろか者。ここへやってきたことを後悔させてあげるわ。\\c【ウィンディの声】従者の者は剣士のそばを離れなさい。さもなくば、剣士とともに死ぬことになる。\\c",
-  "en": "",
+  "en": "[Windy's Voice] So you have come, foolish young swordsman.\\c[Windy's Voice] A fool who mistakes recklessness for courage. I shall make you regret coming here.\\c[Windy's Voice] Attendant, step away from the swordsman. Otherwise, you will die along with him.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -573,9 +573,9 @@
    3260
   ],
   "jp": "【ディー】‥‥というおたっしだ。アーレス、おれはそろそろ、離れさせてもらうぜ。\\c【アーレス】ああ。そうした方がいい。\\c【ディー】アーレス、おめぇなら、もしかすると、あるいは‥‥。\\c【アーレス】仮定の言葉が多いな。\\c【ディー】へっ、そうだな。だが可能性はゼロじゃない。\\c【アーレス】ああ。\\c【ディー】がんばれ。\\c",
-  "en": "",
+  "en": "[Di] ...So says the lady. Ales, I reckon it's time I stepped away.\\c[Ales] Yeah. You'd better.\\c[Di] Ales, if it's you, then maybe, just maybe, with a bit of luck...\\c[Ales] That's a lot of maybes.\\c[Di] Heh, so it is. But the odds ain't zero.\\c[Ales] Right.\\c[Di] Give 'em hell.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -586,9 +586,9 @@
    3276
   ],
   "jp": "\\b1ディー\\b0が仲間からはずれた。\\c【アーレス】風のささやきのウィンディ‥‥最強の神官。\\c【アーレス】おれは大地の剣士アーレスだ！　出てこい、ウィンディ！\\c【ウィンディの声】おろか者め！\\c",
-  "en": "",
+  "en": "\\b1Di\\b0 left the party.\\c[Ales] Windy, the Whisper of the Wind... The strongest of the priests.\\c[Ales] I am Ales, Swordsman of the Earth! Come out, Windy!\\c[Windy's Voice] You fool!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -599,9 +599,9 @@
    3296
   ],
   "jp": "【クエイク】始まりやがった‥‥。\\c【アクア】うむ、もはや勝負は見えているが。\\c",
-  "en": "",
+  "en": "[Quake] Here we go...\\c[Aqua] Mm, though the outcome is already plain to see.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -612,9 +612,9 @@
    3304
   ],
   "jp": "【クエイク】うわっ、またかよ。アーレス、少しはよけろ！\\c【アクア】もう少し、右に左に動きまわった方が‥‥",
-  "en": "",
+  "en": "[Quake] Ouch, not again! Ales, dodge a little, will ya!?\\c[Aqua] If he'd only move about more, left and right...\\n",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -625,9 +625,9 @@
    3312
   ],
   "jp": "あっ、またやられた。\\c【クエイク】何やってるんだ、アーレス。まわりこめ！\\c【アクア】ダメじゃ。完全に動きを封じられておる。\\c",
-  "en": "",
+  "en": "Oh, he's been hit again!\\c[Quake] What're ya doin', Ales? Get around her!\\c[Aqua] It's no use. She has him completely pinned down.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -638,9 +638,9 @@
    3320
   ],
   "jp": "【クエイク】くそっ。だが‥‥。\\c【アクア】うむ。\\c【クエイク】ウィンディの動きも単調だぜ。\\c【アクア】防御を考える必要がないからな‥‥逆にそこに活路を見いださねば、アーレスは死ぬ。\\c",
-  "en": "",
+  "en": "[Quake] Dang it. But...\\c[Aqua] Mm.\\c[Quake] Windy's movin' the same way every time, too.\\c[Aqua] She has no need to think about defense... If Ales can't find his way out through that, he'll die.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -651,9 +651,9 @@
    3328
   ],
   "jp": "【クエイク】また、くらっちまいやがった。\\c【アクア】うぬぬ、ウィンディのやつ、てかげんというものを知らん。\\c【クエイク】おい、おれの頭の毛をブチブチむしんねぇでくれ。痛ぇぞ。\\c【アクア】黙っておれ。頭の毛くらい、なんじゃ。\\c【クエイク】ったく‥‥それにしてもあの女が、呪文動作の大きい術を使ってくれりゃあ、あるいは‥‥。\\c【アクア】徹底的に痛めつけてから、そのあとのトドメ用じゃな。\\c【クエイク】くそっ。手も足もでねぇとはこのことか。\\c【アクア】アーレス‥‥チャンスをうかがうのだぞ。\\c【アクア】ウィンディを倒せるときは１度だけじゃ！\\c",
-  "en": "",
+  "en": "[Quake] He went and took another one.\\c[Aqua] Grrr, that Windy doesn't know the meaning of going easy.\\c[Quake] Hey, quit yankin' my hair out by the handful. That hurts.\\c[Aqua] Hush. What's a little hair, eh?\\c[Quake] Sheesh... Anyhow, if that woman'd just use a spell with a big windup, he might...\\c[Aqua] She'll save that for the finishing blow, once she's beaten him to a pulp.\\c[Quake] Dang it. So this is what they mean by not havin' a prayer.\\c[Aqua] Ales... Watch for your chance.\\c[Aqua] You'll get only one chance to bring Windy down!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -664,9 +664,9 @@
    3342
   ],
   "jp": "【ウィンディ】どうしたの、若き剣士。それで終わりかしら？\\c【アーレス】くっ‥‥。\\c",
-  "en": "",
+  "en": "[Windy] What is the matter, young swordsman? Is that all you have?\\c[Ales] Ngh...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -677,9 +677,9 @@
    3356
   ],
   "jp": "【ウィンディ】弱い‥‥なぜこの程度の男に、アクア、クエイクが肩入れするのかしらね。\\c【アーレス】うくっ‥‥ぐはっ。\\c【ウィンディ】いずれは、吐く血もなくなる。神官にたてつくむくいを受けるがいいわ。\\c【アーレス】おれは‥‥神に会わねばならん。\\c【ウィンディ】まだ、ざれごとを言う元気があるとはね。\\c",
-  "en": "",
+  "en": "[Windy] So weak... Why would Aqua and Quake take the side of a man like this?\\c[Ales] Urgh... Gah!\\c[Windy] Before long, you will have no more blood to cough up. This is what you get for defying the priests.\\c[Ales] I have... to meet God.\\c[Windy] So you still have the strength to talk nonsense.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -690,9 +690,9 @@
    3374
   ],
   "jp": "【ウィンディ】どうしたの、フレア。\\c【フレア】‥‥‥‥。\\c【ウィンディ】フッ、まるで自分のことのようにつらそうね。\\c【フレア】そんなことは‥‥ない。\\c【ウィンディ】見ておきなさい。あの男の死にざまを。\\c【フレア】‥‥‥‥。\\c【ウィンディ】まさか、情が移った、などということは、無論ないわよね。\\c【フレア】あ、ああ‥‥私は神官フレアだ。炎の豹だ。人間ごときに情が移るなど‥‥。\\c",
-  "en": "",
+  "en": "[Windy] What is wrong, Flare?\\c[Flare] ...\\c[Windy] Hah, you look as pained as if it were happening to you.\\c[Flare] That is... not so.\\c[Windy] Watch closely. Watch how that man dies.\\c[Flare] ...\\c[Windy] Surely you have not grown fond of him. You haven't, of course?\\c[Flare] N-No... I am Flare, the priestess. The Leopard of Flame. I would never grow fond of a mere human...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -703,9 +703,9 @@
    3438
   ],
   "jp": "【フレア】人間ごときに‥‥情が移るなど‥‥。\\c【フレア】‥‥人間ごときに‥‥。\\c【ウィンディ】まだ生きてるわね。虫のようだわ‥‥ウフフ。\\c",
-  "en": "",
+  "en": "[Flare] Grow fond... of a mere human...\\c[Flare] ...Of a mere human...\\c[Windy] He is still alive. Just like an insect... Hee hee.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -716,9 +716,9 @@
    3452
   ],
   "jp": "【ウィンディ】一息に、楽にしてあげたほうが良さそうね‥‥。\\c【フレア】う、ウィンディ‥‥も、もう‥‥。\\c【ウィンディ】死ね、人間めっ！\\c",
-  "en": "",
+  "en": "[Windy] Perhaps it would be kinder to finish him in one stroke...\\c[Flare] W-Windy... P-Please, no more...\\c[Windy] Die, human!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -729,9 +729,9 @@
    3486
   ],
   "jp": "【フレア】うわぁぁぁぁぁぁっっ！！！\\c【アーレス】フレア！\\c【アーレス】バカな‥‥おれの盾になるとは！\\c【フレア】‥‥アーレス‥‥‥私‥‥‥。\\c",
-  "en": "",
+  "en": "[Flare] Aaaaaaaaaagh!!!\\c[Ales] Flare!\\c[Ales] It can't be... You made yourself my shield!\\c[Flare] ...Ales... I...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -742,9 +742,9 @@
    3508
   ],
   "jp": "【ウィンディ】オーッホッホ‥‥その女に、神官は無理のようねぇ。\\c【アーレス】きさま‥‥仲間だろうが！\\c【ウィンディ】人間ごときに負ける女など、仲間ではないわ。もはや人間にすぎない‥‥フレアは人間だわ。\\c【アーレス】そうか‥‥それではきさまは人間ではないというのだな。\\c【ウィンディ】私は大自然を支配する風の神官にして、４神官の長。人間などと比べるとは片腹痛いわ。\\c【アーレス】そうか‥‥人間ではないのか。それを聞いて安心した。\\c【ウィンディ】カラ元気もそこまでにすることね。この私の\\b1風神暗極破\\b0で、その身をこなごなにしてあげるわっ！\\c【ウィンディ】きけ！\\c",
-  "en": "",
+  "en": "[Windy] Oh ho ho ho... It seems that woman was never fit to be a priestess.\\c[Ales] You... She's one of your own!\\c[Windy] A woman who loses to a mere human is not one of us. She is nothing more than a human now... Flare is a human.\\c[Ales] I see... Then you're telling me you're not human.\\c[Windy] I am the priestess of wind, who rules over nature itself, and the head of the Four Priests. To compare me to a human is laughable.\\c[Ales] I see... You're not human. That's a relief to hear.\\c[Windy] That is enough of your empty bravado. With my \\b1Wind God's Dark Ruin\\b0, I shall smash your body to dust!\\c[Windy] Hear me!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -755,9 +755,9 @@
    3540
   ],
   "jp": "【ウィンディ】ば、バカな‥‥。\\c【ウィンディ】この私が、剣にさらされるなど‥‥。\\c",
-  "en": "",
+  "en": "[Windy] Th-This cannot be...\\c[Windy] That I should find myself at the point of a sword...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -768,9 +768,9 @@
    3558
   ],
   "jp": "【アーレス】人間ごときに負けたようだな。\\c【ウィンディ】そんな奇襲など、わ、私はみとめないわ‥‥。\\c【アーレス】フッ、やり直しを要求するか？\\c【ウィンディ】くっ‥‥。\\c【アーレス】認めようが認めまいが、おまえの生き死にはおれの手中にある。おれの勝ちだな。\\c【ウィンディ】‥‥殺しなさい。敵に情けなど受けないわ。\\c【アーレス】おまえはさっき言ったな。人間ごときに負ける女など、神官ではない‥‥もはや人間にすぎないと。\\c【ウィンディ】くっ‥‥殺しなさい！　いますぐ！\\c",
-  "en": "",
+  "en": "[Ales] Looks like you lost to a mere human.\\c[Windy] I-I do not accept this. Not a surprise attack like that...\\c[Ales] Heh, want to ask for a rematch?\\c[Windy] Ngh...\\c[Ales] Accept it or not, whether you live or die is up to me. I win.\\c[Windy] ...Kill me. I will take no mercy from an enemy.\\c[Ales] You said it yourself. A woman who loses to a mere human is no priestess... She's nothing more than a human now.\\c[Windy] Ngh... Kill me! Now!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -781,9 +781,9 @@
    3576
   ],
   "jp": "【ウィンディ】‥‥なんのまね。情けをかける気？\\c【アーレス】おれは人間ならざる者なら斬るが、人間は斬らん。おまえは人間だ。だから斬らん。情けではない。\\c【ウィンディ】私がこのあと、あなたを殺すとは思わないの？\\c【アーレス】わからん。だが、人間は斬らん。\\c【ウィンディ】後悔するわよ、ボウヤ。\\c【アーレス】神に会うと決めたときから、後悔してる。\\c【ウィンディ】‥‥‥‥。\\c【アーレス】そうだ‥‥フレア！\\c",
-  "en": "",
+  "en": "[Windy] ...What is the meaning of this? Are you showing me mercy?\\c[Ales] I'll cut down something that isn't human, but I don't cut down humans. You're human. So I won't cut you down. It's not mercy.\\c[Windy] Does it not occur to you that I might kill you after this?\\c[Ales] I don't know. But I don't cut down humans.\\c[Windy] You will regret this, little boy.\\c[Ales] I've been regretting it ever since I decided to meet God.\\c[Windy] ...\\c[Ales] That's right... Flare!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -794,9 +794,9 @@
    3594
   ],
   "jp": "【フレア】あ‥‥アーレス‥‥。\\c【アーレス】フレア。おまえのおかげだ。おまえがいなければ、おれは死んでいた。\\c【フレア】そう‥‥。\\c【アーレス】なぜ、助けた。\\c【フレア】アーレスと‥‥同じ。身体が‥‥勝手に動いていた‥‥。\\c【アーレス】‥‥‥‥。\\c【フレア】アーレス、あなたが言ったときは、なにをバカなって思った‥‥。\\c【フレア】けど‥‥今ならよくわかる。なぜか、心地よい‥‥。\\c【アーレス】しゃべるな、フレア。\\c【フレア】私‥‥もうすぐ、母なる心にめされるわ‥‥。\\c【アーレス】勝手に死ぬな。おまえはおれと一緒に生きていくんだ。生きるときも死ぬときも、ずっと一緒だ。\\c【フレア】こんな‥‥みにくい、私でも‥‥。\\c【アーレス】フレア‥‥愛してる。ずっと一緒だ。\\c【フレア】あ‥‥‥。\\c",
-  "en": "",
+  "en": "[Flare] A... Ales...\\c[Ales] Flare. It's thanks to you. If it weren't for you, I'd be dead.\\c[Flare] I see...\\c[Ales] Why did you save me?\\c[Flare] Same as you... Ales. My body... moved on its own...\\c[Ales] ...\\c[Flare] Ales, when you said that, I thought, what nonsense...\\c[Flare] But... now I understand it so well. Somehow, it feels nice...\\c[Ales] Don't talk, Flare.\\c[Flare] I'll be... called to the Mother Heart soon...\\c[Ales] Don't you go dying on me. You're going to live with me. In life and in death, we'll always be together.\\c[Flare] Even... someone as ugly as me...?\\c[Ales] Flare... I love you. We'll always be together.\\c[Flare] Ah...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -807,9 +807,9 @@
    3608
   ],
   "jp": "【フレア】アーレス‥‥私と一緒に‥‥うれしい。\\c【アーレス】おれにつかまれ。\\c【フレア】どこへ‥‥？\\c【アーレス】どこまでも一緒だと言ったろう。\\c",
-  "en": "",
+  "en": "[Flare] Ales... Together with me... I'm so happy.\\c[Ales] Hold on to me.\\c[Flare] Where are we going...?\\c[Ales] I told you. Wherever it is, we go together.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -820,9 +820,9 @@
    3616
   ],
   "jp": "【フレア】うん‥‥。\\c",
-  "en": "",
+  "en": "[Flare] Yes...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -833,9 +833,9 @@
    3644
   ],
   "jp": "【アクア】見事であった。アーレス、おぬしの勝ちじゃ。\\c【アーレス】偶然だ。ウィンディの言うとおり、奇襲で偶然勝っただけだ。\\c【アクア】アーレス‥‥わしはおぬしの力を過小評価しておった。おぬしは、わしらには考えもおよばぬほどの力があるのやもしれぬ。\\c【アーレス】それは過大評価かもしれんな。\\c【アクア】母なる心に出会う資格があるのは、おぬしだけやもしれぬ。\\c【アーレス】‥‥だといいがな。\\c【アクア】フレアは、どうじゃ。\\c【アーレス】まずい。\\c【アクア】フレイム＝タンへつれていくのじゃ。\\c【アーレス】炎の神殿‥‥？\\c【アクア】うむ。風の神殿より北へ歩けば、そう遠くない。わしの力をいま、フレアにそそぎこんでおるが、限界もある。\\c【アーレス】神殿へ行けば‥‥。\\c【アクア】うむ。フレアは神殿から大いなる力を得ておる。生命力の源じゃ。\\c",
-  "en": "",
+  "en": "[Aqua] That was splendid. Ales, my boy, the victory is yours.\\c[Ales] It was luck. Windy's right. It was a surprise attack, and I got lucky.\\c[Aqua] Ales... I underestimated your strength. It may be that you have a power in you greater than any of us could imagine.\\c[Ales] Now you may be overestimating me.\\c[Aqua] It may be that you are the only one with the right to meet the Mother Heart.\\c[Ales] ...I hope so.\\c[Aqua] How is Flare?\\c[Ales] Not good.\\c[Aqua] Take her to Flame Tongue.\\c[Ales] The temple of fire...?\\c[Aqua] Mm. Walk north from the temple of wind. It isn't so far. I'm pouring my power into Flare now, but there's a limit to it.\\c[Ales] If I get her to the temple...\\c[Aqua] Mm. Flare draws great power from that temple. It's the source of her life.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -846,9 +846,9 @@
    3652
   ],
   "jp": "【アーレス】‥‥わかった。\\c",
-  "en": "",
+  "en": "[Ales] ...All right.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -859,9 +859,9 @@
    3672
   ],
   "jp": "【クエイク】やったな、おめぇ、よ。\\c【アーレス】ああ。\\c【クエイク】おめぇ、実はとんでもねぇ人間かもしれねぇ。この世を変えるのは、母なる心でもなく、神官でもなく‥‥人間かもしれねぇ。\\c【アーレス】‥‥‥‥。\\c【クエイク】おれはウィンディのヤツを介抱してやる。あんなヤツでも、根は悪くねぇと信じてる。\\c【アーレス】仲間だしな。\\c【クエイク】そういうこった。憎らしい女だが、ぼうぜん自失で放っておくわけにもいかねぇ。\\c【アーレス】ああ。\\c",
-  "en": "",
+  "en": "[Quake] Ya did it, y'know that?\\c[Ales] Yeah.\\c[Quake] You might really be one heck of a human. Maybe it ain't the Mother Heart that changes this world, or us priests... Maybe it's humans.\\c[Ales] ...\\c[Quake] I'm gonna go patch up Windy. She is what she is, but I believe she ain't bad deep down.\\c[Ales] She's one of your own, after all.\\c[Quake] That's about the size of it. She's a hateful woman, but I can't just leave her sittin' there in a daze.\\c[Ales] Right.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -872,9 +872,9 @@
    3680
   ],
   "jp": "【クエイク】あとで、フレイム＝タンへ行く。\\c",
-  "en": "",
+  "en": "[Quake] I'll head over to Flame Tongue later.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -885,9 +885,9 @@
    3688
   ],
   "jp": "【アーレス】‥‥大丈夫か、フレア。\\c【フレア】ああ‥‥アクアの治癒がきいてきた。少しだけ楽に‥‥うっ。\\c【アーレス】もうしゃべるな。フレイム＝タンへ、一緒に行こう。\\c【フレア】ああ‥‥。\\c",
-  "en": "",
+  "en": "[Ales] ...Are you all right, Flare?\\c[Flare] Yes... Aqua's healing is starting to work. It's a little bit easier... Ngh.\\c[Ales] Don't talk anymore. We're going to Flame Tongue, together.\\c[Flare] Yes...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

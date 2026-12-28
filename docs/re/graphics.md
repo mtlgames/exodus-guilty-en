@@ -22,7 +22,12 @@ re-checks in game. D5: translate all of it.
 | `FBGLOGO`, `FBGURL`, `FLOGO` `.BGG` | Abel card 制作・著作 |
 | `S01_*`-`S22_*` `.STF` (72 files) | staff credits: headings and names (D3: English; romanise names) |
 
-## Probably unused, confirm before redrawing
+English redraws: `tools/gfx.py` draws them from the original disc and `gfx/text.tsv` (file, kind, English), so no game
+art is in the repo. `python -X utf8 tools/gfx.py [NAME ..]` writes previews to `work/gfx/en/` and `work/gfx/pair/`;
+`--check` fails if a file of the two tables above or a captioned movie has no English or ruling.
+
+## Unused, kept as they are
+Checked in phase 6: only `START.SBN`, a debug menu normal play can't reach, names the `G0001*` files.
 | File(s) | Why |
 |---|---|
 | `G0001`, `G0001B`, `G0001C` `.EVC` | text screens of the 1998 alpha build (Abel's demo notes); each named once by a script, likely a debug script |
@@ -35,8 +40,8 @@ Title menu, Option screen, save/load screen, item screen header, map view header
 ## Burned into movies (Japanese subtitles in the video frames)
 | Movie | Content (sample) |
 |---|---|
-| `MOV03` | attack name (ヒステリック・フレア) |
-| `MOV08` | attack name |
+| `MOV03` | chant and attack name (天上に燃えさかる炎の精霊よ、 コズミック・フレイム!) |
+| `MOV08` | chant and attack name (大地よ 裂けよ、 ... ジャイアント・クエイク!!) |
 | `MOV14` | chant and attack names (舞い上がれ、天の翼..., 風神暗極破!, 覇王! 妖裂斬!) |
 | `MOV18` | dialogue (Lilinu and Zazan, 4 lines) |
 | `MOV36` | prologue narration, several screens of text |
@@ -44,6 +49,7 @@ Title menu, Option screen, save/load screen, item screen header, map view header
 
 `MOV00` is a "Movie #00" placeholder. No Japanese seen in the other movies or `FLY.STR`.
 
+Every caption with its start and end time and its English is in `gfx/movies.tsv` (`|` = new row).
 Plan for English captions at runtime so the patch need not contain re-encoded movie footage.
 The overlay remains to be implemented. The phase 5 local audio scan (`tools/probes/movie_voice.py`,
 output in `work/voice/` and `work/voice.log`) decoded 29 mixed STRs. FLY, MOV00, MOV16, MOV32A and

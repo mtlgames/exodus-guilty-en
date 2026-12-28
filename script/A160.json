@@ -429,9 +429,9 @@
    3010
   ],
   "jp": "【声】おや、めずらしい。川の向こうから人がくるなんて。\\c",
-  "en": "",
+  "en": "[Voice] Well, well, there's something you don't see every day. Somebody coming from across the river.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
    3026
   ],
   "jp": "【女】ってーことは、川の流れがおだやかになったってことね。\\c【アーレス】ああ。もうわたれる。\\c【女】もう、いつになったらおだやかになるのかって、ずっとこちら側で待ってたのよ。\\c【アーレス】あなたは？\\c【女】川の向こうにある村に、行商しにきたんだけどね。\\c【アーレス】行商‥‥？\\c【女】私は商人の\\b1トレディアン\\b0。女だてらに各地をまわって商売してるんでね。\\c【アーレス】商人か‥‥おれは大地の剣士アーレス。\\c【トレディアン】アーレス‥‥もしかして、ウル・アークって集落の？\\c【アーレス】ああ。\\c【トレディアン】へぇ、結構な剣豪がいるってうわさは西の方までなりひびいてたよ。しっかし‥‥。\\c【アーレス】‥‥？\\c【トレディアン】ずいぶん若いんだね。\\c【アーレス】もう１８だ。子供じゃない。\\c【トレディアン】ふぅん。じゃあ、私の守備範囲ね。いい男だねぇ、よく見ると。\\c【アーレス】‥‥‥‥。\\c【トレディアン】あっはっは。そんな警戒しないでくれ。冗談だよ。\\c【アーレス】（本当か‥‥？）\\c【トレディアン】あれ、そういえばアーレスが持ってるそれ‥‥。\\c【アーレス】ツボが、なんだ？\\c【トレディアン】そう、それ。私のツボだぞ。\\c【アーレス】川岸で拾ったんだ‥‥なるほど、向こう岸にいたのはトレディアン、あんただったんだな。\\c",
-  "en": "",
+  "en": "[Woman] So that means the river's finally calmed down, huh?\\c[Ales] Yeah. You can cross now.\\c[Woman] About time! I've been stuck waiting on this side forever, wondering when it was ever going to settle.\\c[Ales] And you are?\\c[Woman] I came to peddle my wares in the village across the river, see.\\c[Ales] Peddle...?\\c[Woman] I'm a merchant, honey. \\b1Tredian\\b0's the name. I may be a woman, but I do business all over the land.\\c[Ales] A merchant, huh...? I'm Ales, Swordsman of the Earth.\\c[Tredian] Ales... You wouldn't be from that village, Ul Arc, would you?\\c[Ales] Yeah.\\c[Tredian] Well, how about that. We've heard all about the great swordsman of Ul Arc, even way out west. But my, my...\\c[Ales] ...?\\c[Tredian] You're awfully young, aren't you?\\c[Ales] I'm 18. I'm not a kid.\\c[Tredian] Hmm. Then you're fair game for me. And not bad-looking either, now that I get a good look at you.\\c[Ales] ...\\c[Tredian] Ah ha ha! Don't look so nervous, honey. I'm only joking.\\c[Ales] (Is she really...?)\\c[Tredian] Hey, wait a minute. That thing you've got there, Ales...\\c[Ales] What about the pot?\\c[Tredian] Yeah, that. That's my pot.\\c[Ales] I picked it up on the riverbank... I see. So that was you on the other side, Tredian.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -455,9 +455,9 @@
    3046
   ],
   "jp": "【トレディアン】わっちっちっち！　な、何をつめこんでるんだよ、まったく。\\c【アーレス】どうする、このまま返すか？\\c【トレディアン】中に炎でも入ってるみたいだ‥‥こんなもん、返してもらってもしょうがない。\\c【アーレス】じゃあ、どうする。\\c【トレディアン】うふふーん。買い取っておくれよ。今ならサービス期間中、お安くしておくよん。\\c",
-  "en": "",
+  "en": "[Tredian] Yow-ow-ow-ow! Wh-What on earth have you gone and stuffed in here?\\c[Ales] What do you want to do? Should I give it back like this?\\c[Tredian] It feels like there's fire in there... What good is it to me now, even if you do give it back?\\c[Ales] Then what?\\c[Tredian] Heh heh heeen. Buy it from me, honey. We're having a special offer right now, so I'll let you have it cheap!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -468,9 +468,9 @@
    3070
   ],
   "jp": "【トレディアン】そのツボは、何でも入るすぐれものさね。\\c【アーレス】‥‥‥‥。\\c【トレディアン】耐久性にすぐれてるから、炎の山の熔岩だって大丈夫。どうだい？　お買い得だろ？\\c【アーレス】返す。\\c【トレディアン】そんなこと言わないで、買い取っておくれよ。今ならサービス期間中、お安くしておくよん。\\c【アーレス】なるほど、おれに拾わせたのは、商売道具だったからか。\\c【トレディアン】当たり前よ。商品をそまつにする人なんて、商売人の風上にもおけないね。\\c",
-  "en": "",
+  "en": "[Tredian] That pot's a real marvel, I tell you. It'll hold anything at all.\\c[Ales] ...\\c[Tredian] It's built to last, so even lava from the mountain of fire is no trouble. Well? It's a steal!\\c[Ales] I'm giving it back.\\c[Tredian] Now, don't be like that. Buy it from me, honey. We're having a special offer right now, so I'll let you have it cheap!\\c[Ales] I see. So you had me pick it up because it was part of your stock.\\c[Tredian] Well, of course. Anybody who'd treat the goods carelessly has no business calling herself a merchant.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -481,9 +481,9 @@
    3074
   ],
   "jp": "【アーレス】‥‥‥‥。\\c【トレディアン】みけんを、指でさすらないでおくれ。どうだい、買うの、買わないの？\\c【アーレス】買おう。これで、いいか。\\c【トレディアン】オッケー。えへへ、毎度あり。お礼にいいこと教えちゃおう。\\c【アーレス】聞こう。\\c【トレディアン】何でも、杖の形をしたアザを持つ人を探すってのが流行っているらしくてね。\\c【アーレス】‥‥‥‥。\\c【トレディアン】アザのある人を見つけた者には、莫大な賞金が支払われるそうよ。\\c【アーレス】なるほどな。察するに、賞金をかけたのはどこかの神官か。\\c【トレディアン】風の神官、ウィンディさまだ。\\c【アーレス】‥‥あいにくだな。もうそんなアザを持ったヤツは、残っちゃいない。\\c【トレディアン】知ってるのかい？\\c【アーレス】いや。赤の他人だ。\\c【トレディアン】ふうん。ま、いいさ。今後なにか入り用だったら、いつでも来てくれ。\\c【アーレス】もう会うこともないだろうがな。\\c【トレディアン】言っておくが、この先に行くなら気をつけるんだよ。なんたって、水の聖地マリーン湖だからね。\\c【アーレス】‥‥‥‥。\\c【トレディアン】じゃ、私はウル・アークへ行商に行くから。\\c",
-  "en": "",
+  "en": "[Ales] ...\\c[Tredian] Quit rubbing your forehead like that. So what'll it be? Are you buying or aren't you?\\c[Ales] I'll buy it. Will this do?\\c[Tredian] Okay! Hee hee, pleasure doing business with you. Let me tell you something good, as a thank-you.\\c[Ales] I'm listening.\\c[Tredian] Seems everybody's out hunting these days for people with a birthmark in the shape of a staff.\\c[Ales] ...\\c[Tredian] Find somebody with that mark, and they say you'll be paid a colossal reward.\\c[Ales] I see. And I'm guessing it's one of the priests who put up the reward.\\c[Tredian] The wind priest, Windy-sama.\\c[Ales] ...Too bad. There's nobody with a mark like that left anymore.\\c[Tredian] You know something about it?\\c[Ales] No. It was a total stranger.\\c[Tredian] Hmm. Well, never mind. If you ever need anything, honey, you come see me anytime.\\c[Ales] I doubt we'll ever meet again.\\c[Tredian] Let me tell you, if you're headed on from here, be careful. That's Lake Marine up ahead, the Holy Land of Water.\\c[Ales] ...\\c[Tredian] Well, I'm off to Ul Arc to peddle my wares.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -494,9 +494,9 @@
    3086
   ],
   "jp": "【アーレス】おい、ウル・アークはもう‥‥。\\c【アーレス】‥‥行ってしまったか。\\c",
-  "en": "",
+  "en": "[Ales] Hey, Ul Arc is already...\\c[Ales] ...She's gone.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

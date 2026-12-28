@@ -1196,9 +1196,9 @@
    5632
   ],
   "jp": "【リリーヌ】虎牢関が開いているわ‥‥。\\c【カスミ】オレたちにとっちゃ好都合だな。\\c【アイ】反対側へ行くことができるじゃない。\\c",
-  "en": "",
+  "en": "[Lilean] Tiger Gate is open...\\c[Kasumi] Works out great for us.\\c[Ai] Now we can get to the other side!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1209,9 +1209,9 @@
    5644
   ],
   "jp": "【兵士】あー、大変だぁ。\\c【兵士】おれはここの責任者なんだよう。\\c【兵士】おれもザザンさまに、斬り殺されてしまうぅ。\\c【兵士】あー、大変だぁ。\\c",
-  "en": "",
+  "en": "[Soldier] Aaah, this is terrible!\\c[Soldier] And I'm the one in charge here!\\c[Soldier] Zazan-sama's gonna cut me down, toooo!\\c[Soldier] Aaah, this is terrible!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1222,9 +1222,9 @@
    5728
   ],
   "jp": "【兵士】このあたりは非常警戒区域だっ。\\c【兵士】ここにいるだけで、ふん捕まえるぞ！\\c",
-  "en": "",
+  "en": "[Soldier] This whole area is on emergency alert!\\c[Soldier] Just for standing here, I could haul you in!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1235,9 +1235,9 @@
    5804
   ],
   "jp": "【兵士】なんだ、きさまらっ。\\c【兵士】もうすぐザザンさまが来られるんだっ、こんなところでウロウロしてるだけで、捕まえるぞ！\\c",
-  "en": "",
+  "en": "[Soldier] Who the heck are you people?!\\c[Soldier] Zazan-sama will be here any minute! Just for loitering around here, I'll haul you in!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1248,9 +1248,9 @@
    5882
   ],
   "jp": "【兵士】なんだ、きさまらっ。\\c【兵士】このあたりは非常警戒区域だっ。虎牢関は通せぬぞ。\\c【兵士】行った、行った！\\c",
-  "en": "",
+  "en": "[Soldier] Who the heck are you people?!\\c[Soldier] This whole area is on emergency alert! Nobody gets through Tiger Gate.\\c[Soldier] Move along, move along!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1261,9 +1261,9 @@
    5942
   ],
   "jp": "【リリーヌ】ここには来ない方がいい‥‥兵士が詰めている。\\c【カスミ】あのでっけぇ門は、開かないのかい？\\c【リリーヌ】紋章の鍵がなければ、開くことはないわ。警戒は以前の３倍。まず我々が入っていくことは無理ね。\\c【カスミ】この先に行くには？\\c【リリーヌ】私たちでは無理ね‥‥。\\c【カスミ】あきらめが早いな。\\c【リリーヌ】ここには来ない方がいい‥‥私は忠告したわよ。\\c",
-  "en": "",
+  "en": "[Lilean] You'd best not come here... It's full of soldiers.\\c[Kasumi] That big honkin' gate don't open?\\c[Lilean] Not without the crests that serve as its keys. And the guard is three times what it was. There's no way we could get inside.\\c[Kasumi] So how do we get past it?\\c[Lilean] We can't. Not us...\\c[Kasumi] You sure give up quick.\\c[Lilean] You'd best not come here... Consider yourselves warned.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1274,9 +1274,9 @@
    6098
   ],
   "jp": "【兵士】し、信じられん！　なぜ虎牢関がまた‥‥。\\c【兵士】\\i31を持って隠れた、あの兵士は何をやっておったのだ！\\c",
-  "en": "",
+  "en": "[Soldier] I-I don't believe it! How did Tiger Gate get opened again...?\\c[Soldier] What was that soldier doing, the one who took the \\i31 and hid?!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1287,9 +1287,9 @@
    6310
   ],
   "jp": "【兵士】まさかなぁ‥‥。\\c【兵士】うーん‥‥。\\c【兵士】そんなはずが‥‥\\sうおぅっ！？\\c【兵士】なんだ、フェレックスか‥‥めずらしいな、野生か？\\c【兵士】おい、おまえ、リリーヌどのを‥‥\\s見るわけないよな。\\c【兵士】ザザンさまに斬られたはずのリリーヌどのが、怪しげな一団と一緒にいたなどと‥‥。\\c【兵士】おいそれと、口に出せぬからなぁ‥‥。\\c【兵士】そんな物欲しそうな目で見るんじゃない。食料はないぞ。\\c",
-  "en": "",
+  "en": "[Soldier] It couldn't be...\\c[Soldier] Hmm...\\c[Soldier] There's just no way that... \\sWhoa!?\\c[Soldier] Oh, it's just a ferrex... Don't see many of those. Is it wild?\\c[Soldier] Hey, you. I don't suppose you've seen Lilean-dono... \\sNo, of course you haven't.\\c[Soldier] Lilean-dono, who's supposed to have been cut down by Zazan-sama, spotted with some shady bunch...\\c[Soldier] That's not something a man can just go blurting out...\\c[Soldier] Quit looking at me with those hungry eyes. I've got no food.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1300,9 +1300,9 @@
    6422
   ],
   "jp": "【リリーヌ】ウフフ、待ちわびたじゃないか。やけに遅かったねぇ。\\c【スィー】リリーヌ！\\c【リリーヌ】王侯騎士団の、リリーヌさまだよっ。ウフフ。\\c【スィー】（タツタが‥‥どうしよう！）\\c【リリーヌ】さぁて、もしも目が悪くなければ、この坊やのことをよーく見るのね。\\c【タツタ】ってぇな、はなしやがれ！\\c【リリーヌ】坊やを大切に思うなら、無条件で降伏なさい。\\c【ラーライラ】陳腐なセリフですね。\\c【リリーヌ】だったらこの陳腐な要求に、反論してみなよ、え？\\c【ラーライラ】‥‥‥‥。\\c【リリーヌ】スィー、特にきさまのその聖衣は、くせ者だからねぇ。\\c【スィー】‥‥‥‥。\\c【リリーヌ】ここで裸におなり。１分待ってあげる。\\c【スィー】そ、そんなこと、できるわけが‥‥。\\c【タツタ】めんぼくねぇ‥‥つかまっちまった。\\c【スィー】大丈夫よ、タツタ。助けてあげるわ。必ず。\\c【タツタ】ははは、期待しねぇで待ってるぜ‥‥それはそうと、みんな無事でなによりだったな。\\c【ラーライラ】タツタが、効果的に陽動をしてくれたからよ。\\c【タツタ】ラーライラ、少し話があんだけどよ。\\c【ラーライラ】こんなときに‥‥。\\c【リリーヌ】何をゴチャゴチャ話してるんだい。早く降伏を‥‥。\\c【タツタ】ウダウダうるせぇオバはんだな、１分待つんだろ。\\c【リリーヌ】お、オバはんって‥‥こ、このガキ！\\c【タツタ】おこっと、シワよるぜ。ザザンに嫌われるぜ、シワシワな女は嫌いってよ。\\c【リリーヌ】‥‥‥‥。\\c【タツタ】１分までまだあんだろ。ラーライラ、こんなときだから、きいてほしいんじゃねぇか。\\c【ラーライラ】‥‥いいわ。\\c【タツタ】おまえの目標っつーか、目的をきいて、オイラは素直に感心したぜ。その目的のためには犠牲もやむをえない。\\c【ラーライラ】な、何を言っているの。タツタ。\\c【タツタ】わかってんだろ。スィー、あんたならわかんだろ。\\c【スィー】‥‥‥‥。\\c【タツタ】せめて、妹のリリィをとむらってやりたかったがな‥‥しょうがねぇ。オイラがまねいた不始末だ。\\c【スィー】タツタ‥‥あなたを殺させはしないわ。\\c【タツタ】この人数みろよ。多勢に無勢、空から見たら真っ黒に見えるくらい人口密度高いぜ、このへんよ。\\c【スィー】タツタ‥‥。\\c【タツタ】しょうがねぇんだよ。スィーたちと行動しようと思ったときから、覚悟はしてた。いいんだ。\\c【リリーヌ】ウフフ、泣かせるじゃないのよさ。スィー、まさかこの坊やを見殺しになんか、しないわよねぇ。\\c【ラーライラ】スィーさま‥‥。\\c【リリーヌ】さあ、聖衣の武装解除をするんだよ。さっさとおし！\\c【スィー】（どうすれば‥‥どうすればいいの！？）\\c【リリーヌ】撃ち方用意！\\c【タツタ】バカ！　ラーライラ、さっさとスィーを連れて逃げやがれ！\\c【ラーライラ】だ、だって‥‥スィーさまは‥‥。\\c【タツタ】人情にほされんじゃねぇ。おまえたちは、もっと大きなことをするって、オイラに言ったじゃねぇか。\\c【タツタ】こんなとこで、そいつをドブにすてんのか！？\\c【ラーライラ】た、タツタ‥‥だって、私どうしたらいいの。\\c【タツタ】スィーを連れてさっさと逃げるんだよ！\\c【リリーヌ】タイムリミットよ。スィーを残して、全員お仕置きだよ！\\c",
-  "en": "",
+  "en": "[Lilean] Heh heh heh, I was growing tired of waiting. You certainly took your time.\\c[Sui] Lilean!\\c[Lilean] That's Lilean-sama of the Royal Knights to you! Heh heh heh.\\c[Sui] (Tatsuta... What do I do?!)\\c[Lilean] Now, then. If there's nothing wrong with your eyes, take a good, long look at this little boy.\\c[Tatsuta] Ow! Lemme go, dang it!\\c[Lilean] If the boy means anything to you, surrender. Unconditionally.\\c[Lalaila] What a hackneyed line.\\c[Lilean] Then let's hear you argue with my hackneyed demand. Well?\\c[Lalaila] ...\\c[Lilean] And you, Sui. That holy garment of yours is a nasty piece of work.\\c[Sui] ...\\c[Lilean] Disarm it, here and now. I'll give you one minute.\\c[Sui] I-I can't... There's no way I could do that...\\c[Tatsuta] I'm real sorry... They got me.\\c[Sui] It's okay, Tatsuta. I'll save you. I promise.\\c[Tatsuta] Hahaha, I won't hold my breath... Anyhow, I'm just glad you're all in one piece.\\c[Lalaila] That is because you made such an effective diversion, Tatsuta.\\c[Tatsuta] Lalaila, there's somethin' I wanna talk to ya about.\\c[Lalaila] At a time like this...?\\c[Lilean] What are you jabbering about over there? Hurry up and surren--\\c[Tatsuta] Quit your yappin', ya old hag. Ya said one minute, didn't ya?\\c[Lilean] O-Old hag...?! Why, you little brat!\\c[Tatsuta] Get mad and you'll get wrinkles. Zazan'll hate ya. I hear he can't stand a wrinkly woman.\\c[Lilean] ...\\c[Tatsuta] We still got time left on that minute, right? Lalaila, it's 'cause it's a time like this that I want ya to hear me out.\\c[Lalaila] ...All right.\\c[Tatsuta] When I heard about your goal, or your mission, or whatever ya call it, I was honestly impressed. For somethin' like that, there's gonna be sacrifices.\\c[Lalaila] Wh-What are you saying, Tatsuta?\\c[Tatsuta] You know what I'm sayin'. Sui, you get it, don't ya?\\c[Sui] ...\\c[Tatsuta] I just wish I coulda given my sister Lily a proper goodbye... Oh, well. This is my own mess.\\c[Sui] Tatsuta... I won't let them kill you.\\c[Tatsuta] Look how many of 'em there are. We're way outnumbered. It's so packed around here, it'd look solid black from up in the sky.\\c[Sui] Tatsuta...\\c[Tatsuta] That's just how it goes. I was ready for this from the minute I decided to stick with you guys, Sui. It's okay.\\c[Lilean] Heh heh heh, how touching. Sui, surely you wouldn't leave this poor boy to die, now would you?\\c[Lalaila] Sui-sama...\\c[Lilean] Come, now, disarm that holy garment. Be quick about it!\\c[Sui] (What do I do...? What am I supposed to do?!)\\c[Lilean] Take aim!\\c[Tatsuta] Stupid! Lalaila, grab Sui and get outta here, quick!\\c[Lalaila] B-But... Sui-sama is...\\c[Tatsuta] Don't go gettin' all softhearted! You're the ones who told me you're gonna do somethin' way bigger than this!\\c[Tatsuta] You gonna throw that in the gutter in a place like this?!\\c[Lalaila] T-Tatsuta... But what am I supposed to do?\\c[Tatsuta] Take Sui and run for it, right now!\\c[Lilean] Time's up. Leave Sui, and punish all the rest of them!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1313,9 +1313,9 @@
    6486
   ],
   "jp": "【リリーヌ】ば、バカな‥‥無傷だと！\\c",
-  "en": "",
+  "en": "[Lilean] Th-That's absurd... Not a scratch?!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1326,9 +1326,9 @@
    6494
   ],
   "jp": "【ラーライラ】スィーさま！\\c【スィー】また、この服に助けられたわ‥‥。\\c【ラーライラ】おけがは？\\c【スィー】大丈夫‥‥みたい。\\c【ティティ】興味深かです！　兵士が放つビーム兵器を、はじき返しようなんて！\\c",
-  "en": "",
+  "en": "[Lalaila] Sui-sama!\\c[Sui] These clothes saved me again...\\c[Lalaila] Are you hurt?\\c[Sui] I'm okay... I think.\\c[Titi] Fascinatin'! It bounced the soldiers' beam weapons right back at 'em!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1339,9 +1339,9 @@
    6502
   ],
   "jp": "【兵士】し、信じられん‥‥直撃だったはずだぞ。\\c【兵士】何なんだ、あの聖衣は‥‥。\\c【リリーヌ】静かにおし！　フン、さすがに王家の血筋は、イイもん持ってるじゃないか。\\c【スィー】私のじゃないわ。\\c【リリーヌ】だが、兵士のもつビームをはじき返したくらいで、いい気になって欲しくはないわねぇ。\\c【スィー】別にいい気になんか‥‥。\\c【リリーヌ】これで我々をうち負かしたなどと、考えてほしくはないね。\\c【リリーヌ】お遊びはここまでのようね！　私の電撃ウィップをお受け！\\c",
-  "en": "",
+  "en": "[Soldier] I-I don't believe it... That was a direct hit.\\c[Soldier] What IS that holy garment...?\\c[Lilean] Silence! Hmph. Trust the royal bloodline to own such fine things.\\c[Sui] It isn't mine.\\c[Lilean] But don't let it go to your head, just because you bounced back a few soldiers' beams.\\c[Sui] I'm not letting anything go to my head...\\c[Lilean] And don't imagine for a moment that you've beaten us.\\c[Lilean] Playtime is over! Have a taste of my Shock Whip!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1352,9 +1352,9 @@
    6526
   ],
   "jp": "【リリーヌ】どうだっ！\\c【リリーヌ】フン、身体がバラバラになったところで、\\i30さえ無事なら、ザザンさまは‥‥。\\c【リリーヌ】な、なんだと！！？\\c",
-  "en": "",
+  "en": "[Lilean] How's that?!\\c[Lilean] Hmph. You can be blown to pieces, for all I care. As long as the \\i30 is safe, Zazan-sama will...\\c[Lilean] Wh-WHAT?!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1365,9 +1365,9 @@
    6548
   ],
   "jp": "【リリーヌ】私の‥‥電撃ウィップの直撃を受けて‥‥まさか！？\\c【兵士】リリーヌさまの攻撃をうけて、傷一つないぞ！\\c【兵士】あれが、王家の力なのかっ。\\c【兵士】て、撤退っ、撤退だーっ！\\c",
-  "en": "",
+  "en": "[Lilean] A direct hit... from my Shock Whip... It can't be!\\c[Soldier] Lilean-sama's attack didn't leave a scratch on her!\\c[Soldier] Is that the power of the royal family?!\\c[Soldier] R-Retreat! Retreeeat!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1378,9 +1378,9 @@
    6560
   ],
   "jp": "【リリーヌ】バカ者、敵前逃亡は死刑だよ！　お戻り！　お戻りったら！！\\c【兵士】助けてくれーーっ！\\c【兵士】撤退ーーっ！\\c【リリーヌ】みんな戻ってくるんだよっ。あんなのは何かのトリックに決まっている！\\c【リリーヌ】ザザンさまがもうすぐいらっしゃるんだよ！　こんなブザマな醜態を見られたら‥‥。\\c【リリーヌ】くそっ、スィーめが‥‥くそっ！！\\c",
-  "en": "",
+  "en": "[Lilean] You fools, desertion in the face of the enemy means death! Come back! I said come BACK!\\c[Soldier] Heeeelp!\\c[Soldier] Retreeeat!\\c[Lilean] Come back here, all of you! It's a trick of some kind, it has to be!\\c[Lilean] Zazan-sama will be here any minute! If he sees me in such a disgraceful state...\\c[Lilean] Curse you, Sui... Curse you!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1391,9 +1391,9 @@
    6610
   ],
   "jp": "【ラーライラ】意外に早く、くずれましたね。\\c【ティティ】兵士さんたちを支えようは、権力と、ザザンの絶対的な恐怖しかなかとです。\\c【ラーライラ】それがもろくも崩れさったいま、兵士の逃亡は必然というわけですね。\\c",
-  "en": "",
+  "en": "[Lalaila] They fell apart sooner than I expected.\\c[Titi] All that's holdin' them soldiers up is power, and bein' scared stiff of Zazan.\\c[Lalaila] And now that that has crumbled, it was inevitable that they would run.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1404,9 +1404,9 @@
    6618
   ],
   "jp": "【ティティ】それにしても‥‥。\\c",
-  "en": "",
+  "en": "[Titi] Even so...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1417,9 +1417,9 @@
    6640
   ],
   "jp": "【ティティ】いやしかし、興味深い服を着ようとです。\\c【スィー】私もビックリしてるわ。この服に、あんなことができるなんて。\\c【ティティ】どうも今までの経緯をみとると、スィーさんが危険にさらされようと、この聖衣が機能しよるみたいです。\\c【ラーライラ】防衛機構付き、というわけですね。\\c【スィー】私を助けてくれているのね。この聖衣がなかったら‥‥。\\c【ティティ】ですね。１０回は死んどったかもしれんとですよ。\\c【スィー】ありがとうって、言わなくちゃ‥‥。\\c【ティティ】素晴らしか性能ですけん、王室は、これだけのもんをもちようて、なしてザザンにクーデターなど起こされよったとですかね。\\c【ラーライラ】油断大敵ということでしょう。\\c【スィー】どれほどの力を持っていても、それを運営・利用するのは人間、ということね。\\c【ラーライラ】王室は油断をし、その間隙をつかれクーデターを成功させてしまった。\\c【ティティ】今度はザザンの方が、スィーさんに油断しよった、といいようとですね。いやはや。\\c【タツタ】スィー‥‥。\\c",
-  "en": "",
+  "en": "[Titi] I gotta say, those are some fascinatin' clothes y'all got on.\\c[Sui] I'm as surprised as you are. I had no idea they could do something like that.\\c[Titi] Goin' by everything I've seen so far, it looks like this holy garment kicks in whenever you're in danger, Sui-san.\\c[Lalaila] So it comes with a defense mechanism.\\c[Sui] It's been helping me all along. Without this holy garment...\\c[Titi] Yep. Y'all might've been dead ten times over.\\c[Sui] I'll have to say thank you to it...\\c[Titi] With performance like that, though... How'd the royals go and let Zazan pull off a coup, when they had somethin' this good?\\c[Lalaila] I suppose carelessness is the greatest enemy.\\c[Sui] No matter how much power you have, it's people who have to manage it and use it. That's what it comes down to.\\c[Lalaila] The royal family let down its guard, and through that opening the coup succeeded.\\c[Titi] And this time it was Zazan who let his guard down around you, Sui-san. Well, I'll be.\\c[Tatsuta] Sui...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1430,9 +1430,9 @@
    6670
   ],
   "jp": "【スィー】タツタ‥‥無事で良かったわ。\\c【タツタ】すまねぇ。オイラがふがいないばかりに。\\c【スィー】そんなことないわよ。タツタの陽動、素晴らしかったわ。\\c【タツタ】助けに行って、助けられたんじゃ、さまにならねぇよな‥‥。\\c【スィー】タツタ‥‥。\\c【タツタ】ラーライラ、ごめんよ。オイラ、おまえを助けてやれなくて。\\c【ラーライラ】‥‥‥‥。\\c【タツタ】出直すぜ。オイラ、まだラーライラにふさわしい男じゃ‥‥。\\c",
-  "en": "",
+  "en": "[Sui] Tatsuta... I'm so glad you're all right.\\c[Tatsuta] I'm sorry. It's all 'cause I couldn't hack it.\\c[Sui] That's not true. Your diversion was wonderful, Tatsuta.\\c[Tatsuta] I go to the rescue and wind up gettin' rescued. Not much of a hero, huh...?\\c[Sui] Tatsuta...\\c[Tatsuta] Lalaila, I'm sorry. I couldn't save ya.\\c[Lalaila] ...\\c[Tatsuta] I'm gonna start over from scratch. I ain't man enough for you yet, Lala--\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1443,9 +1443,9 @@
    6678
   ],
   "jp": "チュッ。\\c【タツタ】ら、ラーライラ‥‥？\\c【スィー】ライリー‥‥自分からキスなんて。わは。\\c【ラーライラ】タツタ。あなたは私や、スィーさま、ティティ、レイルル、みんなを助けようと必死にがんばってくれたわ。\\c【タツタ】ああ、だけど‥‥。\\c【ラーライラ】ううん、その気持ちが大切なの‥‥結果ではなく、その過程が大切なのよ。素敵だったわ。\\c【タツタ】ほ、ホントかい？\\c【ラーライラ】ええ。殿方にときめいたのは、久しぶりのことよ。\\c【タツタ】久しぶりぃ？　じゃあ最初は？\\c【ラーライラ】父親。\\c【タツタ】っしゃあ。オイラのこと、好きになってくれるかい？\\c【ラーライラ】ええ。好きよ。\\c【タツタ】キスしていい？\\c【ラーライラ】こら。\\c【タツタ】へへっ、よかったぜ。ラーライラに、あきれられたかと思ってたしよ。\\c【ラーライラ】そんなこと‥‥一生懸命な人は好きだわ。\\c【タツタ】ラーライラ‥‥。\\c",
-  "en": "",
+  "en": "Pat, pat.\\c[Tatsuta] L-Lalaila...?\\c[Sui] Laily... patting someone on the head, all on her own. Wow.\\c[Lalaila] Tatsuta. You tried so desperately to save us all. Me, Sui-sama, Titi, and Reilulu.\\c[Tatsuta] Yeah, but...\\c[Lalaila] No. It is the feeling that matters... Not the result, but how you got there. You were splendid.\\c[Tatsuta] R-Really?\\c[Lalaila] Yes. It has been a long time since a gentleman impressed me so.\\c[Tatsuta] A long time?! Then who was the first?\\c[Lalaila] My father.\\c[Tatsuta] All riiight! So, d'ya think you could like me?\\c[Lalaila] Yes. I do like you.\\c[Tatsuta] Can I hold your hand?\\c[Lalaila] Now, now.\\c[Tatsuta] Heheh, what a relief. I was scared you'd given up on me, Lalaila.\\c[Lalaila] Never... I like people who try their hardest.\\c[Tatsuta] Lalaila...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1456,9 +1456,9 @@
    6686
   ],
   "jp": "【スィー】エヘン！\\c",
-  "en": "",
+  "en": "[Sui] A-HEM!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1469,9 +1469,9 @@
    6698
   ],
   "jp": "【ラーライラ】あっ、スィーさま。\\c【スィー】「あ、すぃーさま」じゃなーい。\\c",
-  "en": "",
+  "en": "[Lalaila] Oh, Sui-sama.\\c[Sui] Don't you \"Oh, Sui-sama\" ME!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1482,9 +1482,9 @@
    6710
   ],
   "jp": "【ラーライラ】すみません‥‥。\\c【スィー】私たちは、虎牢関を開けるという目的があるのよ。まだ目的は達成されていないわ。\\c【ラーライラ】はい、そのとおりです。\\c【スィー】ちゅーは、それからよ。\\c【ラーライラ】‥‥‥‥。\\c【タツタ】なに固ぇこと言ってんだよ。敵は撤退、虎牢関は赤ん坊が昼寝するのにもってこいなくらい静かだぜ。\\c【ラーライラ】でも、油断は禁物です。リリーヌや兵士の言によれば‥‥。\\c【ティティ】ザザンが、こっちへ向かいよるらしいですね。\\c【スィー】その前に、何としても虎牢関を開けなくてはならないわ。\\c【タツタ】オイラも手伝うぜ。\\c",
-  "en": "",
+  "en": "[Lalaila] I am sorry...\\c[Sui] We have a goal, remember? Opening Tiger Gate. And we haven't reached it yet.\\c[Lalaila] Yes. You are quite right.\\c[Sui] Pats on the head come AFTER that.\\c[Lalaila] ...\\c[Tatsuta] Aw, don't be such a stick-in-the-mud. The enemy's run off, and Tiger Gate's so quiet, a baby could take a nap in it.\\c[Lalaila] Even so, we must not be careless. According to Lilean and the soldiers...\\c[Titi] Sounds like Zazan's headed this way.\\c[Sui] We have to get Tiger Gate open before he does, no matter what.\\c[Tatsuta] I'll help, too.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1495,9 +1495,9 @@
    6722
   ],
   "jp": "【スィー】危険よ‥‥タツタ。\\c【タツタ】危険は、承知のすけでぃ。\\c【スィー】でも‥‥。\\c【タツタ】オイラは、ラーライラと一緒に行きたいんだ。な、ラーライラだってそうだろ？\\c【ラーライラ】私は‥‥。\\c【タツタ】タツタと一緒にいたいってさ。\\c【ラーライラ】言ってません。\\c【タツタ】なんだよう、言いたくないのかい。\\c【ラーライラ】そうは言っていないけど‥‥。\\c【タツタ】じゃあ、決まりじゃなぇか。\\c【ラーライラ】‥‥‥‥。\\c【タツタ】頼むぜスィー、もう牛乳女なんて呼ばねぇ。せめてチチデカとか。\\c【スィー】あのね‥‥。\\c【スィー】（ふぅ。確かに身よりもないタツタは、身軽かもしれない‥‥。）\\c【スィー】（けど、私たちと一緒にいれば、確実に危険にさらされることになる‥‥。）\\c【スィー】（危険な旅であることを承知のうえ、彼を同伴させるのは道徳上許されることだというの‥‥。）\\c【タツタ】頼む‥‥ダメって言ってもついていくけどよ、やっぱ事前にコンセンサスをとっときてぇじゃねぇか。\\c【スィー】コンセンサスというのは、同意とか合意って意味のことよ。\\c【ティティ】誰に説明しようとですか。\\c【スィー】どうせ来るなと言ったって、ついてくるんでしょ。\\c【タツタ】おうよ。\\c【スィー】いいわ‥‥ただし、１つ条件がある。\\c【タツタ】何でもきくぜ。背中でも毎日流そっか。\\c【スィー】バカ‥‥条件というのはこうよ。もしも身の危険を察知したら、私たちを捜そうなんて考えないで、すぐに帰ること。\\c【タツタ】スィー、それはあんまりだぜ。\\c【スィー】これがきけないなら、私もきかない。\\c【タツタ】‥‥‥‥。\\c【スィー】どう？\\c【タツタ】わかった‥‥あくまで、身の危険を感じたら、だろ。\\c【スィー】タツタ‥‥私たちの旅は、本当に危険なものなの。まずそれをしっかり認識してちょうだい。\\c【タツタ】わかってらぁ。ザザンにケンカ売ってるやつらなんだからな。ラーライラは、オイラが守るぜ！\\c【スィー】ふぅ‥‥しょうがないわ。ライリー。\\c【ラーライラ】はい。しかたありません。\\c",
-  "en": "",
+  "en": "[Sui] It's dangerous... Tatsuta.\\c[Tatsuta] Heh! Danger's my middle name!\\c[Sui] But...\\c[Tatsuta] I wanna go with Lalaila. And you want me to, right, Lalaila?\\c[Lalaila] I...\\c[Tatsuta] She says she wants to be with Tatsuta.\\c[Lalaila] I said no such thing.\\c[Tatsuta] Aw, what? Don't ya wanna say it?\\c[Lalaila] I did not say that, either...\\c[Tatsuta] Then it's settled!\\c[Lalaila] ...\\c[Tatsuta] C'mon, Sui, please. I won't call ya Milkmaid no more. I'll make it Lady Milkmaid, at least.\\c[Sui] Now, look...\\c[Sui] (Sigh. It's true that Tatsuta has no family. He's free to go wherever he likes...)\\c[Sui] (But if he stays with us, he's certain to be in danger...)\\c[Sui] (I know how dangerous this journey is. Can it really be right to bring him along...?)\\c[Tatsuta] Please... I'm comin' even if ya say no. But I figured I oughta get one of them con-sen-sus-es first.\\c[Sui] A consensus means that everybody agrees on something.\\c[Titi] Who're y'all explainin' that to?\\c[Sui] Even if I tell you not to come, you're going to follow us, aren't you?\\c[Tatsuta] You bet.\\c[Sui] All right... But on one condition.\\c[Tatsuta] Anything ya say. Want me to wash your dishes every day?\\c[Sui] Silly... Here's the condition. If you ever sense you're in danger, don't even think about looking for us. Go straight home.\\c[Tatsuta] Sui, that's not fair!\\c[Sui] If you can't do as I ask, then I won't do as you ask.\\c[Tatsuta] ...\\c[Sui] Well?\\c[Tatsuta] Okay... But only if I feel like I'm in danger, right?\\c[Sui] Tatsuta... This journey of ours really is dangerous. First of all, I need you to understand that.\\c[Tatsuta] I know that! You guys are pickin' a fight with Zazan, after all. And I'm gonna protect Lalaila!\\c[Sui] Sigh... I give up. Laily?\\c[Lalaila] Yes. It cannot be helped.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1508,9 +1508,9 @@
    6734
   ],
   "jp": "\\b1タツタ\\b0が仲間に加わった。\\c【タツタ】とりあえず持参金じゃねぇ、持参物として、こいつをわたしとくぜ。\\c【スィー】不気味に笑って、なによ。\\c【タツタ】リリーヌってオバさんがよ、こいつを落としていったんだよ。バッチリ見ちまった。\\c",
-  "en": "",
+  "en": "\\b1Tatsuta\\b0 joined the party.\\c[Tatsuta] First off, here's my dowry. I mean, my contribution. Take it.\\c[Sui] What's with the creepy grin?\\c[Tatsuta] That old hag Lilean dropped it on her way out. I saw the whole thing.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1521,9 +1521,9 @@
    6746
   ],
   "jp": "【スィー】これは‥‥。\\c【タツタ】役に立つといいがな。\\c",
-  "en": "",
+  "en": "[Sui] This is...\\c[Tatsuta] Hope it comes in handy.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1534,9 +1534,9 @@
    6762
   ],
   "jp": "スィーは「\\b1\\i31\\b0」を手に入れた。\\w60\\s\\h",
-  "en": "",
+  "en": "Sui obtained the \\b1\\i31\\b0.\\w60\\s\\h",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1547,9 +1547,9 @@
    6780
   ],
   "jp": "【ティティ】とりあえず、虎牢関は開けんとですか。\\c【スィー】ええ！\\c",
-  "en": "",
+  "en": "[Titi] So, ain't we gonna open Tiger Gate?\\c[Sui] Yes, we are!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1560,9 +1560,9 @@
    7016
   ],
   "jp": "【兵士】くぉらっ、何をしとるかっ。\\c【タツタ】息してるんだよ、けっ。\\c【兵士】あぁ？　何か言ったか、ガキんちょが。\\c",
-  "en": "",
+  "en": "[Soldier] Hey, you! What do you think you're doing?!\\c[Tatsuta] Breathin'. Tch.\\c[Soldier] Huh? You say something, pipsqueak?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1573,9 +1573,9 @@
    7024
   ],
   "jp": "【タツタ】イテッ！\\c【スィー】すいません、私の弟は向こう見ずなので‥‥。\\c【タツタ】いいか、権力の犬。",
-  "en": "",
+  "en": "[Tatsuta] Ow!\\c[Sui] I'm so sorry. My little brother's a bit reckless...\\c[Tatsuta] Listen up, ya royal lapdog.\\n",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1587,9 +1587,9 @@
    7126
   ],
   "jp": "ラーライラ",
-  "en": "",
+  "en": "Lalaila",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1609,9 +1609,9 @@
    7068
   ],
   "jp": "に何かあったら、ただじゃ‥‥もがもが！\\c【スィー】ちょっと頭が弱いんです、ウチの弟。なに言ってるんでしょうね。\\c【兵士】何者だ、おまえたち。\\c【スィー】私たちは‥‥花屋です。奇麗な花を兵隊さんにお渡しして、つかの間の平和をあたえます。\\c【兵士】フン、こんなところまで行商か。ま、女ばかりのようだからな、問題はないだろうが‥‥。\\c【タツタ】オイラは男でい‥‥もがもが！\\c【兵士】今度、虎牢関に花でもとどけてもらおうか。わしはインテリアに興味あるのだ。\\c【タツタ】インテリアって顔かよ‥‥もがもがっ！\\c【スィー】ええ、オシャレでダンディーな雰囲気が、あなたさまからただよってきますわ。オホホホ。\\c【兵士】うむ。では今度頼もうか。\\c【タツタ】なーに言ってやんでぃ‥‥もがもがっ！\\c【兵士】今は非常態勢だからな、今度だ。\\c",
-  "en": "",
+  "en": " better be okay, or I'll... Mmph, mmph!\\c[Sui] He's not quite right in the head, my little brother. I can't imagine what he's talking about.\\c[Soldier] Who are you people?\\c[Sui] We're... florists. We hand out pretty flowers to the soldiers, to give them a fleeting moment of peace.\\c[Soldier] Hmph. Peddling your wares all the way out here? Well, you're nothing but a bunch of women, so I don't suppose there's any harm...\\c[Tatsuta] I'm a man, dang it... Mmph, mmph!\\c[Soldier] Perhaps I'll have you deliver some flowers to Tiger Gate one of these days. I take an interest in interior decorating, you see.\\c[Tatsuta] With a mug like that...? Mmph, mmph!\\c[Sui] Oh, yes, you simply radiate style and sophistication, sir. Oh, ho, ho, ho.\\c[Soldier] Mm-hm. Then I'll place an order one of these days.\\c[Tatsuta] Aw, what a load of... Mmph, mmph!\\c[Soldier] We're on emergency footing now. So, another time.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1622,9 +1622,9 @@
    7076
   ],
   "jp": "【スィー】あの！\\c",
-  "en": "",
+  "en": "[Sui] Um, excuse me!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1635,9 +1635,9 @@
    7088
   ],
   "jp": "【兵士】なんだ、まだ何か用か。\\c【スィー】あの、何かさわがしいようですけど‥‥。\\c【兵士】ああ。どうやら賊が侵入したらしくてな‥‥リリーヌさまの召集が功を奏したらしい。\\c【スィー】召集‥‥。\\c【兵士】いま、ここには続々と各地の兵士が集まってきておる。何でも謀反人が、このかいわいにいるらしい。\\c【スィー】‥‥‥‥。\\c【兵士】何とシティ・ギルドを壊滅させた、凶悪なヤツらだ。ったく、どんな化け物なのやら‥‥。\\c【スィー】しっつれいね！‥‥っとっと、ほんっとに恐ろしいです。\\c【兵士】‥‥‥‥。\\c【他の兵士】たいちょーっ、早く来て下さい！\\c【兵士】わかった！　いいか、ガキのおしめでもかえて、とっとと寝てろ！\\c",
-  "en": "",
+  "en": "[Soldier] What is it? Is there something else?\\c[Sui] Um, there seems to be some kind of commotion...\\c[Soldier] Ah, yes. It seems some intruders got in... Looks like Lilean-sama's summons has paid off.\\c[Sui] Summons...?\\c[Soldier] Soldiers are gathering here from all over as we speak. Word is there are traitors in the area.\\c[Sui] ...\\c[Soldier] Vicious brutes. They wiped out the entire City Guild, if you can believe it. What kind of monsters could they be...?\\c[Sui] How RUDE! ...Oops. I mean, how perfectly dreadful.\\c[Soldier] ...\\c[Another Soldier] Captaaain! Come quick!\\c[Soldier] On my way! Now, you, go change that brat's diaper and get to bed!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1648,9 +1648,9 @@
    7108
   ],
   "jp": "【タツタ】",
-  "en": "",
+  "en": "[Tatsuta]",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1661,9 +1661,9 @@
    7152
   ],
   "jp": "が見つかっちまったんだよ。\\c",
-  "en": "",
+  "en": " musta got spotted.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1674,9 +1674,9 @@
    7170
   ],
   "jp": "【ラーライラ】とも限らないでしょう。あくまで非常召集と言っていたわ。\\c",
-  "en": "",
+  "en": "[Lalaila] Not necessarily. All he said was that it was an emergency summons.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1687,9 +1687,9 @@
    7192
   ],
   "jp": "【ティティ】とも限らんのじゃなかとですかね。非常召集て言葉を使いようてましたし。\\c",
-  "en": "",
+  "en": "[Titi] That ain't for certain, now. The words he used were \"emergency summons\".\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1700,9 +1700,9 @@
    7196
   ],
   "jp": "【タツタ】ダメだ。オイラの責任だ‥‥ちくしょう。\\c",
-  "en": "",
+  "en": "[Tatsuta] No good. This is on me... Dang it!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1713,9 +1713,9 @@
    7208
   ],
   "jp": "【スィー】ちょっ‥‥タツタ！　ダメよ！！\\c",
-  "en": "",
+  "en": "[Sui] Wait... Tatsuta! Don't!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1734,9 +1734,9 @@
    7246
   ],
   "jp": "【ラーライラ】しょうがないですね‥‥私たちも、行きましょう。\\c【スィー】ええ、まったく。\\c【ラーライラ】責任をすべて背負ってしまうタイプですね。悪くはありませんが、足を引っ張ります。\\c【スィー】とか言っちゃって。早くタツタのあとを追いかけたくて、ウズウズしてるわよ。\\c【ラーライラ】‥‥知りません。\\c",
-  "en": "",
+  "en": "[Lalaila] What are we to do with him...? Let us go, too.\\c[Sui] Yes. Honestly, that boy.\\c[Lalaila] He is the type who takes all the blame on himself. It is not a bad trait, but it holds others back.\\c[Sui] Listen to you. You're just itching to go chasing after Tatsuta.\\c[Lalaila] ...I don't know what you mean.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1747,9 +1747,9 @@
    7268
   ],
   "jp": "【ティティ】爆弾みたいに行ってしまいようとです。ラーライラさんが心配なんはわかりようとですけん。\\c【スィー】ラーライラのことになると、血相変わるもの。\\c【ティティ】一目ぼれしようとですね‥‥私も一回してみたいとです。\\c【スィー】ちょっと、そんなのんきなことを言ってる場合？\\c【ティティ】そうでした。このままだと、遭難者を助けに行きようて自分から遭難しよる人みたくなりようとです。\\c【スィー】タツタと、あとライリーを助けに行きましょう。\\c【ティティ】はい。\\c",
-  "en": "",
+  "en": "[Titi] He went off like a bomb. I can see how he'd be worried 'bout Lalaila-san, mind.\\c[Sui] He turns into a different person when it comes to Lalaila.\\c[Titi] Love at first sight, huh...? I'd like to try that myself, just once.\\c[Sui] Hey, is this really the time to be so laid-back?\\c[Titi] Oh, right. At this rate he'll be like them folks who go off to rescue somebody lost and wind up lost themselves.\\c[Sui] Let's go rescue Tatsuta. And Laily, too.\\c[Titi] Yep.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1760,9 +1760,9 @@
    7322
   ],
   "jp": "【スィー】虎牢関の前に来たけれど‥‥。\\c",
-  "en": "",
+  "en": "[Sui] Well, here we are in front of Tiger Gate...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1773,9 +1773,9 @@
    7362
   ],
   "jp": "【ラーライラ】虎牢関です‥‥関所というよりは要塞ですね。\\c【スィー】問題はどうやって開けるか、ね‥‥。\\c",
-  "en": "",
+  "en": "[Lalaila] Tiger Gate... It is more of a fortress than a checkpoint.\\c[Sui] The question is how to open it...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1786,9 +1786,9 @@
    7384
   ],
   "jp": "【ラーライラ】スィーさま、この中に入るとなると、相当‥‥。\\c【スィー】ええ。相当の覚悟が必要になりそうよ。\\c",
-  "en": "",
+  "en": "[Lalaila] Sui-sama, if we are to go inside, we will need a great deal of...\\c[Sui] Yes. It looks like we'll need a great deal of resolve.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1799,9 +1799,9 @@
    7402
   ],
   "jp": "【ラーライラ】出入り口は‥‥どこでしょうか。\\c【スィー】うーん、わからないわ。タツタがいれば、わかったかもしれないけど‥‥。\\c",
-  "en": "",
+  "en": "[Lalaila] Where could... the way in and out be?\\c[Sui] Hmm, I don't know. Tatsuta might have known, if he were here...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1812,9 +1812,9 @@
    7424
   ],
   "jp": "【ラーライラ】まだ、何かが足りないような気がします‥‥。\\c【スィー】ええ。\\c",
-  "en": "",
+  "en": "[Lalaila] I feel that we are still missing something...\\c[Sui] Yes.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1825,9 +1825,9 @@
    7490
   ],
   "jp": "【ティティ】なして、王室はこの虎牢関を建造しよったんか‥‥。\\c【ティティ】私の興味は、そこに集約されようとですよ。\\c",
-  "en": "",
+  "en": "[Titi] Why in the world did the royals go and build this Tiger Gate...?\\c[Titi] That right there's what all my curiosity boils down to.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1838,9 +1838,9 @@
    7512
   ],
   "jp": "【ティティ】しかし、いつきよっても、興味深かです。\\c【スィー】なにが‥‥？\\c【ティティ】なして、王室はこれを建造しよったとですかね。\\c【スィー】なぜって‥‥。\\c【ティティ】誰か敵がおるって訳でもなかですよね？\\c【スィー】‥‥‥‥。\\c【ティティ】興味深かですね‥‥一度きいてみたいとです。\\c",
-  "en": "",
+  "en": "[Titi] Y'know, it's fascinatin' every time I come here.\\c[Sui] What is...?\\c[Titi] Why'd the royals go and build this thing?\\c[Sui] Why? Well...\\c[Titi] It ain't like there's any enemy out there, right?\\c[Sui] ...\\c[Titi] Fascinatin'... I'd sure like to ask 'em sometime.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1851,9 +1851,9 @@
    7578
   ],
   "jp": "【タツタ】これでコりたろ。とにかく、ただもんじゃねぇんだよ。\\c【スィー】タツタの言うとおりね‥‥中へ侵入するのは、少し考えましょう。\\c",
-  "en": "",
+  "en": "[Tatsuta] That teach ya? I'm tellin' ya, this place is no joke.\\c[Sui] Tatsuta's right... Let's think a little before we try sneaking in.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1864,9 +1864,9 @@
    7600
   ],
   "jp": "【タツタ】虎牢関だ‥‥中にはいると、ギットンギットンにされるぜ。\\c",
-  "en": "",
+  "en": "[Tatsuta] That's Tiger Gate... Go in there and they'll pound ya to a pulp.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1877,9 +1877,9 @@
    7622
   ],
   "jp": "【タツタ】出入り口なら、知ってるぜ。\\c【スィー】本当？　入れるの？\\c【タツタ】不可能じゃねぇ。細い通気口とかとおるから‥‥んー、おまえ着やせするタイプ？\\c【スィー】着やせだなんて、ンもう、子供のくせに。\\c【タツタ】デブじゃ無理なんだよ。\\c【スィー】しっつれいね。ヒップは８０よっ。胸はちょっとかさばるけど。\\c【タツタ】なら大丈夫だな。だが、気をつけろよ。何か今は騒々しいからな‥‥。\\c",
-  "en": "",
+  "en": "[Tatsuta] If ya want a way in and out, I know one.\\c[Sui] Really? We can get in?\\c[Tatsuta] It ain't impossible. Ya gotta squeeze through some skinny air vents, though... Hmm, you sure you'll fit?\\c[Sui] Will I FIT? Oh, honestly! And from a kid, too!\\c[Tatsuta] It's no good if you're a tubby, that's all.\\c[Sui] How RUDE! I'll fit just fine. My hair takes up a little room, that's all.\\c[Tatsuta] Then you'll be okay. Watch yourself, though. There's some kinda ruckus goin' on right now...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1890,9 +1890,9 @@
    7838
   ],
   "jp": "【ラーライラ】こ、これは‥‥‥‥。\\c【スィー】ちょっと、ティティ。\\c【ティティ】はあ。\\c【スィー】これの、ど・こ・が、関所なのよっ。\\c【ティティ】はあ。\\c【ラーライラ】ほとんど、要塞ですね。\\c【ティティ】私はマップ情報そのまま伝えようだけで‥‥クスン。\\c【スィー】どうやって開ければいいの‥‥。\\c【ラーライラ】かなりむつかしそうですね。\\c",
-  "en": "",
+  "en": "[Lalaila] Th-This is...\\c[Sui] Hey, Titi.\\c[Titi] Yeah?\\c[Sui] WHAT part of this is a CHECKPOINT?!\\c[Titi] Uh...\\c[Lalaila] It is practically a fortress.\\c[Titi] I only told y'all what the map said... Sniffle.\\c[Sui] How are we supposed to open it...?\\c[Lalaila] It looks to be quite difficult.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1903,9 +1903,9 @@
    7850
   ],
   "jp": "【ティティ】うきゃぁぁぁっ！\\c【兵士】何をしておる。\\c【スィー】ええと、道に迷ってしまいまして。\\c【兵士】ぬわんだとう。道に迷っただとう？\\c【ラーライラ】ヴィレッジ・ギルドへ行きたいのですが。\\c【兵士】フン、ヴィレッジか。北東だ。ただジブラール坑道をこえねばならんがな。\\c【スィー】（こえてきたんだけどね。）\\c【兵士】何か言ったか？\\c【スィー】いーえー。ところで、この先は当然‥‥。\\c【兵士】通行禁止である。\\b1虎牢関\\b0はいま、非常警戒態勢だ。\\c【スィー】虎牢関‥‥。\\c【兵士】ウーさまを頼るバカ者どもが、あとを絶たないのでな。\\c【スィー】ウーですって‥‥？\\c【兵士】女３人組か‥‥フン、道中は気をつけるんだぞ。\\c",
-  "en": "",
+  "en": "[Titi] Eeeeeek!\\c[Soldier] What are you doing here?\\c[Sui] Um, we seem to have lost our way.\\c[Soldier] Whaaat? Lost your way, did you?\\c[Lalaila] We would like to go to Village Guild.\\c[Soldier] Hmph. The Village? That's northeast. You'll have to get through the Gibral Mine, though.\\c[Sui] (We just came through it.)\\c[Soldier] Did you say something?\\c[Sui] Oh, nooo. By the way, I suppose the way ahead is...\\c[Soldier] Closed to all traffic. \\b1Tiger Gate\\b0 is on emergency alert.\\c[Sui] Tiger Gate...\\c[Soldier] There's no end to the fools who go running to Uu-sama for help, you see.\\c[Sui] Did you say Uu...?\\c[Soldier] Three women, eh...? Hmph. You be careful on the road.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1916,9 +1916,9 @@
    7862
   ],
   "jp": "【スィー】どうやらこの先に、ウーという人の手がかりがあるみたいね。\\c【ラーライラ】ですが、タウン近くの関所のようには‥‥。\\c【スィー】いかないわよね。\\c【ティティ】けど、意外に紳士的に話しようとですよ。あの兵士さん。\\c【スィー】それはそうよ。兵士がみんな、リリーヌとかザザンみたいな人たちばっかだったら。\\c【ラーライラ】やりきれませんね。\\c",
-  "en": "",
+  "en": "[Sui] It looks like there's a clue to this Uu person somewhere up ahead.\\c[Lalaila] But this will not go the way it did at the checkpoint near the Town...\\c[Sui] No, it won't, will it?\\c[Titi] He was a real gentleman 'bout it, though. That soldier.\\c[Sui] Well, of course. If every soldier were like Lilean or Zazan...\\c[Lalaila] It would be unbearable.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1929,9 +1929,9 @@
    7874
   ],
   "jp": "【スィー】‥‥なに？　何の音？\\c【ラーライラ】刺客でしょうか。\\c",
-  "en": "",
+  "en": "[Sui] ...What? What's that sound?\\c[Lalaila] An assassin, perhaps?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1942,9 +1942,9 @@
    7886
   ],
   "jp": "【ティティ】‥‥私のお腹、鳴りようたとですぅ‥‥。\\c【スィー】‥‥‥‥。\\n【ラーライラ】‥‥‥‥。\\c【ティティ】すんません、けど私、緊張しよると、お腹すきようて‥‥。\\c【スィー】ティティ、だいたいあなたはね‥‥。\\c",
-  "en": "",
+  "en": "[Titi] ...That was my stomach growlin'...\\c[Sui] ...\\n[Lalaila] ...\\c[Titi] Beg pardon. It's just, when I get nervous, I get hungry...\\c[Sui] Titi, you know, you really are...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1955,9 +1955,9 @@
    7898
   ],
   "jp": "【ティティ】今のは私じゃなかとですよ。\\c【ラーライラ】私でもありません。\\c",
-  "en": "",
+  "en": "[Titi] Now, that one wasn't me.\\c[Lalaila] It was not me, either.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1968,9 +1968,9 @@
    7906
   ],
   "jp": "【レイルル】クンクン‥‥。\\c",
-  "en": "",
+  "en": "[Reilulu] Kyu, kyu...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1981,9 +1981,9 @@
    7914
   ],
   "jp": "【スィー】あはは‥‥あたしみたい。\\c【ティティ】スィーさん。もう。\\c【スィー】ティティの意見に賛同したんじゃない。言葉ではなく、ボディーラングウィッジでね。\\c【ティティ】そういや、宣教師さんにお食事さしあげよってから、何も食べとらんとですよ。\\c",
-  "en": "",
+  "en": "[Sui] Ahaha... I think it was me.\\c[Titi] Aw, Sui-san.\\c[Sui] I was just agreeing with you, Titi. Not in words. In body language.\\c[Titi] Come to think of it, we ain't had a bite since we gave all our food to that missionary.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1994,9 +1994,9 @@
    7926
   ],
   "jp": "【ラーライラ】スィーさま、緊張をもっと高めて下さい。\\c【スィー】そうは言っても、ライリー。\\c【ラーライラ】スィーさまは‥‥。\\c",
-  "en": "",
+  "en": "[Lalaila] Sui-sama, please stay more on edge.\\c[Sui] That's easy for you to say, Laily.\\c[Lalaila] Sui-sama, you are...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2007,9 +2007,9 @@
    7938
   ],
   "jp": "【ティティ】ちがうとです。\\n【スィー】違うわよ。\\n【レイルル】ククン！\\c【スィー】あら、もしかして、ラーイリーー？\\c",
-  "en": "",
+  "en": "[Titi] Wasn't me.\\n[Sui] Wasn't me.\\n[Reilulu] Kyukyu!\\c[Sui] Oh, my. Could it be... Laaai-lyyy?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2020,9 +2020,9 @@
    7946
   ],
   "jp": "【スィー】あ、逃げた。\\c【ティティ】結局、みんなして、ひもじかとですね。\\c",
-  "en": "",
+  "en": "[Sui] Ah, she ran away.\\c[Titi] So when all's said and done, every last one of us is starvin'.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2033,9 +2033,9 @@
    7954
   ],
   "jp": "【レイルル】クーン‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Reilulu] Kyuuu...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

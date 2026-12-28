@@ -7,9 +7,9 @@
    96
   ],
   "jp": "【スィー】じゃ、いい？\\c【ラーライラ】はい、スィーさま。\\c【スィー】私が、こっちからまわりこむから‥‥ライリーは後ろからよ。\\c【ラーライラ】はい。\\c【スィー】音をたててはダメだからね。感づかれないように気をつけるのよ。\\c【ラーライラ】わかりました。それではご武運を。\\c",
-  "en": "",
+  "en": "[Sui] All right, ready?\\c[Lalaila] Yes, Sui-sama.\\c[Sui] I'll circle around from this side... Laily, you come in from behind.\\c[Lalaila] Yes.\\c[Sui] Don't make a sound, okay? We can't let her catch on.\\c[Lalaila] Understood. May fortune favor you in battle.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -20,9 +20,9 @@
    124
   ],
   "jp": "【スィー】さあ、待ってなさいよ‥‥今日こそは。\\c【ラーライラ】スィーさま、配置につきました。\\c【スィー】オーケー、そっちから追い込んで。私が捕獲するわ。\\c【ラーライラ】はい。\\c",
-  "en": "",
+  "en": "[Sui] Just you wait... Today's the day.\\c[Lalaila] Sui-sama, I am in position.\\c[Sui] Okay, drive her out from your side. I'll do the catching.\\c[Lalaila] Yes.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,9 +33,9 @@
    142
   ],
   "jp": "【スィー】いい？　いっせーの、せ、よ。\\c【ラーライラ】せ、ですね。\\c【スィー】そう。せ、で飛びかかるのよ‥‥いい？\\c【ラーライラ】はい。\\c【スィー】いっせーーーのーーー‥‥。\\c【スィー】せっ！！",
-  "en": "",
+  "en": "[Sui] Ready? It's one, two, THREE.\\c[Lalaila] On \"three\", then.\\c[Sui] Right. On \"three\", we pounce... Ready?\\c[Lalaila] Yes.\\c[Sui] Ooone... Twooo...\\c[Sui] THREE!!",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -54,9 +54,9 @@
    186
   ],
   "jp": "【スィー】ンもう、レイルルったら。\\c【スィー】この鍵はね、私のお母さまの形見なのよ。\\c",
-  "en": "",
+  "en": "[Sui] Oh, Reilulu, honestly!\\c[Sui] This key is a keepsake from my mother, you know.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -67,9 +67,9 @@
    194
   ],
   "jp": "【レイルル】クク、クッ、クッ、クッ。\\c【スィー】きゃっ。こーら、においをかがないの。\\c【スィー】いいこと、もうこれを持っていってはダメよ。\\c",
-  "en": "",
+  "en": "[Reilulu] Kyu-kyu, kyu, kyu, kyu.\\c[Sui] Eek! Heeey, stop it! Your nose tickles.\\c[Sui] Now listen. You are not to run off with this ever again.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,9 +80,9 @@
    202
   ],
   "jp": "【レイルル】ククク‥‥。\\c【スィー】コラ、言うこと聞けないの？\\c",
-  "en": "",
+  "en": "[Reilulu] Kyu-kyu-kyu...\\c[Sui] Hey! Are you going to do as you're told or not?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,9 +93,9 @@
    210
   ],
   "jp": "【レイルル】クンーー‥‥。\\c【スィー】イイ子よ。ウフフ。\\c【女性の声】あらあら、そんなところで、そんな格好でまあ。\\c",
-  "en": "",
+  "en": "[Reilulu] Kyuuu...\\c[Sui] Good girl. Hee hee.\\c[Woman's Voice] My, my. In a place like that, in a state like that. Well, I never.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,9 +106,9 @@
    218
   ],
   "jp": "【スィー】いっけない、ネーネだわ。もう帰ってきたのかしら。\\c【スィー】ヨッコラしょっと。\\c",
-  "en": "",
+  "en": "[Sui] Uh-oh, it's Nene. Is she home already?\\c[Sui] Aaand heave-ho!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

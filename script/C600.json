@@ -1191,9 +1191,9 @@
    5600
   ],
   "jp": "【ティティ】ん～、すさまじか設備が並びようですね。興味深かです！\\c【ラーライラ】スィーさま‥‥ここは他と雰囲気が違います。\\c【スィー】ええ。\\c【ティティ】王家の科学の粋を集められようたとですか。そげん感じです。\\c【ラーライラ】何か、よくないものを感じます。\\c【スィー】私も‥‥さっきから、寒気がする。\\c【ティティ】お２人とも、そげんこと言わんといて下さい。こげん興味深い設備がありように。\\c【スィー】それはそうだけど‥‥。\\c【ティティ】何か、書かれようとですね。ええと‥‥。\\c",
-  "en": "",
+  "en": "[Titi] Hoo-wee, would y'all look at this equipment, all lined up in rows! Fascinatin'!\\c[Lalaila] Sui-sama... The air in here is different from the other rooms.\\c[Sui] It is.\\c[Titi] I'd say they gathered up the very finest of the royal family's science. That's the feelin' I get.\\c[Lalaila] I sense something. Something that is not good.\\c[Sui] So do I... I've had the chills for a while now.\\c[Titi] Now don't y'all go sayin' things like that. Not with all this fascinatin' equipment around.\\c[Sui] I know, but still...\\c[Titi] There's somethin' written here. Let's see now...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1204,9 +1204,9 @@
    5616
   ],
   "jp": "【ティティ】王室文字です‥‥ふむふむ、興味深かです。\\c【スィー】何て書いてあるの？\\c【ティティ】",
-  "en": "",
+  "en": "[Titi] It's royal script... Mm-hm, mm-hm. Fascinatin'.\\c[Sui] What does it say?\\c[Titi] ",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1217,9 +1217,9 @@
    5634
   ],
   "jp": "スィーさんが正解でしたね。",
-  "en": "",
+  "en": "Looks like you had it right, Sui-san.\\n",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1230,9 +1230,9 @@
    5656
   ],
   "jp": "ええと、",
-  "en": "",
+  "en": "Well, let's see...\\n",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1243,9 +1243,9 @@
    5660
   ],
   "jp": "扉の外にありよう特殊フィールド、あれが防御機構になりようとですよ。\\c【ラーライラ】さわったりすると？\\c【ティティ】身体が、熱線で焼けてしまいよる可能性もありようとですね。\\c【スィー】ロースヒューマンになっちゃうわけね。\\c【ラーライラ】スィーさま、冗談でもそのようなことを。\\c【ティティ】いちおう、解除もできようとですが。\\c【スィー】本当！？\\c【ティティ】プロフェッサーを甘く見んといてや。いちおう、知識人と呼ばれよるっちゃけんね。\\c【スィー】最高よ、ティティ。チューしちゃう。\\c【ティティ】そ、そんだけは‥‥けど、機械をいじると、そげん動きを感づかれよると思うとですが。\\c【スィー】ええ‥‥でも、今よりましだわ。\\c【ティティ】わかったとです。\\c",
-  "en": "",
+  "en": "That special field outside the door? That there's the defense mechanism.\\c[Lalaila] And if we touch it?\\c[Titi] There's a chance your body'd get burned right up by heat rays.\\c[Sui] So we'd end up as roast human.\\c[Lalaila] Sui-sama, please do not say such things, even as a joke.\\c[Titi] I can shut it off, though, if y'all want.\\c[Sui] Really!?\\c[Titi] Don't you go underestimatin' the Professor. Folks do call me a learned woman, y'know.\\c[Sui] You're the best, Titi! I'm going to hug the stuffing out of you!\\c[Titi] A-Anything but that... Thing is, if I go fiddlin' with the machines, I reckon they'll notice somethin's up.\\c[Sui] I know... But it's still better than where we are now.\\c[Titi] Gotcha.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1256,9 +1256,9 @@
    5686
   ],
   "jp": "【ティティ】こんで大丈夫やと思うんやけど‥‥ついでやけん、コントローラもちゃがしとこっ。\\c【スィー】ちゃがす？\\c【ラーライラ】こわすことです。\\c【スィー】過激ね、ティティ。\\c【ティティ】他にも、興味深いことがまだ書かれよりますね。\\c【スィー】続けて。\\c【ティティ】\\b1２つの紋章を、所定の位置におさめよ。さすれば道は開かれん‥‥。\\b0\\c【スィー】道は、開かれる‥‥そう書いてあったのね。\\c【ティティ】はい。\\c【ラーライラ】道と言ったら、ただ１つですね。\\c",
-  "en": "",
+  "en": "[Titi] That oughta do it, I think... And while I'm at it, I'll just scupper the controls, too.\\c[Sui] Scupper?\\c[Lalaila] She means break.\\c[Sui] You don't do things by halves, Titi.\\c[Titi] There's some more fascinatin' stuff written here.\\c[Sui] Go on.\\c[Titi] \\b1Set the two crests in their appointed places, and the way shall open...\\b0\\c[Sui] The way shall open... That's what it says?\\c[Titi] Yep.\\c[Lalaila] When it says \"the way\", it can only mean one thing.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

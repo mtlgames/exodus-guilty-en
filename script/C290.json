@@ -1196,9 +1196,9 @@
    5616
   ],
   "jp": "【アイ】わぁ、何だか映画の撮影現場みたい。\\c【カスミ】映画と違うのは、こいつが本当だってことだな。\\c【アイ】ほらみて、あんな小屋に人が住んでるのかな。\\c【カスミ】こらぁ、指をさすんじゃねぇ。\\c【アイ】ねぇ、あそこ‥‥リリーヌって女性。\\c【カスミ】あン？\\c【アイ】フラフラ歩いてる‥‥あっ、倒れた。\\c【カスミ】ちっ、しょうがねぇな。\\c",
-  "en": "",
+  "en": "[Ai] Wow, it's like being on a movie set.\\c[Kasumi] Difference is, this one's real.\\c[Ai] Look, look! Do people live in shacks like that?\\c[Kasumi] Hey, no pointing.\\c[Ai] Kasumi, over there... It's that Lilean woman.\\c[Kasumi] Hm?\\c[Ai] She's staggering... Ah! She collapsed!\\c[Kasumi] Tch. Oh, for cryin' out loud.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1209,9 +1209,9 @@
    5748
   ],
   "jp": "【ティティ】スィーさん、集落の外にはおらんと思いようとですが‥‥。\\c【スィー】そうね。多分、ヴィレッジの中にいると思うわ。\\c",
-  "en": "",
+  "en": "[Titi] Sui-san, I don't reckon he'd be outside the settlement...\\c[Sui] Good point. He's probably somewhere inside the Village.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1222,9 +1222,9 @@
    5842
   ],
   "jp": "【ティティ】何か、めまいが‥‥。\\c【スィー】しっかりなさい。もう、だらしないわね。\\c",
-  "en": "",
+  "en": "[Titi] I'm feelin' kinda dizzy...\\c[Sui] Pull yourself together. Honestly, you're hopeless.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1235,9 +1235,9 @@
    5854
   ],
   "jp": "【スィー】‥‥確かにティティの言うことにも、一理あるわね。\\c【ラーライラ】ですが、肝心のものがありませんと。\\c【スィー】そうね‥‥あぁ、私も何だか、フラフラしてきたわ。\\c【ラーライラ】大丈夫ですか。\\c【スィー】ライリーの太もも、かじらせてくれたら、大丈夫かも。\\c【ラーライラ】‥‥‥‥。\\c【スィー】冗談よ。太ももまくらないの。\\c【ラーライラ】‥‥はい。\\c",
-  "en": "",
+  "en": "[Sui] ...I have to admit, Titi does have a point.\\c[Lalaila] But without the one thing that matters...\\c[Sui] I know... Ohh, now I'm starting to feel wobbly, too.\\c[Lalaila] Are you all right?\\c[Sui] I might be, if you'd let me gnaw on your arm, Laily.\\c[Lalaila] ...\\c[Sui] That was a joke. Don't roll up your sleeve.\\c[Lalaila] ...Yes, Sui-sama.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1248,9 +1248,9 @@
    5950
   ],
   "jp": "【スィー】ずいぶんと、すごく、その‥‥なんというか。\\c【ティティ】うわぁ、あばら屋ばっかりありようとですねぇ。\\c【スィー】ちょっと、私が言いづらそうにしていたのを、ちゃんとくみなさい。\\c【ラーライラ】スィーさま、静かすぎます。お気をつけ下さい。\\c【スィー】わかってるわ‥‥。\\c",
-  "en": "",
+  "en": "[Sui] It's all very, um... How should I put this...\\c[Titi] My stars, it's nothin' but tumbledown shacks.\\c[Sui] Excuse me, I was trying to be delicate there. Take a hint, would you?\\c[Lalaila] Sui-sama, it is too quiet. Please be careful.\\c[Sui] I know...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

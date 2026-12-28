@@ -1191,9 +1191,9 @@
    5636
   ],
   "jp": "【兵士】なんだ、まだこのあたりにいたのか。\\c【兵士】ったく、わしはこの\\i31をリリーヌさまに持っていかねばならんというのに‥‥。\\c【兵士】万が一があれば、おまえたちの命も保証はできんぞ。さっさと帰れ。\\c",
-  "en": "",
+  "en": "[Soldier] What, are you lot still hanging around here?\\c[Soldier] Good grief. And here I am, supposed to be taking this \\i31 to Lilean-sama...\\c[Soldier] If the worst should happen, I can't guarantee your lives, either. Now go home, and be quick about it.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

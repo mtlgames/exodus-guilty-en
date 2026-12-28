@@ -252,9 +252,9 @@
    1210
   ],
   "jp": "【アイ】ンもう、お姉ちゃん待ってるわよ。もう‥‥。\\c【カスミ】しゃあねぇな、そろそろ行こうぜ。\\c",
-  "en": "",
+  "en": "[Ai] Oh, come on! Sis is waiting for us. Honestly...\\c[Kasumi] Yeah, all right. Let's get going.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,9 +265,9 @@
    1242
   ],
   "jp": "【アイ】ちょっと、わざとやってない？\\c【カスミ】わざとやってるんだろうな。\\c【アイ】あなたに言ってるのよ。\\c【カスミ】テレビの前の君に言ってるんだぞ。\\c",
-  "en": "",
+  "en": "[Ai] Hey, are you doing this on purpose?\\c[Kasumi] Must be doing it on purpose.\\c[Ai] I'm talking to YOU.\\c[Kasumi] Hey, you in front of the TV. She's talking to you.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -278,9 +278,9 @@
    1282
   ],
   "jp": "【アイ】なんで、こっちに来たの。\\c【カスミ】文句言うなら「ほうこうきーのひだり」を押したヤツに言え。オレは知らん。\\c【アイ】わけのわからないこと、言わないでよねっ。\\c",
-  "en": "",
+  "en": "[Ai] Why did you come this way?\\c[Kasumi] If you've got a complaint, take it up with whoever pressed \"Left on the D-pad\". Don't look at me.\\c[Ai] Would you stop talking NONSENSE?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -291,9 +291,9 @@
    1350
   ],
   "jp": "【カスミ】滝、か‥‥。\\c【カスミ】高さは数十メートルはありそうだ。デカい。\\c【カスミ】なるほど、さっきのガケの意味がわかったぜ。こんなばかデカい滝ができるわけだ‥‥。\\c【カスミ】なんか、気持ちがいいな‥‥っとっと、ボーっとしてるわけにはいかないぜ。\\c",
-  "en": "",
+  "en": "[Kasumi] A waterfall, huh...\\c[Kasumi] It's gotta be dozens of meters high. It's huge.\\c[Kasumi] I see. So that explains the cliff back there. No wonder there's a ridiculously big waterfall like this...\\c[Kasumi] Feels kinda nice here... Whoops. No time to stand around spacing out.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

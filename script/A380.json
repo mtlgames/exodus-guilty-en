@@ -429,9 +429,9 @@
    2940
   ],
   "jp": "【アーレス】‥‥大丈夫か。\\c",
-  "en": "",
+  "en": "[Ales] ...Are you all right?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
    2952
   ],
   "jp": "【アクア】他人の心配をできる余裕があるか。大したものじゃな。\\c【アーレス】おれよりも身体は小さいし、見た目は可愛い女の子だからな‥‥。\\c【アクア】恥ずかしいことを言うでない。\\c【アーレス】あと、どれくらいなんだ？\\c【アクア】もうすぐじゃ。砂の神殿が見えてくる。\\c【アーレス】‥‥‥‥。\\c【アクア】まだ、後戻りはできるぞ。\\c【アーレス】いや。\\c【アクア】そうか‥‥もう何も言うまい。\\c",
-  "en": "",
+  "en": "[Aqua] You've strength to spare for worrying about others, eh? I'm impressed.\\c[Ales] Well, you're smaller than I am, and you look like a sweet little girl...\\c[Aqua] Don't say such embarrassing things.\\c[Ales] How much farther is it?\\c[Aqua] Not far now. The sand temple will be coming into view.\\c[Ales] ...\\c[Aqua] You can still turn back.\\c[Ales] No.\\c[Aqua] I see... Then I'll say no more.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -455,9 +455,9 @@
    2960
   ],
   "jp": "【アーレス】（‥‥もうすぐらしい。）\\c【アーレス】（そこで、ウィルという女性に出会えるかもしれない‥‥。）\\c",
-  "en": "",
+  "en": "[Ales] (...Not far now, she says.)\\c[Ales] (I might get to meet that woman, Will, there...)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

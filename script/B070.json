@@ -252,9 +252,9 @@
    1212
   ],
   "jp": "【女観光客】おや、まあ。\\c【女観光客】坊や、みちがえちゃったわ～。よくみると、背も高いし、足も長いし‥‥。\\c【女観光客】どーお？　オバサンと一晩。\\c【女観光客】ちょっとちょっと、コソコソ逃げようとしないでよ。冗談よ、冗談。\\c【女観光客】そういえば現地の人たちに聞いたんだけど、何でも女神が降臨したとかなんとか‥‥。\\c【女観光客】遺跡の事故は残念だったけど、信心深い人たちは何でも神秘的なものに結びつけたくなるのね‥‥。\\c【女観光客】でも、女神が降臨したというのは、すごいわよね‥‥。\\c",
-  "en": "",
+  "en": "[Woman Tourist] Oh, my goodness.\\c[Woman Tourist] I hardly recognized you, kiddo! Now that I get a good look, you're so tall, and such long legs, too...\\c[Woman Tourist] So how about iiit? One night with an older woman?\\c[Woman Tourist] Hey, hey, don't go sneaking off on me! I'm joking, I'm only joking.\\c[Woman Tourist] By the way, I heard something from the locals. They say a goddess has descended to earth, or some such thing...\\c[Woman Tourist] It's a shame about the accident at the ruins, but religious folks do love to see something mystical in everything, don't they...\\c[Woman Tourist] Still, a goddess coming down to earth, now that's really something...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,9 +265,9 @@
    1308
   ],
   "jp": "【カスミ】発掘現場は右だぜ。\\c【カスミ】もちろんわかってるよな。\\c",
-  "en": "",
+  "en": "[Kasumi] The excavation site's to the right.\\c[Kasumi] But you knew that, of course.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -278,9 +278,9 @@
    1398
   ],
   "jp": "【アイ】ああっ、墓泥棒！　ワッツさん来てよ、墓泥棒がいる！\\c【カスミ】な、なにをいう！\\c",
-  "en": "",
+  "en": "[Ai] Aaah, a grave robber! Watts-san, come quick, there's a grave robber here!\\c[Kasumi] Wh-what are you saying!?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -291,9 +291,9 @@
    1414
   ],
   "jp": "【ワッツ】やあ、カスミ君。墓泥棒って何のこと？\\c【カスミ】何のことでもないぞ。\\c【アイ】あなたのことよっ。\\c【カスミ】なにぬかすっ。\\c【ワッツ】あははは、やっぱり２人は仲がいいね。\\c【カスミ】どう見ればそう見える。\\c",
-  "en": "",
+  "en": "[Watts] Oh, hi, Kasumi-kun. What's this about a grave robber?\\c[Kasumi] It's about nothing at all.\\c[Ai] It's about YOU!\\c[Kasumi] What a load of bull!\\c[Watts] Ha ha ha, you two really do get along well.\\c[Kasumi] How do you look at this and see that?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -304,9 +304,9 @@
    1426
   ],
   "jp": "【アイ】ワッツさんはね、あんたなんかより、ずーっと大人でいい人よっ。\\c【カスミ】女の「いい人」ってのは、男を拒否するときに使用する言葉だそうだ。\\c【アイ】嫉妬なんて見苦しいわね。\\c【カスミ】誰が嫉妬してる。\\c",
-  "en": "",
+  "en": "[Ai] I'll have you know Watts-san is waaay more grown-up than you, and a nice guy, too!\\c[Kasumi] I hear \"nice guy\" is what women say when they're turning a man down.\\c[Ai] Jealousy is so ugly, you know.\\c[Kasumi] Who's jealous?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,9 +317,9 @@
    1442
   ],
   "jp": "【ワッツ】もう、２人とも見せつけてくれるなあ。\\c【カスミ】ワッツさん、どこ見てるんだよ‥‥。\\c【ワッツ】僕もいつかはレイナさんと‥‥あ、そういえばレイナさん、どうしたんだろうな。\\c【カスミ】元気、まだ回復してないんだ。\\c【ワッツ】いやそういうんじゃなくて、なんかすっごくあわてていたんだ。\\c【カスミ】‥‥？\\c【ワッツ】何かが壊れたとか、破壊されたとか‥‥。\\c【カスミ】破壊‥‥？　おだやかじゃねぇな。\\c【ワッツ】うん。確かそんなことを口走って、あわてて走っていっちゃった。\\c【カスミ】‥‥どこの話だい？\\c【ワッツ】居住エリアだよ。\\c【アイ】ねぇ、ワッツさん、もう行こう。墓荒らしなんか放っておいてさ。\\c【カスミ】だーれが墓荒らしだ‥‥指をさすなコラ。\\c【アイ】ふん、だ。\\c【ワッツ】あ、待ってくれよ、アイちゃん。\\c",
-  "en": "",
+  "en": "[Watts] Gosh, you two, quit showing off how close you are.\\c[Kasumi] Watts-san, what are you looking at...?\\c[Watts] Someday Reina-san and I will be... Oh, speaking of Reina-san, I wonder what was wrong with her.\\c[Kasumi] She's still not back to her old self.\\c[Watts] No, it wasn't that. She was in a terrible hurry, for some reason.\\c[Kasumi] ...?\\c[Watts] Something about something being broken, or destroyed...\\c[Kasumi] Destroyed...? That doesn't sound good.\\c[Watts] Right. I'm sure she blurted out something like that, and then she went running off in a panic.\\c[Kasumi] ...Where was this?\\c[Watts] In the residential area.\\c[Ai] Come on, Watts-san, let's go already. Just leave the tomb raider here.\\c[Kasumi] Who're you calling a tomb raider...? Hey, don't point at me!\\c[Ai] Hmph! So there.\\c[Watts] Oh, um, wait for me, Ai-chan!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,9 +330,9 @@
    1454
   ],
   "jp": "【カスミ】レイナさんが、あわてていた‥‥。\\c【カスミ】どういうことだ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Reina-san was in a panic...?\\c[Kasumi] What's going on...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,9 +343,9 @@
    1558
   ],
   "jp": "【ワッツ】あ、カスミ君か‥‥そうだ、ベルマーは見なかったかい？\\c【ワッツ】そっか、知らないか。なんか彼の姿が見えないんだよ。\\c【ワッツ】誰かに頼まれてるとか、そんな変なことを口走ることが多かったから‥‥何か胸騒ぎがするんだ。\\c【ワッツ】どこへ行ったんだろう‥‥。\\c",
-  "en": "",
+  "en": "[Watts] Oh, Kasumi-kun... Say, you haven't seen Bellmer, have you?\\c[Watts] I see, you haven't. He doesn't seem to be anywhere.\\c[Watts] He kept blurting out these strange things, like how somebody had asked him to do something... I've got a bad feeling about this.\\c[Watts] Gosh, where could he have gone...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -356,9 +356,9 @@
    1690
   ],
   "jp": "【アイ】あ、カスミ！\\c",
-  "en": "",
+  "en": "[Ai] Oh, Kasumi!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -369,9 +369,9 @@
    1698
   ],
   "jp": "【アイ】ちょっと、何で逃げるのよっ。\\c",
-  "en": "",
+  "en": "[Ai] Hey, why are you running AWAY!?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -382,9 +382,9 @@
    1714
   ],
   "jp": "【カスミ】別に逃げちゃいねぇ。後ろをふりむいて走りたくなっただけだ。\\c【アイ】ふぅん。私の顔を見たとたん、そうなるわ・け。\\c【カスミ】美しいものを見ると、オレは後ろをふりむいて走りたくなるんだよ。\\c【アイ】ごまかそうったって、そうはイカのトンチキだからねっ。\\c【カスミ】めずらしい日本語だな。\\c【アイ】と・こ・ろ・で！\\c【カスミ】ギクッ。１０年前のいそうろう中に、レイナさんのお風呂場にまちがえて入っちゃったのは、偶然で不可抗力だからな。\\c【アイ】はあ？\\c【カスミ】ち、ちがったか。じゃあ、アイの下着をときどき見つめてはイッヒッヒ。\\c【アイ】なにバカなこと言ってんのよ。そんなことじゃなくてっ。\\c【カスミ】じゃあ、なに？\\c【アイ】どういうことよっ。\\c【カスミ】どういうこととは、どういうことだ。\\c【アイ】古代ヘブライ語のことっ。\\c【カスミ】古代‥‥ヘブライ語？\\c【アイ】外国人墓地の、真ん中！　四角い妙な墓石！\\c【カスミ】ああ‥‥そうだったな。それがどうした？\\c【アイ】古代ヘブライ語だったわ。\\c【カスミ】それは聞いたよ。ワッツさん、大出世みてぇだな。\\c【アイ】カスミのおかげでね。\\c【カスミ】偶然だろ。\\c【アイ】偶然で、古代ヘブライ語なんてのがわかってたまるもんですかっ。\\c【カスミ】じゃあ何か、オレが考古学のエキスパートで、古代ヘブライ語などスラスラ読めるようにみえんのか？\\c【アイ】‥‥ぜんっぜん。\\c【カスミ】（んにゃろ‥‥。）\\c【アイ】でーも！　偶然にしては、できすぎヤリすぎ格好よすぎ！\\c【カスミ】ま、もとがいいから、何をやってもサマになるんだろ。\\c【アイ】私がワッツさんに、うたがわれちゃったわ。もしかして、墓泥棒にそそのかされたんじゃないかって。\\c【カスミ】シャレになってねぇな‥‥まだ調査とかしてんのか。\\c【アイ】ううん、もう一段落ついたからって‥‥さっき見たときは、みんな引き上げてたわ。\\c【カスミ】（ってことは、いま墓地に人はいないってわけか‥‥。）\\c【アイ】いいこと、カスミ！\\c【カスミ】なんじゃい。\\c【アイ】何か見つけたりしたら、私にすぐに知らせるのよっ。いい？\\c",
-  "en": "",
+  "en": "[Kasumi] I'm not running away. I just got this urge to turn around and run.\\c[Ai] Hmm. So THAT'S what happens the second you see my face.\\c[Kasumi] When I see something beautiful, I get this urge to turn around and run.\\c[Ai] Don't try to weasel out of it! I wasn't born under a turnip truck!\\c[Kasumi] That's a new one.\\c[Ai] Now! Then! Mister!\\c[Kasumi] Gulp. That time ten years ago, when I was staying with you guys and ate Reina-san's birthday cake by mistake, that was an accident. An act of God.\\c[Ai] Huh?\\c[Kasumi] Th-that's not it? Then it's how I sometimes sneak a peek at your diary and go hee hee hee.\\c[Ai] What kind of nonsense are you talking? It's not about that!\\c[Kasumi] Then what?\\c[Ai] What is the meaning of this!?\\c[Kasumi] What is the meaning of \"What is the meaning of this\"?\\c[Ai] I mean the ancient Hebrew!\\c[Kasumi] Ancient... Hebrew?\\c[Ai] In the middle of the Foreigners' Cemetery! That weird square gravestone!\\c[Kasumi] Oh... Right, that. What about it?\\c[Ai] It WAS ancient Hebrew.\\c[Kasumi] So I heard. Sounds like Watts-san's really moving up in the world.\\c[Ai] Thanks to you, Kasumi.\\c[Kasumi] Just a coincidence.\\c[Ai] Nobody recognizes ancient Hebrew by COINCIDENCE!\\c[Kasumi] So what, do I look like some archaeology expert who breezes through ancient Hebrew?\\c[Ai] ...Not. One. Bit.\\c[Kasumi] (Why, you little...)\\c[Ai] BUT! For a coincidence, it's too perfect, too much, and way too cool!\\c[Kasumi] Well, when you start with material this good, you look good doing anything.\\c[Ai] Watts-san got suspicious of ME, you know. He wondered if some grave robber had put me up to it.\\c[Kasumi] That's not even funny... Are they still poking around over there?\\c[Ai] No, they said they'd reached a good stopping point... When I looked a little while ago, everyone was packing up.\\c[Kasumi] (Which means there's nobody at the cemetery right now...)\\c[Ai] Now you listen to me, Kasumi!\\c[Kasumi] What is it now?\\c[Ai] If you find anything, you let me know right away! Got it?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -395,9 +395,9 @@
    1726
   ],
   "jp": "【カスミ】‥‥なんだか、頼まれごとが多いな、オレ。\\c",
-  "en": "",
+  "en": "[Kasumi] ...Seems like everybody's asking me for favors lately.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -408,9 +408,9 @@
    1834
   ],
   "jp": "【リヒテル】真道カスミ君だったね‥‥どうしたのかね、ずいぶんとけわしい顔をしているが。\\c【リヒテル】このへんは現地の者がよく行き来しておる。中にはよくない者もいるかもしれんからな‥‥。\\c【リヒテル】なに、ネクタイにＹシャツの男？\\c【リヒテル】知らんな‥‥私はいま、居住エリアから来たのでな。\\c",
-  "en": "",
+  "en": "[Richter] Kasumi Shindo-kun, was it not...? Whatever is the matter? You have a rather grim look on your face.\\c[Richter] The local people often pass through here. There may well be some unsavory ones among them...\\c[Richter] What? A man in a tie and a white shirt?\\c[Richter] I know nothing of him... I have only just come from the residential area, you see.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -421,9 +421,9 @@
    1842
   ],
   "jp": "【リヒテル】怪しい者を見かけたら、私に知らせてくれ。特に遺跡のまわりでな‥‥。\\c",
-  "en": "",
+  "en": "[Richter] If you see anyone suspicious, do let me know. Particularly in the vicinity of the ruins...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -434,9 +434,9 @@
    1950
   ],
   "jp": "【ワッツ】やあ、カスミ君！\\c【カスミ】やあ‥‥。\\c【ワッツ】どうしたんだい、元気がないね。\\c【カスミ】逆にワッツさん、あんたはルンルンみたいだな‥‥。\\c【ワッツ】まあね。実はさっ‥‥\\sねぇ、カスミ君、本当に大丈夫かい？\\c【カスミ】大丈夫じゃねぇ‥‥やられちまったんだ。根こそぎな。\\c【ワッツ】えっ、何か盗られたのかい？\\c【カスミ】まあね。命の次に大事なもんだったのに。\\c【ワッツ】い、命の次‥‥というと、カニサボテンのことかな。\\c【カスミ】ワッツさん、それはあんただけだ。\\c【ワッツ】うーん‥‥でも、いつもバカみたいに明るいカスミ君を、ここまで落ち込ませるなんて。\\c【カスミ】バカはよけいだよ‥‥。\\c【ワッツ】何がなくなったんだい？\\c【カスミ】（まさか、トレジャー・ハンターの７つ道具とは言えねぇしな‥‥。）\\c【カスミ】アイのホカホカのパンツさ。\\c【ワッツ】さ、さすがカスミ君。\\c【カスミ】信じねぇでくれよ‥‥あと、レイナさんのブラ。\\c【ワッツ】ぼ、ボクも一緒に探すよっ！\\c【カスミ】コブシにぎりしめて、ツバ飛ばさねぇでくれ。\\c【ワッツ】何がなくなったのかわからないけどさ、一生懸命やればきっといいことがあるさっ。\\c【カスミ】何だよワッツさん、ずいぶんご機嫌じゃねぇか。\\c【ワッツ】うん、そうなんだ。実は墓地で、すっごい大発見が！\\c【カスミ】ヘブライ文字のことか？\\c【ワッツ】えっ、何で知ってるの？\\c【カスミ】いやほら、その‥‥さっき、居住エリアで聞いたんだよ。\\c【ワッツ】ふぅん。情報がまわるの、はっやいなあ‥‥実はさ。\\c【カスミ】うん。\\c【ワッツ】アイちゃんが見つけたものなんだ。\\c【カスミ】‥‥‥‥。\\c【ワッツ】でもアイちゃん、ワッツさんの手柄にしていいわよ、とか言ってくれて。これでお姉ちゃんもイチコロなんだって！\\c【カスミ】ははは‥‥はあ。\\c【ワッツ】古代ヘブライ語っていうのも、アイちゃんに教わったんだ。すごいよな、やっぱり博士の妹だ。\\c【カスミ】（ははは‥‥１８のガキが、古代ヘブライ語なんて、知るかよ。）\\c【カスミ】（もっとも、オレは特別だがな‥‥。）\\c【ワッツ】レイナさん、目を輝かせてさ。古代ヘブライ語というのは、ええと‥‥。\\c【カスミ】旧約聖書の時代の文字、だろ。\\c【ワッツ】そうそう、もしかするとあの巨大な遺跡と結びつけられるかもしれないってさ！\\c【カスミ】ま、レイナさんにしちゃ、悪くねぇ読みだな。\\c【ワッツ】でもカスミ君、これ、あまり人に話しちゃダメだよ。\\c【カスミ】‥‥？\\c【ワッツ】最近ぶっそうだからね。特に宝探しの荒くれ者には、要注意って、レイナさんにクギをさされちゃったよ。\\c【カスミ】ははは‥‥はあ。\\c【ワッツ】でもレイナさん、ボクのことを見る目が、ちょっとだけ変わったような気がするんだ。\\c【カスミ】ああいうインテリ女性は、自分よりできる男にメロメロになるからな。ワッツさん、あんたにもメがあるぜ。\\c【ワッツ】そ、そうかな。そ、そうだよね。\\c【カスミ】（ふぅ‥‥。）\\c【カスミ】で、レイナさんは？\\c【ワッツ】博士なら、お墓にいるよ。もう、だんぜん張り切っちゃってるよ。\\c【カスミ】ふぅん‥‥ってーことは、遺跡にはいま？\\c【ワッツ】うん。人はほとんど誰もいないみたい。\\c【カスミ】‥‥‥‥。\\c【ワッツ】じゃ、行かなくちゃ。さあ、ボクもがんばるぞっ。\\c",
-  "en": "",
+  "en": "[Watts] Hi there, Kasumi-kun!\\c[Kasumi] Hey...\\c[Watts] What's the matter? You seem kind of down.\\c[Kasumi] And you look like you're walking on air, Watts-san...\\c[Watts] Well, yes. You see...\\s Um, Kasumi-kun, are you really all right?\\c[Kasumi] No, I'm not all right... I got cleaned out. They took the whole lot.\\c[Watts] What, somebody robbed you?\\c[Kasumi] Yeah. Took the most precious thing I've got, next to my life.\\c[Watts] N-next to your life... You mean, your Christmas cactus?\\c[Kasumi] Watts-san, that's just you.\\c[Watts] Hmm... But to get you this down, Kasumi-kun, when you're always so stupidly cheerful...\\c[Kasumi] You can leave out the \"stupidly\"...\\c[Watts] What did you lose?\\c[Kasumi] (I can't exactly tell him it's my seven treasure hunter tools...)\\c[Kasumi] Ai's panties. Still toasty warm.\\c[Watts] Th-that's Kasumi-kun for you.\\c[Kasumi] Don't BELIEVE me, for crying out loud... Oh, and Reina-san's bra.\\c[Watts] I-I'll help you look!\\c[Kasumi] Would you quit clenching your fists and spitting all over me?\\c[Watts] I don't know what it is you lost, but if you do your very best, I'm sure something good will come of it!\\c[Kasumi] What's with you, Watts-san? You're in an awfully good mood.\\c[Watts] Yes, I am! The thing is, we've made an amazing discovery at the cemetery!\\c[Kasumi] You mean the Hebrew writing?\\c[Watts] Huh? How did you know that?\\c[Kasumi] Well, I, uh, you know... I heard about it just now, over in the residential area.\\c[Watts] Oh. Gosh, news sure travels fast... Actually, you see...\\c[Kasumi] Yeah?\\c[Watts] It was Ai-chan who found it.\\c[Kasumi] ...\\c[Watts] But Ai-chan told me I could take the credit for it. She said it'll make her sister fall for me on the spot!\\c[Kasumi] Ha ha ha... Sigh.\\c[Watts] Ai-chan's also the one who told me it's ancient Hebrew. Isn't that something? She's the professor's sister, all right.\\c[Kasumi] (Ha ha ha... Like an eighteen-year-old kid would know ancient Hebrew.)\\c[Kasumi] (Then again, I'm a special case...)\\c[Watts] Reina-san's eyes just lit up. Ancient Hebrew is, um, let me see...\\c[Kasumi] The writing from Old Testament times, right?\\c[Watts] Yes, that's it! She says we might be able to connect it to those gigantic ruins!\\c[Kasumi] Well, that's not a bad guess, coming from Reina-san.\\c[Watts] But Kasumi-kun, you mustn't go telling people about this.\\c[Kasumi] ...?\\c[Watts] It's not very safe around here lately. Reina-san gave me a stern warning to watch out for treasure hunting ruffians in particular.\\c[Kasumi] Ha ha ha... Sigh.\\c[Watts] You know, I get the feeling that Reina-san looks at me just a little differently now.\\c[Kasumi] Brainy women like that go weak in the knees for a man who's better than they are. You've got a shot at this, Watts-san.\\c[Watts] Y-you think so? Y-yeah, I guess I do.\\c[Kasumi] (Whew...)\\c[Kasumi] So where's Reina-san?\\c[Watts] The professor's at the cemetery. She's all fired up about it.\\c[Kasumi] Hmm... So right now, the ruins are...?\\c[Watts] Oh, yes. There's hardly anybody there, I think.\\c[Kasumi] ...\\c[Watts] Well, I've got to go. Okay, time for me to do my best, too!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -447,9 +447,9 @@
    1958
   ],
   "jp": "【カスミ】レイナさんは墓地、遺跡には人がいない、か‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Reina-san's at the cemetery, and there's nobody at the ruins, huh...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -460,9 +460,9 @@
    2080
   ],
   "jp": "【カスミ】何だ、あいつ‥‥。\\c【カスミ】挙動不審なヤツだな‥‥\\sあっ。\\c",
-  "en": "",
+  "en": "[Kasumi] What's with that guy...?\\c[Kasumi] He's acting pretty shifty...\\s Ah!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -473,9 +473,9 @@
    2102
   ],
   "jp": "【カスミ】逃げやがった‥‥墓地の方へ向かったみたいだぞ。\\c",
-  "en": "",
+  "en": "[Kasumi] He took off... Looks like he headed for the cemetery.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -486,9 +486,9 @@
    2210
   ],
   "jp": "【女観光客】あら、女の子に続いて、今度は男の子。\\c【女観光客】え、あなたのつれ‥‥じゃなくて、いいなずけぇ？\\c【女観光客】なんだか、怒った顔をして、ズンズン歩いていたわよ。あんな可愛らしい子を怒らせないことね。\\c【女観光客】さてと、もう一度、あの遺跡の写真でも取ろうかしら。\\c【女観光客】でも、おかしいのよね‥‥ときどき、夜とかに掘ったりすることあるみたいなの。\\c【女観光客】もしかすると、うわさの宝探しかしらね？　ウフフ。\\c【女観光客】え、リヒテルさん？　プレイン・ヴィレッジ出身の貴族だわ。あのシブさがセクシーよねぇ。\\c【女観光客】後家殺しとうわさされるだけはあるわ。\\c【女観光客】え、プレイン・ヴィレッジって、何だって？\\c【女観光客】プレイン・ヴィレッジは、プレイン・ヴィレッジだわ。ずーっと東の方にある村のことよ。\\c【女観光客】リヒテルさんは、そこの出身なの‥‥。\\c【女観光客】私も宝探しができたらいいわよね‥‥。\\c",
-  "en": "",
+  "en": "[Woman Tourist] Oh, my. First a girl, and now a boy.\\c[Woman Tourist] What's that? She's with you... No? She's your FIANCEE?\\c[Woman Tourist] She had an angry look on her face, and she was just stomping along. You shouldn't upset a cute girl like that.\\c[Woman Tourist] Well, now, maybe I'll go take another picture of those ruins.\\c[Woman Tourist] It's funny, though... Sometimes it seems like they're digging there at night.\\c[Woman Tourist] Do you suppose it's those treasure hunts everyone's whispering about? Hee hee.\\c[Woman Tourist] Hm? Richter-san? He's a nobleman, born in Plein Village. So distinguished... It's just too sexy.\\c[Woman Tourist] No wonder they say he's got every widow for miles around swooning.\\c[Woman Tourist] What? What's Plein Village, you ask?\\c[Woman Tourist] Plein Village is Plein Village, silly. It's a village waaay out east.\\c[Woman Tourist] That's where Richter-san comes from...\\c[Woman Tourist] I'd just love to go on a treasure hunt myself...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -499,9 +499,9 @@
    2318
   ],
   "jp": "【男】おや、また会ったね。\\c【男】発掘現場をお探しだろう？　右へ行けばすぐさ。\\c【男】左はやめておいた方がいいな。うるさいことになるよ。\\c【男】それじゃ‥‥がんばってくれたまえ。\\c",
-  "en": "",
+  "en": "[Man] Well, well, we meet again.\\c[Man] You're looking for the excavation site, aren't you? Go right, and you'll be there in no time.\\c[Man] I wouldn't go left, if I were you. Things will get noisy.\\c[Man] Well, then... Do give it your best, my friend.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -512,9 +512,9 @@
    2330
   ],
   "jp": "【カスミ】‥‥なんなんだ、あいつは。\\c【カスミ】なぜオレが発掘現場へ行こうとしてるって、わかったんだろう。\\c【カスミ】変なヤツだな‥‥「がんばってくれたまえ」とか。\\c【カスミ】とりあえず、右へ行くと発掘現場だそうだぜ。\\c【カスミ】左へ行くと‥‥何があるんだろうな。\\c",
-  "en": "",
+  "en": "[Kasumi] ...What's that guy's deal?\\c[Kasumi] How'd he know I was heading for the excavation site?\\c[Kasumi] What a weirdo... \"Do give it your best,\" he says.\\c[Kasumi] Anyway, sounds like the excavation site's to the right.\\c[Kasumi] And if I go left... I wonder what's over there.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

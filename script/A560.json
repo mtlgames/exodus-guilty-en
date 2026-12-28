@@ -429,9 +429,9 @@
    2930
   ],
   "jp": "【ディー】アーレス‥‥おまえさんの連れ合いの容態は？\\c【ディー】そうか、何とか無事だったか‥‥なによりだったな。\\c【ディー】また、マーサと同じような目には死んでもあいたくねぇだろうしな。\\c【ディー】これから‥‥え、メイルストロームへ戻って、ウィンディと会うだと？\\c【ディー】危険だぞ、アーレス。\\c【ディー】神に会うためには、避けられない、か‥‥。\\c【ディー】よっしゃ、おれもついていってやろう。どうせアーレスがやられちまったら、おれなんか真っ先に殺される人間だろうしな。\\c【ディー】死なばもろとも、だ。お供するぜ！\\c",
-  "en": "",
+  "en": "[Di] Ales... How's your better half doin'?\\c[Di] I see, so she pulled through... Thank goodness for that.\\c[Di] You'd sooner die than go through what happened with Masa all over again, I'll bet.\\c[Di] So what now...? Huh? You're goin' back to Maelstrom to see Windy!?\\c[Di] That's dangerous, Ales.\\c[Di] But there's no gettin' around it if ya want to meet God, eh...?\\c[Di] All righty, I'm comin' with ya. If they do you in, Ales, I'm the first fella they'll kill next anyhow.\\c[Di] If we go down, we go down together. I'm with ya, lad!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
    2946
   ],
   "jp": "\\b1ディー\\b0が再び仲間に加わった。\\c",
-  "en": "",
+  "en": "\\b1Di\\b0 rejoined the party.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -1191,9 +1191,9 @@
    5602
   ],
   "jp": "【アイ】何かしら‥‥絵が彫ってある。\\c【カスミ】ああ。文字みたいなのも書いてあるが‥‥。\\c【アイ】ンもう、読めないの？\\c【カスミ】オレは金ピカ万能ロボじゃねぇ。\\c",
-  "en": "",
+  "en": "[Ai] What is this...? There are pictures carved in it.\\c[Kasumi] Yeah. There's somethin' like writing on it, too, but...\\c[Ai] Oh, come on. You can't read it?\\c[Kasumi] Do I look like some shiny gold do-it-all robot to you?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1204,9 +1204,9 @@
    5620
   ],
   "jp": "【ウィル】過去の、何かを伝えようとしているのかもしれませんね‥‥。\\c",
-  "en": "",
+  "en": "[Will] Perhaps it is trying to tell us something of the past...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1217,9 +1217,9 @@
    5688
   ],
   "jp": "【スィー】\\i11に関して書いてあるそうよ‥‥。\\c【スィー】\\b1１、２、４、４、\\b0と、外から定めの数字を唱えよ‥‥確かティティがそう訳していたわ。\\c",
-  "en": "",
+  "en": "[Sui] They say this is about the \\i11...\\c[Sui] \\b11, 2, 4, 4\\b0. Chant the appointed numbers from the outside... I'm pretty sure that's how Titi translated it.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1230,9 +1230,9 @@
    5706
   ],
   "jp": "【ティティ】そんとおりですとね、スィーさん。\\c",
-  "en": "",
+  "en": "[Titi] That's exactly right, Sui-san.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1243,9 +1243,9 @@
    5780
   ],
   "jp": "【ティティ】\\i11に関して書かれようとです。\\c【ティティ】\\b1１、２、４、４、\\b0と、外から定めの数字を唱えよ、とあるとです。\\c",
-  "en": "",
+  "en": "[Titi] This here's about the \\i11.\\c[Titi] \\b11, 2, 4, 4\\b0. Chant the appointed numbers from the outside. That's what it says.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1256,9 +1256,9 @@
    5806
   ],
   "jp": "【ティティ】‥‥‥‥。\\c【ティティ】‥‥すんません。\\c",
-  "en": "",
+  "en": "[Titi] ...\\c[Titi] ...Beg pardon.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1269,9 +1269,9 @@
    5838
   ],
   "jp": "【ティティ】\\i11に関して書かれようとです。\\c【ティティ】\\b1１、２、４、４、\\b0と、外から定めの数字を唱えよ、とあるとです。\\c【スィー】ティティのお父さまの研究ね。\\c【ティティ】はい。けど、今はどげん所におるんか‥‥。\\c【スィー】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Titi] This here's about the \\i11.\\c[Titi] \\b11, 2, 4, 4\\b0. Chant the appointed numbers from the outside. That's what it says.\\c[Sui] This was your father's research, wasn't it, Titi?\\c[Titi] Yep. But as for where he's at now...\\c[Sui] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1282,9 +1282,9 @@
    5886
   ],
   "jp": "【スィー】大丈夫よ。ヒザくらいまでの深さだわ。足も立つし、ゆっくりだけどちゃんと歩ける。\\c【ラーライラ】スィーさま、いきなり飛び込むなんてなさらないで下さい。\\c【スィー】ライリーは、泳げないんだっけ？\\c【ラーライラ】泳げますが、今は泳ぐ必要がありません。\\c【スィー】いっつもそうね。\\c【ラーライラ】性格みたいです。\\c【ティティ】冷とうて気持ちよかですね。\\c【スィー】歩いていける距離だわ‥‥近づいてきたわよ。\\c【ティティ】わっ、大きいとですね‥‥これは。\\c",
-  "en": "",
+  "en": "[Sui] It's okay. It only comes up to my knees. I can touch the bottom, and I can walk just fine, if I take it slow.\\c[Lalaila] Sui-sama, please do not jump in without warning.\\c[Sui] Laily, you can't swim, right?\\c[Lalaila] I can swim. There is simply no need to swim at present.\\c[Sui] You ALWAYS say that.\\c[Lalaila] It's just how I am.\\c[Titi] Ooh, it's nice and cool. Feels good.\\c[Sui] It's close enough to walk to... We're almost there.\\c[Titi] Whoa, now that's a big one... This here thing.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1295,9 +1295,9 @@
    5902
   ],
   "jp": "【ティティ】高さをはかりようたら、４～５メートルてくらいですか。\\c【スィー】何か、文字が彫ってあるわ。\\c【ティティ】王室の文字に見えようとです、興味深かですね‥‥なになに。\\c【スィー】ティティ、王室文字を読めるの？\\c【ティティ】勉強が趣味ですけん。ええと‥‥\\b1\\i11\\b0に関して書きようとですね。\\c【スィー】\\i11‥‥？\\c【ティティ】ふむふむ、興味深かです。\\c【スィー】何て書いてあるの？\\c【ティティ】このあたりにあった結界のノウハウを、北の神殿をかくすために利用した、って書かれようとです。\\c【スィー】結界‥‥？\\c【ティティ】はい。古き魔が、自らを守るためにこの場へ作り出した防御結界、ともありようとです。\\c【スィー】自らを守るため、か。\\c【ティティ】ええと、それを科学的に解明して‥‥なるほど、興味深かですね～。\\c【スィー】どうしたの。\\c【ティティ】魔が作りよった結界を、科学的に応用しよるつもりみたいです。\\c【スィー】そんなことできるの？\\c【ティティ】ようわからんとです。けど、するて書かれようとですけん。\\c【スィー】魔、か‥‥悪魔のことかしら。\\c【ティティ】かもしれんとですが‥‥\\sあぁぁ！\\c【スィー】なに、どうしたの。\\c【ティティ】私の‥‥父の名が、彫られようとです。\\c【スィー】ええっ！？\\c",
-  "en": "",
+  "en": "[Titi] If I had to measure it, I'd say four or five meters tall.\\c[Sui] There's some kind of writing carved in it.\\c[Titi] Looks like royal script to me. Fascinatin'... Now, let's see here.\\c[Sui] Titi, you can read royal script?\\c[Titi] Studyin's my hobby. Lemme see... It's about the \\b1\\i11\\b0.\\c[Sui] The \\i11...?\\c[Titi] Uh-huh, uh-huh. Fascinatin'.\\c[Sui] What does it say?\\c[Titi] It says they took the know-how from a barrier that used to be hereabouts, and used it to hide the northern temple.\\c[Sui] A barrier...?\\c[Titi] Yep. It also says it was a defensive barrier, one an ancient fiend made in this place to protect itself.\\c[Sui] To protect itself, hm...\\c[Titi] Lemme see, and then they worked it out scientifically... I get it now. Fascinatin'.\\c[Sui] What is it?\\c[Titi] Looks like they were fixin' to take the barrier the fiend made and put it to scientific use.\\c[Sui] Can you even do that?\\c[Titi] I couldn't rightly say. But it's written here that they were gonna.\\c[Sui] A fiend... I wonder if that means the devil.\\c[Titi] Might could be, but... \\sAaaah!\\c[Sui] What? What's wrong?\\c[Titi] My... My pop's name is carved here.\\c[Sui] What?!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1308,9 +1308,9 @@
    5916
   ],
   "jp": "【ティティ】\\b1この防御結界をミスティック・フォレストと名づけ、解明と研究を行う\\b0‥‥父の署名と一緒に。\\c【スィー】じゃあ、ティティのお父さまは、ここで研究を？\\c【ティティ】いえ、あくまでここは結界フィールドとして測定しよったと思うとです。\\c【スィー】じゃあ、今はどこに？\\c【ティティ】北の神殿をかくすため、とありようけん、きっと北に連れていかれよったですよ。\\c【スィー】‥‥‥‥。\\c【ティティ】アーキテクチャとしても興味深かです。\\i11と呼ばれよう盾が、結界を無力化するトリガーとなりようみたいです。\\c【スィー】悪魔が作り出した結界を‥‥？\\c【ティティ】曇りガラスに、テープ貼りよったみたいなもんです。\\c【スィー】ふぅん‥‥。\\c【ティティ】ええと、\\b1１、２、４、４、\\b0と、外から定めの数字を唱えよ、とありようとです。\\c【スィー】\\b1１、２、４、４\\b0‥‥なんのことかしら。\\c【ティティ】結界を無力化するスイッチじゃなかとですか。盾の解明から、ミスティック・フォレストの建築が始まる、とありようけん。\\c【スィー】‥‥でも、なんで結界がある場所に、草木が生えているの？\\c【ティティ】わからんとです。それはここに記されておらんとですけん。\\c【スィー】‥‥‥‥。\\c【ティティ】興味深かです。父もここで、測定を行いよったとですかね。\\c【スィー】きっと会えるわよ。\\c【ティティ】‥‥はい。そう言われようと、うれしかとです。\\c",
-  "en": "",
+  "en": "[Titi] \\b1This defensive barrier shall be named the Mystic Forest, and shall be analyzed and studied\\b0... And it's signed by my pop.\\c[Sui] Then your father was doing his research here, Titi?\\c[Titi] Nope. I reckon he only took measurements here, of the barrier field.\\c[Sui] Then where is he now?\\c[Titi] It says it was to hide the northern temple, so I'll bet they took him up north.\\c[Sui] ...\\c[Titi] It's fascinatin' as architecture, too. Seems a shield called the \\i11 is the trigger that neutralizes the barrier.\\c[Sui] The barrier the devil created...?\\c[Titi] It's kinda like stickin' tape on frosted glass. Ya can see right through.\\c[Sui] Hmm...\\c[Titi] Lemme see... \\b11, 2, 4, 4\\b0. Chant the appointed numbers from the outside. That's what it says.\\c[Sui] \\b11, 2, 4, 4\\b0... What could that mean?\\c[Titi] I reckon it's the switch that neutralizes the barrier. It says they worked out the shield first, and the buildin' of the Mystic Forest started from there.\\c[Sui] ...But why are there plants growing in a place that had a barrier?\\c[Titi] No idea. That part ain't written down here.\\c[Sui] ...\\c[Titi] Fascinatin'. So my pop did his measurin' here, too, I s'pose.\\c[Sui] You'll see him again. I'm sure of it.\\c[Titi] ...Yeah. It does me good to hear ya say that.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

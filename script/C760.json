@@ -1199,9 +1199,9 @@
    5716
   ],
   "jp": "【タツタの声】来るなっ、ラーライラ！\\c",
-  "en": "",
+  "en": "[Tatsuta's Voice] Stay back, Lalaila!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1212,9 +1212,9 @@
    5724
   ],
   "jp": "【ラーライラ】タツタ、上にいるの。\\c【タツタの声】来るな、もう、遅い！\\c【ラーライラ】そんなこと、ない。あなたはまだ、生きてる。\\c",
-  "en": "",
+  "en": "[Lalaila] Tatsuta, are you up there?\\c[Tatsuta's Voice] Don't come up here! It's too late!\\c[Lalaila] That's not true. You are still alive.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1225,9 +1225,9 @@
    5732
   ],
   "jp": "【スィー】どうやらタツタは上にいるらしいわ。\\c【ティティ】やっかいなこつにならんとよかですが‥‥。\\c",
-  "en": "",
+  "en": "[Sui] It sounds like Tatsuta is up above.\\c[Titi] I just hope this don't turn into a whole heap of trouble...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1238,9 +1238,9 @@
    5812
   ],
   "jp": "【スィー】上へ階段が続いているわ‥‥。\\c【ティティ】大きな建造物ですね‥‥塔のようにも見えようとです。\\c【スィー】塔、か‥‥。\\c【ティティ】どげんしようとですか、スィーさん。\\c【スィー】ええ‥‥。\\c",
-  "en": "",
+  "en": "[Sui] The stairs keep going up...\\c[Titi] This is one big structure... Looks kinda like a tower to me.\\c[Sui] A tower, huh...\\c[Titi] What do you wanna do, Sui-san?\\c[Sui] Well...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

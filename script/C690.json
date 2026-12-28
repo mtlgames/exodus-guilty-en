@@ -367,9 +367,9 @@
    1718
   ],
   "jp": "【スィー】もう漆黒の扉は開いているわ‥‥。\\c【スィー】ここで、この短剣を使う必要はなさそうよ。\\c",
-  "en": "",
+  "en": "[Sui] The ebony door is already open...\\c[Sui] It doesn't look like I need to use this dagger here.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1210,9 +1210,9 @@
    5694
   ],
   "jp": "【アイ】あいたた‥‥すっごい爆発の衝撃で、お尻うっちゃったわ。\\c【カスミ】ウィルは？\\c【アイ】いないわよ‥‥私、見ちゃったもの。\\c【カスミ】なにをだ。\\c【アイ】ウィルさんが、ザザンって人のところへ歩み寄っていくのを‥‥。\\c【カスミ】‥‥バカな。\\c【アイ】本当よう。何か、ザザンって男と一緒に行こうとしていたみたいな‥‥。\\c【カスミ】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Ai] Owww... That was some explosion. It knocked me flat on my behind.\\c[Kasumi] Where's Will?\\c[Ai] She's not here... I saw it happen.\\c[Kasumi] Saw what?\\c[Ai] Will-san was walking up to that Zazan person...\\c[Kasumi] ...No way.\\c[Ai] It's true! It kinda looked like she was trying to go with that Zazan guy...\\c[Kasumi] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1223,9 +1223,9 @@
    5710
   ],
   "jp": "【アイ】リリーヌさん、死んじゃったね‥‥。\\c【カスミ】ああ。せめてザザンってマスク野郎の盾になれて、本望だったのかもしれねぇな‥‥。\\c【アイ】ザザンって人、リリーヌさんを連れていっちゃったし‥‥。\\c【カスミ】丁重にとむらえ‥‥なんてのは、無理な要望かな。\\c【アイ】ちょっと高飛車な女の人だったけど、私‥‥。\\c【カスミ】根は悪いやつじゃなかった‥‥だが、そういうヤツほど早死にするんだ。\\c【アイ】‥‥‥‥。\\c【カスミ】‥‥‥‥。\\c【アイ】ねぇ、これからどうするの？\\c【カスミ】こんな場所に、いるヒマはねぇが‥‥くそっ。\\c【アイ】カスミ‥‥。\\c【カスミ】‥‥ん？\\c【アイ】２人きりに、なっちゃったね‥‥。\\c【カスミ】ああ‥‥。\\c",
-  "en": "",
+  "en": "[Ai] Lilean-san's dead, isn't she...?\\c[Kasumi] Yeah. At least she got to be a shield for that masked bastard Zazan. Maybe that's all she ever wanted...\\c[Ai] And that Zazan person took Lilean-san away with him...\\c[Kasumi] \"Give her a decent burial\"... Guess that'd be asking too much.\\c[Ai] She was kind of high and mighty, but I...\\c[Kasumi] Deep down, she wasn't a bad sort... But that's the kind that dies young.\\c[Ai] ...\\c[Kasumi] ...\\c[Ai] Hey, what do we do now?\\c[Kasumi] We got no time to be hanging around a place like this... Damn it.\\c[Ai] Kasumi...\\c[Kasumi] ...Hm?\\c[Ai] It's just the two of us now, isn't it...?\\c[Kasumi] Yeah...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1236,9 +1236,9 @@
    5878
   ],
   "jp": "【アイ】わぁ、地上絵みたい。すっごーい。\\c【ウィル】何か、ここだけ雰囲気が違うようですね。\\c【リリーヌ】禁断の聖地ラ・ムーが‥‥開いている。どういうこと。\\c【カスミ】‥‥ってことは、開いちゃいけない場所だってことか。\\c",
-  "en": "",
+  "en": "[Ai] Wow, it's like a giant ground drawing! That's amaaazing!\\c[Will] The air seems somehow different here, and only here.\\c[Lilean] The forbidden sanctuary, La Mu... It's open. What is the meaning of this?\\c[Kasumi] ...Meaning this is a place that ain't supposed to be open.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1249,9 +1249,9 @@
    5896
   ],
   "jp": "【リリーヌ】スィーのヤツが、まさかここを‥‥。\\c",
-  "en": "",
+  "en": "[Lilean] It can't be. That Sui, has she already been here...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1270,9 +1270,9 @@
    5950
   ],
   "jp": "【ラーライラ】今は、ここに来るときでしょうか。\\c【ティティ】ザザンが体勢ばたてなおさんうちに、ギッタンギッタンにしてやりたかですね。\\c",
-  "en": "",
+  "en": "[Lalaila] Is this really the time to be coming here?\\c[Titi] I'd sure like to whup Zazan but good before he gets back on his feet.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1283,9 +1283,9 @@
    5990
   ],
   "jp": "【ティティ】スィーさん、見とって下さい。地面がまた‥‥。\\c",
-  "en": "",
+  "en": "[Titi] Sui-san, look there. The ground's doin' it again...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1296,9 +1296,9 @@
    6016
   ],
   "jp": "【声】あーもー、なによっ、開くじゃなーい！\\c【声】オレの念力がきいたんだよ。\\c【声】私の清らかな祈り・よ！\\c",
-  "en": "",
+  "en": "[Voice] Oh, come ON! What is this!? It DOES open!\\c[Voice] That was my psychic powers at work.\\c[Voice] It was my pure and innocent PRAYERS!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1309,9 +1309,9 @@
    6024
   ],
   "jp": "【ティティ】あの方々は‥‥。\\c",
-  "en": "",
+  "en": "[Titi] Why, those folks are...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1322,9 +1322,9 @@
    6040
   ],
   "jp": "【カスミ】奇遇だな‥‥スィーちゃんだったっけ。君がここを？\\c【スィー】王家の扉は、対応する色の短剣で開けることができるの。\\c【カスミ】君が来てくれて助かった‥‥と言いたいが、招かれざる客もいるらしい。\\c【スィー】えっ！？\\c",
-  "en": "",
+  "en": "[Kasumi] Small world... Sui-chan, wasn't it? You the one who opened this?\\c[Sui] A royal door can be opened with the dagger of the same color.\\c[Kasumi] You really saved our necks... is what I'd like to say, but looks like we got an uninvited guest, too.\\c[Sui] What!?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1335,9 +1335,9 @@
    6072
   ],
   "jp": "【スィー】ざ、ザザン‥‥。\\n【リリーヌ】ザザンさまっ！？\\c【ラーライラ】カスミさんらは、すぐに中へ隠れて下さい。\\c【アイ】また、あの中ぁ！？\\c【ラーライラ】早くっ！\\c【スィー】ザザン！\\c",
-  "en": "",
+  "en": "[Sui] Z-Zazan...\\n[Lilean] Zazan-sama!?\\c[Lalaila] Kasumi-san, all of you, please hide inside at once.\\c[Ai] Back in THERE again!?\\c[Lalaila] Hurry!\\c[Sui] Zazan!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1348,9 +1348,9 @@
    6084
   ],
   "jp": "【ザザン】スィー、よ‥‥私に、投降、する、意志、は？\\c【スィー】逆にきかせてほしいわ。ザザン、私たちに降伏する意志は？\\c【ザザン】‥‥もはや、接点は、ないか。\\c【スィー】‥‥‥‥。\\c【ザザン】私の、覇王妖裂斬、が、\\b1５番目の天使\\b0、を、うち破って、みせる‥‥。\\c【ザザン】なぜ、ならば、大地の、精霊が、私の味方、だから、だ。\\c",
-  "en": "",
+  "en": "[Zazan] Sui... Have you... the will... to surrender... to me?\\c[Sui] I should be asking you. Zazan, do you have the will to surrender to us?\\c[Zazan] ...Then there is... no longer... any common ground.\\c[Sui] ...\\c[Zazan] My... Overlord's Rending Slash... will break through... the \\b1fifth angel\\b0...\\c[Zazan] For the spirits... of the earth... are on... my side.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1361,9 +1361,9 @@
    6114
   ],
   "jp": "【リリーヌ】ザザンさま、スィーはまだ‥‥危ないっ！\\c",
-  "en": "",
+  "en": "[Lilean] Zazan-sama, Sui is still... Look out!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1374,9 +1374,9 @@
    6140
   ],
   "jp": "【ザザン】バカ、な‥‥エクソ、シズム、の、妖裂斬を、上回る、とは。\\c【リリーヌ】ザザンさま‥‥うっ。\\c【ザザン】リリーヌ‥‥。\\c【リリーヌ】良かった‥‥ご無事でしたか。\\c【ザザン】‥‥‥‥。\\c【リリーヌ】ザザンさまのお役に立てましたよね‥‥私、あなたの。\\c【ザザン】ああ。\\c",
-  "en": "",
+  "en": "[Zazan] Impossible... It surpasses... Exorcism's... Rending Slash...\\c[Lilean] Zazan-sama... Ugh.\\c[Zazan] Lilean...\\c[Lilean] Thank goodness... You are unharmed.\\c[Zazan] ...\\c[Lilean] I was of use to you, Zazan-sama... wasn't I? I'm your...\\c[Zazan] Yes.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1387,9 +1387,9 @@
    6162
   ],
   "jp": "【リリーヌ】良かった‥‥私はザザンさまに、必要なのですね。\\c【ザザン】‥‥‥‥。\\c【リリーヌ】一つ教えて下さい‥‥。\\c【ザザン】何か。\\c【リリーヌ】なぜ‥‥斬らなかった‥‥のですか？\\c【ザザン】私、が、やろうと、している、ことは、手を、汚さずには、いられぬ、からだ‥‥。\\c【リリーヌ】ザザンさま‥‥お願いが、ありま‥‥うっ。\\c【ザザン】‥‥‥‥。\\c【リリーヌ】お顔を、お見せ下さい。\\c【ザザン】‥‥わか‥‥った。\\c",
-  "en": "",
+  "en": "[Lilean] I'm glad... You do need me, then, Zazan-sama.\\c[Zazan] ...\\c[Lilean] Please, tell me one thing...\\c[Zazan] What is it?\\c[Lilean] Why... did you not... cut me down?\\c[Zazan] Because... what I am... about to do... cannot be done... without staining... my hands...\\c[Lilean] Zazan-sama... I have... a request... Ngh.\\c[Zazan] ...\\c[Lilean] Please, let me see your face.\\c[Zazan] ...Very... well.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1400,9 +1400,9 @@
    6170
   ],
   "jp": "【ザザン】これで、いいか。\\c【リリーヌ】ザザンさま、私‥‥は‥‥。\\c【ザザン】おれはおまえの気持ちを受け止められる人間ではない‥‥。\\c【リリーヌ】それでも‥‥いい。私は‥‥あのときから‥‥。\\c【ザザン】もうしゃべるな‥‥。\\c【リリーヌ】ウフフ‥‥異世界の、剣士さまの‥‥とりこに‥‥。\\c【ザザン】おれももうすぐ行く。待っていてくれ。\\c【リリーヌ】うれ‥‥し‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Zazan] Is this all right?\\c[Lilean] Zazan-sama, I... I...\\c[Zazan] I'm not a man who can accept your feelings...\\c[Lilean] Even so... I don't mind. I... ever since that day...\\c[Zazan] Don't talk anymore...\\c[Lilean] Heh heh... The swordsman... from another world... had me under his spell...\\c[Zazan] I'll be joining you soon. Wait for me.\\c[Lilean] I'm... so hap...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1413,9 +1413,9 @@
    6202
   ],
   "jp": "【ザザン】リリーヌ‥‥。\\c【ザザン】あまりにも大きすぎるしょく罪なのだ‥‥。\\c【ザザン】おれの両手は血にまみれている。\\c【ザザン】目的のために、あらゆるものを踏み越えていかねばならんのか。\\c",
-  "en": "",
+  "en": "[Zazan] Lilean...\\c[Zazan] There is too much for me to atone for...\\c[Zazan] Both my hands are covered in blood.\\c[Zazan] Do I have to trample over everything there is, all for the sake of my goal?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1426,9 +1426,9 @@
    6228
   ],
   "jp": "【スィー】ウィルさん‥‥ひきょうよ、ザザン！\\c【ザザン】かも、しれん。だが、目的の、ために、手段は、選ばぬ。\\c【スィー】ウィルさんを、はなしなさい！\\c【ウィル】スィーさま。私は大丈夫です‥‥。\\c【スィー】ウィル、さん‥‥。\\c【ウィル】カスミさま、アイさん、ここでお別れです‥‥。\\c",
-  "en": "",
+  "en": "[Sui] Will-san... That's a dirty trick, Zazan!\\c[Zazan] Perhaps... it is. But for... my goal... I do not... choose... my means.\\c[Sui] Let Will-san go!\\c[Will] Sui-sama. I am all right...\\c[Sui] Will... san...\\c[Will] Kasumi-sama, Ai-san, this is where we part...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1439,9 +1439,9 @@
    6272
   ],
   "jp": "【ティティ】行ってしまいようたとです。\\c【スィー】まさか、リリーヌがザザンのたてになるなんて‥‥。\\c【ラーライラ】スィーさまは悪くありません。攻撃をしかけてきたのは他ならぬ向こうです。\\c【ティティ】スィーさんは、自衛権を行使しただけじゃなかですか。\\c【スィー】それは、そうなのだけど‥‥。\\c【ラーライラ】スィーさま、お気になさらずに。\\c【ティティ】人質をとられたんは、痛かとです。決着をつけられると思ったとですが。\\c【ラーライラ】人質とはひきょうです。\\c【スィー】‥‥‥‥。\\c【ラーライラ】‥‥スィーさま？\\c【スィー】ううん、そんなことないわよね‥‥。\\c【ラーライラ】はい？\\c【スィー】ウィルさんが、自分でザザンにつかまったなんてこと‥‥。\\c【ラーライラ】‥‥ザザンの悪知恵に、ウィルさんがおちいったということだと思います。\\c【ティティ】けど、その聖衣の力もすごかとですね。ザザンの攻撃にも微動だにせんで、よう守ってくれとります。\\c【ラーライラ】\\b1フィフス＝セラフィー\\b0と、ウーさまは呼んでいらっしゃいましたが。\\c【スィー】\\b1フィフス＝セラフィー\\b0か‥‥どういう意味なのかしら。\\c",
-  "en": "",
+  "en": "[Titi] They've up and gone.\\c[Sui] I never thought Lilean would shield Zazan with her own body...\\c[Lalaila] You are not to blame, Sui-sama. It was they who attacked us, and no one else.\\c[Titi] All you did was exercise your right to self-defense, Sui-san.\\c[Sui] I suppose that's true, but...\\c[Lalaila] Sui-sama, please do not let it trouble you.\\c[Titi] Him takin' a hostage sure did hurt us. I thought we could settle things once and for all.\\c[Lalaila] Taking a hostage is cowardly.\\c[Sui] ...\\c[Lalaila] ...Sui-sama?\\c[Sui] No, it couldn't be...\\c[Lalaila] Yes?\\c[Sui] That Will-san let Zazan catch her on purpose...\\c[Lalaila] ...I believe that Will-san fell victim to Zazan's cunning.\\c[Titi] But that holy garment's got some mighty power, too. Didn't budge an inch when Zazan attacked. It's protectin' you real good.\\c[Lalaila] Uu-sama called it the \\b1Fifth Seraph\\b0, I believe.\\c[Sui] The \\b1Fifth Seraph\\b0... I wonder what it means.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1452,9 +1452,9 @@
    6280
   ],
   "jp": "【ラーライラ】‥‥‥‥。\\c【ティティ】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Lalaila] ...\\c[Titi] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1465,9 +1465,9 @@
    6330
   ],
   "jp": "【ラーライラ】しまっていますね‥‥。\\c【ティティ】まるで大きな扉みたいやん。\\c",
-  "en": "",
+  "en": "[Lalaila] It is closed...\\c[Titi] Looks just like a great big door, don't it?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1478,9 +1478,9 @@
    6362
   ],
   "jp": "【ティティ】しまっとるとですね。\\c【ラーライラ】以前は開いていたのだけど‥‥。\\c【ティティ】まるで、大きな扉のように見えようとです。\\c【スィー】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Titi] It's shut, all right.\\c[Lalaila] It was open before...\\c[Titi] Looks to me just like a great big door.\\c[Sui] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1491,9 +1491,9 @@
    6508
   ],
   "jp": "【兵士】なんじゃ、こいつは‥‥。\\c【兵士】フン、獣か‥‥めずらしいな。捕って、今晩の食料にでもするか。\\c",
-  "en": "",
+  "en": "[Soldier] What the heck is this thing...?\\c[Soldier] Hmph, some kind of animal... Don't see many of those. Maybe I'll catch it and have it for supper.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1504,9 +1504,9 @@
    6516
   ],
   "jp": "【レイルル】フゥーーーっ！\\c【兵士】がっはっは、いっちょうまえに怒っとるようだな‥‥フン。\\c【兵士】しかし、ザザンさまも、こんなうち捨てられた地を監視せよとは‥‥。\\c【兵士】まったく、こんなところ、何の価値もないだろうに‥‥ふぅ。\\c【兵士】ザザンさまにとっては、大切な何かでもあるんだろうか‥‥。\\c【兵士】おい、おまえ。今のことは、ザザンさまには言うなよっ。\\c",
-  "en": "",
+  "en": "[Reilulu] Fssssss!\\c[Soldier] Gah hah hah! Look at it, getting mad like it's all grown up... Hmph.\\c[Soldier] But why would Zazan-sama want us to keep watch over an abandoned place like this...?\\c[Soldier] Honestly, there can't be anything of value out here... Phew.\\c[Soldier] Maybe there's something here that's precious to Zazan-sama...\\c[Soldier] Hey, you. Not a word of that to Zazan-sama, got it?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1517,9 +1517,9 @@
    6612
   ],
   "jp": "【スィー】すごいわ‥‥なにここ。\\c【ラーライラ】宣教師は\\b1禁断の聖地\\b0だと。\\c【ティティ】興味深かです。\\c【スィー】禁断の聖地‥‥ってなに？\\c【ラーライラ】わかりません。\\c【ティティ】皆さん、よう見といて下さい。何か気づかんとですか。\\c【ラーライラ】広い荒野‥‥。\\c【スィー】ちょっとさびしい気がするわ。\\c",
-  "en": "",
+  "en": "[Sui] This is amazing... What is this place?\\c[Lalaila] The missionary called it the \\b1forbidden sanctuary\\b0.\\c[Titi] Fascinatin'.\\c[Sui] What's a forbidden sanctuary...?\\c[Lalaila] I do not know.\\c[Titi] Take a good look, y'all. Don't you notice anythin'?\\c[Lalaila] A vast wasteland...\\c[Sui] It feels a little lonely.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1530,9 +1530,9 @@
    6630
   ],
   "jp": "【タツタ】眠くなるな、見てると。\\c",
-  "en": "",
+  "en": "[Tatsuta] Makes me sleepy, just lookin' at it.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1543,9 +1543,9 @@
    6634
   ],
   "jp": "【ティティ】ふぅ‥‥皆さん、よう見といて下さい。",
-  "en": "",
+  "en": "[Titi] Whew... Take a good look, y'all.\\n",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1556,9 +1556,9 @@
    6652
   ],
   "jp": "タツタ、なん私の胸ば見よるとですか。",
-  "en": "",
+  "en": "Tatsuta, what're ya eyein' my lunch for?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1577,9 +1577,9 @@
    6674
   ],
   "jp": "【タツタ】じゃあ、どこを見ろっていうんでぃ。\\c",
-  "en": "",
+  "en": "[Tatsuta] Well, where am I s'posed to look, then?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1590,9 +1590,9 @@
    6696
   ],
   "jp": "【ラーライラ】ティティ、どこをみろというの？\\c",
-  "en": "",
+  "en": "[Lalaila] Titi, where are we supposed to look?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1603,9 +1603,9 @@
    6700
   ],
   "jp": "【ティティ】地上です。何か地面に描いてありようとですよ。\\c【スィー】地面に‥‥。\\c【ラーライラ】そういえば‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Titi] At the ground. There's somethin' drawn on it.\\c[Sui] On the ground...?\\c[Lalaila] Now that you mention it...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1616,9 +1616,9 @@
    6720
   ],
   "jp": "【ティティ】これは、巨大な地上絵になりようとです。\\c【スィー】ティティ、この模様って‥‥。\\c【ティティ】王家の紋章になっとるとですよ。\\c【スィー】ここに、何かあるというの？\\c【ティティ】わからんとです、それは‥‥。\\c",
-  "en": "",
+  "en": "[Titi] What we've got here is a gigantic ground drawing.\\c[Sui] Titi, this pattern... Isn't it...?\\c[Titi] It's the royal crest, sure as I'm standin' here.\\c[Sui] So there's something here?\\c[Titi] Now that, I couldn't tell you...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1629,9 +1629,9 @@
    6728
   ],
   "jp": "【スィー】な、何の音‥‥。\\c【ティティ】スィーさん、じ、地面が‥‥。\\c",
-  "en": "",
+  "en": "[Sui] Wh-What's that sound...?\\c[Titi] Sui-san, th-the ground...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1642,9 +1642,9 @@
    6774
   ],
   "jp": "【タツタ】何なんだよ、これは‥‥。\\c",
-  "en": "",
+  "en": "[Tatsuta] What the heck IS this...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1655,9 +1655,9 @@
    6796
   ],
   "jp": "【スィー】何なの、これは‥‥。\\c",
-  "en": "",
+  "en": "[Sui] What IS this...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1668,9 +1668,9 @@
    6800
   ],
   "jp": "【声】《王家のオペレータを感知‥‥。》\\c【声】《侵入を許可‥‥。》\\c【ラーライラ】どうなさいますか、スィーさま‥‥。\\c【スィー】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Voice] <Royal operator detected...>\\c[Voice] <Entry permitted...>\\c[Lalaila] What shall we do, Sui-sama...?\\c[Sui] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

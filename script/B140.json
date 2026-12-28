@@ -262,9 +262,9 @@
    1192
   ],
   "jp": "【カスミ】ワイヤーは置いていこう‥‥もう登るのも、おっくうだぜ。\\c",
-  "en": "",
+  "en": "[Kasumi] Let's leave the wire here... I can't be bothered to climb back up anymore.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -275,9 +275,9 @@
    1204
   ],
   "jp": "カスミは「\\b1\\i22\\b0」を失った。\\w60\\c",
-  "en": "",
+  "en": "Kasumi lost the \\b1\\i22\\b0.\\w60\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -288,9 +288,9 @@
    1304
   ],
   "jp": "【カスミ】よし、\\i22を使って‥‥。\\c【声】下に降りるわけね。\\c【カスミ】おう‥‥‥‥\\sなぬ！？\\c",
-  "en": "",
+  "en": "[Kasumi] Okay, I'll use the \\i22 and...\\c[Voice] And climb down, right?\\c[Kasumi] Yeah......\\s Wait, what!?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -301,9 +301,9 @@
    1320
   ],
   "jp": "【カスミ】なにやってんだよ、おまえ。\\c【アイ】息して立ってるの。\\c【カスミ】子供か、おまえは。\\c【アイ】一緒に連れてって。\\c【カスミ】帰れ帰れ。尼寺へ行け。\\c【アイ】なによそれ‥‥イヤって言うなら、ガケから飛び降りる。\\c【カスミ】はんっ、勝手に飛び降りればいい。オレは止めやしねぇ。\\c【アイ】もち、カスミがワイヤーで降りていってから、カスミめがけて飛び降りるの・よっ。\\c【カスミ】‥‥‥‥。\\c【アイ】でなきゃ、死んでやる。\\c【カスミ】死ね。\\c【アイ】死ぬわよ。\\c【カスミ】いますぐ死ね、ここで死ね。あと１０秒以内に死ね。\\c【アイ】いじわるっ。泣くわよ。\\c【カスミ】泣けるもんなら、泣いてみな。\\c",
-  "en": "",
+  "en": "[Kasumi] What are you doing here?\\c[Ai] Standing. And breathing.\\c[Kasumi] What are you, five?\\c[Ai] Take me with you.\\c[Kasumi] Go home. Shoo. Get thee to a nunnery.\\c[Ai] What's THAT supposed to mean...? If you say no, I'll jump off this cliff.\\c[Kasumi] Hah, go ahead and jump. I'm not stopping you.\\c[Ai] Naturally, I'll wait till you're climbing down the wire, Kasumi, and then I'll jump right on TOP of you!\\c[Kasumi] ...\\c[Ai] If you won't take me, I'll die.\\c[Kasumi] So die.\\c[Ai] I will, you know.\\c[Kasumi] Die right now. Die right here. You've got ten seconds to die.\\c[Ai] You're so mean! I'm going to cry.\\c[Kasumi] Go on, then. Let's see you cry.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,9 +314,9 @@
    1340
   ],
   "jp": "【アイ】グス‥‥。\\c【カスミ】‥‥‥‥。\\c【アイ】だって、お姉ちゃんに負けちゃうんだもん。\\c【カスミ】はあ？\\c【アイ】カスミ、お姉ちゃんのこと、愛してるんでしょ。\\c【カスミ】‥‥何の話だ。よく見えねぇが。\\c【アイ】私‥‥カスミがお姉ちゃんと一緒になったら‥‥どうすればいいのよっ。グスッ。\\c【カスミ】‥‥‥‥。\\c【アイ】お兄ちゃんなんて、呼びたくないわよっ。そうなったら、小姑として２人の間をジャマしてやるんだから。\\c【カスミ】おまえドラマの見すぎか？　オレとレイナさんが結ばれるなんてこと、絶対にありえねぇ。\\c【アイ】なぜよ！　お姉ちゃん、カスミのこと愛してるって‥‥。\\c【カスミ】ふう‥‥あのな。\\c【アイ】なによっ。\\c【カスミ】人間の感性には、錯覚ってもんもある。愛だと思っていた感情が、実は同情心や依存心であったりすんのはよくあるこった。\\c【アイ】でも、お姉ちゃんは‥‥。\\c【カスミ】錯覚だよ。\\c【アイ】‥‥‥‥。\\c【カスミ】それに常識的に考えてもみろ。彼女はトレジャー・ハンターを毛虫のように嫌ってる。ムリなのさ。\\c【アイ】でも‥‥。\\c【カスミ】でもも、ヘチマもねぇんだよ。住む世界が、違いすぎる。\\c【アイ】住む、世界‥‥？\\c【カスミ】同じ猫科でも、飼い猫とライオンが、一緒に住めると思うか。\\c【アイ】‥‥‥‥。\\c【カスミ】飼い猫がたとえライオンに甘えても、くしゃみしたときにガブリとやっちまったらどうする。え？\\c【アイ】それは‥‥可能性あるけど。\\c【カスミ】おおありだ。オレと一緒にいたら、レイナさんは傷つく。マジで命に関わるかもしれねぇ。だからさ。\\c【アイ】なによ‥‥何よ何よ！\\c【カスミ】今度はなんだ。\\c【アイ】それって、私にも言い換えられるじゃなーい！　私と一緒にいたら、私が傷つくんでしょ！\\c【カスミ】ま、そうだな。\\c【アイ】イヤよ、そんなの。絶対、イヤ！\\c【カスミ】イヤよイヤよも、イイのうちって言うしな。\\c【アイ】何の話よ！　だからアルゲリーチさんなのねっ、そうよ、そうなのね。\\c【カスミ】あいつとは単なる知り合い。\\c【アイ】でも、彼女はトレジャー・ハンターだ・わ！\\c【カスミ】同じライオン同士でも、うまく交際できるとは限らんぜ。あいつはそう、単に飼い猫じゃないというだけだ。\\c【アイ】‥‥‥‥。\\c【カスミ】アルゲリーチを助けんのは、金のため。レイナさんに関心がねぇのも、金にならねぇからだ。\\c【アイ】お金、なのね。カスミの価値観って。\\c【カスミ】前からそう言ってる。オレは金でしか動かねぇ。\\c【アイ】プライドも？\\c【カスミ】ああ。だがオレのプライドを買えるだけの資金能力のあるヤツは、この世界にいねぇってだけの話だ。\\c【アイ】‥‥私はいくら？\\c【カスミ】はあ？\\c【アイ】私がカスミと一緒に行くには、いくら払えばいいの。お小遣い、少しだけど貯金あるもん。\\c【カスミ】あのな、子供の小遣いなんざ‥‥涙ながしたって、ダメだダメだ。\\c【アイ】じゃ、お姉ちゃんより、愛してるって、言って。\\c【カスミ】なんだその「じゃ」ってのは。交換条件になってねぇ。\\c【アイ】どっちかにして。私を連れてくか、私を愛するか。\\c【カスミ】おまえな‥‥。\\c",
-  "en": "",
+  "en": "[Ai] Sniff...\\c[Kasumi] ...\\c[Ai] It's just... I'm going to lose to Sis.\\c[Kasumi] Huh?\\c[Ai] You love her, don't you, Kasumi? You love Sis.\\c[Kasumi] ...What are you talking about? You lost me.\\c[Ai] If you... If you and Sis end up together, Kasumi... what am I supposed to DO? Sniff.\\c[Kasumi] ...\\c[Ai] I don't want to call you \"big brother\"! If that happens, I'll be the sister-in-law from hell and get between you two every chance I get!\\c[Kasumi] You been watching too many soaps? There's absolutely no way Reina-san and I are ever ending up together.\\c[Ai] Why not!? Sis said she loves you, Kasumi...\\c[Kasumi] Phew... Look.\\c[Ai] What!?\\c[Kasumi] People's feelings can play tricks on 'em. You think it's love, and it turns out it was sympathy, or needing somebody to lean on. Happens all the time.\\c[Ai] But Sis is...\\c[Kasumi] It's a trick of the heart.\\c[Ai] ...\\c[Kasumi] Besides, use your common sense. She hates treasure hunters like they're caterpillars. It'd never work.\\c[Ai] But...\\c[Kasumi] No buts, no nuts, no coconuts. We live in worlds that are just too different.\\c[Ai] Different... worlds?\\c[Kasumi] They're both cats, but do you think a house cat and a lion could live together?\\c[Ai] ...\\c[Kasumi] Say the house cat cuddles up to the lion. Then the lion sneezes and, chomp, bites it by accident. What then? Huh?\\c[Ai] Well... I guess that could happen.\\c[Kasumi] You bet it could. If she's with me, Reina-san's gonna get hurt. It could seriously cost her her life. That's why.\\c[Ai] What is that... What IS that!?\\c[Kasumi] Now what?\\c[Ai] You could say the exact same thing about MEEE! If I'm with you, I'll get hurt! Right!?\\c[Kasumi] Well, yeah, I guess so.\\c[Ai] No! I don't want that! Absolutely not!\\c[Kasumi] The lady doth protest too much, as they say.\\c[Ai] What are you TALKING about!? So that's why it's Argerich-san! That's it, isn't it? That's it!\\c[Kasumi] She's just somebody I know.\\c[Ai] But SHE'S a treasure hunter, isn't she!\\c[Kasumi] Even two lions don't always get along. And her, well... She's just not a house cat, that's all.\\c[Ai] ...\\c[Kasumi] I'm rescuing Argerich for the money. And I'm not interested in Reina-san because there's no money in it.\\c[Ai] So it's money. That's all you value, Kasumi.\\c[Kasumi] That's what I've been saying all along. Money's the only thing that moves me.\\c[Ai] Does that go for your pride?\\c[Kasumi] Yeah. It's just that there's nobody in this world with enough cash to buy my pride.\\c[Ai] ...How much am I?\\c[Kasumi] Huh?\\c[Ai] How much do I have to pay to go with you, Kasumi? I've got some savings from my allowance. It's not much, but...\\c[Kasumi] Look, some kid's allowance isn't... No, no. Tears won't work on me, either.\\c[Ai] Then say it. Say you love me more than Sis.\\c[Kasumi] What do you mean, \"then\"? That's not even a trade.\\c[Ai] Pick one. Either take me with you, or love me.\\c[Kasumi] Listen, you...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -327,9 +327,9 @@
    1356
   ],
   "jp": "【アイ】本気よ。本気でここから飛び降りるんだから。\\c【カスミ】‥‥‥‥。\\c【アイ】私を連れてくか、私を愛するか‥‥どっち？\\c【カスミ】わかった。連れてってやる。\\c【アイ】‥‥！？\\c【カスミ】それでいいな。\\c【アイ】‥‥それが‥‥カスミの答えね。\\c【カスミ】ああ、そうだ。\\c【アイ】‥‥‥‥。\\c【カスミ】‥‥‥‥。\\c【アイ】‥‥わかったわ。\\c【カスミ】よし。んじゃあ‥‥。\\c【アイ】そのかわり！\\c【カスミ】あんだと。おかわりなんてねぇ。\\c【アイ】カスミの条件のむって言ったの・よっ。私の条件ものんでよっ。\\c【カスミ】わ、わかった‥‥なんだか、論理的におかしい気もするが‥‥。\\c【アイ】この件がすべて片づいたら、１発殴らせてちょうだい。\\c【カスミ】は？\\c【アイ】それで、カスミのこと忘れる。もち、グーよ。\\c【カスミ】‥‥グーで、１発？\\c【アイ】２発がいいの？\\c【カスミ】‥‥わあった。それでおまえの気がすむんならな。\\c【アイ】すむわけ、ないで・しょ！\\c【カスミ】（ちぇっ‥‥どさくさに、妙な約束をさせられちまった。）\\c【カスミ】（だがこれで、あとくされなく‥‥いくといいが。）\\c",
-  "en": "",
+  "en": "[Ai] I mean it. I really will jump off here.\\c[Kasumi] ...\\c[Ai] Take me with you, or love me... Which is it?\\c[Kasumi] All right. I'll take you with me.\\c[Ai] ...!?\\c[Kasumi] That'll do, right?\\c[Ai] ...So that's... your answer, Kasumi.\\c[Kasumi] Yeah. It is.\\c[Ai] ...\\c[Kasumi] ...\\c[Ai] ...I understand.\\c[Kasumi] Good. Okay, then...\\c[Ai] But in return!\\c[Kasumi] What's that? Sorry, no returns.\\c[Ai] I said I'd accept YOUR condition, Kasumi! So you accept MINE!\\c[Kasumi] O-okay... Though I've got a feeling there's something wrong with the logic there...\\c[Ai] When this is all over, let me hit you once.\\c[Kasumi] Huh?\\c[Ai] And then I'll forget about you, Kasumi. And I mean with my fist, naturally.\\c[Kasumi] ...Your fist? Once?\\c[Ai] You want it twice?\\c[Kasumi] ...All right, all right. If that'll make you feel better.\\c[Ai] Of COURSE it won't make me feel better!\\c[Kasumi] (Tch... In all the confusion, she got a weird promise out of me.)\\c[Kasumi] (But at least now there won't be any hard feelings... I hope.)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -341,9 +341,9 @@
    3218
   ],
   "jp": "\\b1アイ\\b0が仲間に加わった。\\c",
-  "en": "",
+  "en": "\\b1Ai\\b0 joined the party.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -354,9 +354,9 @@
    1402
   ],
   "jp": "【アイ】‥‥どこにいくの？\\c【カスミ】それは、ＴＶの前のプレイヤーにきいてくれ。\\c【アイ】なに訳のわかんないこと言ってるのよ‥‥。\\c",
-  "en": "",
+  "en": "[Ai] ...Where are we going?\\c[Kasumi] Ask the player in front of the TV.\\c[Ai] What kind of nonsense is THAT...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -367,9 +367,9 @@
    1528
   ],
   "jp": "【カスミ】なんだ、また\\i22を使うのか‥‥しょうがねぇな。\\c",
-  "en": "",
+  "en": "[Kasumi] What, we're using the \\i22 again...? Oh, all right.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,9 +380,9 @@
    1594
   ],
   "jp": "【カスミ】よし、\\i22を使って、ガケを降りるぜ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Okay, I'll use the \\i22 and climb down the cliff...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -393,9 +393,9 @@
    1660
   ],
   "jp": "【カスミ】今は降りる必要がなさそうだ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Doesn't look like I need to climb down right now...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -406,9 +406,9 @@
    1684
   ],
   "jp": "【カスミ】‥‥確かに降りられないわけじゃないが‥‥。\\c【カスミ】今は、降りる必要がなさそうだぜ。\\c",
-  "en": "",
+  "en": "[Kasumi] ...Sure, it's not like I can't get down there...\\c[Kasumi] But it doesn't look like I need to climb down right now.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -427,9 +427,9 @@
    1762
   ],
   "jp": "【ワッツ】あれ、カスミ君じゃないか。よく会うね。崖っぷちで。\\c【カスミ】ワッツさんがいるってことは、もしや‥‥。\\c",
-  "en": "",
+  "en": "[Watts] Oh, if it isn't Kasumi-kun. We keep running into each other. On the edge of a cliff.\\c[Kasumi] If you're here, Watts-san, that must mean...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -440,9 +440,9 @@
    1782
   ],
   "jp": "【アイ】悪かったわねっ。\\c【カスミ】まだ何も言ってないぞ。\\c【アイ】言おうとしてたんでしょっ。\\c【カスミ】（ふぅ‥‥まじーな、こりゃ。）\\c【カスミ】（あの一件が‥‥。）\\c",
-  "en": "",
+  "en": "[Ai] Well, EXCUSE me for being here!\\c[Kasumi] I didn't say anything yet.\\c[Ai] You were about to!\\c[Kasumi] (Phew... This ain't good.)\\c[Kasumi] (What happened back there...)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -453,9 +453,9 @@
    1850
   ],
   "jp": "【カスミ】（頭からはなれないぜ‥‥。）\\c【カスミ】（アイには、オレとレイナさんのことバレちまった‥‥。）\\c【カスミ】（一番会いたくねぇヤツだな、今じゃ‥‥。）\\c【アイ】なによ、その目は。\\c【カスミ】いや。\\c【アイ】今度はどこの墓を荒らしに行くの・よ？\\c【カスミ】タバコ屋のおばちゃんの供養でも、すっかな。\\c【アイ】カスミが今までやってきたこと、ぜーんぶリヒテルさんに話しちゃったもんね！\\c【カスミ】あんだとっ！？\\c【アイ】何すんのよっ、さわらないでっ。\\c【カスミ】何を言った？\\c【アイ】あなたがモーゼの十一戒目とかに書いてある、\\b1さだめの地\\b0とかの場所を探してるってね！\\c【カスミ】で？\\c【アイ】でって何よ。でって。\\c【カスミ】リヒテルのオッサンは、何か言っていたか。\\c【アイ】‥‥何か変だったわ、そういえば。\\c【カスミ】どう、変なんだ。突然裸になって阿波踊りでもしだしたか。\\c【アイ】それじゃ変態よ。\\c【カスミ】それか、こうたずねられたんじゃねぇか。『本は持っていたかね』って。\\c【アイ】ど、どうしてわかるの？\\c【カスミ】なるほど。あとはねぇようだな。リヒテルのオッサン、本を使って何をしようとしている。\\c【アイ】‥‥‥‥。\\c【カスミ】ん、どうした。\\c【アイ】お姉ちゃんのこと、どう思ってるの。\\c【カスミ】（ギクッ。）な、なんだ急に。\\c【アイ】お姉ちゃんと‥‥その‥‥。\\c【カスミ】この件が片づいたら、キッチリと白黒つけるよ。\\c【アイ】え‥‥。\\c【カスミ】おまえ、オレの許嫁だろ。もう少し信じてみたらどうだい。な？\\c【アイ】‥‥‥‥。\\c【カスミ】（よし、イケる。）たまに魔が差すのが男ってもんだ。だが心に決めた女は１人だけなんだ。\\c【アイ】‥‥‥‥。\\c【カスミ】たかが１回じゃねぇか。身体はつながっても、心はバラバラさ。\\c【アイ】か、身体はつながる‥‥\\sカスミ。\\c【カスミ】ん、なんだいハニー。\\c【アイ】あなたのことなんて、大っきらいなの・よっ！\\c",
-  "en": "",
+  "en": "[Kasumi] (I can't get it out of my head...)\\c[Kasumi] (Ai found out about me and Reina-san...)\\c[Kasumi] (Right now she's the last person I wanna see...)\\c[Ai] What's that look for?\\c[Kasumi] Nothing.\\c[Ai] So whose grave are you off to rob THIS time?\\c[Kasumi] Thought I'd go pay my respects to the old lady from the tobacco shop.\\c[Ai] Well, I told Richter-san aaall about the things you've been up to, Kasumi!\\c[Kasumi] You what!?\\c[Ai] What are you doing!? Don't touch me!\\c[Kasumi] What did you tell him?\\c[Ai] That you're looking for the place they call the \\b1Promised Land\\b0, the one written about in Moses' 11th Commandment or whatever!\\c[Kasumi] And?\\c[Ai] What do you mean, \"and\"? And what?\\c[Kasumi] Did old man Richter say anything?\\c[Ai] ...Now that you mention it, he was acting kind of strange.\\c[Kasumi] Strange how? Did he strip naked all of a sudden and start doing a folk dance?\\c[Ai] That wouldn't be strange, that'd be perverted.\\c[Kasumi] Or did he ask you something like this? 'And did he have the book?'\\c[Ai] H-how did you know?\\c[Kasumi] I see. Sounds like that's all there was. What's old man Richter planning to do with the book?\\c[Ai] ...\\c[Kasumi] Hm? What's wrong?\\c[Ai] How do you feel about Sis?\\c[Kasumi] (Gulp.) Wh-where'd that come from?\\c[Ai] You and Sis... you know...\\c[Kasumi] Once this business is over, I'll settle it for good, one way or the other.\\c[Ai] Huh...?\\c[Kasumi] You're my fiancee, right? How about trusting me a little more? Hm?\\c[Ai] ...\\c[Kasumi] (Okay, it's working.) A man gives in to temptation now and then. That's how we are. But there's only one woman I've set my heart on.\\c[Ai] ...\\c[Kasumi] C'mon, it was only once. Our bodies may have been together, but our hearts were miles apart.\\c[Ai] B-bodies... together...\\s Kasumi.\\c[Kasumi] Hm? What is it, honey?\\c[Ai] I absolutely HATE you!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -466,9 +466,9 @@
    1870
   ],
   "jp": "【カスミ】痛い‥‥殴ることないじゃんかよ。\\c",
-  "en": "",
+  "en": "[Kasumi] Ow... You didn't have to hit me.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -479,9 +479,9 @@
    1882
   ],
   "jp": "【ワッツ】い、いったいどうしたんだい、カスミ君。なんかボソボソっと話したと思ったら、急に殴られたり。\\c【カスミ】どうもこうも。年頃の女にゃかなわねぇ。\\c【ワッツ】アイちゃん、急に笑ったと思ったら、悲しそうな顔をするし、それも君の顔を見てからだよ。\\c【カスミ】月に１ぺん、女の子にはそういう時期があるんだよ。ワッツさん、いたわってやってくれ。\\c【アイ】バカ！　違うわよっ！\\c【カスミ】と叫んでるが、そうなんだ。\\c【ワッツ】うん。わかったよ‥‥それより、さっきのことだけど。\\c【カスミ】あん？\\c【ワッツ】本とかって、何のこと？\\c【カスミ】ま、そういうお宝があるらしいってことだな。\\c【ワッツ】へぇ‥‥それって、遺跡から出たのかい？\\c【カスミ】さあな。それよりも‥‥。\\c【ワッツ】うん。アイちゃんはボクにまかせてよ。\\c【カスミ】おう。頼んだぜ。\\c",
-  "en": "",
+  "en": "[Watts] Wh-what on earth is going on, Kasumi-kun? You two were whispering about something, and all of a sudden she hits you...\\c[Kasumi] What can I say? I'm no match for a girl that age.\\c[Watts] Ai-chan smiled all of a sudden, and then she looked so sad. And it was all after she saw your face, you know.\\c[Kasumi] Girls have a time like that, once a month. Be nice to her, Watts-san.\\c[Ai] You idiot! It is NOT that!\\c[Kasumi] So she screams, but it is.\\c[Watts] Right. I understand... Um, by the way, about what you said before.\\c[Kasumi] Hm?\\c[Watts] That book, or whatever it was. What did you mean?\\c[Kasumi] Well, let's just say there's supposed to be a treasure like that.\\c[Watts] Gosh... Did it come out of the ruins?\\c[Kasumi] Who knows? More importantly...\\c[Watts] Right. You can leave Ai-chan to me.\\c[Kasumi] Good. I'm counting on you.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -492,9 +492,9 @@
    1894
   ],
   "jp": "【カスミ】‥‥とは言うものの。\\c【カスミ】きっちりと、話さなきゃならんな‥‥アイツとは。\\c【カスミ】そのくらいのケジメはつけてやるさ‥‥。\\c【カスミ】だが‥‥そう、わかってる。今はあとまわしだ。\\c【カスミ】オレがやることは、リヒテルのオッサンのこと、そしてファントムのこと‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] ...Easier said than done, though.\\c[Kasumi] I'm gonna have to sit down and have a real talk with her...\\c[Kasumi] I owe her that much, at least...\\c[Kasumi] But... yeah, I know. That comes later.\\c[Kasumi] What I've gotta deal with now is old man Richter, and Phantom...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -505,9 +505,9 @@
    1928
   ],
   "jp": "【アイ】ゴメンなさい‥‥ワッツさんを引き回しちゃって。\\c【ワッツ】そんなことないよ。だけど、理由くらい教えてもらえるんだろう。\\c【アイ】‥‥‥‥。\\c【ワッツ】急に不機嫌になったり‥‥君たち許嫁なんだろう？\\c【アイ】お姉ちゃん、カスミとできてるの。\\c【ワッツ】ええっ！\\c【アイ】信じてたのに‥‥２人の恋を応援するって、お姉ちゃん言ってくれたのに。\\c【ワッツ】知らなかったよ。博士が、カスミ君と‥‥。\\c【アイ】私、カスミと会うの、すごく楽しみにしてたの‥‥。\\c【ワッツ】許嫁だもんね。\\c【アイ】違うわ。\\c【ワッツ】‥‥‥‥。\\c【アイ】お姉ちゃんの仕事がら、世界中をまわってきたの、私。\\c【ワッツ】世界中で遺跡の研究だもの。でも素晴らしいじゃないか。その歳で世界の遺産を‥‥。\\c【アイ】この歳は、みんなと楽しく遊びたいものよ‥‥。\\c【ワッツ】‥‥‥‥。\\c【アイ】友達ができてもすぐにサヨナラ‥‥ずっと独りだったわ。小さい頃から、ずっとね。\\c【アイ】そんな私をささえてくれたのが、許嫁って言葉‥‥友達ができなくても、私にはつれあいがいるって。\\c【アイ】そう納得させてきたの。私には許嫁がいるのよ、彼は私の将来の伴侶（はんりょ）なの。\\c【アイ】友達ができなくても、彼がいるから大丈夫‥‥子供心にそう言い聞かせてきたものよ。\\c【アイ】だから、１０年ぶりに彼が来るってわかったとき、私どうしていいかわからなくて‥‥たった１人の私のつれあいが来るって。\\c【アイ】必要以上に相手に冷たくしたり、強く当たったり‥‥子供なのよね、私って。自分を守るのが精いっぱい。\\c【アイ】だって、すごく素敵になってたんだもの‥‥クラスの男たちなんて、メじゃないわ。\\c【アイ】それを、お姉ちゃんが‥‥‥‥。\\c【アイ】お姉ちゃんの気持ちもわかるわ。仕事がたたって、子供もできずに離婚したり‥‥だけど、よりによって。\\c【アイ】お姉ちゃんも私に言ったの。友達ができないっていうのに、あなたには許嫁がいるじゃない‥‥って。\\c【アイ】私、どうしたらいいのよ‥‥私の居場所、なくなっちゃう。\\c【アイ】いっそのこと、カスミの正体をお姉ちゃんに教えてあげて‥‥。\\c【ワッツ】カスミ君の正体‥‥？　アイちゃんは、カスミ君の正体を？\\c【アイ】トレジャー・ハンターだって。だいたいそんな職業があるってこと自体、半信半疑だけど‥‥。\\c【ワッツ】信じられないなぁ。あのカスミ君が？\\c【アイ】本当よ！　今度だって、何とかの地を探すとか、本をどうするとか。\\c【ワッツ】本？　本って？\\c【アイ】知らないっ。カスミ、見つけたんでしょ。どうでもいい、そんなの。\\c【ワッツ】‥‥‥‥。\\c【アイ】お姉ちゃんが、墓荒らしをすっごく嫌ってるから、言えばカスミのことを嫌いになってくれるのかな‥‥。\\c【アイ】ああ、もう！　どうすればいいか、わからないわっ。\\c【ワッツ】君のお姉さん‥‥タチバナ博士は、カスミ君のことを？\\c【アイ】愛してるって、言ったわ！\\c【ワッツ】カスミ君は？\\c【アイ】まんざらでも、ないんでしょ！\\c【ワッツ】そうか‥‥カスミ君は、タチバナ博士と相思相愛なんだ。\\c【アイ】そんな言い方‥‥やめて。\\c【ワッツ】ごめん。けど、そっか‥‥タチバナ博士と、カスミ君が。\\c【アイ】お姉ちゃんのバカ‥‥カスミのバカ‥‥。\\c",
-  "en": "",
+  "en": "[Ai] I'm sorry... for dragging you all over the place, Watts-san.\\c[Watts] Oh, don't be. But, um, you can at least tell me why, can't you?\\c[Ai] ...\\c[Watts] You got upset all of a sudden, and... I mean, you two are engaged, aren't you?\\c[Ai] Sis and Kasumi are seeing each other.\\c[Watts] Whaaat!?\\c[Ai] I trusted her... Sis TOLD me she was rooting for the two of us.\\c[Watts] Gosh, I had no idea. The Professor, and Kasumi-kun...\\c[Ai] I was really, really looking forward to seeing Kasumi again...\\c[Watts] Well, sure. He's your fiance.\\c[Ai] That's not it.\\c[Watts] ...\\c[Ai] Because of Sis's work, I've been all over the world.\\c[Watts] Studying ruins in every corner of the globe. But that's wonderful, isn't it? Seeing the world's heritage at your age...\\c[Ai] At my age, you just want to have fun with everybody else...\\c[Watts] ...\\c[Ai] Every time I made a friend, it was goodbye right away... I was always alone. Ever since I was little. Always.\\c[Ai] What kept me going was that one word, \"fiance\"... Even if I couldn't make friends, I had a partner out there.\\c[Ai] That's what I told myself. I've got a fiance. He's the one I'm going to spend my life with.\\c[Ai] It's okay that I can't make friends, because I have him... I was just a kid, and I kept telling myself that.\\c[Ai] So when I heard he was coming, after ten whole years, I didn't know what to do with myself... My one and only partner was coming.\\c[Ai] I was colder to him than I had to be, I snapped at him... I'm such a child. It's all I can do to protect myself.\\c[Ai] I mean, he'd turned out so wonderful... The boys in my class don't even come close.\\c[Ai] And then Sis goes and...\\c[Ai] I do understand how Sis feels. Her work took its toll, she got divorced before she could even have children... But why HIM, of all people?\\c[Ai] Sis said it to me, too. When I told her I couldn't make any friends, she said, \"But you have a fiance, don't you?\"\\c[Ai] What am I supposed to do...? There won't be any place left for me.\\c[Ai] Maybe I should just tell Sis what Kasumi really is...\\c[Watts] What Kasumi-kun really is...? Ai-chan, you know what he really is?\\c[Ai] He says he's a treasure hunter. I only half believe there even IS such a job, but...\\c[Watts] Gosh, that's hard to believe. Our Kasumi-kun?\\c[Ai] It's true! Even this time, he's going on about looking for the Something-or-other Land, and what to do about some book.\\c[Watts] A book? What book?\\c[Ai] I don't know! He found it, didn't he? I couldn't care less about that.\\c[Watts] ...\\c[Ai] Sis absolutely hates grave robbers. If I told her, I wonder if she'd stop liking Kasumi...\\c[Ai] Oh, I can't stand this! I don't know WHAT to do!\\c[Watts] And your sister... How does Professor Tachibana feel about Kasumi-kun?\\c[Ai] She said she LOVES him!\\c[Watts] And Kasumi-kun?\\c[Ai] Well, he doesn't exactly seem to MIND, does he!?\\c[Watts] I see... So Kasumi-kun and Professor Tachibana are in love with each other.\\c[Ai] Don't... Don't put it that way.\\c[Watts] Sorry. But, gosh... Professor Tachibana, and Kasumi-kun.\\c[Ai] Sis, you idiot... Kasumi, you idiot...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -518,9 +518,9 @@
    1952
   ],
   "jp": "【カスミ】ぶへぇぇぇぇっくしょん！　ちくしょう。\\c【カスミ】なんか、悪寒が走ったが‥‥気のせいか？\\c",
-  "en": "",
+  "en": "[Kasumi] Ah... ah... AAACHOO! Damn it.\\c[Kasumi] I just got this chill down my spine... Or am I imagining things?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -531,9 +531,9 @@
    2052
   ],
   "jp": "【カスミ】もういい加減にしてくれ‥‥疲れてゲームオーバーになっちまう。\\c【ウィル】言っている意味が、よくわかりませんが‥‥。\\c【カスミ】いいんだよ、わからなくて。\\c",
-  "en": "",
+  "en": "[Kasumi] Give me a break already... I'm so beat I'm gonna hit Game Over.\\c[Will] I do not quite understand what you are saying...\\c[Kasumi] That's fine. You don't have to.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -544,9 +544,9 @@
    2160
   ],
   "jp": "【カスミ】つっかれた‥‥。\\c【ウィル】ごめんなさい‥‥私が重いせいですね。\\c【カスミ】いや。テレビの前のプレイヤーのせいだ。\\c",
-  "en": "",
+  "en": "[Kasumi] I'm wiped out...\\c[Will] I am sorry... It is because I am heavy, is it not?\\c[Kasumi] Nah. It's the fault of the player in front of the TV.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -557,9 +557,9 @@
    2264
   ],
   "jp": "【ワッツ】わわっ、かか、カスミ君‥‥。\\c【ワッツ】相変わらずすごいなぁ。いきなりガケのふちに手がかかったと思ったら、カスミ君なんだから‥‥。\\c【ワッツ】やっぱ、ナウなヤングの流行りは、ロッククライミングだよね。\\c【ワッツ】なにズッコケてんの？\\c【ワッツ】そういえば、レイナさん、リヒテルさんにおわびとかいって、今度の研究資金なんかを辞退するとか言っていたよ‥‥。\\c【ワッツ】もったいない、あれだけの才能があるのに‥‥ボクにお金があれば、みんな彼女にあげちゃうのにな。\\c【ワッツ】それでこういうんだ。２人のマイホームは遺跡にしようって。\\c【ワッツ】‥‥そこでズッコケないでくれる？\\c",
-  "en": "",
+  "en": "[Watts] Wa-wah! K-K-Kasumi-kun...\\c[Watts] You're as amazing as ever. A hand suddenly grabs the edge of the cliff, and what do you know, it's you...\\c[Watts] So rock climbing really IS the in thing with all the hep cats these days, huh?\\c[Watts] Why are you falling over?\\c[Watts] Oh, that reminds me. Reina-san says she's going to turn down her research funding, to make amends to Richter-san...\\c[Watts] What a waste, with all that talent... If I had any money, I'd give her every bit of it.\\c[Watts] And then I'd say to her: let's make the ruins our home sweet home, just the two of us.\\c[Watts] ...Um, could you please not fall over at that part?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -570,9 +570,9 @@
    2272
   ],
   "jp": "【ワッツ】リヒテルさんもリヒテルさんだよ‥‥最近とくに行動が妙なんだ。\\c【ワッツ】携帯電話の大きなのに向かって、軍隊調に指示してたり、宝がどうとか言っていたり‥‥。\\c【ワッツ】たまたま部屋をとおりかかったときに、きこえてきたんだ‥‥ビックリしちゃったよ。普段は品のいい紳士って感じなのに。\\c【ワッツ】リヒテルさん、なんとかレイナさんに、資金協力してくれないものかな‥‥。\\c【ワッツ】レイナさん、可哀相だよ‥‥。\\c",
-  "en": "",
+  "en": "[Watts] Richter-san's no better, though... He's been acting awfully strange lately.\\c[Watts] He was barking orders like an army officer into a sort of great big cell phone, and saying something about treasure...\\c[Watts] I just happened to be passing his room, and I heard it... Gosh, was I surprised. He's usually such a refined gentleman.\\c[Watts] I do wish Richter-san would find some way to help Reina-san with her funding...\\c[Watts] Poor Reina-san...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -583,9 +583,9 @@
    2284
   ],
   "jp": "【カスミ】‥‥‥‥。\\c【カスミ】（リヒテルのオッサンが、軍隊調に指示‥‥か。）\\c【カスミ】（しかも、宝だと‥‥。）\\c【カスミ】（でっかい携帯電話‥‥広域帯をカバーする通信機だ。）\\c【カスミ】（プロ仕様のもんだ‥‥なぜリヒテルが。）\\c",
-  "en": "",
+  "en": "[Kasumi] ...\\c[Kasumi] (Old man Richter, barking orders like an army officer...)\\c[Kasumi] (And about treasure, no less...)\\c[Kasumi] (A great big cell phone... That's a wideband radio.)\\c[Kasumi] (It's professional gear... What's Richter doing with one?)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -596,9 +596,9 @@
    2296
   ],
   "jp": "【ウィル】どうしたのですか。\\c【カスミ】いや‥‥何でもねぇ。つまらん心配事さ。さっ、行こう。君を待ってるぜ。\\c",
-  "en": "",
+  "en": "[Will] Is something the matter?\\c[Kasumi] Nah... It's nothing. Just a dumb little worry. Come on, let's go. They're waiting for you.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -609,9 +609,9 @@
    2388
   ],
   "jp": "【カスミ】ふぅ‥‥テレビじゃ一瞬だが、これはこれで結構つかれんだぜ。\\c【カスミ】どれくらい疲れるかは‥‥今度、見せてやるよ。\\c",
-  "en": "",
+  "en": "[Kasumi] Whew... On TV it only takes a second, but let me tell you, this is pretty tiring stuff.\\c[Kasumi] Just how tiring... Well, I'll show you sometime.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -622,9 +622,9 @@
    2552
   ],
   "jp": "【女観光客】あら、坊やじゃない。\\c【女観光客】なんか、飛行場の方があわただしかったわよ。\\c【女観光客】そういえば、煙なんか出てたような‥‥。\\c【女観光客】でもまさか、飛行場で火事なんて起こるわけないわよね。\\c【女観光客】さっ、ガケの写真もとったし‥‥今度はどこへ行こうかしら。\\c",
-  "en": "",
+  "en": "[Woman Tourist] Oh, if it isn't my young man.\\c[Woman Tourist] There was quite a commotion over at the airfield, you know.\\c[Woman Tourist] Come to think of it, I believe I saw smoke, too...\\c[Woman Tourist] But there couldn't possibly be a fire at an airfield, now, could there?\\c[Woman Tourist] Well, I've got my picture of the cliff... Now, where shall I go next?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -635,9 +635,9 @@
    2648
   ],
   "jp": "【女観光客】あらあなた、いまガケをのぼってこなかった？\\c【女観光客】えっ、目の錯覚‥‥そうよね。こんな切り立った絶壁、登ってこれるわけないわ。\\c【女観光客】そういえば、現地の人たちが話してるのきいたの‥‥。\\c【女観光客】何でも、女神が復活なさるとか、何とか‥‥まあそういう伝説ってよくあるじゃない。\\c【女観光客】でも、ここの人たちはそれを固く信じてるらしいのよ‥‥変よね。\\c【女観光客】あ、私が言ったって、あの人たちに言っちゃダメよ。\\c",
-  "en": "",
+  "en": "[Woman Tourist] Oh, my! Did you just climb up that cliff?\\c[Woman Tourist] What, my eyes were playing tricks on me...? Yes, of course. Nobody could climb up a sheer cliff like this.\\c[Woman Tourist] Speaking of which, I overheard some of the locals talking...\\c[Woman Tourist] They say a goddess is going to come back to life, or something like that... Well, you do hear legends of that sort all the time.\\c[Woman Tourist] But the people here seem to believe it with all their hearts... Isn't that odd?\\c[Woman Tourist] Oh, and don't you go telling them I said so.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -648,9 +648,9 @@
    2768
   ],
   "jp": "【カスミ】失礼‥‥\\sああっ。\\c【男】うーん、やはり教会の位置が、重要なんだろうか‥‥。\\c【男】墓地のヘブライ文字といい、まだ不可解なファクターがあるな‥‥あっ。\\c【男】し、真道カスミ、いつからそこに！？\\c",
-  "en": "",
+  "en": "[Kasumi] Excuse me...\\s Hey!\\c[Man] Hmm, so the location of the church must be the key after all...\\c[Man] What with the Hebrew writing in the graveyard, there are still some factors I can't explain... Ah!\\c[Man] K-Kasumi Shindo! How long have you been standing there!?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -661,9 +661,9 @@
    2776
   ],
   "jp": "【カスミ】お、おい！\\c【カスミ】なんで、オレの名前を知ってる？\\c",
-  "en": "",
+  "en": "[Kasumi] H-hey!\\c[Kasumi] How do you know my name?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -674,9 +674,9 @@
    2800
   ],
   "jp": "【カスミ】‥‥あれ、あいつ何か落としていったぞ。\\c",
-  "en": "",
+  "en": "[Kasumi] ...Huh? Looks like that guy dropped something.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -687,9 +687,9 @@
    2812
   ],
   "jp": "【カスミ】こ、こいつは１億円だっ！\\c【カスミ】‥‥わかってるよ、１億円のマシンってことだ。\\c【カスミ】何であの野郎が‥‥まさかっ。\\c【カスミ】まさか、あの野郎が、オレの７つ道具を‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Th-this is 100 million yen!\\c[Kasumi] ...Yeah, yeah, I know. It's a machine WORTH 100 million yen.\\c[Kasumi] What's that creep doing with it...? No way.\\c[Kasumi] Don't tell me that creep's the one who took my seven tools of the trade...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -708,9 +708,9 @@
    2858
   ],
   "jp": "【カスミ】どうもあいつはうさんくさい。\\c【カスミ】オレの名前を知ってることといい‥‥。\\c【カスミ】あいつは、遺跡の方へ小走りに消えていったぜ‥‥よしっ。\\c",
-  "en": "",
+  "en": "[Kasumi] There's something real fishy about that guy.\\c[Kasumi] He knows my name, for starters...\\c[Kasumi] He trotted off toward the ruins... All right.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -721,9 +721,9 @@
    2954
   ],
   "jp": "【カスミ】切り立ったガケだ。ま、降りられないわけじゃねぇが‥‥。\\c【カスミ】うーん、もしかしてあの米粒みてぇのが、教会か？\\c【カスミ】一度、行ってみたいもんだが‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] That's one sheer cliff. I mean, it ain't like I couldn't climb down it...\\c[Kasumi] Hmm, that thing the size of a grain of rice... Is that the church?\\c[Kasumi] I'd like to pay it a visit sometime, but...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -734,9 +734,9 @@
    3070
   ],
   "jp": "【カスミ】絶景って言葉がにあうな‥‥この風景は。\\c【カスミ】この地のどこかに、アレがあるってわけか‥‥。\\c【カスミ】さて、ここで問題だ‥‥モーゼってオッサンのこと、聞いたことくらいはあるよな。\\c【カスミ】旧約聖書に登場するオッサンのことだぜ。\\c【カスミ】神と聖なる山で契約したモーゼは、民たちを\\b1さだめの地\\b0カナンへ導いたって話の、あれさ。\\c【カスミ】モーゼが神からたくされた十戒‥‥こいつには色々な学説があるんだが、要は神との約束事のことだ。\\c【カスミ】契約と言ってもいい‥‥なにを約束したのか、もはやわからねぇがな。\\c【カスミ】だがオレにとって意味があるのは、モーゼでもなければ聖書の歴史的解釈でもねぇ。\\c【カスミ】モーゼが残した十一戒目、そこに記されている\\b1さだめの地\\b0、そしてそこが、金銀ザクザクの場所かもしれねぇってことだ。\\c【カスミ】これが判明すれば、歴史的な発見になるだろうぜ。\\c【カスミ】十一戒目があるというだけで、どれだけの金銭的価値があるかはかりしれねぇ。\\c【カスミ】しかも金銀ザクザクかもしれねぇ場所なんか見つかった日にゃ‥‥。\\c【カスミ】‥‥おっと、これはレイナさんあたりには、特に内緒だぜ。\\c【カスミ】オレがトレジャーハンター（宝探し屋）ってことはな‥‥。\\c【声】なにブツブツ、独り言をいってるのよ。\\c",
-  "en": "",
+  "en": "[Kasumi] \"Breathtaking\" is the word for it... this view.\\c[Kasumi] And somewhere out in all this, there's \"it\"...\\c[Kasumi] Now then, pop quiz... You've at least heard of an old guy named Moses, right?\\c[Kasumi] I'm talking about the old guy in the Old Testament.\\c[Kasumi] Moses made a covenant with God on a holy mountain, then led his people to Canaan, the \\b1Promised Land\\b0. That story.\\c[Kasumi] The Ten Commandments that God gave to Moses... The scholars have all kinds of theories, but basically, they're promises made to God.\\c[Kasumi] You could call it a covenant... What exactly they promised, nobody knows anymore.\\c[Kasumi] But what matters to me ain't Moses, and it ain't the historical interpretation of the Bible.\\c[Kasumi] It's the 11th Commandment Moses left behind, and the \\b1Promised Land\\b0 written in it. A place that might just have heaps of gold and silver.\\c[Kasumi] If somebody cracks this one, it'll be a discovery for the history books.\\c[Kasumi] Just the fact that there IS an 11th Commandment would be worth more money than you can imagine.\\c[Kasumi] And if I ever found a place that might have heaps of gold and silver on top of that...\\c[Kasumi] ...Whoops. Keep this one quiet, especially around Reina-san.\\c[Kasumi] The fact that I'm a treasure hunter, I mean. You know, a guy who digs up loot for a living...\\c[Voice] What are you standing there mumbling to yourself about?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -747,9 +747,9 @@
    3086
   ],
   "jp": "【カスミ】おわっ、おまえ、いつからそこにいた。\\c【アイ】さっきから。\\c【カスミ】じゃあ、オレの独り言を‥‥。\\c【アイ】うん。\\c【カスミ】（マズい‥‥。）\\c【アイ】金銀ザクザクとか、トレジャーハンターとかって、何のこと？\\c【カスミ】と、トレジャーハンターというのはだな。そう、レジャーを楽しむことを言うんだ。\\c【アイ】そんな言葉、あったかしら。\\c【カスミ】ハンムラビ語だ。\\c【アイ】じゃあ、金銀ザクザクって？\\c【カスミ】うっ‥‥うーむ、金銀がザクザクって目の前に現れたら、いいなって。\\c【アイ】なによそれ。\\c【カスミ】まあ、そんなことよりもだ。何の用だ。\\c【アイ】お姉ちゃんに、あれから怒られちゃったじゃないのよ。\\c【カスミ】なんだ、そそうでもしたのか？\\c【アイ】そそうって何よっ。カスミをおいてきぼりにしたこと。\\c【カスミ】ああ、オレはむしろ助かった‥‥あわわわ、じゃなくて、うん、残念だったな。アイと一緒に遺跡めぐりができると期待してたのに。\\c【アイ】‥‥‥‥。\\c【カスミ】なんだよ、下向いちゃって。\\c",
-  "en": "",
+  "en": "[Kasumi] Whoa! H-how long have you been there?\\c[Ai] A while now.\\c[Kasumi] So you heard me talking to myself...\\c[Ai] Yep.\\c[Kasumi] (Not good...)\\c[Ai] What was all that about heaps of gold and silver, and a treasure hunter?\\c[Kasumi] T-treasure hunter? No, no. LEISURE hunter. It means, uh... a guy who's out to enjoy his leisure.\\c[Ai] Is that even a word?\\c[Kasumi] It's Hammurabic.\\c[Ai] Then what about the heaps of gold and silver?\\c[Kasumi] Urk... W-well, I was just thinking how nice it'd be if heaps of gold and silver popped up right in front of me.\\c[Ai] What's THAT supposed to mean?\\c[Kasumi] Well, never mind that. What do you want?\\c[Ai] I got yelled at by Sis after that, thanks to you.\\c[Kasumi] What'd you do, have a little accident?\\c[Ai] What do you MEAN, accident!? For going off and leaving you behind!\\c[Kasumi] Oh, that. Actually, you did me a fav-- I mean, uh, yeah, what a shame. And there I was, looking forward to touring the ruins with you, Ai.\\c[Ai] ...\\c[Kasumi] What's the matter? Why are you looking at the ground?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -760,9 +760,9 @@
    3098
   ],
   "jp": "【アイ】ううん、別に。\\c【カスミ】オレはレジャーで来てるんだ。宝なんて関係ないぞ。\\c【アイ】何よ、宝って。\\c【カスミ】うむ、なんだろうな。\\c【アイ】ずいぶん変わったね、カスミ。\\c【カスミ】（おまえほどじゃねぇぞ‥‥。）\\c【アイ】なに？\\c【カスミ】いやいや。アイもずいぶん可愛らしくの反対で変わっちゃってさ、ずいぶんと面食らったぜ。\\c【アイ】可愛らしくの‥‥反対で、変わった？\\c【カスミ】つまり、結構いいってことだ。あまり深く考えるな。\\c【アイ】カスミが以前うちにいたのって、１０年前だもん。もう私のことなんて、忘れてたんでしょ。\\c【カスミ】そんなことはないぞ。歳は１８、性別女、身長１５５センチ、スリーサイズは上から８６、５９、８４だったな。\\c【アイ】なんでスリーサイズまで知ってるのよっ。\\c【カスミ】そりゃおまえ、事前調査で‥‥じゃなくて、やっぱり幼なじみで許嫁だからな、わかっちまうのさ。\\c【アイ】こんなときだけ、許嫁かぜ吹かさないでよねっ。１０年も姿を見せなかったくせに。\\c【カスミ】なんだ、そんなことでスネてたのか。じゃあ１０年分のキスでもしてやろうか。\\c",
-  "en": "",
+  "en": "[Ai] Oh, nothing.\\c[Kasumi] I'm here for leisure. It's got nothing to do with any treasure.\\c[Ai] What treasure?\\c[Kasumi] Hmm. Good question.\\c[Ai] You've really changed, Kasumi.\\c[Kasumi] (Not as much as you have...)\\c[Ai] What?\\c[Kasumi] No, no. You've changed a lot too, Ai, in the opposite of a cute way. It really threw me.\\c[Ai] In the opposite... of a CUTE way?\\c[Kasumi] I'm saying you turned out pretty nice. Don't think about it too hard.\\c[Ai] The last time you stayed with us was ten years ago. I bet you'd forgotten all about me.\\c[Kasumi] No such thing. Age eighteen, sex female, height five foot one, and your measurements, from the top, are thirty-four, twenty-three, thirty-three.\\c[Ai] How do you know my MEASUREMENTS!?\\c[Kasumi] Well, obviously, my advance research... I mean, we're childhood friends, and engaged to boot. A guy just knows.\\c[Ai] Don't go playing the fiance card only when it suits you! You didn't show your face for ten years!\\c[Kasumi] Oh, so that's what you're sulking about. Want me to give you ten years' worth of kisses, then?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -773,9 +773,9 @@
    3126
   ],
   "jp": "【アイ】どうせ、いろんな女の子に、同じこと言ってるんでしょ！　ええそうよ、そうに違いないわ。\\c【カスミ】おまえなぁ、しっとするならもうちょっと可愛く‥‥な、なんだよ、そのにぎったコブシはっ。\\c【アイ】フン、１０年前とは大違いねっ。軽薄そうに成長してっ。\\c",
-  "en": "",
+  "en": "[Ai] I bet you say that to ALL the girls! Oh, yes. I'm absolutely sure you do.\\c[Kasumi] Look, if you're gonna be jealous, at least be a little cuter about... H-hey, what's with that fist you're making?\\c[Ai] Hmph! You're nothing like you were ten years ago! You grew up into such a... such a PLAYBOY!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -786,9 +786,9 @@
    3134
   ],
   "jp": "【カスミ】おっとっと、ちょっと待てよ。\\c",
-  "en": "",
+  "en": "[Kasumi] Whoa there, hold on a second.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -799,9 +799,9 @@
    3146
   ],
   "jp": "【アイ】痛いわね、はなしてよ。\\c【カスミ】なあ、どうだい？\\c【アイ】だ、ダメよ‥‥まだ、許嫁なんですからね。\\c【カスミ】何を言っとる。おまえから見て、今回の遺跡発掘はどうかってことだ。\\c【アイ】はあ？\\c【カスミ】つまりだ、何かお宝みたいなにおいはするかってことだ。\\c【アイ】フン、男の子って、女の子と車とお金もうけの話題しかないのかしら。\\c【カスミ】まあ、おまえの学校にいるような男どもなら、そんなとこだろう。\\c【アイ】何よ、まるでカスミが違うみたいじゃない。\\c【カスミ】違わないぞ。オレはふつうの高校生だしな。お宝なんて関係ない。\\c【アイ】じゃ、教えない。\\c【カスミ】なに、じゃあ宝があるのか！？\\c【アイ】何でそんなに気にするのよ。遺跡発掘なんて関係ないじゃない。\\c【カスミ】いや、実はな‥‥照れくさくて言いにくいが、レイナさんのことだ。\\c【アイ】え、お姉ちゃん‥‥？\\c【カスミ】ああ。オレはな、レイナさんに一花咲かせてやりたいんだ。だから、レイナさんのためになることをやりたいんだ。（うそ。）\\c",
-  "en": "",
+  "en": "[Ai] Ow! Let go of me!\\c[Kasumi] So, how about it?\\c[Ai] N-no, we can't... I mean, we're still only engaged.\\c[Kasumi] What are you talking about? I'm asking how this dig looks to you.\\c[Ai] Huh?\\c[Kasumi] I mean, do you catch a whiff of anything like treasure?\\c[Ai] Hmph. Don't boys ever talk about anything but girls, cars, and making money?\\c[Kasumi] Well, if we're talking about the guys at your school, that sounds about right.\\c[Ai] Oh, and I suppose YOU'RE different, Kasumi?\\c[Kasumi] Nope, no different. I'm an ordinary high school student. I've got nothing to do with treasure.\\c[Ai] Then I'm not telling.\\c[Kasumi] What? So there IS treasure!?\\c[Ai] Why do you care so much? The dig's got nothing to do with you.\\c[Kasumi] Well, the truth is... It's kind of embarrassing to say, but it's about Reina-san.\\c[Ai] Huh? About Sis...?\\c[Kasumi] Yeah. I want to see Reina-san get her moment in the sun. So I want to do something that'll help her. (Lie.)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -812,9 +812,9 @@
    3158
   ],
   "jp": "【アイ】そ、そうだったの‥‥私、てっきり‥‥。\\c【カスミ】てっきり？\\c【アイ】ものめずらしさだけで、冷やかしに来たんだとばかり思ってた‥‥。\\c【カスミ】冷やかしなんて、そんなことあるわけないだろう。（宝が目当てだぞ。）\\c【アイ】だって、１０年も連絡なかったし‥‥突然来るし‥‥なんでこんなへんぴな場所にって‥‥。\\c【カスミ】（金のために決まってんだろ。）\\c【アイ】え？\\c【カスミ】オホン。レイナさんやアイは、オレにとっちゃ家族みたいなもんさ。\\c【アイ】か、カスミ‥‥。\\c【カスミ】で、お宝の情報だが。\\c【アイ】‥‥なによ、その輝いた目はっ。\\c【カスミ】まあ、レイナさんのためだったら、エンヤコラっと。\\c【アイ】‥‥紀元前のものですって。\\c【カスミ】それから？\\c【アイ】壁画が学術的に価値あるって。\\c【カスミ】何だよ、もっと金銭的価値のあるもんは‥‥じゃなくてもっとこう、学術的価値でもいいから、ないのかい？\\c【アイ】そういえば、ワッツさんが少しもらしていたけど。\\c【カスミ】うん。\\c【アイ】リヒテルさんが‥‥。\\c【カスミ】スポンサーだったな。節税とも思えない投資を、この発掘にしてるって話だ。んで、そのオッサンが？\\c【アイ】ここに、何か宝があるような話をしていたらしいの。\\c【カスミ】ほう。\\c【アイ】だから、現地人のヘルパーさんもふくめて、みんなチャンスをねらってるって。\\c【カスミ】金に目を輝かせてるってわけか。いいねぇ、正直で。\\c【アイ】いい？\\c【カスミ】いや、良くないってのがいいねぇ。わけわかんねぇな、こりゃ。\\c【アイ】はい、宝の話、終わり。\\c【カスミ】何だよ、もうちょっとこう、手がかりになるようなことが‥‥。\\c【声】聞きたいかね？\\c",
-  "en": "",
+  "en": "[Ai] O-oh, so that's why... And here I was sure...\\c[Kasumi] Sure of what?\\c[Ai] I was sure you only came to gawk at us, because it was something new...\\c[Kasumi] Gawk at you? I'd never do a thing like that. (I'm here for the treasure.)\\c[Ai] I mean, not a word from you in ten years... and then you suddenly show up... all the way out here in the middle of nowhere...\\c[Kasumi] (For the money, what else?)\\c[Ai] What?\\c[Kasumi] Ahem. You and Reina-san are like family to me, Ai.\\c[Ai] K-Kasumi...\\c[Kasumi] So, about that treasure info.\\c[Ai] ...WHAT is that sparkle in your eyes?\\c[Kasumi] Hey, for Reina-san, I'd do any job. Heave-ho, and off I go.\\c[Ai] ...They say it's from before Christ.\\c[Kasumi] And?\\c[Ai] They say the mural has academic value.\\c[Kasumi] Come on, isn't there anything with more cash val-- I mean, uh, more... Academic value's fine too, but isn't there anything else?\\c[Ai] Now that you mention it, Watts-san did let something slip.\\c[Kasumi] Uh-huh.\\c[Ai] Richter-san was...\\c[Kasumi] The sponsor, right? I hear he's sunk way too much into this dig for it to be a tax dodge. So, what about the old guy?\\c[Ai] It sounds like he was saying there's some kind of treasure here.\\c[Kasumi] Oh, really?\\c[Ai] So now everybody's watching for their chance, even the local helpers.\\c[Kasumi] They've all got money sparkling in their eyes, huh? I like that. Nice and honest.\\c[Ai] You LIKE it?\\c[Kasumi] No, I mean, I like how unlikable it is. Now even I don't know what I'm saying.\\c[Ai] Okay, that's all about the treasure. The end.\\c[Kasumi] Aw, come on, can't you give me a little something more? Like a clue...\\c[Voice] Would you care to hear about it?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -825,9 +825,9 @@
    3178
   ],
   "jp": "【カスミ】おわーっ、なんだこのイカれたジジいは！？\\c【男】いかにも、私が財団総帥、アリリール・フォン・リヒテルだが。\\c【カスミ】やっぱ品があるオジサマは違いますねぇ。\\c【リヒテル】君の言っていることは、矛盾が多いようだが。\\c【カスミ】で、聞きたいんですが‥‥お宝って？\\c【アイ】やめなさいよ、カスミ。\\c【カスミ】オレは気になることはとことん追求するんだ。\\c【リヒテル】宝というのは、文学的形容のことだ。我々財団にとって、文化遺産は何にもまさる宝と言えよう。\\c【カスミ】文学的形容、ね。\\c【リヒテル】君はタチバナ博士のまねいた客だ。だがそれは、敷地内を自由に行動できることと同じではない。\\c【カスミ】わかってますよ。観光客らしく、分相応に見させてもらいます。\\c【リヒテル】うむ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Yaaah! Who's this crazy old coot!?\\c[Man] I am, as it happens, the head of the foundation. Aliril von Richter.\\c[Kasumi] I must say, a gentleman of refinement is truly in a class of his own, sir.\\c[Richter] You seem to contradict yourself a good deal.\\c[Kasumi] So, there's something I'd like to ask... What's this about treasure?\\c[Ai] Stop it, Kasumi.\\c[Kasumi] When something bugs me, I chase it all the way down.\\c[Richter] \"Treasure\" is a literary figure of speech. To our foundation, there is no treasure greater than our cultural heritage, I should think.\\c[Kasumi] A literary figure of speech, huh.\\c[Richter] You are a guest of Professor Tachibana. That, however, is not the same as being free to do as you please on the premises.\\c[Kasumi] I understand. I'll look around and keep to my place, like a good tourist.\\c[Richter] Very good...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -838,9 +838,9 @@
    3202
   ],
   "jp": "【アイ】ダメじゃない。お姉ちゃんのスポンサーなんだから。\\c【カスミ】何か、かくしてるな。\\c【アイ】何かって、なに？\\c【カスミ】それがわからんから、何かって代名詞を使ってるんだ。\\c【アイ】なんでリヒテルさんが、かくす必要なんてあるのよ。\\c【カスミ】それもわからない。だが、かくしてる。\\c【アイ】とにかく、戻りましょう。お姉ちゃん、居住エリアで待ってるわ。\\c",
-  "en": "",
+  "en": "[Ai] You can't DO that. He's Sis's sponsor.\\c[Kasumi] He's hiding something.\\c[Ai] Something? Like what?\\c[Kasumi] I don't know what. That's why I'm using the pronoun \"something\".\\c[Ai] Why would Richter-san need to hide anything?\\c[Kasumi] I don't know that either. But he's hiding something.\\c[Ai] Anyway, let's go back. Sis is waiting for us in the residential area.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -851,9 +851,9 @@
    3302
   ],
   "jp": "【カスミ】へぇ、すげぇ見晴らしだな‥‥。\\c【カスミ】下まで４０～５０メートルはくだらないって感じだ‥‥。\\c【カスミ】それにあの左手の山‥‥でかいな。\\c【カスミ】登山家がいたら、いてもたってもいられなくなるんだろう‥‥。\\c【カスミ】ここを降りるには、ロープかワイヤーがいるな。\\c【カスミ】ま、今は降りる必要などないわけだが‥‥とりあえず道なりに行くなら、左かな。\\c",
-  "en": "",
+  "en": "[Kasumi] Wow, that's some view...\\c[Kasumi] It's gotta be forty or fifty meters to the bottom, easy...\\c[Kasumi] And that mountain on the left... It's huge.\\c[Kasumi] Bring a mountain climber here and he wouldn't be able to stand still...\\c[Kasumi] To get down there, I'd need a rope or a wire.\\c[Kasumi] Not that I need to go down right now... If I just want to follow the path, I guess it's left.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

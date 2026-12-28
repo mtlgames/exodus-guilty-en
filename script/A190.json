@@ -429,9 +429,9 @@
    2906
   ],
   "jp": "【アクア】なにを、ウロウロしておるのじゃ。\\c【アクア】はよ、ちこうよれ。\\c",
-  "en": "",
+  "en": "[Aqua] What are you dawdling about for?\\c[Aqua] Come closer, and be quick about it.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
    2944
   ],
   "jp": "【アクア】よく来たな、アーレス。待ちわびたぞ。\\c【アクア】手にやけどをおいながらも、炎をここまで持ってくるとはな。\\c【アクア】あっぱれ、見上げた根性じゃ。\\c【アーレス】（まちがいない、アクアだ‥‥。）\\c【アーレス】（だが、これっていったい‥‥。）\\c",
-  "en": "",
+  "en": "[Aqua] Welcome, Ales. I've been waiting and waiting for you.\\c[Aqua] To think you'd carry fire all the way here, even with your hands burned.\\c[Aqua] Bravo, my boy. That's the kind of grit I like to see.\\c[Ales] (No doubt about it. That's Aqua...)\\c[Ales] (But what in the world is going on...?)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

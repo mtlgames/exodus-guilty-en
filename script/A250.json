@@ -434,9 +434,9 @@
    3032
   ],
   "jp": "【アーレス】まっ暗やみだ‥‥これでは、先に進めない。\\c",
-  "en": "",
+  "en": "[Ales] It's pitch dark... I can't go any farther like this.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -447,9 +447,9 @@
    3074
   ],
   "jp": "【アーレス】まっ暗やみだ‥‥。\\c【アーレス】これでは、先に進むことはできない‥‥。\\c【アーレス】何か、明かりがあればいいのだが。\\c",
-  "en": "",
+  "en": "[Ales] It's pitch dark...\\c[Ales] I can't go any farther like this...\\c[Ales] If only I had some kind of light.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

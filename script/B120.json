@@ -252,9 +252,9 @@
    1200
   ],
   "jp": "【カスミ】なんだ、ありゃ‥‥。\\c【レイナ】お、女の子だわ‥‥。\\c【カスミ】ああ‥‥どうもそうらしい。だが女の子以前に、考えなくちゃなんないことがある。\\c【レイナ】な、何で‥‥浮いてるの？\\c【カスミ】だな。\\c",
-  "en": "",
+  "en": "[Kasumi] What the heck is that...?\\c[Reina] I-it's a girl...\\c[Kasumi] Yeah... Sure looks that way. But never mind the girl part. There's something else we gotta think about first.\\c[Reina] Wh-why is she... floating?\\c[Kasumi] Yep. That.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,9 +265,9 @@
    1214
   ],
   "jp": "【レイナ】壁画の後ろに、こんな玄室があって‥‥しかも女の子がいるなんて。すごい、大発見ヨ！\\c【カスミ】ああ‥‥。\\c【カスミ】（こいつは、もうお宝とかいうレベルじゃねぇぞ。）\\c【カスミ】（遺跡の壁画が開き、中には女の子、か。）\\c【カスミ】（いったい、何の関連性が‥‥。）\\c【カスミ】（待てよ。確か、あのとき婆さん‥‥。）\\c",
-  "en": "",
+  "en": "[Reina] A burial chamber like this, behind the mural... And with a girl inside! Incroyable! It's a huge discovery!\\c[Kasumi] Yeah...\\c[Kasumi] (This is way past the level of treasure.)\\c[Kasumi] (The mural in the ruins opens, and there's a girl inside, huh.)\\c[Kasumi] (How the heck are they connected...?)\\c[Kasumi] (Wait a sec. That time, didn't the old woman say...)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -278,9 +278,9 @@
    1230
   ],
   "jp": "\\b1【老婆】女神がよみがえるのさ‥‥伝説の女神がね。\\b0\\c",
-  "en": "",
+  "en": "\\b1[Old Woman] The goddess shall come back to life... The goddess of legend.\\b0\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -291,9 +291,9 @@
    1250
   ],
   "jp": "【カスミ】（まさか、な‥‥。）\\c【カスミ】（伝説の女神ってわけ‥‥。）\\c",
-  "en": "",
+  "en": "[Kasumi] (It couldn't be...)\\c[Kasumi] (So she's the goddess of legend...?)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -304,9 +304,9 @@
    1264
   ],
   "jp": "【カスミ】（きれいな女の子だな‥‥。）\\c【カスミ】（いったい、誰なんだ‥‥。）\\c【カスミ】イテテテ！　レイナさん、尻をつねらないでくれっ。\\c【レイナ】だって、ずーっと女の子のほう、見てるんですもノ。\\c【カスミ】観察してただけだ。\\c【レイナ】鼻の下、ちょっとのびてる。\\c【カスミ】あのなぁ‥‥あっ。\\c",
-  "en": "",
+  "en": "[Kasumi] (She's a pretty girl...)\\c[Kasumi] (Who on earth is she...?)\\c[Kasumi] Ow-ow-ow! Reina-san, quit pinching my butt!\\c[Reina] Well, you just keep staring and staring at that girl!\\c[Kasumi] I was only observing her.\\c[Reina] You've got a goofy look on your face.\\c[Kasumi] Now look... Ah.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,9 +317,9 @@
    1278
   ],
   "jp": "【レイナ】目をあけたワ‥‥生きてる！\\c【少女】《私は、\\b1神の唄のウィル\\b0‥‥。》\\c【カスミ】（こいつは、古代ヘブライ語だ‥‥。）\\c【レイナ】しゃ、しゃべったわ！？　ユーオーケイ？\\c【カスミ】英語じゃ通じねぇよ。\\c【レイナ】えっ？\\c【ウィル】《ここは、神の国ですか？　それとも、\\b1さだめの地\\b0？》\\c【カスミ】（さだめの、地‥‥！？）\\c【ウィル】《私は、どこにいるのでしょうか‥‥答えていただけますか。》\\c【カスミ】《オレはカスミだ。ここはシームゥート地方の遺跡の中‥‥君は？》\\c【ウィル】《私は、\\b1神の唄のウィル\\b0‥‥。》\\c【カスミ】ウィル‥‥。\\c【レイナ】か、カスミ君、はなせるの？\\c【カスミ】いや、ぜんっぜん適当。ボデーランゲージさ。\\c【カスミ】（このウィルって女の子は、もしかしたら‥‥。）\\c【カスミ】（いやそんなバカな‥‥非常識すぎるぜ。）\\c【カスミ】（非常識、か‥‥。）\\c【カスミ】（ありえないで片づけるヤツは、ハンバーガーしか食えないハンターだぜ。）\\c【カスミ】（だが、もしも、本当に、そうだとしたら‥‥。）\\c",
-  "en": "",
+  "en": "[Reina] She opened her eyes... She's alive!\\c[Girl] <I am \\b1Will, the Song of God\\b0...>\\c[Kasumi] (That's ancient Hebrew...)\\c[Reina] Sh-she talked!? Are you O.K.?\\c[Kasumi] English isn't gonna work on her.\\c[Reina] Huh?\\c[Will] <Is this the kingdom of God? Or is it the \\b1Promised Land\\b0?>\\c[Kasumi] (The Promised... Land...!?)\\c[Will] <Where am I...? Will you please answer me?>\\c[Kasumi] <I'm Kasumi. You're inside some ruins, in the Seamoot region... Who are you?>\\c[Will] <I am \\b1Will, the Song of God\\b0...>\\c[Kasumi] Will...\\c[Reina] K-Kasumi-kun, can you talk to her?\\c[Kasumi] Nah, I'm totally winging it. It's called body language.\\c[Kasumi] (This girl, Will... Could she be...)\\c[Kasumi] (No, that's crazy... It goes against all common sense.)\\c[Kasumi] (Common sense, huh...)\\c[Kasumi] (A hunter who writes things off as impossible is a hunter who can only afford to eat hamburgers.)\\c[Kasumi] (But if, just if, it really is true...)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,9 +330,9 @@
    1290
   ],
   "jp": "【声】タチバナ博士ーーっ！\\c【声】いたら返事してくださーーーいっ！\\c【レイナ】あ‥‥あの声。\\c【カスミ】ああ、どうやらさっきの地震が、よかったらしい。崩れた岩をのけてくれたらしいや。\\c【アイの声】かーすーみーー！　いたら返事してっ！！\\c【カスミ】この軽い声は‥‥あいつ、か。\\c【レイナ】アイだわ！\\c",
-  "en": "",
+  "en": "[Voice] Professor Tachibanaaa!\\c[Voice] If you're there, please answeeer!\\c[Reina] Oh... That voice.\\c[Kasumi] Yeah, looks like that earthquake did us a favor. They must've cleared the fallen rocks away.\\c[Ai's Voice] Kaaa-suuu-miii! If you're there, answer me!!\\c[Kasumi] That featherbrained voice... It's her, huh?\\c[Reina] It's Ai!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,9 +343,9 @@
    1314
   ],
   "jp": "【アイ】お姉ちゃん、よく無事で‥‥。\\c【ワッツ】カスミ君、もうダメかと思ったよ‥‥。\\c【リヒテル】戦利品は‥‥ふむ、なるほど。\\c【レイナ】信じられない‥‥。\\c【カスミ】んーーっ、よく寝たって感じだな。\\c【レイナ】私たち、助かったの？\\c【カスミ】レイナさんがそこですっ転んで、頭を打たない限り、な。\\c【レイナ】カスミ君‥‥カスミ君！\\c",
-  "en": "",
+  "en": "[Ai] Sis, you're safe, thank goodness...\\c[Watts] Kasumi-kun, I thought you were done for...\\c[Richter] And the spoils are... Hm, I see.\\c[Reina] I can't believe it...\\c[Kasumi] Mmmm! Man, I slept great.\\c[Reina] Are we... saved?\\c[Kasumi] As long as you don't trip right there and crack your head, Reina-san.\\c[Reina] Kasumi-kun... Kasumi-kun!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -356,9 +356,9 @@
    1336
   ],
   "jp": "【カスミ】ちょっ、レイナさん‥‥人目もあるしさ。\\c【レイナ】助かったのヨーー！　あぁ、もうチューしちゃう！\\c【カスミ】ちょっ、ばっ‥‥やめっ‥‥んんっ！\\c",
-  "en": "",
+  "en": "[Kasumi] Hey, Reina-san... People are watching.\\c[Reina] We're saaaved! Ohh, I'm going to give you a great big kiss!\\c[Kasumi] Hey, wai... Stop... Mmph!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -369,9 +369,9 @@
    1350
   ],
   "jp": "【レイナ】カスミ君‥‥あなたのおかげよっ。ありがとう！\\c【カスミ】れ、レイナさん、おおお落ちついてくれ。\\c【アイ】お姉ちゃん‥‥。\\c【レイナ】カスミ君、あなたのおかげだワ！\\c【アイ】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Reina] Kasumi-kun... It's all because of you! Thank you!\\c[Kasumi] R-Reina-san, c-c-calm down.\\c[Ai] Sis...\\c[Reina] Kasumi-kun, it's all because of you!\\c[Ai] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -382,9 +382,9 @@
    1394
   ],
   "jp": "【ホリニー】ええ‥‥そうです。彼は助かりました。ついでにレイナも。\\c【ホリニー】もちろんです。私の正体はいまだ‥‥ええ。ただ、墓守の老人が。\\c【ホリニー】はい‥‥ミズ・マイカ。\\c",
-  "en": "",
+  "en": "[Horini] Yes... That's right. He was rescued. And Reina along with him.\\c[Horini] Of course. My identity is still... Yes. Only, the old grave keeper...\\c[Horini] Yes... Ms. Maika.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -395,9 +395,9 @@
    1408
   ],
   "jp": "【マイカ】そう‥‥ブナンが死んだの。残念ね。彼には昔、少しだけお世話になったわ。\\c【ホリニー】はい。遺族は、マゴが１人いるくらいですね。平凡な女性です。\\c【マイカ】その人には、そうね、１千万円くらい匿名で振り込んであげて。\\c【ホリニー】はい。\\c【マイカ】ブナン殺しの話を聞かせてちょうだい。\\c【ホリニー】ベルマーが殺した、とこちらでは判断されました。\\c【マイカ】それはこちらとしても、ありがたくってよ。その推理が、たとえ間違っていてもね。\\c【ホリニー】そのとおりです。ずいぶんと動きやすくなりました。\\c【マイカ】犯人のめぼしは？\\c【ホリニー】しっぽをつかませませんね。本当にいるんですか？　\\b1ファントム\\b0とかいうトレジャーハンターが‥‥。\\c【マイカ】いるわ必ず。そちらへ行っているはずよ。\\c【ホリニー】ダイアモンドのトレジャーハンター\\b1ファントム\\b0、ですか。\\c【マイカ】誰も、その素顔や姿形を見たことがない、幻のハンター。\\c【ホリニー】でも、存在する。\\c【マイカ】ええ、必ず。見えないけど。\\c【ホリニー】まさにファントム（幽霊）ですね‥‥ただあまりいいうわさは聞きませんが。\\c【マイカ】ファントムの？\\c【ホリニー】はい。目的のためなら手段を選ばない。\\c【マイカ】それは私もそうよ。手段を選んでるハンターは、盗掘されたあとに到着するの。\\c【ホリニー】さすがですね、ミズ・マイカ。\\c【マイカ】あの子が、遺跡内で見つけたという女性は？\\c【ホリニー】まだ目覚めていません。居住エリアに保護されています。\\c【マイカ】リヒテルね‥‥めざといお爺ちゃんだから、気を付けなさい。\\c【ホリニー】もちろん。\\c【マイカ】今のところ伝説どおりということね。現地のコミューンに気をつけなさい。彼らはこの事実を見逃しはしなくってよ。\\c【ホリニー】現地のコミューンですか‥‥するとやはり、プレイン・ヴィレッジの？\\c【マイカ】きっと動くわ。用心なさい。\\c【ホリニー】わかりました‥‥。\\c【マイカ】ホリニー。\\c【ホリニー】はい。\\c【マイカ】カスミはあなたのことを？\\c【ホリニー】まだ気づいていません。\\c【マイカ】いいわ。あの子はこういうことには、妙にするどくってよ。ぜったいに気取られてはダメ。\\c【ホリニー】こころえてます。ダイアモンドの実力を息子に見せる、というところですか。\\c【マイカ】おしゃべりな男は好かれなくってよ‥‥。\\c",
-  "en": "",
+  "en": "[Maika] I see... So Bunan is dead. What a pity. He was of some small help to me, long ago.\\c[Horini] Yes. As for family, he leaves only a grandchild. An ordinary woman.\\c[Maika] Let me see. Wire her 10 million yen or so. Anonymously.\\c[Horini] Very well.\\c[Maika] Now tell me about Bunan's murder.\\c[Horini] The conclusion here is that Bellmer killed him.\\c[Maika] That suits us nicely, dear. Even if the deduction happens to be wrong.\\c[Horini] Quite so. It's become a good deal easier to move about.\\c[Maika] Any idea who the killer is?\\c[Horini] Not a trace to go on. Is there really such a person? This treasure hunter they call \\b1Phantom\\b0...\\c[Maika] Oh, there is, without a doubt. And on the scene there already, I should expect.\\c[Horini] The Diamond treasure hunter, \\b1Phantom\\b0...\\c[Maika] The elusive hunter whose face and figure no one has ever seen.\\c[Horini] And yet, who exists.\\c[Maika] Yes, without a doubt. Merely unseen.\\c[Horini] A Phantom indeed. A regular ghost... Though I can't say I hear many nice rumors.\\c[Maika] About Phantom?\\c[Horini] Yes. They say that one will use any means to reach a goal.\\c[Maika] So will I, dear. A hunter who is choosy about means arrives after the place has been looted.\\c[Horini] I'd expect no less of you, Ms. Maika.\\c[Maika] And the woman that child of mine found in the ruins?\\c[Horini] She hasn't woken yet. She's under protection in the residential area.\\c[Maika] Richter, then... That old gentleman has sharp eyes. Be careful of him.\\c[Horini] Naturally.\\c[Maika] So far, it is all just as the legend says. Watch out for the local commune, dear. They will not let this pass unnoticed.\\c[Horini] The local commune... Then it is the one in Plein Village?\\c[Maika] They are certain to make a move. Be on your guard.\\c[Horini] Understood...\\c[Maika] Horini.\\c[Horini] Yes?\\c[Maika] Does Kasumi know about you?\\c[Horini] He hasn't noticed yet.\\c[Maika] Good. That child is oddly sharp about such things, dear. You must never let him catch on.\\c[Horini] I'm well aware. You mean to show your son what a Diamond can do, is that it?\\c[Maika] Nobody likes a man who talks too much, dear...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -408,9 +408,9 @@
    1430
   ],
   "jp": "【ホリニー】ふぅ‥‥恐ろしくて、したたかで、魅力的な女性だ。\\c【ホリニー】面白くなってきたな‥‥見物人としては。\\c【ホリニー】カスミ君をあわせて、ダイアモンドの三つどもえ、か‥‥。\\c【ホリニー】最後に笑うのは、真道カスミか、それとも母親か‥‥はたまたファントムか。\\c【ホリニー】それとも、このオレって選択肢もあるかもな‥‥。\\c【ホリニー】フフフ‥‥。\\c",
-  "en": "",
+  "en": "[Horini] Whew... What a frightening, formidable, fascinating woman.\\c[Horini] This is getting interesting... for a spectator.\\c[Horini] Counting Kasumi-kun, that makes it a three-way battle of Diamonds...\\c[Horini] Who will have the last laugh? Kasumi Shindo, or his mother...? Or will it be Phantom?\\c[Horini] Then again, there may be one more option: yours truly...\\c[Horini] Heh heh heh...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

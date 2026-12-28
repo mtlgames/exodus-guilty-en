@@ -1191,9 +1191,9 @@
    5644
   ],
   "jp": "【ラーライラ】光が見えます。\\c",
-  "en": "",
+  "en": "[Lalaila] I see a light.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1204,9 +1204,9 @@
    5648
   ],
   "jp": "【スィー】出口‥‥かしら？\\c",
-  "en": "",
+  "en": "[Sui] Is that... the way out?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

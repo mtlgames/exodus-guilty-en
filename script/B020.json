@@ -257,9 +257,9 @@
    1370
   ],
   "jp": "【カスミ】‥‥こうしてみると、意外にでかい飛行場なんだな。\\c【カスミ】遺跡発掘のためだけに、これだけのもんを作っちまう\\b1リヒテル財団\\b0か‥‥。\\c【カスミ】におうな‥‥うーん、プンプンにおうぜ。\\c【カスミ】お宝のにおいがね。へへっ。\\c",
-  "en": "",
+  "en": "[Kasumi] ...Now that I get a good look at it, this is one big airfield.\\c[Kasumi] The \\b1Richter Foundation\\b0 put up all this just to dig up some ruins...\\c[Kasumi] I smell something... Oh, yeah, it reeks.\\c[Kasumi] It reeks of treasure. Heh heh.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,9 +270,9 @@
    1382
   ],
   "jp": "【男】なにか、におうのかな。\\c【カスミ】エヘン！　ちょっとすかしちゃった。\\c【男】君は確か、今朝到着したという男の子だね。\\c【カスミ】そういうあんたは？\\c【男】私は‥‥\\sおっと、君のお迎えだよ。\\c【カスミ】‥‥？\\c【女性の声】カズミくーーーん！\\c【男】邪魔者は立ち去るとするか‥‥。\\c",
-  "en": "",
+  "en": "[Man] Does something smell?\\c[Kasumi] Ahem! I, uh, let a quiet one slip.\\c[Man] You must be the boy who arrived this morning.\\c[Kasumi] And who might you be?\\c[Man] I am...\\s Oh, your ride is here.\\c[Kasumi] ...?\\c[Woman's Voice] Kazumi-kuuuuun!\\c[Man] Three's a crowd. I'll be on my way...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -283,9 +283,9 @@
    1394
   ],
   "jp": "【カスミ】‥‥誰だ、あいつ。\\c【カスミ】変なヤツだな‥‥。\\c【女性の声】カズミくーん！\\c",
-  "en": "",
+  "en": "[Kasumi] ...Who was that?\\c[Kasumi] What a weirdo...\\c[Woman's Voice] Kazumi-kuuun!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -296,9 +296,9 @@
    1410
   ],
   "jp": "【カスミ】うわっ。\\n【女性の声】きゃっ！\\c",
-  "en": "",
+  "en": "[Kasumi] Whoa!\\n[Woman's Voice] Eek!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -309,9 +309,9 @@
    1432
   ],
   "jp": "【女性】アイタタ‥‥ソーリィ。いまコンタクトはずしていて、遠近感がなくて。\\c【カスミ】イチチ‥‥せいだいに正面衝突してしまった。\\c【女性】Ｏｈ、ソリィ‥‥\\sわあ、見違えちゃったわネ！\\c【カスミ】あの、どちらさまで？\\c【女性】ンもう、私よ。ミー。\\c【カスミ】ワタシヨ、ミーさんですね。\\c【女性】ぷっ、そのへんは相変わらずネ。カズミ君。\\c【カスミ】カズミじゃなくて、カスミなんだけど。\\c【女性】アラ、そうだった？　霧がくれカスミのカスミ君よね。ずいぶん見違えちゃったから。\\c【カスミ】レイナさんこそ、ずいぶんきれいになっちゃって。\\c【レイナ】センキュゥ。土くさいって言われるんじゃないかって、ずーっと気にしてたノ。\\c【カスミ】働く女性は美しいと思うよ、ぼかぁ。\\c【レイナ】ほんとに久しぶりだワ。私がカスミ君を最後に見たのって、確かまだエイトイヤーズのときだったかしら。\\c【カスミ】８歳？　そんなに前だったっけ。\\c【レイナ】イエース。カスミ君のお母様と、私の母、仲良かったからネ。\\c【カスミ】ああ、そうだった。\\c【レイナ】お母様は、まだ古美術品を販売されてるノ？\\c【カスミ】まあね。なにやってんだか。\\c【レイナ】フフ。アイと一緒にフォーリンへ移住するとき、アイたっくさんクライしちゃったしネ。\\c【カスミ】なんか、言葉がおかしくないすか？\\c【レイナ】ソリィ。外国暮らしが長くてネ。変に融合しちゃって。\\c【カスミ】ふうん。\\c【レイナ】でもカスミ君、英語オッケーだったわよネ。\\c【カスミ】まあ、多少は。\\c【レイナ】子供のころはご両親に、外国を連れられていたからネ。\\c【カスミ】スコップ片手に、宝探しさ。しかも１人でね。おかげで５か国語はいけるぜ。\\c【レイナ】スコップ‥‥ホワット？\\c【カスミ】いやいや、オッホン。まあ、コミュニケーションをたしなむていどでね。\\c【レイナ】フフ、でもカスミ君と話すときは日本人に戻りたいのよネ。変な言葉でソーリィ。\\c【カスミ】気にしないさ。\\c【レイナ】でも、急に私の仕事場へ観光に来たい、なんて連絡してくるんだモノ。ビックリしちゃったワ。\\c【カスミ】まあね。遺跡とか、古いモンには興味あるんだ。\\c【レイナ】お母様、古美術商ですものネ。ははあ、さては商売かナ？\\c【カスミ】半分あたり。\\c【レイナ】じゃ、あとの半分は？\\c【カスミ】宝探し（トレジャーハンティング）さ。\\c【レイナ】‥‥‥‥。\\c【カスミ】びっくりした？\\c【レイナ】ウフフーン。\\c【カスミ】な、なんだい？\\c【レイナ】ノンノンノン、私はちゃーんと知ってるんですからネ。やっぱりお宝か。\\c【カスミ】ギクッ！\\c【レイナ】ここには、カスミ君の宝物があるもんネ。\\c【カスミ】ギクギクッ！\\c【レイナ】アイでしょ？\\c【カスミ】‥‥は？\\c【レイナ】親同士の決め事とはいえ、アイとカスミ君は許婚（いいなずけ）だもんネ。\\c【カスミ】ガクッ、なんだそんなことか。\\c【レイナ】そんなことって、他になにかあるノ？　こんなヨーロッパの片田舎にまでやってくる理由が。\\c【カスミ】いやいや、ありません。アイが目的です。はい。\\c【レイナ】あ、白状したわネ。ウフフ。\\c【カスミ】ははは‥‥。（なんなの、それ。）\\c【カスミ】（確かに、むかーしに、そんなこともあったなぁ。）\\c【カスミ】（オレのお袋が、レイナさんの両親と、酔った勢いで決めただけって話もあるが‥‥。）\\c【カスミ】（もう１０年以上会ってないからな。どうなってることやら。）\\c【カスミ】（おしとやかで、家庭的な女の子って印象だったが‥‥。）\\c【カスミ】（１０年たちゃ、さぞかし良家のお嬢様風に成長してることだろう。）\\c【レイナ】どうしたノ？\\c【カスミ】いや。そういえばアイのやつは、どうしてる？\\c【レイナ】自分で確かめなさい。アイも喜んでるわヨ。\\c【カスミ】（ま、いっか。）\\c【カスミ】（仕事が終われば、早々に立ち去ろう。）\\c【カスミ】（あまり長居しない方がいいかもな。）\\c【レイナ】さっ、居住エリアは逆方向ヨ。方向キーの下を押してネ。\\c",
-  "en": "",
+  "en": "[Woman] Owie, ow... Pardon! I don't have my contacts in, so I can't tell what's near and what's far.\\c[Kasumi] Ow, ow, ow... Now that's what I call a head-on collision.\\c[Woman] Ooh, pardonnez-moi...\\s Oh, wow! I hardly recognized you!\\c[Kasumi] Uh, do I know you?\\c[Woman] Oh, you! It's me! C'est moi!\\c[Kasumi] Nice to meet you, Ms. Semwa.\\c[Woman] Pfft! You haven't changed a bit, have you, Kazumi-kun?\\c[Kasumi] It's not Kazumi, it's Kasumi.\\c[Woman] Oopsie, is it? Right, right, Kasumi-kun, like the ninja who vanishes in the mist! Well, you've changed so much, I got all mixed up.\\c[Kasumi] Look who's talking, Reina-san. You've turned into a real beauty.\\c[Reina] Merci beaucoup! I was sooo worried you'd tell me I smelled like dirt.\\c[Kasumi] I think a working woman is a beautiful thing. Yes, indeedy.\\c[Reina] It really has been ages! The last time I saw you, Kasumi-kun, you were only... huit ans, I think?\\c[Kasumi] Eight years old? Was it that long ago?\\c[Reina] Oui, oui! Your mother and my mother were such good friends.\\c[Kasumi] Oh, yeah, that's right.\\c[Reina] Is your mother still selling antiques?\\c[Kasumi] More or less. Who knows what she's up to.\\c[Reina] Hee hee. When Ai and I moved a l'etranger, Ai went boo-hoo-hoo beaucoup, you know!\\c[Kasumi] Is it just me, or are your words coming out kinda funny?\\c[Reina] Pardon! I've lived abroad so long, it's all gone into one big fondue.\\c[Kasumi] Huh.\\c[Reina] But foreign languages were always okey-dokey with you, weren't they, Kasumi-kun?\\c[Kasumi] Well, I get by.\\c[Reina] Your parents took you abroad all the time when you were little, after all.\\c[Kasumi] Treasure hunting, shovel in hand. All by myself, too. Thanks to that, I can handle five languages.\\c[Reina] A shovel...? Quoi?\\c[Kasumi] Nothing, nothing. Ahem. I mean, just enough to make polite conversation.\\c[Reina] Hee hee. But when I talk with you, Kasumi-kun, I want to go back to being Japanese. Pardon my funny words!\\c[Kasumi] Doesn't bother me.\\c[Reina] But then out of the blue you call and say you want to come sightseeing where I work! What a surprise!\\c[Kasumi] Yeah, well. I'm into ruins and old stuff like that.\\c[Reina] Your mother IS an antique dealer. Aha! So you're here on business, hmm?\\c[Kasumi] You're half right.\\c[Reina] Then what's the other half?\\c[Kasumi] Treasure hunting.\\c[Reina] ...\\c[Kasumi] Surprised?\\c[Reina] Hee hee heeee.\\c[Kasumi] Wh-what?\\c[Reina] Non, non, non! I know aaall about it. So it IS the treasure you're after!\\c[Kasumi] Gulp!\\c[Reina] Because your treasure is right here, isn't it, Kasumi-kun?\\c[Kasumi] Double gulp!\\c[Reina] It's Ai, n'est-ce pas?\\c[Kasumi] ...Huh?\\c[Reina] Your parents may have been the ones who decided it, but you and Ai ARE engaged, Kasumi-kun!\\c[Kasumi] Phew. Oh, is that all.\\c[Reina] What do you mean, is that all? Is there some other reason to come way out here to the European countryside?\\c[Kasumi] No, no, there isn't. I'm here for Ai. Yes, ma'am.\\c[Reina] Ooh la la, a confession! Hee hee.\\c[Kasumi] Ha ha ha... (What was that all about?)\\c[Kasumi] (Now that she mentions it, there was something like that, waaay back when.)\\c[Kasumi] (Though the way I heard it, my mom and Reina-san's folks just got drunk and got carried away...)\\c[Kasumi] (I haven't seen Ai in over ten years. I wonder what she's like now.)\\c[Kasumi] (The way I remember her, she was a demure, homey kind of girl...)\\c[Kasumi] (Ten years on, she must have grown up into a real proper young lady from a good family.)\\c[Reina] What's the matter?\\c[Kasumi] Nothing. By the way, how's Ai doing?\\c[Reina] Go and see for yourself! Ai's excited, too, you know.\\c[Kasumi] (Well, whatever.)\\c[Kasumi] (Once the job's done, I'm out of here.)\\c[Kasumi] (Probably better if I don't stick around too long.)\\c[Reina] Allons-y! The residential area is the other way. Press Down on the D-pad, okay?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -322,9 +322,9 @@
    1452
   ],
   "jp": "\\b1レイナ\\b0が仲間に加わった。\\c",
-  "en": "",
+  "en": "\\b1Reina\\b0 joined the party.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

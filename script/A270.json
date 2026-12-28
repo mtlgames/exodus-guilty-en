@@ -429,9 +429,9 @@
    2956
   ],
   "jp": "【アーレス】誰だ！？\\c【アーレス】‥‥\\s‥‥\\s‥‥。\\c【アーレス】名のらねば、斬る。\\c【声】フフフ‥‥。\\c【アーレス】‥‥？\\c【声】まったく、少しおどかしただけで、かみついてきおって。\\c",
-  "en": "",
+  "en": "[Ales] Who's there!?\\c[Ales] ...\\s...\\s...\\c[Ales] Give me your name, or I'll cut you down.\\c[Voice] Heh heh heh...\\c[Ales] ...?\\c[Voice] Goodness me. One little scare, and you come at me with your teeth bared.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
    2972
   ],
   "jp": "【アーレス】アクア‥‥斬るところだったぞ。\\c【アクア】子犬のようにビクビクしおって。母なる心を説得しにいく男が、それでどうする。\\c【アーレス】なんで君がここに。\\c【アクア】どうもおぬしを見ていると、不安なのじゃ。\\c【アーレス】‥‥まるで、ずっとおれを見ていたみたいだな。\\c【アクア】おぬしの持っている\\i1は、わしの心。おぬしがどこにいても、よくわかる。\\c【アーレス】‥‥‥‥。\\c【アクア】警戒するでない。おぬしを見はっていたわけではない。\\c【アーレス】だといいが。\\c【アクア】フフ。今後の苦難を考えると、いてもたってもいられなくなってな。\\c【アーレス】苦難‥‥？\\c【アクア】ジジに会うつもりなのじゃろう。\\c【アーレス】ああ‥‥この先に住む婆さんが、砂漠への入り方を知ってるらしい。\\c【アクア】やめておいた方がよいぞ。\\c【アーレス】どういうことだ。\\c【アクア】砂漠に入ればわかる‥‥入ったことを後悔するとな。\\c【アーレス】後悔などしない。\\c【アクア】まったく、予想どおりの男じゃな‥‥おぬしならそう言うだろうと思った。\\c【アーレス】‥‥‥‥。\\c【アクア】それもよかろう。じゃが、わしもついていくぞ。\\c【アーレス】なんだって？\\c【アクア】わしも、おぬしが見ようとしているものを、一緒に見てみたいと思ってな。\\c【アーレス】‥‥‥‥。\\c【アクア】ここしばらくのおぬしの言動を見て、それはよくわかった。母なる心と何を話すのかも、興味がある。\\c【アーレス】だから？\\c【アクア】おぬしと一緒に行かせてもらう。\\c【アーレス】非常識だ。\\c【アクア】神官を常識ではかろうとするな。\\c【アーレス】そんなことじゃない！　これはおれの戦いなんだ。\\c【アクア】わしがついていっても戦えるじゃろう。\\c【アーレス】ダメだ。\\c【アクア】イヤじゃ。\\c【アーレス】イヤじゃもダメだ。\\c【アクア】イヤじゃもダメだも、いやじゃ。\\c【アーレス】‥‥‥‥。\\c【アクア】‥‥‥‥。\\c【アーレス】どうしてもか。\\c【アクア】そうじゃ。\\c【アーレス】‥‥わかった。だが条件がある。\\c【アクア】ふむ、わしの接吻（せっぷん）がほしいのじゃな。よしよし、顔をよせよ。\\c【アーレス】何の話だ。\\c【アクア】接吻の話ではないのか。\\c【アーレス】そんなもん、ほしくはない。\\c【アクア】そんなものとはなんじゃ。\\c【アーレス】いやつまり‥‥そうじゃないっ。\\c【アクア】わからん男じゃな。何を言いたいのじゃ。\\c【アーレス】おれの条件は、命令にしたがってくれということだ。\\c【アクア】ほう、おぬしが、神官であるこのわしに、命令をすると。\\c【アーレス】君がいやがることを言うつもりはない。だが、おれと一緒に旅するなら、おれの命にしたがってほしい。\\c【アクア】ふむ、イヤじゃと言ったら？\\c【アーレス】困る。\\c【アクア】フフ、おぬしを見てると、もっと困らせたくなるの。\\c【アーレス】‥‥‥‥。\\c【アクア】わしのほおに接吻せい。さすれば、おぬしの命に一時的にしたがってやろう。\\c【アーレス】‥‥美しき水の精霊に、敬愛の念をこめて。\\c",
-  "en": "",
+  "en": "[Ales] Aqua... I almost cut you down.\\c[Aqua] Trembling like a puppy. And you're the man who's off to talk the Mother Heart round? That won't do, my boy.\\c[Ales] What are you doing here?\\c[Aqua] Somehow it makes me uneasy just to watch you.\\c[Ales] ...You make it sound like you've been watching me the whole time.\\c[Aqua] That \\i1 you carry is my heart. Wherever you are, I know it perfectly well.\\c[Ales] ...\\c[Aqua] No need to be so wary. I haven't been spying on you.\\c[Ales] I hope not.\\c[Aqua] Heh heh. I got to thinking of the hardships ahead of you, and I just couldn't sit still.\\c[Ales] Hardships...?\\c[Aqua] You mean to go and see Jiji, don't you?\\c[Ales] Yeah... There's an old woman living up ahead. They say she knows how to get into the desert.\\c[Aqua] You'd do better to give it up.\\c[Ales] What do you mean?\\c[Aqua] Go into the desert and you'll see... You'll be sorry you ever set foot in it.\\c[Ales] I won't be sorry.\\c[Aqua] Honestly, you're just the man I took you for... I knew you'd say that.\\c[Ales] ...\\c[Aqua] Very well, then. But I'm coming with you.\\c[Ales] You're what?\\c[Aqua] Whatever it is you're trying to see, my boy, I've a mind to see it along with you.\\c[Ales] ...\\c[Aqua] I've watched what you say and do of late, and it's made that quite clear to me. And I'm curious what you'll have to say to the Mother Heart.\\c[Ales] So?\\c[Aqua] So I'm going with you.\\c[Ales] That goes against all common sense.\\c[Aqua] Don't go measuring a priest by common sense.\\c[Ales] That's not what I mean! This is my fight.\\c[Aqua] You can fight just as well with me along, can't you?\\c[Ales] No.\\c[Aqua] Yes.\\c[Ales] \"Yes\" is also no.\\c[Aqua] And no to your \"'Yes' is also no\".\\c[Ales] ...\\c[Aqua] ...\\c[Ales] You won't budge?\\c[Aqua] I won't.\\c[Ales] ...All right. But I have a condition.\\c[Aqua] Hm, so you want a pat on the head from me, eh? There, there. Bend down here.\\c[Ales] What are you talking about?\\c[Aqua] Weren't we talking about a pat on the head?\\c[Ales] I don't want a thing like that.\\c[Aqua] And just what do you mean, \"a thing like that\"?\\c[Ales] No, I mean... That's not the point!\\c[Aqua] What a puzzling man. What is it you're trying to say?\\c[Ales] My condition is that you follow my orders.\\c[Aqua] Oho. So you would give orders to me, a priestess?\\c[Ales] I won't tell you to do anything you hate. But if you're traveling with me, I want you to do as I say.\\c[Aqua] Hm. And if I say no?\\c[Ales] Then I'm in trouble.\\c[Aqua] Heh heh. One look at you, my boy, and I want to give you even more trouble.\\c[Ales] ...\\c[Aqua] Bow that head of yours and let me pat it. Do that, and I'll follow your orders, for the time being.\\c[Ales] ...To the beautiful Spirit of Water, with reverence and respect.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -455,9 +455,9 @@
    2980
   ],
   "jp": "ちゅっ。\\c【アクア】おぬしは礼儀をわきまえておる。よかろう、おぬしの命にしたがおう。\\c【アーレス】ありがとう、アクア。\\c",
-  "en": "",
+  "en": "Pat, pat.\\c[Aqua] You know your manners, my boy. Very well, I'll follow your orders.\\c[Ales] Thank you, Aqua.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -468,9 +468,9 @@
    3000
   ],
   "jp": "\\b1アクア\\b0が仲間に加わった。\\c【アクア】さっ、ジジはこの奥におる。\\c【アーレス】わかった‥‥。\\c",
-  "en": "",
+  "en": "\\b1Aqua\\b0 joined the party.\\c[Aqua] Come along, now. Jiji is farther in.\\c[Ales] All right...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

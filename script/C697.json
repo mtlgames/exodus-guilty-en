@@ -1194,9 +1194,9 @@
    5984
   ],
   "jp": "【声】《ミスティック・フォレスト、電源シャットダウン中。》\\c【声】《ザールの塔にて、電源がシャットダウンされました。》\\c【声】《電源シャットダウンにつき、ラ・ムーの活動は停止中です。》\\c",
-  "en": "",
+  "en": "[Voice] <Mystic Forest: power shut down.>\\c[Voice] <Power has been shut down at the Tower of Saar.>\\c[Voice] <Due to power shutdown, La Mu operations are suspended.>\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1207,9 +1207,9 @@
    5674
   ],
   "jp": "【アイ】あいたた‥‥すっごい爆発の衝撃で、お尻うっちゃったわ。\\c【カスミ】ウィルは？\\c【アイ】いないわよ‥‥私、見ちゃったもの。\\c【カスミ】なにをだ。\\c【アイ】ウィルさんが、ザザンって男のところへ歩み寄っていくのを‥‥。\\c【カスミ】‥‥バカな。\\c【アイ】本当よう。何か、ザザンって男と一緒に行こうとしていたみいな‥‥。\\c【カスミ】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Ai] Owww... That was some explosion. It knocked me flat on my behind.\\c[Kasumi] Where's Will?\\c[Ai] She's not here... I saw it happen.\\c[Kasumi] Saw what?\\c[Ai] Will-san was walking up to that Zazan guy...\\c[Kasumi] ...No way.\\c[Ai] It's true! It kinda looked like she was trying to go with that Zazan guy...\\c[Kasumi] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1228,9 +1228,9 @@
    5790
   ],
   "jp": "【カスミ】だから、ここでウロウロしてても、しょうがねぇぞ。\\c【カスミ】さっさと、キャラクターを切り換えようぜ‥‥。\\c【アイ】カスミ、さっきからなに言ってるの？\\c【カスミ】‥‥いや実はオレにもよくわからんのだ。口が勝手に。\\c",
-  "en": "",
+  "en": "[Kasumi] Like I said, there's no point in us wandering around in here.\\c[Kasumi] Let's hurry up and switch characters already...\\c[Ai] Kasumi, what do you keep TALKING about?\\c[Kasumi] ...To tell you the truth, I got no idea. My mouth just said it by itself.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1241,9 +1241,9 @@
    5878
   ],
   "jp": "【アイ】ダメだわ‥‥停止中よう。\\c",
-  "en": "",
+  "en": "[Ai] It's no good... It says \"suspended\".\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1254,9 +1254,9 @@
    5896
   ],
   "jp": "【カスミ】ここでウロウロしてても、しょうがねぇぞ。\\c【カスミ】さっさと、キャラクターを切り換えようぜ‥‥。\\c【アイ】カスミ、なに言ってるの？\\c【カスミ】‥‥いや実はオレにもよくわからんのだ。口が勝手に。\\c",
-  "en": "",
+  "en": "[Kasumi] There's no point in us wandering around in here.\\c[Kasumi] Let's hurry up and switch characters already...\\c[Ai] Kasumi, what are you TALKING about?\\c[Kasumi] ...To tell you the truth, I got no idea. My mouth just said it by itself.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1267,9 +1267,9 @@
    5992
   ],
   "jp": "【アイ】ねぇ。\\c【カスミ】‥‥‥‥。\\c【アイ】この、活動停止中というのが、関係あるんじゃない？\\c【カスミ】わあってる。\\c【アイ】じゃあ、活動開始にすれば‥‥。\\c【カスミ】どうやって？\\c【アイ】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Ai] Hey.\\c[Kasumi] ...\\c[Ai] Don't you think it's got something to do with this \"operations suspended\" thing?\\c[Kasumi] Yeah, yeah, I know.\\c[Ai] So if we got the operations started...\\c[Kasumi] How?\\c[Ai] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1285,9 +1285,9 @@
    6568
   ],
   "jp": "【声】《フォー・オペレータ感知‥‥。》\\c【声】《ミスティック・フォレスト、稼働システムスタンバイ‥‥。》\\c【声】《ザールの塔にて、コントロールを許可します‥‥。》\\c【声】《コントロールには、当センターにフォー・オペレータが必要です‥‥。》\\c",
-  "en": "",
+  "en": "[Voice] <Four operators detected...>\\c[Voice] <Mystic Forest: operating system on standby...>\\c[Voice] <Control is permitted from the Tower of Saar...>\\c[Voice] <Control requires four operators to be present at this center...>\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1300,9 +1300,9 @@
    6506
   ],
   "jp": "【声】《オペレータが足りません‥‥。》\\c【声】《ミスティック・フォレストのコントロールは許可されません‥‥。》\\c【声】《コントロールには、当センターにフォー・オペレータが必要です‥‥。》\\c",
-  "en": "",
+  "en": "[Voice] <Insufficient operators...>\\c[Voice] <Control of Mystic Forest is not permitted...>\\c[Voice] <Control requires four operators to be present at this center...>\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1313,9 +1313,9 @@
    6630
   ],
   "jp": "【声】《フォー・オペレータ感知‥‥。》\\c【声】《ミスティック・フォレスト、稼働システムスタンバイ‥‥。》\\c【声】《ザールの塔にて、コントロールを許可します‥‥。》\\c【声】《コントロールには、当センターにフォー・オペレータが必要です‥‥。》\\c【声】《ザール防御機構、解除しますか？》\\c",
-  "en": "",
+  "en": "[Voice] <Four operators detected...>\\c[Voice] <Mystic Forest: operating system on standby...>\\c[Voice] <Control is permitted from the Tower of Saar...>\\c[Voice] <Control requires four operators to be present at this center...>\\c[Voice] <Release Saar's defense mechanism?>\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1326,9 +1326,9 @@
    6672
   ],
   "jp": "【ティティ】これはすごかとですよ‥‥。\\c",
-  "en": "",
+  "en": "[Titi] Now this is really somethin'...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1339,9 +1339,9 @@
    6684
   ],
   "jp": "【声】《フォー・オペレータ感知‥‥。》\\c【タツタ】どわっ、しゃべりやがった。\\c【ティティ】シッ、黙っとって下さい。\\c",
-  "en": "",
+  "en": "[Voice] <Four operators detected...>\\c[Tatsuta] Whoa, it talked!\\c[Titi] Shh! Hush up a minute.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1352,9 +1352,9 @@
    6704
   ],
   "jp": "【声】《ミスティック・フォレスト、稼働システムスタンバイ‥‥。》\\c【声】《ザールの塔にて、コントロールを許可します‥‥。》\\c【声】《コントロールには、当センターにフォー・オペレータが必要です‥‥。》\\c【タツタ】いってぇ、何のことでい？\\c【ティティ】つまり、ようするに。\\c【タツタ】おう。\\c【ティティ】ミスティック・フォレストのコントロールは、ザールの塔で行うってことになりようとです。\\c【タツタ】ザールの塔って何のことだ？\\c【ティティ】さあ。\\c【タツタ】フォー・オペレータって？\\c【ティティ】‥‥すんません。そのへん、ようわからんとです。\\c【タツタ】何だよ、何にもわからねぇんじゃねぇか。\\c【スィー】タツタ、ティティは全知全能じゃないのだから。\\c【タツタ】そりゃ、わかってるけどよ‥‥はがゆいぜ。\\c【声】《ザール防御機構、解除しますか？》\\c【ティティ】スィーさん、どげんします？\\c【スィー】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Voice] <Mystic Forest: operating system on standby...>\\c[Voice] <Control is permitted from the Tower of Saar...>\\c[Voice] <Control requires four operators to be present at this center...>\\c[Tatsuta] What the heck's it talkin' about?\\c[Titi] Well, in other words, what it means is...\\c[Tatsuta] Yeah?\\c[Titi] You control Mystic Forest from the Tower of Saar. That's what it comes down to.\\c[Tatsuta] What's the Tower of Saar?\\c[Titi] Beats me.\\c[Tatsuta] And the \"four operators\"?\\c[Titi] ...Sorry. I ain't too clear on that part.\\c[Tatsuta] What the heck, you don't know anything!\\c[Sui] Tatsuta, Titi isn't all-knowing and all-powerful.\\c[Tatsuta] Yeah, I know that... It just bugs me, is all.\\c[Voice] <Release Saar's defense mechanism?>\\c[Titi] Sui-san, what d'you wanna do?\\c[Sui] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1365,9 +1365,9 @@
    6762
   ],
   "jp": "ザール防御機構を解除する",
-  "en": "",
+  "en": "Release Saar's defense mechanism",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1378,9 +1378,9 @@
    6770
   ],
   "jp": "解除しない",
-  "en": "",
+  "en": "Don't release it",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1391,9 +1391,9 @@
    6810
   ],
   "jp": "【スィー】やっぱり、解除しましょう。\\c【ティティ】わかったとです。\\c",
-  "en": "",
+  "en": "[Sui] Let's release it after all.\\c[Titi] Gotcha.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1405,9 +1405,9 @@
    6970
   ],
   "jp": "【ティティ】別に、何も変わらんとですが。\\c【スィー】別の場所では、変わったのかもしれないわよ。\\c",
-  "en": "",
+  "en": "[Titi] Can't say as I see anythin' different.\\c[Sui] Maybe something changed somewhere else.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1418,9 +1418,9 @@
    6880
   ],
   "jp": "【スィー】もう解除してあるわ‥‥。\\c",
-  "en": "",
+  "en": "[Sui] It's already been released...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1431,9 +1431,9 @@
    6906
   ],
   "jp": "【スィー】解除しましょう。\\c",
-  "en": "",
+  "en": "[Sui] Let's release it.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1444,9 +1444,9 @@
    6924
   ],
   "jp": "【ラーライラ】よろしいのですか。\\c",
-  "en": "",
+  "en": "[Lalaila] Are you sure about this?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1457,9 +1457,9 @@
    6946
   ],
   "jp": "【ティティ】やっときますか。",
-  "en": "",
+  "en": "[Titi] Shall I go on and do it?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1470,9 +1470,9 @@
    6950
   ],
   "jp": "【スィー】ええ、いいわ。ティティ、お願い。\\c【ティティ】わかったとです。\\c",
-  "en": "",
+  "en": "[Sui] Yes, go ahead. Titi, if you would.\\c[Titi] Gotcha.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1483,9 +1483,9 @@
    7020
   ],
   "jp": "【スィー】解除はやめましょう。\\c【ティティ】あの‥‥よかとですか？\\c【スィー】いいわ。\\c",
-  "en": "",
+  "en": "[Sui] Let's not release it.\\c[Titi] Um... You sure about that?\\c[Sui] I'm sure.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1496,9 +1496,9 @@
    7036
   ],
   "jp": "【ティティ】解除はせんといたとですが‥‥。\\c",
-  "en": "",
+  "en": "[Titi] Well, I left it like it was, but...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1509,9 +1509,9 @@
    7054
   ],
   "jp": "【ラーライラ】これで本当に良かったのでしょうか。\\c",
-  "en": "",
+  "en": "[Lalaila] Was this truly the right thing to do?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1522,9 +1522,9 @@
    7096
   ],
   "jp": "【スィー】解除はやめましょう。\\c",
-  "en": "",
+  "en": "[Sui] Let's not release it.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1535,9 +1535,9 @@
    7114
   ],
   "jp": "【ラーライラ】そうですね‥‥うかつにスイッチを入れると、大変なことになるかもしれません。\\c",
-  "en": "",
+  "en": "[Lalaila] I agree... If we flip a switch carelessly, something terrible might happen.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1548,9 +1548,9 @@
    7118
   ],
   "jp": "【ティティ】かといって、このままにしよって、よかとですかね。\\c【スィー】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Titi] All the same, is it right to just leave it like this?\\c[Sui] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

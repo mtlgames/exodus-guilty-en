@@ -252,9 +252,9 @@
    1186
   ],
   "jp": "【カスミ】このカベの向こうに、かなり広い空洞がある。\\c【カスミ】まるで、何かの部屋のようだがな‥‥へへっ。ヨダレが出るねぇ。\\c【カスミ】だがこのカベは‥‥計測だとかなり分厚そうだ。\\c【カスミ】拳銃でバンバンやっても無理みてぇだな。\\c【カスミ】まさか、ハッパでもしかけるわけにはいかねぇしな‥‥どうしたもんか。\\c",
-  "en": "",
+  "en": "[Kasumi] There's a pretty big hollow on the other side of this wall.\\c[Kasumi] Almost like it's some kind of room... Heh heh. My mouth's watering.\\c[Kasumi] But this wall... According to the readings, it's pretty darn thick.\\c[Kasumi] Blasting away at it with a pistol ain't gonna cut it.\\c[Kasumi] And it's not like I can go and set a charge... So what do I do?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,9 +265,9 @@
    1246
   ],
   "jp": "【ベルマーの声】《オレは全てがイヤになったんだ。ワッツばかりが手柄をたてやがって！》\\c【カスミ】ベルマーの声が、むなしくひびく‥‥なるほど、そういうことか。\\c【レイナ】カスミ君、あ、あれを見て！\\c【カスミ】ああ‥‥わかってる。\\c",
-  "en": "",
+  "en": "[Bellmer's Voice] <I'm sick of the whole damn thing. That Watts hogs all the glory!>\\c[Kasumi] Bellmer's voice, echoing away to nobody... So that's how it is.\\c[Reina] Kasumi-kun, l-look at that!\\c[Kasumi] Yeah... I see it.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -278,9 +278,9 @@
    1268
   ],
   "jp": "【カスミ】テープだと‥‥。\\c【レイナ】ガッデーム。手のこんだイタズラだわ！　なんてこと！\\c【カスミ】イタズラなわきゃない。人が１人、死んでるんだ。\\c【レイナ】あっ‥‥そ、そうだったワ。\\c【カスミ】（テープを流した理由‥‥いったいそれは何だっていうんだ。）\\c【カスミ】（墓地でブナンが殺された‥‥そしてワッツさんを殴り倒して逃走。）\\c【カスミ】（その後、遺跡にろうじょう、爆破予告をして‥‥。）\\c【カスミ】（ベルマーはイっちまってる。いつ爆破するかわからねぇ。そんなことはさせてたまるか。）\\c【カスミ】（待てよ、遺跡内にはベルマーが１人。他には誰もいねぇ‥‥。）\\c【カスミ】（もしかすると、遺跡内を天下御免であら探しできるかもしれない‥‥。）\\c【カスミ】（‥‥と、オレにそう思わせる！？）\\c【レイナ】どうしたのヨ、カスミ君。ヘロウ？\\c【カスミ】れ、レイナさん！\\c【レイナ】な、なに。\\c【カスミ】今すぐここから‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] A tape...?\\c[Reina] Zut alors! What an elaborate prank! I can't believe it!\\c[Kasumi] This is no prank. A man's dead.\\c[Reina] Oh... Th-that's right.\\c[Kasumi] (Why play a tape...? What the heck is the reason?)\\c[Kasumi] (Bunan was murdered in the cemetery... Then Bellmer knocked Watts-san out and ran.)\\c[Kasumi] (After that he holed up in the ruins and threatened to blow them up...)\\c[Kasumi] (Bellmer's lost it. No telling when he'll set it off. No way was I gonna let him do that.)\\c[Kasumi] (Hold on. Bellmer's alone in the ruins. There's nobody else inside...)\\c[Kasumi] (So maybe I could turn the place upside down, with nobody to stop me...)\\c[Kasumi] (...Is that what I was SUPPOSED to think!?)\\c[Reina] What's wrong, Kasumi-kun? Allooo?\\c[Kasumi] R-Reina-san!\\c[Reina] Wh-what?\\c[Kasumi] We've gotta get out of here, right n--\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -291,9 +291,9 @@
    1354
   ],
   "jp": "【レイナ】なに！　何なの！？\\c【カスミ】レイナさん、あぶねぇ！\\c",
-  "en": "",
+  "en": "[Reina] What!? What is it!?\\c[Kasumi] Reina-san, look out!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -304,9 +304,9 @@
    1394
   ],
   "jp": "【レイナ】‥‥カスミ‥‥君？\\c【レイナ】どこ‥‥どこなの？\\c【レイナ】カスミ君！？\\c【カスミ】いるよ、ここに。\\c",
-  "en": "",
+  "en": "[Reina] ...Kasumi... -kun?\\c[Reina] Where... Where are you?\\c[Reina] Kasumi-kun!?\\c[Kasumi] I'm here. Right here.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,9 +317,9 @@
    1412
   ],
   "jp": "【レイナ】カスミ君！\\c【カスミ】どうやら、爆発もおさまったらしいな‥‥大丈夫かい。\\c【レイナ】私は‥‥どこも痛みはないわ。大丈夫。\\c【カスミ】そっか、そりゃ良かった。レイナさんに何かあったら、申しわけがたたねぇ。\\c【レイナ】それ、ミーのセリフ。\\c【カスミ】だったっけ‥‥でも、ちょっと燃える体勢だね。\\c【レイナ】ど、どいて！　もう大丈夫ヨ！！\\c【カスミ】痛ぇ、痛ぇって‥‥そんな身体を動かさないでくれ。\\c【レイナ】キャッ、冷たい。\\c",
-  "en": "",
+  "en": "[Reina] Kasumi-kun!\\c[Kasumi] Looks like the explosions have stopped... You okay?\\c[Reina] I'm... I don't hurt anywhere. I'm fine.\\c[Kasumi] Yeah? That's good. If anything happened to you, Reina-san, I could never face anybody.\\c[Reina] Hey, that's MY line.\\c[Kasumi] Was it...? Gotta say, though, this is kind of an exciting position we're in.\\c[Reina] G-get off! I'm fine now!!\\c[Kasumi] Ow, ow, that hurts... Don't squirm around like that.\\c[Reina] Eek, something's cold.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,9 +330,9 @@
    1418
   ],
   "jp": "【カスミ】悪ぃ、オレの汗だな。\\c【レイナ】うそ‥‥赤いワ！　ブラッド！　血！？\\c",
-  "en": "",
+  "en": "[Kasumi] Sorry, that's my sweat.\\c[Reina] No, it isn't... It's red! Le sang! Blood!?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,9 +343,9 @@
    1436
   ],
   "jp": "【レイナ】血が‥‥こんなにっ。\\c【カスミ】痛ぇ、痛ぇよ‥‥グリグリしねぇでくれ。\\c【レイナ】だって、こんなに血が出てるワ。\\c【カスミ】まあ、人間だからな。\\c【レイナ】私のために‥‥。\\c【カスミ】気にすんな。ちーとばかし、血が流れただけだ。おかげでだいぶ身体が軽い。\\c【レイナ】ウソ‥‥どうしてそんなことするのヨ。\\c【カスミ】レイナさんを愛してるからさ。\\c【レイナ】‥‥‥‥。\\c【カスミ】そこでつっこんでくれよ、ちゃんと。\\c【レイナ】大丈夫なの‥‥ホントに。\\c【カスミ】ああ。オレの自己診断はカンペキだ。それによると、少し痛い。\\c【レイナ】無茶して‥‥もう。\\c【カスミ】レイナさんともう少し抱きあいたいが、いつまでもこうしてると何だからな。行こうぜ。\\c【レイナ】ど、どこに？\\c【カスミ】向こうに多少だがすき間がある。とりあえず、そこへ退避しよう。\\c【レイナ】オッケ‥‥。\\c",
-  "en": "",
+  "en": "[Reina] There's so much... blood!\\c[Kasumi] Ow, that hurts... Quit grinding on it, will you?\\c[Reina] But you're bleeding so much!\\c[Kasumi] Well, I'm only human.\\c[Reina] You did it for me...\\c[Kasumi] Don't worry about it. I just lost a little blood, that's all. I feel a whole lot lighter now.\\c[Reina] I can't believe you... Why would you do a thing like that?\\c[Kasumi] Because I love you, Reina-san.\\c[Reina] ...\\c[Kasumi] That's where you're supposed to tell me to knock it off.\\c[Reina] Are you all right...? Really?\\c[Kasumi] Yeah. My self-diagnosis is never wrong. And it says it hurts a little.\\c[Reina] You're so reckless... Honestly.\\c[Kasumi] I'd love to hold you a little longer, Reina-san, but we can't stay like this forever. Let's go.\\c[Reina] G-go where?\\c[Kasumi] There's a bit of a gap over there. Let's take shelter in it for now.\\c[Reina] O-okay...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -356,9 +356,9 @@
    1472
   ],
   "jp": "【レイナ】暗いわ‥‥それに、せまい。\\c【レイナ】ねぇ、カスミ君。どうなの、ねぇ。\\c【カスミ】ああ‥‥とりあえず、この\\i19の点検をすませてから。\\c【レイナ】ねぇ‥‥カスミ君‥‥ねぇ、大丈夫なの、ホントに。\\c【カスミ】（やべぇ‥‥レイナさん、閉所恐怖症だ。）\\c【カスミ】（一番こえぇのが、パニクることだ。）\\c【カスミ】（どうすりゃいい‥‥こんなとこで暴れられたら、危ないことこのうえない。）\\c【カスミ】（それに、酸素だって‥‥ふぅ。）\\c【レイナ】私、どうしたらいいの？　どうなっちゃうの？\\c【カスミ】どうもならねぇったら。こちらからは動けない。\\c【レイナ】そんな‥‥べ、ベルマー君のせいなの？\\c【カスミ】いや、違う。\\c【レイナ】違うって‥‥？\\c【カスミ】つまり‥‥とにかく、オレにもよくわからないよ。\\c【カスミ】（‥‥としか、言いようがねぇんだよな。）\\c【カスミ】（オレをおびき出し、ワナにはめやがった‥‥。）\\c【カスミ】（なめやがって‥‥こっから出たら、必ずめにものみせてくれる。）\\c【レイナ】ねぇ、どういうことなの？\\c【カスミ】どうもなりゃしないって。今は生き埋め状態だしな‥‥。\\c【レイナ】い、生き埋め‥‥生き埋めって、生き埋め？\\c【カスミ】心配すんなって。\\c【レイナ】生き埋めになっちゃうワ！　大変だワ！\\c【カスミ】大変なことなんかないよ‥‥うわっ、レイナさん！\\c",
-  "en": "",
+  "en": "[Reina] It's dark... And it's so cramped.\\c[Reina] Hey, Kasumi-kun. How is it? Tell me.\\c[Kasumi] Yeah... Just let me finish checking this \\i19 first.\\c[Reina] Hey... Kasumi-kun... Hey, are we all right? Really?\\c[Kasumi] (Uh-oh... Reina-san's claustrophobic.)\\c[Kasumi] (The scariest thing now would be if she panics.)\\c[Kasumi] (What do I do...? If she starts thrashing around in here, it'll be as dangerous as it gets.)\\c[Kasumi] (Plus, the oxygen's only gonna... Phew.)\\c[Reina] What should I do? What's going to happen to us?\\c[Kasumi] Nothing's gonna happen. We can't move from our side.\\c[Reina] Oh, no... I-is this Bellmer-kun's fault?\\c[Kasumi] No, it isn't.\\c[Reina] It isn't...?\\c[Kasumi] What I mean is... Look, I don't really get it, either.\\c[Kasumi] (...That's about all I can tell her.)\\c[Kasumi] (They lured me out here and walked me right into a trap...)\\c[Kasumi] (Think you can mess with me...? Once I'm outta here, I'm gonna make you pay for this.)\\c[Reina] Hey, what does that mean?\\c[Kasumi] I told you, nothing's gonna happen. Right now we're just buried alive...\\c[Reina] B-buried alive... Buried alive, as in BURIED ALIVE?\\c[Kasumi] Don't worry about it.\\c[Reina] We're going to be buried alive! This is terrible!\\c[Kasumi] There's nothing terrible about... Whoa, Reina-san!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -369,9 +369,9 @@
    1486
   ],
   "jp": "【レイナ】大変ヨ！　すぐに逃げなきゃ！　生き埋めだわ！\\c【カスミ】痛い、痛い‥‥オレ、まだけが人なんだぞ。\\c【レイナ】だって！\\c【カスミ】落ちつけったら。どこに逃げるってんだ。\\c【レイナ】探すのよ！　そうだわ‥‥探せばいいのヨ！\\c【カスミ】さっき、見てまわったろ？　入口は見事にふさがれて‥‥お、おい！\\c",
-  "en": "",
+  "en": "[Reina] This is terrible! We have to get out of here! We're buried alive!\\c[Kasumi] Ow, ow... I'm still a wounded man, you know.\\c[Reina] But!\\c[Kasumi] Calm down, I said. Where are you gonna run to?\\c[Reina] We'll look for a way! That's it... All we have to do is look!\\c[Kasumi] We already looked around, remember? The entrance is blocked solid... H-hey!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -382,9 +382,9 @@
    1500
   ],
   "jp": "【レイナ】こっちに、出口があるのよ‥‥ええ、きっとそうだワ！\\c【カスミ】ばっ‥‥やめろってば。危険だぞ！\\c【レイナ】ここにいる方が、もっと危険だワ！　ベリィデンジャー！\\c【カスミ】レイナさん‥‥おいっ、レイナ！　聞け！！\\c",
-  "en": "",
+  "en": "[Reina] There's a way out over here... Yes, there must be!\\c[Kasumi] You id-- Stop it! It's dangerous!\\c[Reina] Staying here is even MORE dangerous! Tres, tres dangerous!\\c[Kasumi] Reina-san... Hey, Reina! Listen to me!!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -395,9 +395,9 @@
    1518
   ],
   "jp": "【レイナ】な、なにを‥‥。\\c",
-  "en": "",
+  "en": "[Reina] Wh-what are you...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -408,9 +408,9 @@
    1532
   ],
   "jp": "【レイナ】んんっ！？\\c【カスミ】（しょうがねぇだろ‥‥非常手段だ。）\\c【カスミ】（でも‥‥やわらかいな、レイナさんの唇って。）\\c【カスミ】（い、いかん‥‥そんなことを考えては。）\\c",
-  "en": "",
+  "en": "[Reina] Mmph!?\\c[Kasumi] (I had no choice... It's an emergency measure.)\\c[Kasumi] (Still... Reina-san's lips sure are soft.)\\c[Kasumi] (N-no, bad... I can't be thinking about that.)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -421,9 +421,9 @@
    1550
   ],
   "jp": "【レイナ】か、カスミ‥‥くん？\\c【カスミ】悪い。だけど女を静かにさせる方法、これしか知らねぇんだ。\\c【レイナ】カスミ‥‥くん‥‥。\\c【カスミ】落ちついたかい？\\c【レイナ】私‥‥恐いわ‥‥。\\c【カスミ】ああ。\\c【レイナ】だって‥‥暗くて、せまくて‥‥今にも天井が落ちそう、酸素がなくなりそう‥‥そう考えたら‥‥。\\c【カスミ】ああ。オレも恐いさ。\\c【レイナ】ウソよ。あなた、ぜんぜん恐そうじゃない。\\c【カスミ】へへっ、バレたか。助かる自信、あるからな。\\c【レイナ】なぜ‥‥。\\c【カスミ】これよりもずっとつらいことは、今までに何度もあった。\\c【レイナ】‥‥‥‥。\\c【カスミ】今度も大丈夫だ。多分、な。\\c【レイナ】カスミ君‥‥お願い、抱きしめて。\\c【カスミ】ああ‥‥。\\c",
-  "en": "",
+  "en": "[Reina] K-Kasumi... -kun?\\c[Kasumi] Sorry. It's the only way I know to quiet a woman down.\\c[Reina] Kasumi... -kun...\\c[Kasumi] Feeling calmer?\\c[Reina] I'm... scared...\\c[Kasumi] Yeah.\\c[Reina] It's so dark, and cramped... The ceiling could come down any second, the air could run out... When I started thinking that...\\c[Kasumi] Yeah. I'm scared, too.\\c[Reina] Liar. You don't look scared at all.\\c[Kasumi] Heh heh, you got me. That's 'cause I'm sure we'll make it.\\c[Reina] Why...?\\c[Kasumi] I've been through a lot worse than this, more than once.\\c[Reina] ...\\c[Kasumi] We'll be fine this time, too. Probably.\\c[Reina] Kasumi-kun... Please, hold me.\\c[Kasumi] Sure...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -434,9 +434,9 @@
    1568
   ],
   "jp": "【カスミ】（レイナさん‥‥子供のようにふるえてるぜ‥‥。）\\c【カスミ】（彼女をなぐさめてやれるのは、今はオレだけ‥‥か。）\\c【カスミ】（しょうがないだろ‥‥みんな、目をつむってろよ。）\\c【カスミ】（これからのことはな‥‥。）\\c",
-  "en": "",
+  "en": "[Kasumi] (Reina-san's trembling like a child...)\\c[Kasumi] (And right now, I'm the only one who can comfort her... huh.)\\c[Kasumi] (What else can I do...? Hey, everybody, close your eyes.)\\c[Kasumi] (For what happens next...)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -447,9 +447,9 @@
    1590
   ],
   "jp": "【レイナ】おねがい、このことはアイに‥‥。\\c【カスミ】言わないよ。言えないさ。\\c【レイナ】そう、ありがとう‥‥。\\c【カスミ】‥‥‥‥。\\c【カスミ】（レイナさんは、オレに一時の愛を求めた。）\\c【カスミ】（そしてオレは、それにこたえただけだ。）\\c【カスミ】（それだけさ。それ以上の感情はない。）\\c【カスミ】（ないはずなのに‥‥。）\\c【カスミ】（「アイには、言わないでくれ」、か。）\\c【カスミ】（くそっ、なんだってこんなにイライラするんだ‥‥。）\\c【レイナ】‥‥どうしたの、カスミ君。\\c【カスミ】んえっ？\\c【レイナ】おでこから、ツノでもにょきって生えそうな顔をしてるわ。\\c【カスミ】そ、そうかな‥‥あっはっは。鬼だじょー。\\c【レイナ】‥‥‥‥。\\c【カスミ】あまりにウケなかったからって、そんな悲しそうな顔しないでくれ。\\c【レイナ】私とその‥‥こうなったこと、後悔してるんでしょう。\\c【カスミ】え‥‥？\\c【レイナ】そうよね、私ってもうオバんだし、カスミ君はとっても若いし‥‥。\\c【カスミ】なに言ってんだよ。自分をおとしめるのが美徳なんて、考えて欲しくないな。\\c【レイナ】‥‥‥‥。\\c【カスミ】まだ、２０代だろ、若ぇじゃんか。\\c【レイナ】コラ。私の年齢、知ってるな。\\c【カスミ】オレより、ちょうど９歳年上、だろ。\\c【レイナ】そうよね、ショックだわ。学術に打ち込んできて、殿方と付き合うヒマすらなかったし‥‥。\\c【カスミ】と、とのがた‥‥。\\c【レイナ】これまで付き合った男の人って、あの人だけだもの‥‥。\\c【カスミ】ホリニーかい？　なんだ、経験１人？\\c【レイナ】カスミ君で、２人目‥‥。\\c【カスミ】‥‥‥‥。\\c【カスミ】（お、落ち着け、オレ‥‥ここで取り乱してはいかん。）\\c【レイナ】アイに言ったら、どんな顔するかしらね。\\c【カスミ】ぶへぇぇぇぇっくしょん！　うれい、え、何か言った？\\c【レイナ】ぷっ、あせってんの。カスミ君って可愛い。\\c【カスミ】あのな、１８の男相手に、可愛いはねぇだろ。\\c【レイナ】言わないわよ、アイには。２人だけの、ヒミツ。\\c",
-  "en": "",
+  "en": "[Reina] Please, about this... Ai can't...\\c[Kasumi] I won't tell her. I couldn't.\\c[Reina] I see. Thank you...\\c[Kasumi] ...\\c[Kasumi] (Reina-san wanted love from me, just for a moment.)\\c[Kasumi] (And I gave her what she asked for.)\\c[Kasumi] (That's all it was. There's no feeling beyond that.)\\c[Kasumi] (There shouldn't be, but...)\\c[Kasumi] (\"Don't tell Ai\", huh?)\\c[Kasumi] (Damn it, what's got me so irritated...?)\\c[Reina] ...What's wrong, Kasumi-kun?\\c[Kasumi] Hwuh?\\c[Reina] You look like you're about to sprout horns from your forehead.\\c[Kasumi] D-do I...? Ah ha ha. Grrr, I'm a big bad ogre!\\c[Reina] ...\\c[Kasumi] I know that one bombed, but don't look so sad about it.\\c[Reina] You regret it, don't you? That you and I... that this happened.\\c[Kasumi] Huh...?\\c[Reina] Of course you do. I'm an old lady already, and you're so very young, Kasumi-kun...\\c[Kasumi] What are you talking about? I don't want you thinking it's some kind of virtue to run yourself down.\\c[Reina] ...\\c[Kasumi] You're still in your twenties, right? That's young.\\c[Reina] Hey. You know how old I am, don't you?\\c[Kasumi] Exactly nine years older than me, right?\\c[Reina] That's right. What a shock. I've been so wrapped up in my studies, I never even had time to keep company with gentlemen...\\c[Kasumi] G-gentlemen...?\\c[Reina] The only man I've ever been with, until now, is him...\\c[Kasumi] Horini? What, just the one?\\c[Reina] You're the second, Kasumi-kun...\\c[Kasumi] ...\\c[Kasumi] (C-calm down, me... This is no time to lose it.)\\c[Reina] I wonder what kind of face Ai would make if I told her.\\c[Kasumi] Bwaaaah-CHOO! 'Scuse m-- Uh, did you say something?\\c[Reina] Pfft, look at you panic! You're so cute, Kasumi-kun.\\c[Kasumi] Look, you don't call an eighteen-year-old man cute.\\c[Reina] I won't tell her. Not Ai. It's a secret, just between the two of us.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -460,9 +460,9 @@
    1598
   ],
   "jp": "【カスミ】（かんべんしろよ‥‥。）\\c",
-  "en": "",
+  "en": "[Kasumi] (Gimme a break...)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -473,9 +473,9 @@
    1606
   ],
   "jp": "【レイナ】あっ、じ、地震‥‥？\\c【カスミ】まさか、岩盤がくずれ落ちるんじゃ‥‥。\\c",
-  "en": "",
+  "en": "[Reina] Ah, a-an earthquake...?\\c[Kasumi] Don't tell me the bedrock's about to come down...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -486,9 +486,9 @@
    1682
   ],
   "jp": "【カスミ】壁画が開いた‥‥何が起きたんだ？\\c【レイナ】カスミ君！　こっちへ来て、見て！\\c",
-  "en": "",
+  "en": "[Kasumi] The mural opened... What happened?\\c[Reina] Kasumi-kun! Come over here and look!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -499,9 +499,9 @@
    1710
   ],
   "jp": "【カスミ】壁画だ‥‥人目があったからな、調べられなかったヤツだ。\\c【カスミ】こいつを徹底的に調べれば、あるいは‥‥。\\c【カスミ】‥‥っとっと、そうだった。当初の目的を忘れるところだった。\\c【カスミ】おーい！　ベルマーーーっ！\\c【カスミ】‥‥‥‥。\\c【カスミ】いないんなら、そう返事をしてくれーーっ！\\c【カスミ】‥‥‥‥。\\c【ベルマーの声】《金だっ、金をよこせぇぇぇ！！》\\c【カスミ】うわぁぁっ‥‥何だ、外のスピーカーの声か。\\c【ベルマーの声】《オレは全てがイヤになったんだ。ワッツばかりが手柄をたてやがって！》\\c【カスミ】ったく、オウムみてぇに同じことばかり‥‥酔っぱらってるのかもしれないな。\\c【カスミ】あれ、待てよ‥‥？\\c【カスミ】外から声が聞こえてくるってことは‥‥。\\c【カスミ】外には放送用のスピーカーが設置されてるはずだから‥‥どこでしゃべっても同じってことか。\\c【カスミ】なんてこった、オレはてっきり中にいるもんとばかり‥‥あれ？\\c",
-  "en": "",
+  "en": "[Kasumi] The mural... There were people around before, so I never got to check it out.\\c[Kasumi] If I go over this thing inch by inch, I just might...\\c[Kasumi] ...Whoops, that's right. I almost forgot what I came here for.\\c[Kasumi] Heeey! Bellmeeer!\\c[Kasumi] ...\\c[Kasumi] If you're not here, say sooo!\\c[Kasumi] ...\\c[Bellmer's Voice] <Money! Gimme the moneeey!!>\\c[Kasumi] Whoa... Oh, it's just the loudspeaker outside.\\c[Bellmer's Voice] <I'm sick of the whole damn thing. That Watts hogs all the glory!>\\c[Kasumi] Sheesh, the same thing over and over, like a parrot... Maybe he's drunk.\\c[Kasumi] Hey, hang on...\\c[Kasumi] If I can hear his voice from outside...\\c[Kasumi] There's supposed to be PA speakers set up outside... So it's the same no matter where he's talking from.\\c[Kasumi] Well, I'll be. And here I was positive he was inside... Huh?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -512,9 +512,9 @@
    1718
   ],
   "jp": "【カスミ】じゃあ、何で中にいるなんて思わせるんだ‥‥？\\c",
-  "en": "",
+  "en": "[Kasumi] Then why make us think he's inside...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -525,9 +525,9 @@
    1726
   ],
   "jp": "【カスミ】わけがわからねぇぞ‥‥‥‥ん？\\c【カスミ】‥‥‥‥。\\c【カスミ】‥‥足音だ。後ろの方からしたぞ。ベルマーか！？\\c",
-  "en": "",
+  "en": "[Kasumi] This makes no sense...... Hm?\\c[Kasumi] ...\\c[Kasumi] ...Footsteps. They came from behind me. Is it Bellmer!?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -538,9 +538,9 @@
    1734
   ],
   "jp": "【カスミ】いや、ベルマーならまだいい。\\c【カスミ】もしかすると、ヤツが‥‥。\\c【カスミ】\\i18に弾は入ってる。やるか‥‥？\\c",
-  "en": "",
+  "en": "[Kasumi] Nah, if it's Bellmer, that's not so bad.\\c[Kasumi] It just might be you-know-who...\\c[Kasumi] The \\i18 is loaded. Do I go for it...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -551,9 +551,9 @@
    1806
   ],
   "jp": "【カスミ】カベ‥‥だな。\\c【カスミ】何のへんてつもないカベだが‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] It's a wall, all right.\\c[Kasumi] Just a plain old, ordinary wall...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -564,9 +564,9 @@
    1824
   ],
   "jp": "【カスミ】ベルマーのヤツ、この向こうに部屋があるなんて、てきとう言いやがって‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] That Bellmer, telling me there's a room behind this. He was just making stuff up...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -577,9 +577,9 @@
    1846
   ],
   "jp": "【カスミ】‥‥１億円のおかげで、アレは見つかったけど。\\c【カスミ】部屋ってのが、未だ謎だ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] ...Thanks to that 100 million yen, I did find you-know-what.\\c[Kasumi] But this room business is still a mystery...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -590,9 +590,9 @@
    1926
   ],
   "jp": "【レイナ】キャ！　ンもう、アメイジン・サプライズだわ。\\c【カスミ】（‥‥相変わらず、意味不明の日本語だぞ。）\\c【レイナ】あーよかったワ。ここ１人でいると、ずいぶん緊張するかラ。\\c【カスミ】レイナさん、閉所恐怖症だったっけ。\\c【レイナ】こーらっ、それは内緒ヨ‥‥それよりも、あまり遺跡付近をウロウロしてると、ベルマー君に怒られるわヨ。\\c【カスミ】さっき、向こうで怒られちまったよ。相変わらず出世欲がおう盛で面白いヤツだ。\\c【レイナ】オマイガ。ベルマー君に言われちゃったのヨ。しっかり監視してくださいって‥‥あら、アイはどうしたノ？\\c【カスミ】なんだ、あいつは監視役だったのか。\\c【レイナ】ノンノン。許婚でショ？\\c【カスミ】少なくとも、アイはそう思いたくねぇみたいだぜ。\\c【レイナ】テレてるのよ。あなたが、あまりにナイスなガイになっちゃったかラ。\\c【カスミ】と思ってくれれば、楽なんだがな‥‥。\\c【レイナ】また、この壁画を見に来たの？\\c【カスミ】ん、まあね‥‥学術的興味ってのがわくしさ。\\c【レイナ】よかった。カスミ君もお宝目当てだったら、どうしようと思った。\\c【カスミ】（ギクッ。）お宝？　なにそれ。\\c【レイナ】困ったことに、リヒテルさんがボソっともらしたのを、聞いた人がいるらしいのネ。遺跡には宝が眠るって‥‥。\\c【カスミ】ふぅん。宝、ねぇ。\\c【レイナ】リヒテルさんに、ちゃんと話をしておかないとネ。盗掘屋に荒らされちゃうワ。\\c【カスミ】宝なんて、あるのかい？\\c【レイナ】この学術的発見、これこそが人類の宝だワ！\\c【カスミ】あ、そ‥‥ずいぶん、毛嫌いしてるみたいだな。\\c【レイナ】そうなの。セロリってにおいかぐだけで、オーノー。\\c【カスミ】は？　オレが言ってるのは、トレジャー・ハンターのことさ。\\c",
-  "en": "",
+  "en": "[Reina] Eek! Oh, you! Quelle amazing surprise!\\c[Kasumi] (...As usual, I can't make heads or tails of the way she talks.)\\c[Reina] Ahh, I'm so glad it's you! Being in here all alone makes me ever so tense!\\c[Kasumi] That's right, you're claustrophobic, Reina-san.\\c[Reina] Hey, you! That's a secret! Anyway, if you hang around the ruins too much, Bellmer-kun will get mad at you!\\c[Kasumi] He already chewed me out, back there. Still dying to get ahead in the world, that one. He's a riot.\\c[Reina] Mon Dieu! Bellmer-kun told me to keep a good, close eye on you... Oh, where's Ai?\\c[Kasumi] What, so she was supposed to be my guard?\\c[Reina] Non, non. She's your fiancee, isn't she?\\c[Kasumi] Looks to me like Ai, for one, would rather not think so.\\c[Reina] She's just shy! Because you've turned into such a magnifique guy!\\c[Kasumi] If that's what she thought, my life'd be a lot easier...\\c[Reina] Did you come to see the mural again?\\c[Kasumi] Mm, sorta... It's got me feeling all, y'know, academically curious.\\c[Reina] Oh, good. I was wondering what I'd do if you were after treasure, too, Kasumi-kun.\\c[Kasumi] (Gulp.) Treasure? What's that?\\c[Reina] The trouble is, Richter-san let something slip, and it seems somebody heard it. That there's treasure sleeping in the ruins...\\c[Kasumi] Hmm. Treasure, huh?\\c[Reina] I'll have to have a good talk with Richter-san. Looters will come and tear the place apart!\\c[Kasumi] So is there any treasure?\\c[Reina] This academic discovery! THIS is the treasure of all mankind!\\c[Kasumi] Oh. Right... Sounds like you really can't stand them, huh?\\c[Reina] That's right! One whiff of celery and, oh la la, non!\\c[Kasumi] Huh? I'm talking about treasure hunters.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -603,9 +603,9 @@
    1938
   ],
   "jp": "【レイナ】ハンター‥‥\\s‥‥\\s‥‥あーっ、もうダメ！\\c【カスミ】ど、どうしたの。\\c【レイナ】彼らは、この業界のダストよ！\\c【カスミ】だ、ダスト‥‥。（ゴミとはずいぶんな言い方だな‥‥。）\\c【レイナ】以前、私がカレッジの学生だったころ‥‥。\\c【カスミ】そりゃまた、ずいぶん前‥‥じゃなくて、ついこのあいだだよな。\\c【レイナ】ヨーロッパ文明の起源とも言うべき遺跡を、フランス中部で発見したのヨ。\\c【カスミ】ふぅん‥‥。\\c【レイナ】だけど一晩にして遺跡は破壊され、中の財宝をねこそぎもってかれたワ‥‥人類の歴史が１つ、失われたのヨ！\\c【カスミ】一晩でか‥‥ウデがたつじゃねぇか。いったい誰だろうな。\\c【レイナ】彼らはそれを、トレジャー・ハンティングと称して、世界中の資産家から依頼を受け、盗掘を行ってるのヨ。単なる墓泥棒だワ！\\c【カスミ】依頼をとれんのは、ランク３の\\b1サファイア\\b0以降だけだ。協会の会員名鑑に、名をのせられるからな。\\c",
-  "en": "",
+  "en": "[Reina] Hunters...\\s ...\\s ...Ooooh, I can't take it!\\c[Kasumi] Wh-what's wrong?\\c[Reina] They're the GARBAGE of this profession!\\c[Kasumi] G-garbage... (Ouch. That's a heck of a thing to call us...)\\c[Reina] Once, back when I was a college student...\\c[Kasumi] Wow, that's way back... I mean, that was just the other day, right?\\c[Reina] I discovered some ruins in central France. You could have called them the very origin of European civilization!\\c[Kasumi] Hmm...\\c[Reina] But in a single night the ruins were destroyed, and every last treasure in them was gone... A piece of human history was lost!\\c[Kasumi] In one night, huh...? Now that's skill. Wonder who it was.\\c[Reina] They call it \"treasure hunting\". They take requests from rich people all over the world and go looting. They're nothing but grave robbers!\\c[Kasumi] The only ones who get requests are rank 3, \\b1Sapphire\\b0, and up. That's when your name gets listed in the organization's member directory.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -616,9 +616,9 @@
    1950
   ],
   "jp": "【レイナ】へぇ、そうなの？\\c【カスミ】ああ。だが、ランク４\\b1ルビー\\b0以降になると、名鑑に名を載せるヤツらが激減する。\\c【レイナ】なんで？\\c【カスミ】独立採算ってヤツさ。自分でやった方が、成功したときにはるかに金になる。名誉欲のあるハンターなんざ二流もいいとこだ。\\c【レイナ】ふぅん‥‥‥。\\c【カスミ】最高ランク５\\b1ダイアモンド\\b0は世界に１２人しかいねぇが、名前を全員言えるヤツなんざ、数えるくらいしかいねぇ。\\c【カスミ】ちなみにオレは、もちろん全員の名前を‥‥言えるわけないじゃん。オレ、ふつうの高校生だしさ。あっはっは。\\c【レイナ】ずいぶん、色々知ってるのね。\\c【カスミ】ほら、１８にもなるとさ、そういうのにあこがれるんだよな。そういう時期って男の子にはあるわけで。\\c【レイナ】ふぅん‥‥カスミ君って、自分を客観的に言うのよネ。\\c【カスミ】ゴルゴかすみと呼んでくれ。\\c【レイナ】何よそれ。カスミ君ってもしかして‥‥。\\c【カスミ】もちろん、トレジャーハンターじゃないぞ。\\c【レイナ】ププッ、わかってるわよそんなこと。ちょっとおマセな高校生ですもんネ。\\c【カスミ】そうそう。そうなんだよ。\\c【レイナ】でも色々と調べてるわよネ。もしかして、勉強してきたな。\\c【カスミ】ややっ、バレちゃったか。さすがプロにはかなわねぇよな。\\c【レイナ】フフ‥‥さてと。\\c【カスミ】行くのかい？\\c【レイナ】リヒテルさんに、お話してこなくちゃ。意味のないうわさ話をあまり言わないようにって‥‥。\\c【カスミ】そっか。\\c【レイナ】ベルマー君がいるときは、あまりウロウロしない方がいいわヨ。\\c",
-  "en": "",
+  "en": "[Reina] Oh, really?\\c[Kasumi] Yeah. But once you hit rank 4, \\b1Ruby\\b0, there's a whole lot fewer hunters who put their names in the directory.\\c[Reina] How come?\\c[Kasumi] They go into business for themselves. If you pull it off on your own, the money's way better. Any hunter who's hungry for fame is second-rate at best.\\c[Reina] Hmm...\\c[Kasumi] There's only twelve of the top rank, rank 5, \\b1Diamond\\b0, in the world. You could count on your fingers the people who can name them all.\\c[Kasumi] Me, naturally, I can name every... Nah, 'course I can't. I'm just your average high schooler. Ah ha ha.\\c[Reina] You sure do know a lot about it.\\c[Kasumi] See, when you turn eighteen, you start thinking that stuff's cool. Boys go through a phase like that.\\c[Reina] Hmm... You talk about yourself like you're somebody else, Kasumi-kun!\\c[Kasumi] Just call me Golgo Kasumi.\\c[Reina] What's THAT supposed to be? Kasumi-kun, you wouldn't happen to be...\\c[Kasumi] A treasure hunter? Of course not.\\c[Reina] Pfft, I know that, silly! You're just a slightly precocious high school boy!\\c[Kasumi] Right, right. That's me.\\c[Reina] But you have been looking into all sorts of things! Aha, you did your homework before you came, didn't you?\\c[Kasumi] Whoops, you got me. Can't put one over on a pro.\\c[Reina] Hee hee... Well, then.\\c[Kasumi] You going?\\c[Reina] I have to go have a word with Richter-san. I'll ask him not to spread meaningless rumors...\\c[Kasumi] I see.\\c[Reina] When Bellmer-kun is here, you'd better not hang around too much, d'accord?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -629,9 +629,9 @@
    1962
   ],
   "jp": "【カスミ】‥‥意味のないうわさ話、ねぇ。\\c",
-  "en": "",
+  "en": "[Kasumi] ...Meaningless rumors, huh?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -642,9 +642,9 @@
    2108
   ],
   "jp": "【カスミ】こりゃ、すげぇ‥‥。\\c【レイナ】でしょう？　センセーショナルよネ。\\c【カスミ】マヤの壁画に似ているが‥‥模様の質が違うし、年代も違う。\\c【レイナ】あら、詳しいのね。\\c【カスミ】えっ‥‥そうそう、飛行機の中で、ガイドブックにそう書いてあった。\\c【レイナ】あら、まだこの壁画は外部に発表してないわヨ。\\c【カスミ】いや、そのときちょうどマヤの文献を見ていてね。偶然さ。\\c【レイナ】ふうん。\\c【カスミ】しかしそれにしても‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Man, this is something...\\c[Reina] Isn't it? It's sensationnel!\\c[Kasumi] It looks like a Mayan mural... but the patterns are a different type, and so's the period.\\c[Reina] My, you know your stuff.\\c[Kasumi] Huh...? Oh, right. It said so in the guidebook I read on the plane.\\c[Reina] Oh? But we haven't announced this mural to the public yet!\\c[Kasumi] No, see, I just happened to be reading up on the Maya at the time. Pure coincidence.\\c[Reina] Hmm.\\c[Kasumi] But still, I gotta say...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -655,9 +655,9 @@
    2122
   ],
   "jp": "【カスミ】（女性が船の上にういている‥‥って感じだな。）\\c【カスミ】（いったい、何の意味があるのか‥‥。）\\c【レイナ】まだ、盗掘もされていない、ほとんどそのままの状態で発掘されたノ。\\c【カスミ】盗掘、ね‥‥えらい言われようだ。\\c【レイナ】‥‥？\\c【カスミ】いやいや、何でもないです。はい。\\c【レイナ】こんなインポータントな文化財を、誰に許されたわけでもなく、勝手に穴を掘って、金目のモノを盗んでいくなんて、もうベリーバッドね。\\c【カスミ】そうでもないさ。盗掘家のおかげで日の目をみた遺跡だってあるんだしな。\\c【レイナ】‥‥‥‥。\\c【カスミ】なんて言うヤツ、オレは許せんよなあ。うん、学術に対するボートクだよ。\\c【レイナ】そうよねっ。カスミ君も、そう思うわよネ。\\c【カスミ】（‥‥ふぅ。）\\c【レイナ】彼らのアイデンティティはお金なのよ。文化財や学術なんてナッシング。お金、お金、お金ばーっか！\\c【カスミ】な、なんか真に迫ってるというか。\\c【レイナ】盗掘家って、宝探し屋とか、トレジャーハンターとか名のって格好つけてるけど、単なる墓泥棒じゃない。\\c【カスミ】はあ。\\c【レイナ】もう、私、だーーーいっきらい！　アイ、ヘイチュー！\\c【カスミ】ははは‥‥。（ダメだ、こりゃ。）\\c【レイナ】ところでどう？\\c【カスミ】ま、レイナさんにゃ悪ぃが、もらっていけるもんは‥‥じゃなくてなに？\\c【レイナ】なに言ってるのよ。この壁画を見て、何か感じない？\\c【カスミ】船の上の女性、って表題かな。\\c【レイナ】そうネ。でも、その上にいるバードはなにかしラ？\\c【カスミ】鳥か‥‥鳥の羽ばたきはしばしば、復活の意味を持たせるよな。\\c【レイナ】アラ！　よく知ってるのネ。そのとおりヨ！\\c【カスミ】も、もちろん本に書いてあったのさ。\\c【レイナ】どんな本なの？\\c【カスミ】超常現象をあつかう低俗な雑誌だ。確か「アトランチス」とかいう名前の。\\c【レイナ】ふうん。でも少なくとも、いまのに関しては正しいわネ。\\c【カスミ】復活が‥‥？\\c【レイナ】ええ。船から、女性が復活するという意味かもしれないワ。\\c【カスミ】いや。例えば棺（ひつぎ）と見えなくもないぜ。\\c【レイナ】えっ？\\c【カスミ】見てみなよ‥‥胸の前で手を組んでるだろ。\\c【レイナ】あっ、そういえば‥‥。\\c【カスミ】問題はなぜ棺なのか‥‥死者でもよみがえるのか、な？\\c【レイナ】‥‥‥‥。\\c【カスミ】あっ‥‥オホン！　いや素人考えなんだけどさ。調査を混乱しちゃうよな。あははは。\\c【レイナ】‥‥‥‥。\\c【カスミ】（ちぇっ、まじーな、こりゃ。）\\c",
-  "en": "",
+  "en": "[Kasumi] (It looks like... a woman floating above a boat.)\\c[Kasumi] (What the heck does it mean...?)\\c[Reina] It hadn't been looted, either. We dug it up almost exactly as it was left!\\c[Kasumi] Looted, huh... We sure get a bad rap.\\c[Reina] ...?\\c[Kasumi] Oh, no, it's nothing. Nothing at all.\\c[Reina] Tres important cultural treasures, and they go and dig holes without anybody's permission and steal whatever's worth money! It's tres, tres bad!\\c[Kasumi] I wouldn't say that. There's ruins that only saw the light of day thanks to looters.\\c[Reina] ...\\c[Kasumi] ...is what some people say, and I just can't forgive 'em. Yep, it's blasphemy against scholarship.\\c[Reina] I know! So you think so, too, Kasumi-kun!\\c[Kasumi] (...Phew.)\\c[Reina] Money is their whole identity! Cultural treasures and scholarship mean rien, nada, nothing! It's all money, money, money!\\c[Kasumi] Th-that sounded kinda heartfelt.\\c[Reina] Looters call themselves treasure seekers or treasure hunters to sound cool, but they're nothing but grave robbers!\\c[Kasumi] Uh-huh.\\c[Reina] Ooh, I just haaaaate them! Je les deteste!\\c[Kasumi] Ha ha ha... (Yep, it's hopeless.)\\c[Reina] So, what do you think?\\c[Kasumi] Well, sorry, Reina-san, but anything I can walk off with, I'm... I mean, about what?\\c[Reina] About what, he says! When you look at this mural, don't you feel something?\\c[Kasumi] I'd title it \"Woman on a Boat\".\\c[Reina] That's right! But what do you suppose that birdie above her is?\\c[Kasumi] A bird... A bird flapping its wings often stands for resurrection.\\c[Reina] Oh la la! You really know your stuff! That's exactly right!\\c[Kasumi] I-I read it in a book, of course.\\c[Reina] What kind of book?\\c[Kasumi] A trashy magazine about the paranormal. I think it was called \"Atlantis\".\\c[Reina] Hmm. Well, it's right about this one, at least!\\c[Kasumi] About resurrection...?\\c[Reina] Yes. It might mean that the woman is resurrected from the boat!\\c[Kasumi] I dunno. You could also see it as, say, a coffin.\\c[Reina] Huh?\\c[Kasumi] Take a look... Her hands are folded on her chest, right?\\c[Reina] Oh, now that you mention it...\\c[Kasumi] The question is, why a coffin...? Do the dead come back to life, maybe?\\c[Reina] ...\\c[Kasumi] Oh... Ahem! I mean, that's just an amateur talking. I'll only mess up your research. Ah ha ha ha.\\c[Reina] ...\\c[Kasumi] (Tch. This ain't good.)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -668,9 +668,9 @@
    2136
   ],
   "jp": "【レイナ】実は、私も同意見なノ！\\c【カスミ】はりゃ？\\c【レイナ】カスミ君の、その柔軟な思考で私、確信したワ。\\c【カスミ】はあ。\\c【レイナ】やっぱり、アレよネ。たまに素人さんの意見をきいてみるのも、いいわよネ。\\c【カスミ】そうそう、オレはド素人だ。\\c【レイナ】この壁画にまつわる事例を枚挙してみると‥‥‥‥。\\c【レイナ】‥‥なわけだから‥‥ということで‥‥‥‥。\\c【カスミ】‥‥‥‥。\\c【カスミ】（どうやら、オレの勘はあたりそうだな‥‥フフン。）\\c【カスミ】（このあたりは、プンプンにおってきやがる‥‥。）\\c【カスミ】（お宝だ。お宝のにおいだぜ。）\\c【カスミ】（おそらく、天文学的価値のあるお宝に違いねぇ‥‥。）\\c【カスミ】（モーゼが、聖山で神にさずけられた戒律‥‥。）\\c【カスミ】（こいつはおそらく、伝説どおりの\\b1石板\\b0に違いねぇ‥‥。）\\c【カスミ】（そして、そこに記された金銀がうなってる\\b1さだめの地\\b0とやらの場所‥‥。）\\c【カスミ】（この壁画の謎からも、プンプン金目のにおいがしてきやがる‥‥。）\\c【カスミ】（他のハンターどもがくる前に、オレが全部かっさらってやるぜ。）\\c【カスミ】わーっはっはっは！　オレのもんだ！！\\c【レイナ】‥‥なにが？\\c【カスミ】お、オレの本‥‥ガイドブック、どこにいったのかなあ。\\c",
-  "en": "",
+  "en": "[Reina] Actually, I think exactly the same thing!\\c[Kasumi] Buh?\\c[Reina] That flexible mind of yours just convinced me, Kasumi-kun!\\c[Kasumi] Uh-huh.\\c[Reina] You know, it really is good to ask an amateur's opinion once in a while!\\c[Kasumi] Right, right. I'm a total amateur.\\c[Reina] Now, if we enumerate the examples connected with this mural...\\c[Reina] ...and that's the reason that... which means that...\\c[Kasumi] ...\\c[Kasumi] (Looks like my hunch is gonna pay off... Heh heh.)\\c[Kasumi] (This whole area just reeks of it...)\\c[Kasumi] (Treasure. That's the smell of treasure.)\\c[Kasumi] (And I'll bet it's a treasure worth an astronomical amount...)\\c[Kasumi] (The commandments Moses was given by God on the holy mountain...)\\c[Kasumi] (This has gotta be the \\b1stone tablet\\b0, just like the legend says...)\\c[Kasumi] (And on it, the location of the \\b1Promised Land\\b0, where there's gold and silver by the heap...)\\c[Kasumi] (The riddle of this mural positively reeks of money, too...)\\c[Kasumi] (I'm gonna grab it all, before any of the other hunters get here.)\\c[Kasumi] Waaah ha ha ha! It's mine, all mine!!\\c[Reina] ...What is?\\c[Kasumi] M-my book... My guidebook. Gee, I wonder where it went.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

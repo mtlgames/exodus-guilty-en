@@ -7,9 +7,9 @@
    146
   ],
   "jp": "\\b1【目の前の女性】私は炎の豹‥‥。\\b0\\c\\b1【目の前の女性】勇者よ‥‥おまえはいま、孤独と絶望にさいなまされていることだろう。\\b0\\c\\b1【目の前の女性】私がついている。私の心は、いつもおまえとともにある。\\b0\\c\\b1【目の前の女性】非難され、恐れられ、ののしられようとも、おまえの誠実な気持ちは私に伝わっている。\\b0\\c\\b1【目の前の女性】あきらめないで‥‥きっと、わかってもらえる。\\b0\\c",
-  "en": "",
+  "en": "\\b1[Woman] I am the Leopard of Flame...\\b0\\c\\b1[Woman] Hero... Loneliness and despair must be tormenting you now.\\b0\\c\\b1[Woman] I am with you. My heart is always at your side.\\b0\\c\\b1[Woman] Though they condemn you, fear you, and curse your name, I know how true your heart is.\\b0\\c\\b1[Woman] Do not give up... They will understand. I am sure of it.\\b0\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -20,9 +20,9 @@
    158
   ],
   "jp": "\\b1【目の前の女性】これを私だと思ってほしい‥‥。\\b0\\c",
-  "en": "",
+  "en": "\\b1[Woman] I want you to think of this as me...\\b0\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,9 +33,9 @@
    170
   ],
   "jp": "カスミは「\\b1\\i4\\b0」を手に入れた。\\w60\\c",
-  "en": "",
+  "en": "Kasumi obtained the \\b1\\i4\\b0.\\w60\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,9 +46,9 @@
    178
   ],
   "jp": "\\b1【目の前の女性】早く帰ってきて‥‥。\\b0\\c\\b1【目の前の女性】私は、おまえなしではいられない‥‥。\\b0\\c\\b1【目の前の女性】勇者よ‥‥‥‥。\\b0\\c",
-  "en": "",
+  "en": "\\b1[Woman] Come home soon...\\b0\\c\\b1[Woman] I cannot go on without you...\\b0\\c\\b1[Woman] My hero...\\b0\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,9 +59,9 @@
    196
   ],
   "jp": "\\b1\\i27\\b0は、ボロボロになってしまった。\\b0\\c",
-  "en": "",
+  "en": "The \\b1\\i27\\b0 has crumbled to pieces.\\b0\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,9 +124,9 @@
    566
   ],
   "jp": "‥‥ぁ‥‥‥‥ゎ‥‥‥‥。\\c【スィー】なんか、か細く声が聞こえるような気がするけど‥‥。\\c【スィー】気のせいよね‥‥。\\c",
-  "en": "",
+  "en": "...ah... ...wa...\\c[Sui] I feel like I can hear a voice. A tiny, faint one...\\c[Sui] It must be my imagination...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,9 +137,9 @@
    670
   ],
   "jp": "\\b1【目の前の女の子】わしは水の精霊‥‥。\\b0\\c\\b1【目の前の女の子】もっと心を広く、見識を広く、すべてのものを見るようにするのじゃ‥‥。\\b0\\c\\b1【目の前の女の子】さすれば、おのずと母なる心の真の姿を見ることができるじゃろう‥‥。\\b0\\c\\b1【目の前の女の子】真の姿を見られる者にのみ、これをたくす‥‥。\\b0\\c",
-  "en": "",
+  "en": "\\b1[Girl] I am the Spirit of Water...\\b0\\c\\b1[Girl] Open your heart wider, and your mind too, and try to see all things as they are, eh...?\\b0\\c\\b1[Girl] Do that, and you'll come to see the true form of the Mother Heart, all on your own...\\b0\\c\\b1[Girl] Only to one who can see that true form do I entrust this...\\b0\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,9 +150,9 @@
    682
   ],
   "jp": "スィーは「\\b1\\i1\\b0」を手に入れた。\\w60\\c\\b1【目の前の女の子】おぬしがどのような顔でいるのか、目にうかぶようじゃ‥‥。\\b0\\c\\b1【目の前の女の子】再び会うときは、きっと真の平和が導かれておるじゃろう‥‥。\\b0\\c\\b1【目の前の女の子】たっしゃでな‥‥。\\b0\\c",
-  "en": "",
+  "en": "Sui obtained the \\b1\\i1\\b0.\\w60\\c\\b1[Girl] Goodness me, I can just picture the look on your face...\\b0\\c\\b1[Girl] When we meet again, I'm sure true peace will have been brought about...\\b0\\c\\b1[Girl] Take good care of yourself, eh...?\\b0\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,9 +163,9 @@
    708
   ],
   "jp": "\\b1\\i39\\b0は、ボロボロになってしまった。\\b0\\c",
-  "en": "",
+  "en": "The \\b1\\i39\\b0 has crumbled to pieces.\\b0\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,9 +176,9 @@
    752
   ],
   "jp": "　　　　　　　　　－　水声の書　－\\n\\nそなたの大地にふれないで、ただ舞いおどる我が身には、そよぐ風さえふれられぬ。せまき地に、のぼりとどまるそなたらに、私の自由はわかるまい。\\n\\nだが私は、大地を見下ろす事はない。\\n偉大なる、原初の地こそ私のすみか。\\c　　　　　　そなたは真理に近づいた。\\n\\n黒き扉の聖なる地、黄金色の顔が聖者を導く。\\n\\nそなたが手にするこの本を、そこで天高くかかげよ。\\c",
-  "en": "",
+  "en": "                 - Book of Waters -\\nNever touching your land, I only whirl and dance, and not even the stirring breeze can touch me. You who climb up and linger on your narrow ground cannot know my freedom. Yet I never look down upon the land. The great, primal place alone is my home.\\c      You have drawn near to the truth. In the holy land with the black door, a golden face guides the saints. There, raise high to the heavens this book you hold in your hand.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -189,9 +189,9 @@
    780
   ],
   "jp": "　　　　　　　　　－　水声の書　－\\n\\nそなたの大地にふれないで、ただ舞いおどる我が身には、そよぐ風さえふれられぬ。せまき地に、のぼりとどまるそなたらに、私の自由はわかるまい。\\n\\nだが私は、大地を見下ろす事はない。\\n偉大なる、原初の地こそ私のすみか。\\c",
-  "en": "",
+  "en": "                 - Book of Waters -\\nNever touching your land, I only whirl and dance, and not even the stirring breeze can touch me. You who climb up and linger on your narrow ground cannot know my freedom. Yet I never look down upon the land. The great, primal place alone is my home.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -254,9 +254,9 @@
    836
   ],
   "jp": "　　　　　　そなたは真理に近づいた。\\n\\n黒き扉の聖なる地、黄金色の顔が聖者を導く。\\n\\nそなたが手にするこの本を、そこで天高くかかげよ。\\c",
-  "en": "",
+  "en": "      You have drawn near to the truth. In the holy land with the black door, a golden face guides the saints. There, raise high to the heavens this book you hold in your hand.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -267,9 +267,9 @@
    978
   ],
   "jp": "\\b1【目の前の男】おれは砂の幻影‥‥。\\b0\\c\\b1【目の前の男】母なる心はよ、おれたちのそばにありながら、いつもそれを感じさせない‥‥。\\c\\b1【目の前の男】それがわかるヤツにだけ、特別にこいつをやろう。\\b0\\c",
-  "en": "",
+  "en": "\\b1[Man] I'm the Mirage of Sand...\\b0\\c\\b1[Man] The Mother Heart, y'know, it's right there beside us, and it never lets ya feel it...\\c\\b1[Man] I'm givin' this to ya special. It's only for them that get that.\\b0\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -280,9 +280,9 @@
    990
   ],
   "jp": "\\b1【目の前の男】いいか。誤った道に進むんじゃねぇぜ‥‥。\\b0\\c\\b1【目の前の男】こいつの使い方は、母なる心が眠る場へ、行ったときにわかるだろうよ‥‥。\\b0\\c",
-  "en": "",
+  "en": "\\b1[Man] Listen up. Don't ya go headin' down the wrong road...\\b0\\c\\b1[Man] How ya use this thing, well, you'll know when ya get to the place where the Mother Heart sleeps...\\b0\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,9 +293,9 @@
    1002
   ],
   "jp": "スィーは「\\b1\\i2\\b0」を手に入れた。\\w60\\c",
-  "en": "",
+  "en": "Sui obtained the \\b1\\i2\\b0.\\w60\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -306,9 +306,9 @@
    1010
   ],
   "jp": "\\b1【目の前の男】もう行かなくちゃ、な‥‥。\\b0\\c\\b1【目の前の男】約束どおり、こいつを送ったぜ‥‥。\\b0\\c\\b1【目の前の男】がんばれよ‥‥そして、必ず戻って来い。\\b0\\c\\b1【目の前の男】また、酒を飲みかわそうぜ‥‥。\\b0\\c",
-  "en": "",
+  "en": "\\b1[Man] Gotta get goin' now...\\b0\\c\\b1[Man] I sent it to ya, just like I promised...\\b0\\c\\b1[Man] Give it all ya got... And ya better come back, no matter what.\\b0\\c\\b1[Man] Let's have us another drink together...\\b0\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -319,9 +319,9 @@
    1036
   ],
   "jp": "\\b1\\i38\\b0は、ボロボロになってしまった。\\b0\\c",
-  "en": "",
+  "en": "The \\b1\\i38\\b0 has crumbled to pieces.\\b0\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -332,9 +332,9 @@
    1080
   ],
   "jp": "　　　　　　　　　－　砂塵の書　－\\n\\n私の眠れるその場所は、命せせらぐ静かな場。\\n私の怒れるその時は、天さえこがし死をまねく。\\n炎と水が、静かに守る私の姿、神と崇める者あらば、\\nふみこえ進む者もあり。\\n命をはらみ、死をとむらいて、ただ長き時を過ごさん。\\c　　　　　　そなたは真理に近づいた。\\n\\n自然が人をかどわかし、中に入る一歩前。\\n\\nそなたが手にするこの本を、そこで天高くかかげよ。\\c",
-  "en": "",
+  "en": "                 - Book of Sands -\\nThe place where I sleep is a quiet place, where life murmurs like a brook. The hour of my wrath scorches the very heavens and beckons death. Flame and water silently guard my form. There are those who worship me as a god, and those who tread over me and press on. Great with life, mourning the dead, I do but pass the long ages.\\c      You have drawn near to the truth. Where nature leads people astray, one step before you go inside. There, raise high to the heavens this book you hold in your hand.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -345,9 +345,9 @@
    1108
   ],
   "jp": "　　　　　　　　　－　砂塵の書　－\\n\\n私の眠れるその場所は、命せせらぐ静かな場。\\n私の怒れるその時は、天さえこがし死をまねく。\\n炎と水が、静かに守る私の姿、神と崇める者あらば、\\nふみこえ進む者もあり。\\n命をはらみ、死をとむらいて、ただ長き時を過ごさん。\\c",
-  "en": "",
+  "en": "                 - Book of Sands -\\nThe place where I sleep is a quiet place, where life murmurs like a brook. The hour of my wrath scorches the very heavens and beckons death. Flame and water silently guard my form. There are those who worship me as a god, and those who tread over me and press on. Great with life, mourning the dead, I do but pass the long ages.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -384,9 +384,9 @@
    1160
   ],
   "jp": "　　　　　　そなたは真理に近づいた。\\n\\n自然が人をかどわかし、中に入る一歩前。\\n\\nそなたが手にするこの本を、そこで天高くかかげよ。\\c",
-  "en": "",
+  "en": "      You have drawn near to the truth. Where nature leads people astray, one step before you go inside. There, raise high to the heavens this book you hold in your hand.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -397,9 +397,9 @@
    1302
   ],
   "jp": "\\b1【目の前の女性】私は風のささやき‥‥。\\b0\\c\\b1【目の前の女性】母なる心に、やさしき光をあたえてほしい‥‥。\\b0\\c\\b1【目の前の女性】私たちの母、そのものに‥‥。\\b0\\c",
-  "en": "",
+  "en": "\\b1[Woman] I am the Whisper of the Wind...\\b0\\c\\b1[Woman] I ask that you give a gentle light to the Mother Heart...\\b0\\c\\b1[Woman] To the one who is mother to us all...\\b0\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -410,9 +410,9 @@
    1314
   ],
   "jp": "\\b1【目の前の女性】そなたにこれを授けよう‥‥。\\b0\\c",
-  "en": "",
+  "en": "\\b1[Woman] This I bestow upon you...\\b0\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -423,9 +423,9 @@
    1326
   ],
   "jp": "スィーは「\\b1\\i3\\b0」を手に入れた。\\w60\\c",
-  "en": "",
+  "en": "Sui obtained the \\b1\\i3\\b0.\\w60\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -436,9 +436,9 @@
    1334
   ],
   "jp": "\\b1【目の前の女性】もう行かなくてはならない‥‥。\\b0\\c\\b1【目の前の女性】ここはあまりに遠い、さだめの地‥‥。\\b0\\c\\b1【目の前の女性】勇者よ‥‥母なる心との契約をみごとはたして。\\b0\\c",
-  "en": "",
+  "en": "\\b1[Woman] I must go now...\\b0\\c\\b1[Woman] This is the Promised Land, and it is so very far away...\\b0\\c\\b1[Woman] Hero... Fulfill your covenant with the Mother Heart, and fulfill it well.\\b0\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -449,9 +449,9 @@
    1360
   ],
   "jp": "\\b1\\i37\\b0は、ボロボロになってしまった。\\b0\\c",
-  "en": "",
+  "en": "The \\b1\\i37\\b0 has crumbled to pieces.\\b0\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -462,9 +462,9 @@
    1404
   ],
   "jp": "　　　　　　　　　－　征嵐の書　－\\n\\nそなたのそばにありながら、そなたの中に私はいる。\\nそなたは私を見ることなく、そなたと話すこともない。\\n無限の長い時をへて、いく多の命と同化して、この身が滅びるそのときは、あらゆる命が消えるとき。いかなる場所においてさえ、私は、必ずそこにいる。\\c　　　　　　そなたは真理に近づいた。\\n\\n青い車輪に囲まれた、小さな命が私を守る。\\n\\nそなたが手にするこの本を、そこで天高くかかげよ。\\c",
-  "en": "",
+  "en": "                 - Book of Storms -\\nI am ever at your side, and I am there within you. You never see me, and you never speak with me. Through endless ages I have become one with countless lives, and the hour this body perishes is the hour all life is gone. No matter what the place, I am always there.\\c      You have drawn near to the truth. A small life, ringed by blue wheels, protects me. There, raise high to the heavens this book you hold in your hand.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,9 +476,9 @@
    1564
   ],
   "jp": "　　　　　　　　　－　征嵐の書　－\\n\\nそなたのそばにありながら、そなたの中に私はいる。\\nそなたは私を見ることなく、そなたと話すこともない。\\n無限の長い時をへて、いく多の命と同化して、この身が滅びるそのときは、あらゆる命が消えるとき。いかなる場所においてさえ、私は、必ずそこにいる。\\c",
-  "en": "",
+  "en": "                 - Book of Storms -\\nI am ever at your side, and I am there within you. You never see me, and you never speak with me. Through endless ages I have become one with countless lives, and the hour this body perishes is the hour all life is gone. No matter what the place, I am always there.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -518,9 +518,9 @@
    1616
   ],
   "jp": "　　　　　　そなたは真理に近づいた。\\n\\n青い車輪に囲まれた、小さな命が私を守る。\\n\\nそなたが手にするこの本を、そこで天高くかかげよ。\\c",
-  "en": "",
+  "en": "      You have drawn near to the truth. A small life, ringed by blue wheels, protects me. There, raise high to the heavens this book you hold in your hand.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -531,9 +531,9 @@
    1558
   ],
   "jp": "【スィー】何か‥‥書いてあるようだわ。\\c【スィー】これはネーネに教えられた古代語文字‥‥。\\c",
-  "en": "",
+  "en": "[Sui] There's something... written here.\\c[Sui] It's the ancient script Nene taught me...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -544,9 +544,9 @@
    1686
   ],
   "jp": "【スィー】知識の扉が開くという\\b1\\i30\\b0‥‥。\\c【スィー】私の出生の謎を解く鍵だわ‥‥。\\c",
-  "en": "",
+  "en": "[Sui] The \\b1\\i30\\b0, which they say opens the Door of Knowledge...\\c[Sui] It's the key to the riddle of my birth...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -570,9 +570,9 @@
    1754
   ],
   "jp": "【ラーライラ】中に道があります。\\c【スィー】ネーネが言ったのは、このことだったのね‥‥。\\c【ラーライラ】何かあるわ‥‥。\\c",
-  "en": "",
+  "en": "[Lalaila] There is a passage inside.\\c[Sui] So this is what Nene meant...\\c[Lalaila] There is something here...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -583,9 +583,9 @@
    1766
   ],
   "jp": "【スィー】服に‥‥何かの本だわ。中には何か書いてある。\\c【ラーライラ】あとで読んでみてはいかがでしょう。\\c【スィー】そうね‥‥それに、この服は‥‥。\\c【ラーライラ】服には、王家の紋章が。\\c【スィー】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Sui] Clothes, and... some kind of book. There's something written inside.\\c[Lalaila] Perhaps you could read it later.\\c[Sui] Right... And these clothes...\\c[Lalaila] They bear the royal crest.\\c[Sui] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -596,9 +596,9 @@
    1778
   ],
   "jp": "スィーは「\\b1\\i37\\b0」を手に入れた。\\w60\\s\\h",
-  "en": "",
+  "en": "Sui obtained the \\b1\\i37\\b0.\\w60\\s\\h",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -609,9 +609,9 @@
    1786
   ],
   "jp": "【ラーライラ】さっ、早く。\\c【スィー】わ、わかってるわ‥‥でも‥‥。\\c",
-  "en": "",
+  "en": "[Lalaila] Come, quickly.\\c[Sui] I-I know... But...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -622,9 +622,9 @@
    1800
   ],
   "jp": "【スィー】ネーネ‥‥‥。\\c",
-  "en": "",
+  "en": "[Sui] Nene...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -635,9 +635,9 @@
    1816
   ],
   "jp": "【ラーライラ】スィーさま。\\c【スィー】やっぱり、ネーネをあのままにしておけない。\\c【ラーライラ】ネーネは死にました。\\c【スィー】そうだけど‥‥。\\c【ラーライラ】ネーネを失ったつらさはわかります。私もつらいです。\\c【スィー】ええ。私たちの、育ての親だもの‥‥。\\c【ラーライラ】でもいまは、ご自身の安全を考えてください。ネーネもきっとそう言います。\\c【スィー】わかってる。ごめんライリー‥‥私がしっかりしなくちゃならないのに。\\c【ラーライラ】ですぎたことを言って、すみません。\\c",
-  "en": "",
+  "en": "[Lalaila] Sui-sama.\\c[Sui] I can't. I can't just leave Nene lying there like that.\\c[Lalaila] Nene is dead.\\c[Sui] I know, but...\\c[Lalaila] I understand how painful it is to lose Nene. It is painful for me, too.\\c[Sui] Yeah. She's the one who raised us...\\c[Lalaila] But for now, please think of your own safety. I am sure Nene would say the same.\\c[Sui] I know. I'm sorry, Laily... I'm the one who's supposed to be strong.\\c[Lalaila] Forgive me. I spoke out of turn.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -648,9 +648,9 @@
    1824
   ],
   "jp": "【スィー】‥‥ネーネ‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Sui] ...Nene...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -661,9 +661,9 @@
    1838
   ],
   "jp": "\\b1【ネーネ】どうしたの、スィー‥‥。\\b0\\c【スィー】ネーネ‥‥？\\c",
-  "en": "",
+  "en": "\\b1[Nene] What's the matter, Sui...?\\b0\\c[Sui] Nene...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -674,9 +674,9 @@
    1854
   ],
   "jp": "\\b1【ネーネ】可愛い私のスィー‥‥。\\b0\\c【スィー】ネーネ、私、行くわ。\\c【スィー】行って、あなたがそうまでして守りとおしたこの\\b1\\i30\\b0が何なのか‥‥。\\c【スィー】それをきっと突き止めてみせる。\\c【スィー】そのとき、また戻ってくるね。\\c\\b1【ネーネ】ええ。あなたなら、きっとできる。\\b0\\c\\b1【ネーネ】行ってらっしゃい‥‥王女さま。\\b0",
-  "en": "",
+  "en": "\\b1[Nene] My sweet little Sui...\\b0\\c[Sui] Nene, I'm going now.\\c[Sui] I'm going to find out what this \\b1\\i30\\b0 is, the one you gave everything to protect...\\c[Sui] I'll get to the bottom of it. I promise.\\c[Sui] And when I do, I'll come back here.\\c\\b1[Nene] Yes. If anyone can do it, you can.\\b0\\c\\b1[Nene] Take care on your way... Princess.\\b0",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -695,9 +695,9 @@
    1870
   ],
   "jp": "【スィー】ネーネ‥‥私、行くわ。\\c【ラーライラ】はい。\\c",
-  "en": "",
+  "en": "[Sui] Nene... I'm going now.\\c[Lalaila] Yes.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -708,9 +708,9 @@
    1898
   ],
   "jp": "【イイナ】こちらです、ザザンさま。\\c【リリーヌ】フン‥‥本当に、最後の王女と、\\i30を見つけたのかい？\\c【イイナ】はい。\\c【リリーヌ】私たちが、あれほど探索のあみを張りめぐらせたというのに‥‥。\\c【イイナ】私は以前から、スィーには注目していました。\\c【リリーヌ】フン‥‥。\\c【イイナ】確かにこの耳で聞きました。彼女が正当な王家の者であることを。\\c【リリーヌ】城下町の花屋の娘だったとはね。まさか目と鼻の先にいたとは神さまも気づいちゃいないさ。\\c【イイナ】さっ、ザザンさま、こちらです！\\c",
-  "en": "",
+  "en": "[Ina] This way, Zazan-sama.\\c[Lilean] Hmph... You've really found the last princess and the \\i30, have you?\\c[Ina] Yes.\\c[Lilean] And after we cast our net so very wide...\\c[Ina] I've had my eye on Sui for some time.\\c[Lilean] Hmph...\\c[Ina] I heard it with my own ears. She is a rightful member of the royal family.\\c[Lilean] A flower girl from the castle town, of all things. Right under our noses. I'll wager God himself never noticed.\\c[Ina] Come, Zazan-sama, this way!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -721,9 +721,9 @@
    1928
   ],
   "jp": "【兵士】‥‥家の中にはどこにもいません。\\c【兵士】女の死体があるだけです。\\c【イイナ】そ、その死体の女がネーネといって、もと王室の侍女‥‥。\\c",
-  "en": "",
+  "en": "[Soldier] ...There's no sign of them anywhere in the house.\\c[Soldier] Just a woman's body.\\c[Ina] Th-That body is Nene, a former lady-in-waiting to the royal house...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -734,9 +734,9 @@
    1944
   ],
   "jp": "【リリーヌ】問題は、スィーとかいう小娘の行き先なんだよ！　お言い！！\\c【イイナ】そ、それは‥‥。\\c【リリーヌ】フン、使えない男だね。\\c【イイナ】り、リリーヌさま。ネーネを逃せば、必ず\\i30のところへ行くと提案したのは僕です！\\c【リリーヌ】ちっ。\\c【イイナ】あなたは、拷問に失敗して、ネーネの口を‥‥\\s",
-  "en": "",
+  "en": "[Lilean] What I want to know is where that little Sui girl has gone! Out with it!!\\c[Ina] W-Well, that is...\\c[Lilean] Hmph. What a useless man.\\c[Ina] L-Lilean-sama. I was the one who proposed it! Let Nene escape, I said, and she's sure to go straight to the \\i30!\\c[Lilean] Tch.\\c[Ina] YOU botched the torture! You shut Nene's mouth for...\\s\\n",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -747,9 +747,9 @@
    1952
   ],
   "jp": "ぐふっ！\\c【リリーヌ】ペラペラと、舌を動かすんじゃないよ。\\c【イイナ】リリーヌさま‥‥ひ、ひどい。\\c【リリーヌ】ザザンさま、いかがいたしますか？\\c",
-  "en": "",
+  "en": "Gahk!\\c[Lilean] You do let that tongue of yours flap, don't you?\\c[Ina] Lilean-sama... H-How could you...\\c[Lilean] Zazan-sama, what are your orders?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -760,9 +760,9 @@
    1970
   ],
   "jp": "【ザザン】付近の、民家、を、残らず、探すの、だ。\\c【ザザン】ウィル、の、鍵を、手に、入れな、ければ、明日、は、ない、と思え。\\c【ザザン】反抗、する、者、が、いれば、処断、せよ！\\c【リリーヌ】はっ、わかりました。\\c【リリーヌ】念のために、タウンや、ヴィレッジなどに捜索の手を広げますか？　多少時間はかかりますが‥‥。\\c【ザザン】まず、は、付近の、民家、だ。\\c【リリーヌ】はっ。すぐに捜索せよ！　ネズミ１匹のがすなっ！\\c【ザザン】（‥‥そう、ウィルの、鍵、が、なければ、明日、はない。）\\c【ザザン】（我々、に、明日は、ない、のだ‥‥。）\\c【ザザン】（あやつ、が、羽ばたく、前に‥‥。）\\c【ザザン】（なん、として、も、手に、入れる、のだ‥‥。）\\c【ザザン】（時間、が、ない‥‥。）\\c【ザザン】（大いなる、意志、は‥‥破滅、を、望む、のだ‥‥。）\\c",
-  "en": "",
+  "en": "[Zazan] The houses, nearby... Search them... every last, one.\\c[Zazan] Without... the Key, of Will... know that there is, no tomorrow.\\c[Zazan] If any, resist... put them, to death!\\c[Lilean] Yes, sir. Understood.\\c[Lilean] Shall we widen the search to Town and Village, to be safe? It would take some time, but...\\c[Zazan] First... the houses, nearby.\\c[Lilean] Yes, sir. Begin the search at once! Don't let so much as a mouse slip through!\\c[Zazan] (...Yes. Without, the Key... of Will... there is, no tomorrow.)\\c[Zazan] (For us... there is, no... tomorrow...)\\c[Zazan] (Before, that one... takes wing...)\\c[Zazan] (I must, have it... whatever, it takes...)\\c[Zazan] (There is, no time...)\\c[Zazan] (The great, will... desires... ruin...)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -773,9 +773,9 @@
    2016
   ],
   "jp": "【スィー】燃えてる‥‥シティが。\\c【スィー】何もかも‥‥‥‥。\\c【スィー】ネーネも、私たちの思い出も、一緒に‥‥。\\c【スィー】大聖堂で冥福を祈るのが、せめてもの救い、ね‥‥。\\c【スィー】あれから‥‥。\\c【スィー】地下道をとおって出てみると、大聖堂にたどりついた。\\c【スィー】ここから、酸の海をへてシティが見渡せる‥‥。\\c【スィー】追ってこないところを見ると、王家の扉は普通じゃ開かないみたいね。\\c【スィー】フフ‥‥もう涙も出なくなっちゃった。\\c【スィー】さようなら、私の思い出。\\c【ラーライラ】スィーさま、悲しまないでください。\\c",
-  "en": "",
+  "en": "[Sui] It's burning... The City.\\c[Sui] All of it...\\c[Sui] Nene, and our memories, all together...\\c[Sui] At least we can pray for her soul here in the cathedral. That's some comfort...\\c[Sui] After that...\\c[Sui] We followed the underground passage, and it led us out to the cathedral.\\c[Sui] From here, you can see the City across the acid sea...\\c[Sui] They haven't come after us, so I guess the royal door won't open by ordinary means.\\c[Sui] Heh... I don't even have any tears left.\\c[Sui] Goodbye, my memories.\\c[Lalaila] Sui-sama, please do not be sad.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -786,9 +786,9 @@
    2030
   ],
   "jp": "【スィー】そうね‥‥悲観しても、ネーネは帰ってこない。もうもとには戻れない。\\c【ラーライラ】はい。\\c【スィー】それに、あなたが一番悲しむ権利があるというのに‥‥私だけ涙なんて流せない。\\c【ラーライラ】‥‥ありがとうございます。\\c【スィー】ライリー、強いのね。\\c【ラーライラ】そんな‥‥どうなさいますか、これから。\\c【スィー】ウーという人に会うわ。\\c【ラーライラ】はい。\\c【スィー】彼がどういう人で、どこにいるかもわからないけど‥‥。\\c【ラーライラ】‥‥‥‥。\\c【スィー】でも、ネーネの言葉を信じて探してみようと思うの。\\c【ラーライラ】はい。\\c【スィー】私が持っている\\i30‥‥これが、みちびいてくれるのかもね。\\c【ラーライラ】きっとそう思います。\\c【スィー】そうだといいわ‥‥。\\c【ラーライラ】はい。\\c【スィー】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Sui] You're right... Moping won't bring Nene back. Things can't go back to the way they were.\\c[Lalaila] No.\\c[Sui] Besides, you're the one with the most right to grieve... I can't be the only one crying.\\c[Lalaila] ...Thank you.\\c[Sui] You're strong, Laily.\\c[Lalaila] Not at all... What will you do now?\\c[Sui] I'm going to see this person called Uu.\\c[Lalaila] Yes.\\c[Sui] I don't know what he's like, or even where he is...\\c[Lalaila] ...\\c[Sui] But I want to believe what Nene told me, and try to find him.\\c[Lalaila] Yes.\\c[Sui] This \\i30 I'm carrying... Maybe it'll guide us.\\c[Lalaila] I am sure it will.\\c[Sui] I hope so...\\c[Lalaila] Yes.\\c[Sui] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -799,9 +799,9 @@
    2046
   ],
   "jp": "【ラーライラ】‥‥聞かないのですか。\\c【スィー】ネーネのこと？\\c【ラーライラ】‥‥はい。結果的に、スィーさまにはウソを‥‥。\\c【スィー】いつか、話したくなったら、話して。\\c【ラーライラ】‥‥‥‥。\\c【スィー】それまでは、友だちよ。いい？\\c【ラーライラ】は、はい‥‥スィーさま‥‥。\\c【スィー】泣かないのね。\\c【ラーライラ】泣けません。いまは‥‥。\\c【スィー】じゃあ、すべてが解決したら、泣きなさい。私の胸で。\\c【ラーライラ】は、はい‥‥ありがとう‥‥ございます‥‥スィーさま。\\c【スィー】いままでどおり、ライリーって呼んでいい？\\c【ラーライラ】はい。スィーさま、どこまでも一緒です。\\c",
-  "en": "",
+  "en": "[Lalaila] ...Are you not going to ask?\\c[Sui] About Nene?\\c[Lalaila] ...Yes. As it turned out, I lied to you, Sui-sama...\\c[Sui] When you feel like talking about it someday, tell me.\\c[Lalaila] ...\\c[Sui] Until then, we're friends. Okay?\\c[Lalaila] Y-Yes... Sui-sama...\\c[Sui] You're not crying.\\c[Lalaila] I can't. Not now...\\c[Sui] Then when all of this is over, you cry. You can use my shoulder.\\c[Lalaila] Y-Yes... Thank you... very much... Sui-sama.\\c[Sui] Can I still call you Laily, like always?\\c[Lalaila] Yes. Sui-sama, I will be with you, no matter where.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -812,9 +812,9 @@
    2064
   ],
   "jp": "多数の死傷者を出した「シティの裁き」は終わりました。\\n生き残った半数はいまだ、城の牢獄につながれています。\\n\\nスィーは重い十字架をせおって、いま旅立ちます。\\n\\nいつか彼らを解放するその日まで‥‥‥‥。\\c",
-  "en": "",
+  "en": "The \"Judgment of the City\", which left so many dead and wounded, was over. Half of those who survived are still chained in the castle dungeon.\\nBearing a heavy cross upon her back, Sui now sets out on her journey. Until the day when she can set them free...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -825,9 +825,9 @@
    2120
   ],
   "jp": "【スィー】この模様‥‥いままで全然気にしていなかったけど。\\c【ラーライラ】おそらく、ここがネーネの言った場所なのでしょう。\\c【スィー】王女のあかしとなる服って？\\c【ラーライラ】中だと思います。\\c【スィー】どうやって？\\c【ラーライラ】‥‥‥‥。\\c【スィー】（‥‥褐色の扉だわ。）\\c【スィー】（褐色の扉を開けるには‥‥考えて。）\\c",
-  "en": "",
+  "en": "[Sui] This pattern... I never paid any attention to it before.\\c[Lalaila] This must be the place Nene spoke of.\\c[Sui] And the clothes that prove I'm the princess?\\c[Lalaila] Inside, I believe.\\c[Sui] How do we get in?\\c[Lalaila] ...\\c[Sui] (...The door is umber.)\\c[Sui] (To open an umber door... Think, Sui.)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

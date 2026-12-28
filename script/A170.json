@@ -430,9 +430,9 @@
    2940
   ],
   "jp": "【アーレス】‥‥フレア、大丈夫か。\\c",
-  "en": "",
+  "en": "[Ales] ...Flare, are you all right?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -443,9 +443,9 @@
    2956
   ],
   "jp": "【フレア】少し、つかれてしまった‥‥。\\c【アーレス】わかった。ここは水もある。少し休もう。\\c【フレア】ありがとう‥‥。\\c",
-  "en": "",
+  "en": "[Flare] I'm a little tired...\\c[Ales] Okay. There's water here, too. Let's rest a while.\\c[Flare] Thank you...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -456,9 +456,9 @@
    2976
   ],
   "jp": "【ウィンディ】１つ、あなたに聞きたいわ。\\c【アーレス】答えられることなら。\\c【ウィンディ】あなたはフレアに、育て親を殺されたと聞く。\\c【フレア】ウィンディ！\\c【アーレス】フレア、いい。\\c【フレア】‥‥‥‥。\\c【ウィンディ】そのフレアとあなたは結ばれたわ。なぜ？\\c【アーレス】フレアを愛してるからだ。\\c【フレア】あ、アーレス‥‥。\\c【ウィンディ】なぜ、愛などと言えるの。育て親を殺された恨みはないの？\\c【アーレス】マーサはみずから死を選んだ。その死に顔はおだやかなものだった。マーサは寿命だった‥‥そう考えている。\\c【ウィンディ】‥‥‥‥。\\c【アーレス】これで、いいか？\\c【ウィンディ】わからない。あなたの考えが。\\c",
-  "en": "",
+  "en": "[Windy] There is one thing I would like to ask you.\\c[Ales] If it's something I can answer.\\c[Windy] I am told that Flare killed the woman who raised you.\\c[Flare] Windy!\\c[Ales] Flare, it's all right.\\c[Flare] ...\\c[Windy] And yet you and Flare are now joined. Why?\\c[Ales] Because I love her.\\c[Flare] A-Ales...\\c[Windy] How can you speak of love? Do you not hate her for killing the woman who raised you?\\c[Ales] Masa chose death herself. Her face was peaceful when she died. It was her time... That's how I see it.\\c[Windy] ...\\c[Ales] Is that enough of an answer?\\c[Windy] I do not understand. The way you think.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -469,9 +469,9 @@
    2996
   ],
   "jp": "【フレア】アーレス‥‥もう大丈夫だ。\\c【アーレス】そうか‥‥わかった。\\c",
-  "en": "",
+  "en": "[Flare] Ales... I'm all right now.\\c[Ales] Yeah...? Okay.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -482,9 +482,9 @@
    3108
   ],
   "jp": "【アーレス】‥‥マリーン湖の湖畔だ。\\c【アーレス】アクアはもう湖の下だ‥‥そこで考えているのだろう。\\c【アーレス】おれには前進あるのみだ。\\c",
-  "en": "",
+  "en": "[Ales] ...The shore of Lake Marine.\\c[Ales] Aqua's already down below the lake... Thinking things over, I suppose.\\c[Ales] The only way for me is forward.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -495,9 +495,9 @@
    3190
   ],
   "jp": "【アーレス】気になる。早く行ってみよう！\\c",
-  "en": "",
+  "en": "[Ales] I have to know. I'd better get over there, fast!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -508,9 +508,9 @@
    3246
   ],
   "jp": "【声】ウフフ‥‥アハハハハ。\\c",
-  "en": "",
+  "en": "[Voice] Hee hee hee... Ah ha ha ha ha!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -521,9 +521,9 @@
    3268
   ],
   "jp": "【アーレス】‥‥！\\c【アーレス】（アクアって子だ‥‥。）\\c【アーレス】（水浴びをしている‥‥。）\\c【アーレス】‥‥‥‥。\\c【アーレス】（な、何を見入ってるんだ、おれは‥‥なさけない。）\\c【アクア】何を見入っておる。若いの。\\c【アーレス】‥‥！\\c【アクア】来たようじゃな。約束どおり、炎を持って。\\c",
-  "en": "",
+  "en": "[Ales] ...!\\c[Ales] (It's that girl, Aqua...)\\c[Ales] (She's splashing around in the lake...)\\c[Ales] ...\\c[Ales] (Wh-Why am I hiding from a kid playing in the water...? Pathetic.)\\c[Aqua] What are you skulking about for, young man?\\c[Ales] ...!\\c[Aqua] So you've come. And you've brought fire, just as you promised.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -534,9 +534,9 @@
    3340
   ],
   "jp": "【アーレス】これが‥‥水の神殿か。\\c【アーレス】水の神官が、この中に‥‥。\\c",
-  "en": "",
+  "en": "[Ales] So this is... the Temple of Water.\\c[Ales] The water priest is somewhere in there...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -547,9 +547,9 @@
    3380
   ],
   "jp": "【アーレス】‥‥誰もいないようだ。\\c【アーレス】どこが聖地なんだ？\\c",
-  "en": "",
+  "en": "[Ales] ...Looks like nobody's here.\\c[Ales] What part of this is a holy land?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -560,9 +560,9 @@
    3412
   ],
   "jp": "【アーレス】‥‥ここが、マリーン湖か。\\c【アーレス】水の聖地、と言っていたな‥‥。\\c【アーレス】何もないようだが‥‥。\\c",
-  "en": "",
+  "en": "[Ales] ...So this is Lake Marine.\\c[Ales] The Holy Land of Water, she called it...\\c[Ales] I don't see anything here, though...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

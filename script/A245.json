@@ -421,9 +421,9 @@
    3150
   ],
   "jp": "【アーレス】\\b1\\i8\\b0は、すでにはまっている‥‥。\\c【アーレス】あとは\\b1\\i7\\b0と呼ばれる石だ‥‥。\\c【アーレス】昨晩の話だと、\\i7は砂の神殿にあるという‥‥。\\c【アーレス】砂の神殿に行くには、砂漠へ行かなければならん。\\c【アーレス】砂漠へ行くには、この先へ行ってジジという婆さんに会わなきゃならない‥‥。\\c【アーレス】だが、会うためには\\i7が必要だ‥‥。\\c【アーレス】どうする、どうすればいいんだ。\\c",
-  "en": "",
+  "en": "[Ales] The \\b1\\i8\\b0 is already set in place...\\c[Ales] All that's left is the stone they call the \\b1\\i7\\b0...\\c[Ales] From what I heard last night, the \\i7 is in the sand temple...\\c[Ales] To get to the sand temple, I have to go into the desert.\\c[Ales] To get into the desert, I have to go on from here and meet an old woman named Jiji...\\c[Ales] But to meet her, I need the \\i7...\\c[Ales] What do I do? What am I supposed to do?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -443,9 +443,9 @@
    3468
   ],
   "jp": "【アーレス】太陽と、月の模様が描いてある‥‥。\\c",
-  "en": "",
+  "en": "[Ales] There are pictures of the sun and the moon on it...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -456,9 +456,9 @@
    3388
   ],
   "jp": "【アーレス】\\b1\\i8\\b0は、すでにはまっている‥‥。\\c【アーレス】あとは\\b1\\i7\\b0と呼ばれる石だ‥‥。\\c",
-  "en": "",
+  "en": "[Ales] The \\b1\\i8\\b0 is already set in place...\\c[Ales] All that's left is the stone they call the \\b1\\i7\\b0...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -469,9 +469,9 @@
    3406
   ],
   "jp": "【アーレス】だが‥‥どうすれば、手に入れられるのだ。\\c",
-  "en": "",
+  "en": "[Ales] But... how do I get hold of it?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -482,9 +482,9 @@
    3502
   ],
   "jp": "【アーレス】\\b1\\i8\\b0は、すでにはまっている‥‥。\\c【アーレス】あとは\\b1\\i7\\b0と呼ばれる石だ‥‥。\\c【アーレス】だが‥‥どうすれば、手に入れられるのだ。\\c【アーレス】昨晩の話だと、\\i7は砂の神殿にあるという‥‥。\\c【アーレス】砂の神殿に行くには、砂漠へ行かなければならん。\\c【アーレス】砂漠へ行くには、この先へ行ってジジという婆さんに会わなきゃならない‥‥。\\c【アーレス】だが、会うためには\\b1\\i7\\b0が必要だ‥‥。\\c【アーレス】どうする、どうすればいいんだ。\\c",
-  "en": "",
+  "en": "[Ales] The \\b1\\i8\\b0 is already set in place...\\c[Ales] All that's left is the stone they call the \\b1\\i7\\b0...\\c[Ales] But... how do I get hold of it?\\c[Ales] From what I heard last night, the \\i7 is in the sand temple...\\c[Ales] To get to the sand temple, I have to go into the desert.\\c[Ales] To get into the desert, I have to go on from here and meet an old woman named Jiji...\\c[Ales] But to meet her, I need the \\b1\\i7\\b0...\\c[Ales] What do I do? What am I supposed to do?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -495,9 +495,9 @@
    3578
   ],
   "jp": "【アーレス】‥‥このあたりで、あの婆さんが消えたんだが。\\c【アーレス】誰もいないようだ‥‥。\\c",
-  "en": "",
+  "en": "[Ales] ...That old woman vanished somewhere around here.\\c[Ales] Looks like there's nobody here...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

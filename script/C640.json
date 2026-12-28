@@ -391,9 +391,9 @@
    1898
   ],
   "jp": "【スィー】何も起きないわね‥‥。\\c【ラーライラ】どういうことでしょうか。\\c【ティティ】うーん、興味深かです。\\c",
-  "en": "",
+  "en": "[Sui] Nothing's happening...\\c[Lalaila] What could this mean?\\c[Titi] Hmm, fascinatin'.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1229,9 +1229,9 @@
    5790
   ],
   "jp": "\\b1\\i32がはめられているようだ‥‥。\\b0\\c",
-  "en": "",
+  "en": "\\b1The \\i32 seems to be set in it...\\b0\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1243,9 +1243,9 @@
    5974
   ],
   "jp": "【スィー】獅子の顔が、彫られているわ‥‥。\\c",
-  "en": "",
+  "en": "[Sui] There's a lion's face carved here...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1256,9 +1256,9 @@
    5864
   ],
   "jp": "【ティティ】紋章をはめる所がありようとです。\\c",
-  "en": "",
+  "en": "[Titi] There's a place here for settin' a crest.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1269,9 +1269,9 @@
    5882
   ],
   "jp": "【スィー】私はまだ、ここにはめるものを持っていないのかも‥‥。\\c",
-  "en": "",
+  "en": "[Sui] Maybe I don't have the thing that goes in here yet...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1283,9 +1283,9 @@
    6024
   ],
   "jp": "【スィー】‥‥獅子の顔が、彫られているわ。\\c",
-  "en": "",
+  "en": "[Sui] ...There's a lion's face carved here.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1296,9 +1296,9 @@
    5930
   ],
   "jp": "【ティティ】パネルは、何かはめこむようになっちょるみたいやね。\\c【ティティ】平たいもんを、はめればよかっちゃなかろうか。\\c【スィー】平たいもの、か‥‥。\\c",
-  "en": "",
+  "en": "[Titi] Looks to me like this panel's made for settin' somethin' in it.\\c[Titi] Somethin' flat oughta do the trick, I reckon.\\c[Sui] Something flat, huh...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1309,9 +1309,9 @@
    5992
   ],
   "jp": "【スィー】何かをはめることが、できる‥‥。\\c",
-  "en": "",
+  "en": "[Sui] Something can be set in here...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1322,9 +1322,9 @@
    6040
   ],
   "jp": "【ティティ】パネルは、何かはめこむようになりようとですね。\\c【ティティ】平たいもんを、はめればよかと思いますけん。\\c【スィー】平たいもの、か‥‥。\\c",
-  "en": "",
+  "en": "[Titi] This panel's made for settin' somethin' in it, by the looks of it.\\c[Titi] Somethin' flat oughta do the trick, I reckon.\\c[Sui] Something flat, huh...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

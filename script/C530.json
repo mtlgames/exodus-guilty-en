@@ -367,9 +367,9 @@
    1826
   ],
   "jp": "【スィー】模様が違うみたいよ‥‥。\\c【スィー】これは、ここに使うアイテムじゃないわ。\\c",
-  "en": "",
+  "en": "[Sui] The pattern looks different...\\c[Sui] This isn't the item to use here.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,9 +380,9 @@
    1912
   ],
   "jp": "【スィー】な、何の音‥‥。\\c【ラーライラ】結構ゆれてきています‥‥。\\c【タツタ】まさか‥‥虎牢関が！？\\c【ティティ】開きようとです！\\c",
-  "en": "",
+  "en": "[Sui] Wh-What's that sound...?\\c[Lalaila] The shaking is growing quite strong...\\c[Tatsuta] No way... Is it Tiger Gate?!\\c[Titi] It's openin'!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -393,9 +393,9 @@
    1990
   ],
   "jp": "【スィー】何も起きないわね‥‥。\\c【ラーライラ】どういうことでしょうか。\\c【ティティ】うーん、興味深かですね。\\c【タツタ】まだやることが、残ってるんじゃねぇのか？\\c",
-  "en": "",
+  "en": "[Sui] Nothing's happening...\\c[Lalaila] What could this mean?\\c[Titi] Hmm, fascinatin'.\\c[Tatsuta] Maybe there's still somethin' left we gotta do?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -406,9 +406,9 @@
    2064
   ],
   "jp": "【スィー】な、何の音‥‥。\\c",
-  "en": "",
+  "en": "[Sui] Wh-What's that sound...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -419,9 +419,9 @@
    2082
   ],
   "jp": "【ラーライラ】虎牢関全体が、ゆれています。\\c",
-  "en": "",
+  "en": "[Lalaila] The whole of Tiger Gate is shaking.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -432,9 +432,9 @@
    2104
   ],
   "jp": "【ティティ】うーん、興味深かです。この要塞自体、グラグラしよるみたいですね。\\c",
-  "en": "",
+  "en": "[Titi] Hmm, fascinatin'. Feels like the fortress itself is wobblin'.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -445,9 +445,9 @@
    2174
   ],
   "jp": "【スィー】何も起きないわね‥‥。\\c",
-  "en": "",
+  "en": "[Sui] Nothing's happening...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -458,9 +458,9 @@
    2192
   ],
   "jp": "【ラーライラ】どういうことでしょうか。\\c",
-  "en": "",
+  "en": "[Lalaila] What could this mean?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -471,9 +471,9 @@
    2214
   ],
   "jp": "【ティティ】うーん、興味深かですね。\\c",
-  "en": "",
+  "en": "[Titi] Hmm, fascinatin'.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1309,9 +1309,9 @@
    6188
   ],
   "jp": "\\b1\\i31は、ここにはないようだ‥‥。\\b0\\c",
-  "en": "",
+  "en": "\\b1The \\i31 doesn't seem to be here...\\b0\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1322,9 +1322,9 @@
    6168
   ],
   "jp": "【兵士】しかし、まさか、うーん‥‥。\\c【兵士】あんなところに隠すなんて‥‥。\\c【兵士】賞金首はつかまったという話だしなぁ‥‥うーん。\\c【兵士】そこまで警戒する必要あるのだろうか‥‥。\\c",
-  "en": "",
+  "en": "[Soldier] But still... No, it couldn't... Hmm...\\c[Soldier] Of all the places to hide it...\\c[Soldier] And they say the ones with the bounty on them have been caught... Hmm.\\c[Soldier] Do we really need to be that much on guard...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1343,9 +1343,9 @@
    6268
   ],
   "jp": "【ティティ】\\i31がはめこまれようとです。\\c",
-  "en": "",
+  "en": "[Titi] The \\i31 is set in there.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1356,9 +1356,9 @@
    6312
   ],
   "jp": "【スィー】虎のパネルがある‥‥。\\c【ティティ】何か、ここにはめこむもんがありようたらよかとですが。\\c",
-  "en": "",
+  "en": "[Sui] There's a tiger panel here...\\c[Titi] If only we had somethin' to set into it.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1370,9 +1370,9 @@
    6456
   ],
   "jp": "【レイルル】フーーっ！\\c【スィー】大丈夫よ、レイルル。作り物よ。\\c",
-  "en": "",
+  "en": "[Reilulu] Fssss!\\c[Sui] It's okay, Reilulu. It's not real.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1383,9 +1383,9 @@
    6356
   ],
   "jp": "【レイルル】クンーー‥‥。\\c【スィー】でも何かしら‥‥猛獣の彫刻がかざってあるわ。\\c【ティティ】昔、書物で見ようたとです。これはトラといいよう猛獣ですとよ。\\c【スィー】トラ‥‥でも、なぜここに？\\c【ティティ】むつかしかとです。インテリアかもしれんですし、それとも他に意味がありようかもしれんとです。\\c【スィー】あら‥‥？\\c",
-  "en": "",
+  "en": "[Reilulu] Kyuuu...\\c[Sui] But what is it...? It's a carving of some fierce animal, put up for show.\\c[Titi] I saw one in a book, way back. This here's a fierce animal called a tiger.\\c[Sui] A tiger... But why is it here?\\c[Titi] That's a tough one. Could be it's just decoration, or could be it means somethin' else.\\c[Sui] Oh...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1396,9 +1396,9 @@
    6372
   ],
   "jp": "【スィー】何かしら‥‥入れるくぼみがあるわ。\\c【ラーライラ】何かをはめ込むのかもしれません。\\c",
-  "en": "",
+  "en": "[Sui] What's this...? There's a hollow, like something goes in it.\\c[Lalaila] Perhaps something is meant to be set into it.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1410,9 +1410,9 @@
    6572
   ],
   "jp": "【スィー】何かをはめ込む、か‥‥。\\c",
-  "en": "",
+  "en": "[Sui] Something to be set into it, hm...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1423,9 +1423,9 @@
    6420
   ],
   "jp": "【スィー】虎のパネルがある‥‥。\\c【スィー】何かをはめこむものらしいけど‥‥。\\c",
-  "en": "",
+  "en": "[Sui] There's a tiger panel here...\\c[Sui] It looks like something's meant to be set into it...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1436,9 +1436,9 @@
    6464
   ],
   "jp": "【レイルル】クンーー‥‥。\\c【スィー】でも何かしら‥‥猛獣の彫刻がかざってあるわ。\\c",
-  "en": "",
+  "en": "[Reilulu] Kyuuu...\\c[Sui] But what is it...? It's a carving of some fierce animal, put up for show.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1449,9 +1449,9 @@
    6482
   ],
   "jp": "【ラーライラ】以前、ネーネに教えられました。これはトラという猛獣です。\\c【スィー】トラ‥‥でも、なぜここに？\\c【ラーライラ】わかりません。王侯貴族の製作ですから、インテリアかもしれません。\\c【スィー】もしかしたら、別の意味があるのかもね。\\c【ラーライラ】そうかもしれません。\\c",
-  "en": "",
+  "en": "[Lalaila] Nene once taught me about this. It is a fierce animal called a tiger.\\c[Sui] A tiger... But why is it here?\\c[Lalaila] I do not know. It was made for royalty and nobles, so it may be mere decoration.\\c[Sui] Or maybe it has some other meaning.\\c[Lalaila] Perhaps so.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1462,9 +1462,9 @@
    6504
   ],
   "jp": "【ティティ】昔、書物で見ようたとです。これはトラといいよう猛獣ですとよ。\\c【スィー】トラ‥‥でも、なぜここに？\\c【ティティ】むつかしかとです。インテリアかもしれんですし、それとも他に意味がありようかもしれんとです。\\c",
-  "en": "",
+  "en": "[Titi] I saw one in a book, way back. This here's a fierce animal called a tiger.\\c[Sui] A tiger... But why is it here?\\c[Titi] That's a tough one. Could be it's just decoration, or could be it means somethin' else.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1475,9 +1475,9 @@
    6508
   ],
   "jp": "【スィー】あら‥‥？\\c",
-  "en": "",
+  "en": "[Sui] Oh...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1488,9 +1488,9 @@
    6524
   ],
   "jp": "【スィー】何かしら‥‥入れるくぼみがあるわ。\\c",
-  "en": "",
+  "en": "[Sui] What's this...? There's a hollow, like something goes in it.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1501,9 +1501,9 @@
    6542
   ],
   "jp": "【ラーライラ】何かをはめ込むのかもしれません。\\c",
-  "en": "",
+  "en": "[Lalaila] Perhaps something is meant to be set into it.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1514,9 +1514,9 @@
    6564
   ],
   "jp": "【ティティ】何かをはめこむもんかもしれんとです。\\c",
-  "en": "",
+  "en": "[Titi] Could be somethin's s'posed to fit in there.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

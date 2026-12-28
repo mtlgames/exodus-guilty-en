@@ -252,9 +252,9 @@
    1256
   ],
   "jp": "【アイ】何で、止めるのよ。\\c【カスミ】ここでいいんだよ。\\c【アイ】だ、ダメよ。婚前交渉は。\\c【カスミ】アホぬかせ！　誰がおめぇみてぇな、青臭いガキ。\\c【アイ】なによっ！　そのわりに、視線が下にくるじゃなーい！\\c【カスミ】誰がおめぇのダイコンなんて見るか。\\c【アイ】鼻の下のばして言っても、説得力ないですよーだ。\\c【カスミ】（やりにくいヤツだな‥‥。）\\c【アイ】許嫁だからって、こえちゃいけない一線があるのよ。いい？\\c【カスミ】誰もおめぇなんて、おそったりしねぇ。ったく‥‥。\\c",
-  "en": "",
+  "en": "[Ai] Why are you stopping?\\c[Kasumi] This is the spot.\\c[Ai] N-no, we can't. Not before the WEDDING!\\c[Kasumi] Don't be stupid! Who'd want a wet-behind-the-ears kid like you!?\\c[Ai] What was THAT!? For somebody who doesn't, your eyes sure are wandering dowwwn!\\c[Kasumi] Who'd want to look at those tree trunks you call legs?\\c[Ai] That's not very convincing with that goofy leer on your face, so there!\\c[Kasumi] (She sure doesn't make things easy...)\\c[Ai] We may be engaged, but there are still lines you do NOT cross. Got that?\\c[Kasumi] Nobody's gonna lay a finger on you. Sheesh...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,9 +265,9 @@
    1264
   ],
   "jp": "【アイ】なにそれ。\\c【カスミ】着替えだよ。\\c",
-  "en": "",
+  "en": "[Ai] What's that?\\c[Kasumi] A change of clothes.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -278,9 +278,9 @@
    1272
   ],
   "jp": "【アイ】あーーっ、やっぱり私をおそう気・な・の！？\\c【カスミ】ばーろう。ったく‥‥。\\c【アイ】あれ、なにそれ。\\c【カスミ】\\i21だ。水中用の服だよ。\\c【アイ】何で、そんなの着るの？\\c【カスミ】普通の服だと、動きづらいからだ。\\c【アイ】もしかして、湖に潜るの？\\c【カスミ】もしかしなくても、潜るんだよ。\\c【アイ】‥‥‥‥。\\c【カスミ】ジロジロ見てんじゃねぇよ。オレだって年頃の男なんだからな、気になる。\\c【アイ】ば、バカ言わないでよ‥‥そういえばワッツさん、またお手柄ですって。\\c【カスミ】ふ、ふーん。\\c【アイ】どもってるわよ。\\c【カスミ】どもってなんて。ははは。\\c【アイ】あなたでしょ。\\c【カスミ】なにが。\\c【アイ】ワッツさんのバックは。\\c【カスミ】オレはノーマルだ。男に興味はない。\\c【アイ】なに言ってんのよっ、バカ。私たちが通ってきた道のこと。地下通路！\\c【カスミ】なんのことだか。\\c【アイ】私にはわかってるんですからね。\\c【カスミ】オレのクツのサイズか？\\c【アイ】お兄ちゃんに聞いたんだから。\\c【カスミ】兄さん‥‥？\\c【アイ】ホリニーのお兄ちゃんよ。お姉ちゃんの別れたダンナ。\\c【カスミ】ホリニー‥‥あの野郎が。\\c【アイ】カスミのこと、色々と聞かせてもらったわ。\\c【カスミ】ギクッ。な、なにをだよ。\\c【アイ】カスミが、盗掘してるって。\\c【カスミ】‥‥‥‥。\\c【アイ】ま、これはジョークみたいだけど。\\c【カスミ】そうだ、タチの悪いジョークだぜ。そんなわけないだろう、オレが宝探しをしてるなんて。\\c【アイ】宝探し？　そんなこと言ってないわよ。\\c【カスミ】そうだ言ってない。アイの気のせいだ。\\c【アイ】カスミ、大丈夫？\\c【カスミ】（大丈夫なわけねーだろ！）\\c【アイ】宝探しゴッコもいいけどね、あまり心配かけないでよ。\\c【カスミ】ごっこお？\\c【アイ】男の子だから、そういうとこあるのは認めるけど。これ以上、許嫁の私に心配かけないでよね。\\c【カスミ】‥‥で、おまえはあそこで、なにやってたんだよ。\\c【アイ】んもう、早く着替えてよ。お姉ちゃんが気になったの。\\c【カスミ】ふぅん‥‥。\\c【アイ】カスミ、お姉ちゃんのこと、なぐさめてくれたのね。\\c【カスミ】別に。オレはごく当たり前のことを言ったまでだ。やれるかどうかは、レイナさん次第さ‥‥よし、これでいい。\\c【アイ】そ、その格好で、行くの？\\c",
-  "en": "",
+  "en": "[Ai] Aaah! You ARE going to make a move on me!?\\c[Kasumi] Dream on. Sheesh...\\c[Ai] Huh? What's that?\\c[Kasumi] An \\i21. It's what you wear underwater.\\c[Ai] Why are you putting that on?\\c[Kasumi] Because it's hard to move in regular clothes.\\c[Ai] Are you maybe going to dive into the lake?\\c[Kasumi] No maybe about it. I'm diving.\\c[Ai] ...\\c[Kasumi] Quit staring at me. I'm a guy at that age, you know. I get self-conscious.\\c[Ai] D-don't be stupid... Oh, that reminds me. They say Watts-san did it again.\\c[Kasumi] O-oh, yeah?\\c[Ai] You're stammering.\\c[Kasumi] Me? Stammering? Ha ha ha.\\c[Ai] It's you, isn't it?\\c[Kasumi] What is?\\c[Ai] The one behind Watts-san.\\c[Kasumi] I don't get behind other guys. I like girls.\\c[Ai] What are you TALKING about, you idiot!? I mean the way we came here. The underground passage!\\c[Kasumi] I have no idea what you mean.\\c[Ai] I know all about it, you know.\\c[Kasumi] What, my shoe size?\\c[Ai] I heard it from my big brother.\\c[Kasumi] Your brother...?\\c[Ai] My big brother Horini. The husband Sis split up with.\\c[Kasumi] Horini... That bastard.\\c[Ai] He told me aaall sorts of things about you, Kasumi.\\c[Kasumi] Gulp. L-like what?\\c[Ai] He said you go around robbing ruins.\\c[Kasumi] ...\\c[Ai] Well, that part was just a joke, I guess.\\c[Kasumi] Right, and it's a sick joke. There's no way I'd be out here hunting for treasure.\\c[Ai] Hunting for treasure? I never said that.\\c[Kasumi] Right, you never said that. You're just imagining things, Ai.\\c[Ai] Kasumi, are you okay?\\c[Kasumi] (Of course I'm not okay!)\\c[Ai] You can play treasure hunt all you like, but don't make me worry so much.\\c[Kasumi] PLAY treasure hunt?\\c[Ai] You're a boy, so I know you've got that side to you. But I'm your fiancee, so stop making me worry any more than this.\\c[Kasumi] ...So what were you doing over there, anyway?\\c[Ai] Oh, just hurry up and get changed. I was worried about Sis.\\c[Kasumi] Hmm...\\c[Ai] You comforted her, didn't you, Kasumi?\\c[Kasumi] Not really. I just told her the plain facts. Whether she can do it or not is up to Reina-san... Okay, that does it.\\c[Ai] Y-you're going like THAT?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -291,9 +291,9 @@
    1280
   ],
   "jp": "【カスミ】じゃあ、ネクタイに背広でも着るか？\\c【アイ】‥‥ねぇ、早く戻ってきてよ。\\c【カスミ】ああ。それほど手間はかけねぇ。今回は、様子をみてくるだけだ。\\c",
-  "en": "",
+  "en": "[Kasumi] What, should I put on a suit and tie?\\c[Ai] ...Hey, hurry back, okay?\\c[Kasumi] Yeah. It won't take that long. I'm just gonna check things out this time.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

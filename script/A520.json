@@ -429,9 +429,9 @@
    2960
   ],
   "jp": "【ディー】お、おい！　あれ‥‥もしかして、出口じゃねぇのか！？\\c【アーレス】そうらしいな。\\c【ディー】やったぜ、アーレス！　出口だ！！\\c【アーレス】（ここから先は、英雄アブラームさえ行けなかった場所‥‥。）\\c【アーレス】（この先に、いったい何があるのか‥‥。）\\c",
-  "en": "",
+  "en": "[Di] H-Hey! Look there... Ain't that the way out!?\\c[Ales] Looks like it.\\c[Di] We did it, Ales! It's the way out!!\\c[Ales] (From here on, it's a place even the hero Abrahm never reached...)\\c[Ales] (What could be waiting up ahead...?)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
    2972
   ],
   "jp": "【ディー】なんだよ、アーレス。\\c【アーレス】ん？\\c【ディー】おかしなヤツだな‥‥口もとが、ニヤけてるぜ。\\c【アーレス】そうか‥‥おれは困難に直面すると、口もとがゆるむらしい。\\c【ディー】へっ、頼もしいぜ、相棒。\\c",
-  "en": "",
+  "en": "[Di] What's with you, Ales?\\c[Ales] Hm?\\c[Di] You're a strange one... You're grinnin'.\\c[Ales] Am I...? I guess that's what my mouth does when I'm up against something hard.\\c[Di] Heh, that's what I like to hear, partner.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

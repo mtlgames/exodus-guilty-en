@@ -367,9 +367,9 @@
    1718
   ],
   "jp": "【スィー】もうここで使う必要はないわ‥‥扉は開いてるもの。\\c",
-  "en": "",
+  "en": "[Sui] I don't need to use that here anymore... The door's already open.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,9 +380,9 @@
    1772
   ],
   "jp": "【スィー】開いたわ‥‥。\\c【ラーライラ】やはり王家の扉は、王家の短剣で‥‥。\\c【ティティ】色々な場所に、こういう模様をした扉がありようとですかね。\\c【スィー】そうね。それも、違う色の扉もあるみたい。\\c【ティティ】興味深かですねぇ。そうすると、扉の色にあった短剣が必要になりようとです。\\c【スィー】私の持ってる\\i34は、褐色の扉を開けられるだけね。\\c",
-  "en": "",
+  "en": "[Sui] It opened...\\c[Lalaila] So a royal door does take a royal dagger...\\c[Titi] Reckon there's doors with this here pattern all over the place?\\c[Sui] I think so. And some of them seem to be different colors, too.\\c[Titi] Fascinatin'. Then y'all would need a dagger to match the color of each door.\\c[Sui] The \\i34 I have only opens umber doors, then.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1218,9 +1218,9 @@
    5708
   ],
   "jp": "【アイ】何かの扉だった、みたいね‥‥。\\c【カスミ】ああ。てんで整備がなってねぇと思いきや、意外に進んでるとこもありやがる。\\c",
-  "en": "",
+  "en": "[Ai] It looks like this used to be some kind of door...\\c[Kasumi] Yeah. Just when I figure nobody around here maintains a damn thing, some of it turns out to be pretty advanced.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1231,9 +1231,9 @@
    5830
   ],
   "jp": "【兵士】しかし、なぜあんなとこへ隠れねばならんのだろう‥‥。\\c【兵士】この褐色の扉は、開けっ放しというのになぁ‥‥。\\c【兵士】寒いおもいをして‥‥ふぅ、自分じゃなくて良かった。\\c",
-  "en": "",
+  "en": "[Soldier] But why does he have to go and hide in a place like that...?\\c[Soldier] And with this umber door standing wide open, too...\\c[Soldier] Freezing his tail off out there... Whew. Glad it's not me.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1244,9 +1244,9 @@
    5926
   ],
   "jp": "【ラーライラ】スィーさま、もしやこの扉を開けるには‥‥。\\c【スィー】ええ、わかってる。私がここで何をなすべきか。\\c",
-  "en": "",
+  "en": "[Lalaila] Sui-sama, could it be that to open this door...\\c[Sui] Yes, I know. I know what I have to do here.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1257,9 +1257,9 @@
    5958
   ],
   "jp": "【ラーライラ】この扉を開けるには、\\i34が必要ですね‥‥。\\c",
-  "en": "",
+  "en": "[Lalaila] We need the \\i34 to open this door...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1270,9 +1270,9 @@
    5990
   ],
   "jp": "【スィー】あっ‥‥。\\c【ティティ】んん‥‥堅そうな金属の扉ですとね。褐色ですか。\\c",
-  "en": "",
+  "en": "[Sui] Oh...\\c[Titi] Hmm... That's one mighty solid-lookin' metal door. Umber, is it?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1283,9 +1283,9 @@
    5998
   ],
   "jp": "【ラーライラ】蹴破る、というわけにはいかないようです。\\c【スィー】ティティ、開けられない？\\c【ティティ】私は万能７つ道具じゃなかとですよ。しかも、かなり丈夫そうに見えようとですし‥‥でも不思議な模様ですね。\\c【スィー】あっ！\\c【ラーライラ】はい。\\c【スィー】ライリー、この模様‥‥。\\c",
-  "en": "",
+  "en": "[Lalaila] It does not look like something I can kick down.\\c[Sui] Titi, can't you open it?\\c[Titi] I ain't no seven-in-one pocket tool, y'know. And it looks awful sturdy, too... Sure is a peculiar pattern, though.\\c[Sui] Ah!\\c[Lalaila] Yes.\\c[Sui] Laily, this pattern...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1296,9 +1296,9 @@
    6030
   ],
   "jp": "【ラーライラ】似ています。\\c【スィー】私たちの家にあった、あの扉に。\\c【ラーライラ】色も同じです。\\c【ティティ】興味深かですね。そういや、私、きいたことあるとです。\\c【スィー】さすが知識人。教えて。\\c【ティティ】大したことじゃなかですけん‥‥。\\c【ラーライラ】大したことなくても、知っていることを教えて。\\c【ティティ】何でも、王室の扉にはみんな王家の模様ば彫られようて、それを開けるには同じ色の短剣が必要になりようとか‥‥。\\c【スィー】やっぱり。\\c【ラーライラ】はい。\\c【スィー】ということは、同じように‥‥‥\\sあぁ！\\c【ラーライラ】\\i29と交換してしまいました。\\c【スィー】どうしよう‥‥ここを開けられないわ。\\c",
-  "en": "",
+  "en": "[Lalaila] It is similar.\\c[Sui] To that door in our house.\\c[Lalaila] The color is the same, too.\\c[Titi] Fascinatin'. Come to think of it, I heard tell of somethin' like this.\\c[Sui] That's our scholar for you. Tell us.\\c[Titi] Aw, it ain't nothin' much...\\c[Lalaila] Even if it is nothing much, tell us what you know.\\c[Titi] Well, they say every royal door's got the royal family's pattern carved in it, and to open it, y'all need a dagger of the same color...\\c[Sui] I knew it.\\c[Lalaila] Yes.\\c[Sui] So that means, just like last time... \\sAaah!\\c[Lalaila] We traded it for the \\i29.\\c[Sui] What do we do...? We can't open this.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

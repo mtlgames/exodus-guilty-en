@@ -252,9 +252,9 @@
    1240
   ],
   "jp": "【女】あ、失礼しました。あら、坊や独り？\\c【女】もしかしてこの先の湖を見に来られたの？\\c【女】それは残念ねぇ。あ、私も観光客で、この先のマリーン湖を見にきたんだけど。\\c【女観光客】この先の吊り橋、落ちちゃってるのよ。残念だわ。\\c【女観光客】どうやったら、マリーン湖を見ることができるのかしら。こんなことだったらツアーコンサルタントに頼めば良かったわね。\\c【女観光客】水の女神が息づくと言われるマリーン湖ですものね‥‥。\\c【女観光客】あーあ、ぜったいに写真に撮ろうと思ってたのに。\\c【女観光客】あらやだ、口をあけて「あーあ」だなんて。\\c【女観光客】湖へ行ける道がわかったら、オバサンに教えてね。\\c",
-  "en": "",
+  "en": "[Woman] Oh, excuse me. My, are you all alone, young man?\\c[Woman] Did you come to see the lake up ahead, by any chance?\\c[Woman] Oh, what a shame. I'm a tourist myself, you see. I came to see Lake Marine, just up ahead.\\c[Woman Tourist] The suspension bridge up ahead has fallen down. It's such a pity.\\c[Woman Tourist] I wonder how a person can get to see Lake Marine. If I'd known, I would have gone through a travel agent.\\c[Woman Tourist] After all, they say the goddess of the water lives and breathes in Lake Marine...\\c[Woman Tourist] Aaah, and I was so set on getting a picture of it.\\c[Woman Tourist] Oh, dear me, going \"aaah\" with my mouth wide open like that.\\c[Woman Tourist] If you find a way to get to the lake, do tell this old auntie, won't you?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

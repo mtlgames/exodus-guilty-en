@@ -434,9 +434,9 @@
    2970
   ],
   "jp": "【アーレス】行き止まり、か‥‥。\\c",
-  "en": "",
+  "en": "[Ales] A dead end...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -447,9 +447,9 @@
    3002
   ],
   "jp": "【アーレス】行き止まり、か‥‥。\\c【アーレス】迷ってしまいそうだ‥‥。\\c",
-  "en": "",
+  "en": "[Ales] A dead end...\\c[Ales] I could easily get lost in here...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

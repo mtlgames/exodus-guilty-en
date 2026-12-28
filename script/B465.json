@@ -252,9 +252,9 @@
    1210
   ],
   "jp": "【アイ】誰もいないわ‥‥。\\c【カスミ】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Ai] There's nobody here...\\c[Kasumi] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,9 +265,9 @@
    1222
   ],
   "jp": "【アイ】ねぇ。どうするの？\\c【カスミ】アルゲリーチを探せばいいんだよ。\\c【アイ】どこにいるのよ。\\c【カスミ】さあな。ここかな？\\c【アイ】なに、かがんでんの・よ！\\c【カスミ】ジョークはさておき‥‥家の中じゃねぇな。\\c【アイ】なんで？\\c【カスミ】あいつから通信があったとき、声が妙に反響していた。倒れる音もな。\\c【アイ】それってもしかして‥‥。\\c【カスミ】地下室だよ。どこかに入り口があるはずだ。\\c【アイ】どこよ。\\c【カスミ】それをこれから探すんだよ‥‥。\\c【アイ】どうやって？\\c【カスミ】他力本願なヤツだな。ちったぁ自分で考えろ。\\c【アイ】じゃあ、床を片っ端からひっぺがす。\\c【カスミ】‥‥‥‥。\\c【アイ】あによ、目がしらをもんじゃって、やーな感じ。\\c【カスミ】ロジカルに考えてみろっていうんだ。この家をひっぺがしたって何もでやしない。\\c【アイ】なんでよ‥‥。\\c【カスミ】地下室で、盛大に倒れたり叫び声をあげたりできるってことは、家のもんが関与してるか‥‥。\\c【アイ】家の人に気づかれない場所‥‥？\\c【カスミ】そう。ということは外しかない。だが家からは遠くない。裏手か、横か‥‥。\\c【アイ】机上の空論よ。\\c【カスミ】空論かどうかは確かめてみてからだ。それこそ空論だぜ。\\c【アイ】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Ai] Hey. What do we do now?\\c[Kasumi] We find Argerich, that's what.\\c[Ai] And where is she?\\c[Kasumi] Beats me. Down here, maybe?\\c[Ai] What are you crouching down there FOR!?\\c[Kasumi] All joking aside... She's not inside the house.\\c[Ai] How come?\\c[Kasumi] When she called us, her voice had a weird echo to it. So did the sound of her falling.\\c[Ai] You don't mean...\\c[Kasumi] A cellar. There's gotta be a way in somewhere.\\c[Ai] Where?\\c[Kasumi] That's what we're about to find out...\\c[Ai] How?\\c[Kasumi] You always leave it to somebody else, don't you? Try using your own head for once.\\c[Ai] Okay, then we rip up the floor, one board at a time.\\c[Kasumi] ...\\c[Ai] What? Don't you pinch the bridge of your nose at me. That is SO rude.\\c[Kasumi] I'm telling you to think it through logically. You could rip this whole house apart and you wouldn't find a thing.\\c[Ai] Why not...?\\c[Kasumi] If somebody can fall down hard and scream her head off in that cellar, then either the people in this house are in on it, or...\\c[Ai] It's somewhere they wouldn't notice...?\\c[Kasumi] Right. Which means it's got to be outside. But not far from the house. Around the back, or off to the side...\\c[Ai] That's just armchair theory.\\c[Kasumi] You find out if it's armchair theory by going and checking. Writing it off before that, now THAT'S armchair theory.\\c[Ai] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -278,9 +278,9 @@
    1230
   ],
   "jp": "【カスミ】外に出てみるか‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Let's try outside...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -291,9 +291,9 @@
    1270
   ],
   "jp": "【カスミ】‥‥誰もいねぇ。\\c【カスミ】オレはこの本をもらった。その対価として、もうここへは来ないって約束だぜ‥‥。\\c【カスミ】出よう。\\c",
-  "en": "",
+  "en": "[Kasumi] ...Nobody here.\\c[Kasumi] I got the book. And the price was a promise that I'd never come back here...\\c[Kasumi] Let's go.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -304,9 +304,9 @@
    1302
   ],
   "jp": "【老婆】戻ってくるなと言ったろう‥‥もうここへは。\\c",
-  "en": "",
+  "en": "[Old Woman] I told you not to come back... Not to this place.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,9 +317,9 @@
    1342
   ],
   "jp": "【カスミ】ジャマするぜ。\\c【老婆】うちのが、どうかしたのかい。\\c【カスミ】永遠の眠りについたよ。\\c【老婆】‥‥そうかい‥‥そうかい。\\c【カスミ】こいつは殺人事件だ。地元の警察に連絡した方がいいぜ。\\c【老婆】誰かに殺されちまったかい‥‥私たちの業はかくも深かったのか。これも神のおぼしめしかね。\\c【カスミ】心当たりがあんのかい？　殺される心当たりが。\\c【老婆】おそらく、遺産のことだろうよ‥‥ふぇっ、ふぇっ。もうすぐ破滅のときは来るというのにね。\\c【カスミ】本とやらか。\\c【老婆】それは一面でしかないのさ‥‥。\\c【カスミ】１つ聞きたい。アルゲリーチはどこにいる。\\c【老婆】誰かね、それは。\\c【カスミ】金髪のねーちゃんのことだ。この集落のどこかに監禁されている。\\c【老婆】さてさて、あたしは知らないね。\\c【カスミ】‥‥ばあさん。オレは敵じゃない。\\c【老婆】みんなそう言う。\\c【カスミ】だが少なくとも、このオッサンが死ぬまぎわに言い残した言葉はまもってやったぜ。\\c【老婆】‥‥‥‥。\\c【カスミ】故郷で死にたい‥‥だから、連れてきた。\\c【老婆】そうかい‥‥そうかい‥‥。\\c【カスミ】‥‥‥‥。\\c【老婆】金髪の女なら、ここを捨てたあの男が連れていったよ‥‥。\\c【カスミ】ここを捨てた、あの男？　誰のことだ。\\c【老婆】\\i26を持っていたからね‥‥この家には絶対に入らない、あの男さ。\\c【カスミ】‥‥‥‥‥。\\c【カスミ】（\\i26‥‥この家には絶対に入らない‥‥。）\\c【カスミ】（\\i25と\\i26は、交わると破滅をまねくという‥‥。）\\c【カスミ】（この家にあるのが\\i25、\\i26を持つヤツは‥‥。）\\c【カスミ】リヒテル！？\\c【老婆】‥‥‥‥。\\c【カスミ】リヒテルが、アルゲリーチを！？　どういうことだ。\\c【老婆】あの女は、何かとかぎまわりすぎたね‥‥うちのもんに捕まって、ずっとこの家におったよ。\\c【カスミ】危害はくわえてないな。\\c【老婆】女神さまが旅立つまで、いてもらうつもりだったがね‥‥。\\c【カスミ】リヒテルが連れていった‥‥どこへ連れていったんだ、あのオッサンは。\\c【老婆】さてさて、私はリヒテルではないからね‥‥。\\c【カスミ】（リヒテルのオッサンが、アルゲリーチを‥‥？）\\c【カスミ】（なぜだ‥‥やはり、リヒテルがファントムなのか？）\\c【カスミ】（だがそうすると、つじつまがあわん。くそっ‥‥。）\\c",
-  "en": "",
+  "en": "[Kasumi] Pardon the intrusion.\\c[Old Woman] Has something happened to that man of mine?\\c[Kasumi] He's gone to his eternal rest.\\c[Old Woman] ...Has he, now... Has he, now.\\c[Kasumi] This is murder. You oughta call the local police.\\c[Old Woman] So somebody killed him... Was our sin as deep as all that? Perhaps this, too, is the will of God.\\c[Kasumi] You got any idea why? Why somebody would want him dead?\\c[Old Woman] It'll be over the legacy, I expect... Heh, heh. And here the hour of ruin is nearly upon us.\\c[Kasumi] You mean this book.\\c[Old Woman] That is only one side of it...\\c[Kasumi] Just tell me one thing. Where's Argerich?\\c[Old Woman] And who might that be?\\c[Kasumi] The blonde. Somebody's got her locked up somewhere in this village.\\c[Old Woman] Well, well. I wouldn't know.\\c[Kasumi] ...Listen, Granny. I'm not your enemy.\\c[Old Woman] That's what they all say.\\c[Kasumi] Maybe so. But I kept my word to your old man. I did what he asked me with his dying breath.\\c[Old Woman] ...\\c[Kasumi] He wanted to die at home... So I brought him home.\\c[Old Woman] Did you, now... Did you, now...\\c[Kasumi] ...\\c[Old Woman] If it's the blonde woman you want, that man took her away. The one who turned his back on this place...\\c[Kasumi] The one who turned his back on this place? Who's that?\\c[Old Woman] He had the \\i26 with him... The man who will never set foot in this house.\\c[Kasumi] ...\\c[Kasumi] (The \\i26... Never sets foot in this house...)\\c[Kasumi] (They say if the \\i25 and the \\i26 ever cross, it brings on ruin...)\\c[Kasumi] (The one in this house is the \\i25. So the guy with the \\i26 is...)\\c[Kasumi] Richter!?\\c[Old Woman] ...\\c[Kasumi] Richter took Argerich!? What's going on here?\\c[Old Woman] That woman went sniffing around a little too much... My man caught her, and she's been in this house ever since.\\c[Kasumi] You didn't hurt her, did you?\\c[Old Woman] We only meant to keep her until the goddess had departed...\\c[Kasumi] And Richter took her... Where'd the old guy take her?\\c[Old Woman] Well, well. I am not Richter, now, am I...\\c[Kasumi] (Old man Richter took Argerich...?)\\c[Kasumi] (But why...? So Richter's Phantom after all?)\\c[Kasumi] (But then the pieces don't fit. Damn it...)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,9 +330,9 @@
    1350
   ],
   "jp": "【老婆】私らはね‥‥。\\c【カスミ】‥‥ああ。\\c【老婆】私らはこの世に生まれた理由を、神に対するしょく罪だと思っておったのさ。\\c【老婆】この集落の人間は、みーんなそう思っている。生まれた理由を。\\c【老婆】大地の女神に感謝をし、その意志にさからってはならぬと‥‥。\\c【老婆】かつて、この集落は神によってさばかれた‥‥じゃが、１人の美しき女性がみをていして全人類の破滅はまぬがれた。\\c【老婆】そう伝えられておる‥‥。\\c【老婆】だがいつしか、再びその女性がこの現世に姿をあらわすと言われるようになった。\\c【老婆】人類が絶滅の危機にひんするときに‥‥。\\c【老婆】そしていま、ウィルを名のる女性があらわれた‥‥これは啓示なのさ。\\c【カスミ】オレは、このオッサンに、ウィルを守ってくれと頼まれた。\\c【老婆】‥‥‥‥。\\c【カスミ】ウィルの旅立ちに、我々はこの身をもって送り出そう‥‥この男はそう言っていた。\\c【老婆】そう‥‥神の審判はくだされたのさ。もはや人間に助かるすべはない。\\c【カスミ】ウィルの出現は、人類の破滅を意味するっていうのか。\\c【老婆】それは彼女が杖を持つ者だからさ‥‥。\\c【カスミ】つえ‥‥‥‥。\\c【老婆】ウィルの旅立ちに、我々はこの身をもって送り出そう‥‥そう言ったのかい。\\c【カスミ】ああ。死ぬ寸前に、確かにそう言った。\\c【老婆】‥‥これも、この集落の者にかせられた運命ね。\\c【カスミ】‥‥？\\c【老婆】あんたには、これを。\\c",
-  "en": "",
+  "en": "[Old Woman] You know, we...\\c[Kasumi] ...Yeah?\\c[Old Woman] We have always believed that we were born into this world to make atonement to God.\\c[Old Woman] Everyone in this village believes it. That it is the reason we were born.\\c[Old Woman] That we must give thanks to the goddess of the earth, and never go against her will...\\c[Old Woman] Long ago, this village was judged by God... But one beautiful woman gave herself up, and mankind was spared from ruin.\\c[Old Woman] So the story has come down to us...\\c[Old Woman] But at some point, people began to say that the woman would appear in this world once again.\\c[Old Woman] When mankind stood on the brink of extinction...\\c[Old Woman] And now a woman has appeared who calls herself Will... It is a revelation.\\c[Kasumi] Your old man asked me to protect Will.\\c[Old Woman] ...\\c[Kasumi] \"At Will-sama's departure, let us give our very lives to see her off...\" That's what he said.\\c[Old Woman] Yes... God's verdict has been handed down. There is no saving mankind now.\\c[Kasumi] You're telling me Will showing up means the end of the human race?\\c[Old Woman] Because she is one who bears a staff...\\c[Kasumi] A staff...\\c[Old Woman] \"At Will-sama's departure, let us give our very lives to see her off...\" He said that, did he?\\c[Kasumi] Yeah. Right before he died. Those were his words.\\c[Old Woman] ...Then this, too, is the fate laid upon the people of this village.\\c[Kasumi] ...?\\c[Old Woman] This is for you.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,9 +343,9 @@
    1364
   ],
   "jp": "【カスミ】こ、これは‥‥本だ！　まさかこれがっ！？\\c【老婆】あんたにやるよ。神のもとへは、生まれたままでいかねばならんからね。\\c【カスミ】これが‥‥預言書なのか。\\c【老婆】この地に伝わる伝説のものでね‥‥教会で見つかったもんさ。\\c【カスミ】‥‥‥‥。\\c【老婆】１万年以上先の未来を預言してるらしいよ。だが私らはその内容より、その存在自体に意味があったのさ‥‥。\\c【カスミ】信仰の対象として、か‥‥。\\c【カスミ】（中に何か書いてある‥‥あとで読んでみようぜ。）\\c",
-  "en": "",
+  "en": "[Kasumi] Th-this is... a book! Don't tell me this is it!?\\c[Old Woman] It's yours. We must go to God just as we were born, you see.\\c[Kasumi] So this is... the book of prophecy?\\c[Old Woman] It belongs to the legend of this land... It was found in the church.\\c[Kasumi] ...\\c[Old Woman] They say it foretells a future more than ten thousand years ahead. But to us, what mattered was not what it said. It was that it existed at all...\\c[Kasumi] As something to worship, huh...\\c[Kasumi] (There's something written inside... I'll have a read later.)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -356,9 +356,9 @@
    1380
   ],
   "jp": "カスミは「\\b1\\i27\\b0」を手に入れた。\\w60\\s\\h",
-  "en": "",
+  "en": "Kasumi obtained the \\b1\\i27\\b0.\\w60\\s\\h",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -369,9 +369,9 @@
    1394
   ],
   "jp": "【老婆】その人を置いて、さ、お行き。\\c【カスミ】このオッサンに義理も借りもないが、このオッサンを殺したヤツには貸しがある。\\c【老婆】ムリをおしでないよ‥‥命を粗末におしでないよ。とんでもないことになるからね。\\c【カスミ】もうなってるよ。\\c【老婆】あんたとは、これっきりだね‥‥。\\c【カスミ】縁があれば、また会えるさ。\\c【老婆】もう、ここへは来るんじゃないよ‥‥。\\c【カスミ】この家のしきいを、またぐなってことかい。\\c【老婆】その本をやる条件さ‥‥。\\c",
-  "en": "",
+  "en": "[Old Woman] Leave him here with me. Now, off you go.\\c[Kasumi] I don't owe your old man a thing. But the guy who killed him owes ME.\\c[Old Woman] Don't you do anything rash... Don't throw your life away. Something dreadful will come of it.\\c[Kasumi] It already has.\\c[Old Woman] Then this is the last I'll see of you...\\c[Kasumi] If it's meant to be, we'll meet again.\\c[Old Woman] Don't you ever come back here...\\c[Kasumi] You mean I'm not to set foot in this house again?\\c[Old Woman] That is my condition for giving you the book...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -382,9 +382,9 @@
    1402
   ],
   "jp": "【カスミ】わかった‥‥もう会うこともないだろう。じゃあな、ばあさん。\\c",
-  "en": "",
+  "en": "[Kasumi] Got it... I guess we won't be meeting again. So long, Granny.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -395,9 +395,9 @@
    1410
   ],
   "jp": "\\b1現地の男\\b0が仲間からはずれた‥‥。\\c",
-  "en": "",
+  "en": "The \\b1local man\\b0 left the party...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -408,9 +408,9 @@
    1450
   ],
   "jp": "【老婆】あの人ならいないよ‥‥。\\c【老婆】どこで何をしてるんだろうねぇ。ふぇっふぇっふぇ。\\c",
-  "en": "",
+  "en": "[Old Woman] If you want my husband, he isn't here...\\c[Old Woman] I wonder where he is and what he's up to. Heh, heh, heh.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -421,9 +421,9 @@
    1482
   ],
   "jp": "【老婆】女神さま‥‥行ってらっしゃいませ。\\c",
-  "en": "",
+  "en": "[Old Woman] Goddess... May your journey be a safe one.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -434,9 +434,9 @@
    1514
   ],
   "jp": "【老婆】女神さま‥‥よくぞいらっしゃいました。\\c【カスミ】いよ、ばあさん元気してたかい？\\c【老婆】なんじゃ、お若いのも一緒か‥‥。\\c【カスミ】ずいぶん応対違うじゃんか‥‥。\\c【ウィル】私はもうすぐ、この地を旅立ちます‥‥神に導かれるままに。\\c【老婆】はい。私たちがなすべきことは？\\c【ウィル】全ての生命は、大地の女神に感謝しなければなりません‥‥きっと神は祝福をあたえてくれます。\\c【老婆】わかりました‥‥。\\c【カスミ】というわけだ。ばあさん、女神さまを大事ついでに、きかせてもらいてぇことがある。\\c【老婆】なにかの。\\c",
-  "en": "",
+  "en": "[Old Woman] Goddess... You honor us with your visit.\\c[Kasumi] Hiya, Granny! Been keeping well?\\c[Old Woman] What, you're here too, young fellow...?\\c[Kasumi] Now that's what I call a difference in service...\\c[Will] I will soon depart from this land... as God guides me.\\c[Old Woman] Yes. And what is it that we must do?\\c[Will] All life must give thanks to the goddess of the earth... I am certain God will give you His blessing.\\c[Old Woman] We understand...\\c[Kasumi] So there you have it. Now, Granny, while you're busy being nice to the goddess, there's something I'd like to ask you.\\c[Old Woman] And what might that be?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -447,9 +447,9 @@
    1522
   ],
   "jp": "【カスミ】ここに落ちていたスカーフだ。アルゲリーチのスカーフが落ちていた。あいつがここへ来たのか？\\c【老婆】お若いの、おまえさんもアレか。みんな同じ、ふたことめには、やれ本だ、やれ女‥‥。\\c【カスミ】‥‥誰のことだ。誰がここに来た？\\c【老婆】そら大勢がおとずれる。ここプレイン・ヴィレッジは、罪深き村‥‥。\\c【老婆】神罰がくだされるといっても、おもしろ半分で来るもんがあとをたたないのさ‥‥。\\c【カスミ】オレが知りたいのは、本と女のことをきいたヤツのことだ。どんなヤツだった？　身長は？　年齢は？\\c【老婆】だからいろいろいると、言っておろう。\\c【カスミ】じゃあ一番最近、それをきいたヤツの特徴‥‥なんでもいい、教えてくれ。\\c【老婆】そうさね‥‥まず‥‥‥。\\c【カスミ】おう、まず？\\c【老婆】人間だったね。\\c【カスミ】（んにゃろ‥‥。）\\c【カスミ】に、人間以外の特徴は？\\c【老婆】そうさね‥‥。\\c【カスミ】おう。\\c【老婆】目と鼻がついとった。\\c【カスミ】‥‥‥あのな、人間には目も鼻もついてるもんだぜ。\\c【老婆】なにを言うちょる。あたしの知人などは、戦争で目や鼻をやられ‥‥。\\c【カスミ】わあったよ。オレの聞き方が悪かった。その他には？\\c【老婆】そうさね‥‥大きな人間だったね。若い男だったよ。\\c【カスミ】大きくて、若くて、しかも男だな？　ありがてぇ。ずいぶん手がかりになる。\\c【カスミ】（大きくて若い‥‥そして男か。）\\c【カスミ】（こりゃ、ずいぶんと対象人物がしぼられるぜ‥‥。）\\c【老婆】やめなさい、お若いの。\\c【カスミ】‥‥？\\c【老婆】人にはふれてはならぬ禁断のものがあるということさ。\\c【カスミ】‥‥何のことだい。\\c【老婆】３０００年以上まえに起こった、神のさばきを皆忘れてはいけないんだ。\\c【カスミ】神さまが、この村をかつて全滅させたって伝説だろう。知ってる。オレはそれを再び起こそうって訳じゃない。\\c【老婆】２つの杖が相まみえるとき、わざわいが起きる‥‥あの男はそれをやろうとしているのさ。\\c【カスミ】あの男ってのは？\\c【老婆】‥‥‥‥。\\c【カスミ】（だんまりかよ‥‥ちぇっ。）\\c【カスミ】（しかし、よくきくな、この２つの杖の話は‥‥。）\\c【カスミ】（この地に、言い伝えられる伝説か‥‥。）\\c【カスミ】（そういえば、リヒテルも同じことを言っていた。）\\c【カスミ】（単なる言い伝えにすぎないか、あるいは‥‥。）\\c【カスミ】（オレが追っているものと、何か関係があるというのか‥‥。）\\c【カスミ】（\\b1さだめの地\\b0と、何か関係が‥‥。）\\c【カスミ】（いずれにせよ、オレがウィルをにぎってるのは、かなり有利になってるはずだ‥‥。）\\c【老婆】お若いの、あんたは女神さまの敵かね？\\c【カスミ】ばあさんの言う女神ってのが、この子のことなら違うぜ。オレはウィルの味方だ。\\c【老婆】ウィルさまは、私たちを許してくださった‥‥。\\c【老婆】私たちは、長い長い年月のあいだこの集落に根付いた汚名のしょく罪を、そそぐために生きてきた。\\c【老婆】生きてきたかいがあったのさ‥‥ふぇっ、ふぇっ。\\c",
-  "en": "",
+  "en": "[Kasumi] It's about the scarf that was lying here. Argerich's scarf. Did she come to this house?\\c[Old Woman] So you're another one, young fellow. You're all alike. Two words out of your mouths, and it's the book this, the woman that...\\c[Kasumi] ...Who are you talking about? Who came here?\\c[Old Woman] Why, all sorts of people come. Plein Village is a village of sin...\\c[Old Woman] We tell them they'll be struck down by divine punishment, and still there's no end to the ones who come for a lark...\\c[Kasumi] I just want to know about whoever asked you about the book and the woman. What was he like? How tall? How old?\\c[Old Woman] As I keep telling you, there were all sorts.\\c[Kasumi] Okay, then the last one who asked. What did he look like? Anything at all. Come on, tell me.\\c[Old Woman] Let me see... First of all...\\c[Kasumi] Yeah? First of all?\\c[Old Woman] It was a human being.\\c[Kasumi] (Why, you...)\\c[Kasumi] A-and apart from being human?\\c[Old Woman] Let me see...\\c[Kasumi] Yeah?\\c[Old Woman] He had eyes and a nose.\\c[Kasumi] ...Look, lady, human beings generally come with eyes and a nose.\\c[Old Woman] What are you saying? Why, a friend of mine lost his eyes and nose in the war...\\c[Kasumi] Okay, okay. My fault for asking it wrong. Anything else?\\c[Old Woman] Let me see... It was a big human being. A young man.\\c[Kasumi] Big, young, and a man, right? Much obliged. That's a real good lead.\\c[Kasumi] (Big and young... and a man.)\\c[Kasumi] (That narrows down the field quite a bit...)\\c[Old Woman] Give it up, young fellow.\\c[Kasumi] ...?\\c[Old Woman] There are forbidden things that people must never touch.\\c[Kasumi] ...What are you talking about?\\c[Old Woman] No one must ever forget God's Judgment, which came to pass over 3,000 years ago.\\c[Kasumi] The legend about God wiping out this village, right? I know it. I'm not out to make it happen again.\\c[Old Woman] When the two staffs come face to face, disaster will follow... And that is just what that man means to bring about.\\c[Kasumi] Who's \"that man\"?\\c[Old Woman] ...\\c[Kasumi] (The silent treatment... Tch.)\\c[Kasumi] (But man, I sure keep hearing about these two staffs...)\\c[Kasumi] (A legend handed down in these parts, huh...)\\c[Kasumi] (Come to think of it, Richter said the same thing.)\\c[Kasumi] (Is it just an old legend, or...)\\c[Kasumi] (Or has it got something to do with what I'm after...?)\\c[Kasumi] (Something to do with the \\b1Promised Land\\b0...)\\c[Kasumi] (Either way, having Will on my side should give me a pretty big edge...)\\c[Old Woman] Young fellow, are you an enemy of the goddess?\\c[Kasumi] If the goddess you're talking about is this girl here, then no. I'm on Will's side.\\c[Old Woman] Will-sama has forgiven us...\\c[Old Woman] We have lived to atone, and to wash away the stain that has clung to this village for long, long years.\\c[Old Woman] It was worth living for... Heh, heh.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -460,9 +460,9 @@
    1530
   ],
   "jp": "【老婆】もしかすると、私たちはこのために、今日まで生きてきたのかもしれないねぇ‥‥ウィルさまに出会い、送り出すために。\\c",
-  "en": "",
+  "en": "[Old Woman] Perhaps this is what we have lived for, all the way to this day... To meet Will-sama, and to see her off.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -473,9 +473,9 @@
    1606
   ],
   "jp": "【カスミ】‥‥誰もいない。\\c【カスミ】出直すしかなさそうだが‥‥‥‥ん？\\c",
-  "en": "",
+  "en": "[Kasumi] ...Nobody here.\\c[Kasumi] Guess I'll have to come back later... Hm?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -486,9 +486,9 @@
    1628
   ],
   "jp": "【カスミ】このスカーフは‥‥アルゲリーチのだぞ。\\c【カスミ】なんで、ここに‥‥。\\c【カスミ】イヤな予感がするが‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] This scarf... It's Argerich's.\\c[Kasumi] What's it doing here...?\\c[Kasumi] I've got a bad feeling about this...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -499,9 +499,9 @@
    1678
   ],
   "jp": "【老婆】おや、坊やまだ何か用かね？\\c【老婆】ここプレイン・ヴィレッジは罪深き村‥‥。\\c【老婆】ながいすると、神罰がくだされるよ‥‥。\\c",
-  "en": "",
+  "en": "[Old Woman] Oh? Do you still want something, sonny?\\c[Old Woman] Plein Village is a village of sin...\\c[Old Woman] Stay too long, and divine punishment will strike you down...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -512,9 +512,9 @@
    1710
   ],
   "jp": "【アイ】うわぁ、おもしろーい。\\c【カスミ】おまえな、人様の家に入るなり、面白いはねぇだろ。\\c【アイ】だって、変なんだモン。\\c【カスミ】モンじゃねぇ。節度ってのをだな‥‥。\\c【アイ】なによっ、墓荒しのくせして、節度も何もないわ。\\c【カスミ】ぐっ‥‥。\\c【アイ】おばあちゃん、こんにちは。\\c【老婆】‥‥‥‥。\\c【アイ】おばあちゃん！　こんにちはっ！\\c【老婆】あたしゃ耳と目はいいんだよ‥‥坊ちゃん。\\c【カスミ】わははは。確かに目はいいみてぇだな。\\c【アイ】なによっ。でも、おっきな木が家の中にあるなんて、変。\\c【カスミ】そういう信仰をしてる人たちなのさ。自然崇拝というやつだ。\\c【アイ】自然崇拝？\\c【カスミ】全ての生命は、大地の女神に感謝せよ‥‥これが唯一の教義ってわけだな。\\c【アイ】何で知ってるのよ、そんなこと。\\c【カスミ】その土地の、徹底的な事前調査をするんだよ、トレジャー・ハンターはな。\\c【カスミ】おまえのスリーサイズから初体験の有無まで、バッチリ調べてきたぜ。\\c【アイ】ちょっと！　最後に何て言った！？\\c【カスミ】さてな。\\c【老婆】お若いの、色々と知ってなさるな‥‥。\\c【カスミ】勉強がボクのとりえですから。\\c【アイ】あによ、そのカマみたいな言い方。嫌い！\\c【カスミ】面白い杖ですね。見たことがある。\\c【老婆】どこで、見たのかね？\\c",
-  "en": "",
+  "en": "[Ai] Wooow, this place is so funny!\\c[Kasumi] Hey, you don't walk into somebody's house and call it funny.\\c[Ai] But it's WEIRD!\\c[Kasumi] Weird, nothing. There's such a thing as manners...\\c[Ai] Oh, please! What does a grave robber know about manners?\\c[Kasumi] Urk...\\c[Ai] Hello, Grandma.\\c[Old Woman] ...\\c[Ai] GRANDMA! HELLO!\\c[Old Woman] There's nothing wrong with my ears or my eyes... young man.\\c[Kasumi] Wa-ha-ha! Nothing wrong with those eyes, that's for sure.\\c[Ai] Hmph! But having a great big tree inside your house IS weird.\\c[Kasumi] It's part of what these folks believe in. It's called nature worship.\\c[Ai] Nature worship?\\c[Kasumi] \"All life must give thanks to the goddess of the earth.\" That's their one and only doctrine.\\c[Ai] How come you know a thing like that?\\c[Kasumi] We research a place from top to bottom before we go in. That's what treasure hunters do.\\c[Kasumi] I did my homework on you, too. Everything from your measurements to whether you've ever made it past first base.\\c[Ai] Hold it! What was that last part!?\\c[Kasumi] Who can say?\\c[Old Woman] You know a good many things, young fellow...\\c[Kasumi] Studying is my one strong point, ma'am.\\c[Ai] What's with that prissy way of talking? I hate it!\\c[Kasumi] That's an interesting staff, ma'am. I've seen one like it.\\c[Old Woman] And where did you see it?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -525,9 +525,9 @@
    1718
   ],
   "jp": "【カスミ】確か、リヒテルが持っていた‥‥ど、どうしたんだよ婆ちゃん。\\c【老婆】だったら、ここにあるのは見ない方がいいね。わざわいがふりかかるよ。\\c【カスミ】わざわいが‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Let's see, Richter had one... Wh-what's the matter, Granny?\\c[Old Woman] In that case, you had best not look at the one here. Disaster will fall upon you.\\c[Kasumi] Disaster, huh...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -538,9 +538,9 @@
    1726
   ],
   "jp": "【老婆】リヒテルが持っているのは、この杖の対になるもの。\\b1\\i26\\b0だよ‥‥。\\c【カスミ】リヒテルを知ってるのか？\\c【老婆】ここの出身だからねぇ‥‥よう知っとるよ。\\c【カスミ】リヒテルが持ってるのは\\b1\\i26\\b0。じゃあ、ここにあるのは？\\c【老婆】\\b1\\i25\\b0と呼ばれてるよ‥‥。\\c【カスミ】価値があるのかい？　例えば、紀元前のもんだとか。\\c【アイ】ちょっと、よしなさいよ。\\c【カスミ】だぁっとれ、おまえは。\\c【アイ】なによ‥‥。\\c【老婆】ふぇっふぇっふぇ、コレは模造品さ。５年前、この集落で作ったもんさ。\\c【カスミ】なんだ‥‥ちょっと待て、模造品と言ったな。\\c【老婆】言ったよ。\\c【カスミ】ってことは、本物があるってことだよな。しかも、模造品を作ったヤツは、本物を見ながら作った。\\c【老婆】さて‥‥私たちは、神に奉仕する存在だからね。こうしたアイテムを作るのさ。\\c【カスミ】神って、ジーザスのことかい。\\c【老婆】さて‥‥ここの集落はね、むかーし、神の怒りにふれて絶滅させられたところなんだよ。私たちは神のさばきと呼んでいるがね。\\c【カスミ】神のさばきか。確か、何日間か暴風と炎に焼かれたって伝説だったな。\\c",
-  "en": "",
+  "en": "[Old Woman] The one Richter has is the partner of this staff. It is the \\b1\\i26\\b0...\\c[Kasumi] You know Richter?\\c[Old Woman] He was born here, after all... I know him well.\\c[Kasumi] So Richter's got the \\b1\\i26\\b0. Then what's this one here?\\c[Old Woman] It is called the \\b1\\i25\\b0...\\c[Kasumi] Is it worth anything? Like, does it date from B.C. or something?\\c[Ai] Hey, cut that out.\\c[Kasumi] You just pipe down.\\c[Ai] Hmph...\\c[Old Woman] Heh, heh, heh. This is an imitation. It was made here in the village five years ago.\\c[Kasumi] Oh, is that all... Wait a second. Did you say imitation?\\c[Old Woman] I did.\\c[Kasumi] Which means there's a real one. And whoever made the imitation was looking at the real one when he did it.\\c[Old Woman] Well, now... We exist to serve God, you see. So we make such things.\\c[Kasumi] By God, you mean Jesus?\\c[Old Woman] Well, now... Long, looong ago, this village roused the wrath of God and was wiped out. We call it God's Judgment.\\c[Kasumi] God's Judgment, huh? If I remember the legend, it was burned by storm winds and fire for some number of days.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -551,9 +551,9 @@
    1734
   ],
   "jp": "【老婆】そう‥‥だから、私たちはその日数を心にきざみ、神をあがめなくてはならないんだよ。\\c【カスミ】その日数ってのは‥‥。\\c",
-  "en": "",
+  "en": "[Old Woman] Yes... And so we must carve that number of days into our hearts, and revere God.\\c[Kasumi] And that number of days is...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -564,9 +564,9 @@
    1750
   ],
   "jp": "【アイ】きゃぁぁぁっ！\\c【男】むかえは明日になるそうだ。\\c【カスミ】ま、ボートで飛行場から来るんだろう。しょうがないさ。\\c【男】どうするつもりだ？\\c【カスミ】ここに泊めてくんなきゃ、オレたちは野宿だな。\\c【アイ】ええっ、いやよそんなの。蚊にたくさんさされちゃうー！\\c【男】今晩は泊まっていけ‥‥だが、勝手に歩き回るな。\\c【カスミ】へいへい、わかってるって。いいなアイ、勝手に歩きまわんなよ。\\c【アイ】カスミのことじゃない‥‥ねぇ、おじさま、１つ聞いていいですか？\\c【男】なんだ。\\c【アイ】あそこにかざってある杖みたいの‥‥。\\c【男】杖だ‥‥\\i25。もしも、\\i26を見たことがあるなら、あの杖は見ないことだ。\\c【カスミ】でないと？\\c【男】わざわいがふりかかる。\\c",
-  "en": "",
+  "en": "[Ai] Eeeeeek!\\c[Man] They say they'll come for you tomorrow.\\c[Kasumi] Well, they've gotta come from the airfield by boat. Can't be helped.\\c[Man] What are you going to do?\\c[Kasumi] If you won't put us up here, I guess we're camping out.\\c[Ai] What!? No way! The mosquitoes will eat me aliiive!\\c[Man] You can stay the night... But don't go wandering around.\\c[Kasumi] Yeah, yeah, I got it. You hear that, Ai? No wandering around.\\c[Ai] He means YOU, Kasumi... Um, sir, could I ask you something?\\c[Man] What?\\c[Ai] That thing on display over there, the one that looks like a staff...\\c[Man] It is a staff... the \\i25. If you've ever seen the \\i26, then don't look at that staff.\\c[Kasumi] Or else?\\c[Man] Disaster will fall upon you.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -577,9 +577,9 @@
    1770
   ],
   "jp": "【アイ】どういうこと？\\c【カスミ】言葉どおりの意味だろ。\\c【アイ】\\i25ってなによ。\\c【カスミ】あーぁ、オレ、もう寝る。\\c【アイ】ちょっと、私に何か、かくしてなーい？\\c【カスミ】さっ、部屋に案内されようじゃん。オレ、つかれた。\\c【アイ】ちょっと、待ってよ！\\c",
-  "en": "",
+  "en": "[Ai] What does that mean?\\c[Kasumi] Just what it says, I guess.\\c[Ai] What's the \\i25?\\c[Kasumi] Yaaawn. Welp, I'm going to bed.\\c[Ai] Hold on. Are you hiding something from me?\\c[Kasumi] Come on, let's have 'em show us to our room. I'm beat.\\c[Ai] Hey, wait for me!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -590,9 +590,9 @@
    1810
   ],
   "jp": "【カスミ】何だよ、さっきからジロジロと。さっさと寝ろ。\\c【アイ】野人と一緒になんて、寝られるわけないじゃない。\\c【カスミ】誰が野人だ。だーれが。指をさすんじゃねぇ。\\c【アイ】年頃の婦女子には、ちょーっと良くない環境だ・わ。\\c【カスミ】しょうがねぇだろ。この広さの家だ。別々の部屋なんてぜいたくなんだよ。\\c【アイ】イヤよ。うえた野人と一緒じゃ、なにされるかわかったもんじゃないわ。\\c【カスミ】じゃあ、外で蚊にさされながら寝るんだな。\\c【アイ】もっと、ヤ！　ちょっと、手伝って。\\c【カスミ】なにを。\\c【アイ】こうするの・よ！\\c",
-  "en": "",
+  "en": "[Kasumi] What? You've been staring at me this whole time. Go to sleep already.\\c[Ai] How am I supposed to sleep in the same room as a caveman?\\c[Kasumi] Who's a caveman? Huh? Who? Don't you point that finger at me.\\c[Ai] This is NOT a healthy environment for a young lady.\\c[Kasumi] What do you want from me? It's a small house. Separate rooms are a luxury.\\c[Ai] No way. Who knows what a hungry caveman might do to me?\\c[Kasumi] Then go sleep outside and feed the mosquitoes.\\c[Ai] That's even WORSE! Hey, give me a hand.\\c[Kasumi] With what?\\c[Ai] With THIS!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -603,9 +603,9 @@
    1824
   ],
   "jp": "【アイ】よし。\\c【カスミ】何がよし、だ。\\c【アイ】いい？　カスミ。このシーツからこちらは、私の聖域だから・ね！\\c【カスミ】オレのベッドは？\\c【アイ】床があるでしょ。\\c【カスミ】ひでぇ。\\c【アイ】そんなに広々として、あーうらやましい。\\c【カスミ】じゃあ変わってやろっか。\\c【アイ】聞こえない。\\c【カスミ】ったく。何でも囲いたがるのは、日本人のクセだってよ。\\c【アイ】これは野人から乙女を守るためのモノ。日本人のナショナリズムとは無関係。\\c【カスミ】あっそ。\\c【アイ】いい？　こっちへちょぉっとでも入ってきたら、メガトンパンチだかんねっ。\\c【カスミ】めがとん‥‥ちぇっ、さっさと寝ちまえ。\\c",
-  "en": "",
+  "en": "[Ai] There.\\c[Kasumi] There, what?\\c[Ai] Listen up, Kasumi. Everything on this side of the sheet is MY sanctuary. Got it?\\c[Kasumi] Where's my bed?\\c[Ai] You've got a floor, don't you?\\c[Kasumi] That's cold.\\c[Ai] All that lovely open space. Ooh, I'm so jealous.\\c[Kasumi] Wanna trade?\\c[Ai] I can't hear you.\\c[Kasumi] Sheesh. They say fencing everything off is a Japanese habit, you know.\\c[Ai] This is for protecting a maiden from a caveman. It has nothing to do with Japanese nationalism.\\c[Kasumi] Yeah, whatever.\\c[Ai] Listen. You come even a teeeny bit over to this side, and you get my Megaton Punch!\\c[Kasumi] Mega-what...? Tch, just go to sleep.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -616,9 +616,9 @@
    1842
   ],
   "jp": "【アイ】‥‥‥‥。\\c【カスミ】さてと。\\c",
-  "en": "",
+  "en": "[Ai] ...\\c[Kasumi] Now, then.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -629,9 +629,9 @@
    1856
   ],
   "jp": "【カスミ】‥‥\\s‥‥\\s‥‥\\s‥‥\\s‥‥\\s‥‥\\s‥‥\\s‥‥\\s‥‥\\s‥‥\\s‥‥\\s‥‥\\s‥‥寝たか、アイ。\\c【アイ】‥‥‥‥。\\c【カスミ】寝たら、返事しろ。\\c【アイ】‥‥んにゃ‥‥食べらんない‥‥。\\c【カスミ】よし。\\c",
-  "en": "",
+  "en": "[Kasumi] ...\\s...\\s...\\s...\\s...\\s...\\s...\\s...\\s...\\s...\\s...\\s...\\s... You asleep, Ai?\\c[Ai] ...\\c[Kasumi] If you're asleep, say so.\\c[Ai] ...Mmnya... Can't eat another bite...\\c[Kasumi] Good.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -642,9 +642,9 @@
    1878
   ],
   "jp": "【カスミ】アイ、寝たな？\\c【アイ】ぷにゅう‥‥。\\c【カスミ】何が、ぷにゅう、だ。アホ。やってらんねぇ。さっ、オニのいぬまにってな。\\c",
-  "en": "",
+  "en": "[Kasumi] Ai, you're asleep, right?\\c[Ai] Pnyuuu...\\c[Kasumi] \"Pnyuuu\", she says. What a dope. I give up. All right, while the cat's away...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -655,9 +655,9 @@
    1902
   ],
   "jp": "【カスミ】へっ、昼間見たときから、目をつけてたんだ。\\c【カスミ】あの杖じゃねぇ。杖の下さ。\\c",
-  "en": "",
+  "en": "[Kasumi] Heh, I've had my eye on this ever since I saw it this afternoon.\\c[Kasumi] Not the staff. What's under the staff.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

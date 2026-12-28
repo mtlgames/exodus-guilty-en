@@ -252,9 +252,9 @@
    1394
   ],
   "jp": "【男】ぬっ、おまえは‥‥。\\c【男】何をしに来た？　ここは外国人の来るところじゃない。\\c【男】フン、おまえもおそらくはアイツの使いというわけか。\\c【男】幽霊だか何だか知らないが、女神さまはわたさぬぞ‥‥顔を洗って出直すのだな。\\c",
-  "en": "",
+  "en": "[Man] Hm? You're...\\c[Man] What are you here for? This is no place for foreigners.\\c[Man] Hmph. I suppose you were sent by him, too.\\c[Man] I don't care if he's a ghost or what he is, we will not hand over the goddess... Go home and think again.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,9 +265,9 @@
    1510
   ],
   "jp": "【女観光客】あら、あなたも東側の観光を？\\c【女観光客】今度は可愛らしいお嬢さんを連れて‥‥やるわね、坊や。\\c【女観光客】このあたりは、ちょっと妙な名所が多いのよね‥‥。\\c【女観光客】この先にある\\b1ジーナ＝イー山\\b0とか。登山は地元の人でも禁止されてるのよ‥‥。\\c【女観光客】別に切り立った岩山というわけでもないのに、なんでかしらね。危険だからという理由なのだけど。\\c【女観光客】あ、でもここから南下したところに、ポツンってほこらがあるのよ。\\c【女観光客】そこの壁画は一件の価値アリね。とってもエスニックでワンダホーだわ。\\c【女観光客】何でも太古の勇者が、４つの元素をひきいて遠い場所へ旅立つという逸話が伝えられているの。\\c【女観光客】もちろん伝説にすぎないんでしょうけど‥‥とっても幻想的で素敵よね。\\c【女観光客】あなたたちも、見てくるといいわ。南のほこらを。\\c",
-  "en": "",
+  "en": "[Woman Tourist] Oh, are you seeing the sights on the east side, too?\\c[Woman Tourist] And this time you've brought a cute young lady along... You smooth operator, you.\\c[Woman Tourist] There are an awful lot of odd little attractions around here...\\c[Woman Tourist] Like \\b1Mount Gina Ii\\b0, just up ahead. Even the locals aren't allowed to climb it...\\c[Woman Tourist] It isn't as if it's a sheer, rocky peak or anything, so I wonder why. They say it's because it's dangerous.\\c[Woman Tourist] Oh, but if you go south from here, there's a little shrine standing all by itself.\\c[Woman Tourist] The mural there is worth a look. It's ever so ethnic, and just wonderful!\\c[Woman Tourist] They have a tale about how a hero of ancient times set out for a faraway place, leading the four elements.\\c[Woman Tourist] It's only a legend, of course... but it's so dreamy and lovely, don't you think?\\c[Woman Tourist] You two should go and see it. The shrine to the south.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

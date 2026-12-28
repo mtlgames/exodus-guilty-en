@@ -244,7 +244,7 @@
    1146
   ],
   "jp": "居住エリア",
-  "en": "Living Quarters",
+  "en": "Residential Area",
   "max": null,
   "status": "done",
   "notes": ""
@@ -258,9 +258,9 @@
    1520
   ],
   "jp": "どすん。\\n【声】アウチ！\\c",
-  "en": "",
+  "en": "Thud.\\n[Voice] Owie!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -271,9 +271,9 @@
    1436
   ],
   "jp": "【レイナ】アタタ‥‥ンもう、走ってくるから。\\c【カスミ】よかった、レイナさんまだいて。\\c【レイナ】待ってたのヨ。\\c",
-  "en": "",
+  "en": "[Reina] Ow, ow, ow... Oh, you! That's what you get for running.\\c[Kasumi] Good, you're still here, Reina-san.\\c[Reina] I was waiting for you!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -284,9 +284,9 @@
    1452
   ],
   "jp": "\\b1レイナ\\b0が再び仲間に加わった。\\c",
-  "en": "",
+  "en": "\\b1Reina\\b0 rejoined the party.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -297,9 +297,9 @@
    1532
   ],
   "jp": "【レイナ】アタタ‥‥ンもう、走ってくるから。\\c【カスミ】よかった、レイナさんまだいて。\\c",
-  "en": "",
+  "en": "[Reina] Ow, ow, ow... Oh, you! That's what you get for running.\\c[Kasumi] Good, you're still here, Reina-san.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -310,9 +310,9 @@
    1544
   ],
   "jp": "\\b1レイナ\\b0が再び仲間に加わった。\\c【レイナ】待ってたのヨ。\\c【カスミ】おっ、後ろのアレが居住エリアかい？\\c",
-  "en": "",
+  "en": "\\b1Reina\\b0 rejoined the party.\\c[Reina] I was waiting for you!\\c[Kasumi] Hey, is that the residential area back there?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -323,9 +323,9 @@
    1574
   ],
   "jp": "【カスミ】へぇ、あれが。\\c",
-  "en": "",
+  "en": "[Kasumi] Huh, so that's it.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -336,9 +336,9 @@
    1582
   ],
   "jp": "どすん。\\n【レイナ】アウチ！\\c",
-  "en": "",
+  "en": "Thud.\\n[Reina] Owie!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -349,9 +349,9 @@
    1594
   ],
   "jp": "【レイナ】アタタ‥‥ンもう、私目が悪いんだから、急にとまったら。\\c【カスミ】後ろのアレが、居住エリアかい？\\c",
-  "en": "",
+  "en": "[Reina] Ow, ow, ow... Oh, you! My eyes are bad, so if you stop all of a sudden...\\c[Kasumi] Is that the residential area back there?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -362,9 +362,9 @@
    1598
   ],
   "jp": "【レイナ】イエース、私たちの暮らす居住エリアよ。ホームね。\\c【カスミ】金だけはありそうだな、リヒテルってオッサンは。\\c【レイナ】あら、リヒテルさんのこと知ってるんダ。ホワイ？\\c【カスミ】そりゃ当然、事前調査‥‥じゃなくて、飛行場の警備員にきいたんだ。うんそうそう。\\c【レイナ】アイ・シー。リヒテルさん、私たちのスポンサーなのヨ。\\c【カスミ】知ってるよ。確かこのあたりの文化事業財団‥‥確かその名もリヒテル財団の総帥さまだったよな。\\c【レイナ】ええ。\\c【カスミ】しかし、それまでの文化事業財団は、遺跡発掘などに見向きもしなかったはずだ。\\c【レイナ】ふうん‥‥‥。\\c【カスミ】それがなぜ、この地方の遺跡が発掘されたとたん、資本を投下しはじめたのか、そのあたりに疑問は残るな。\\c【レイナ】へえ‥‥。\\c【カスミ】節税とも思えんし、これはもしかすると‥‥\\sなはんて、警備員の人が言っててさ、オレ何のことかまったくわかんなくて。ははは。\\c【レイナ】警備員の人って、いろいろ知ってるのネ。\\c【カスミ】ははは、そうだね。（知るわきゃねーよ。）\\c【レイナ】さっ、早く行きましょう。アイもハリィアップって、待ちかねてるわヨ。\\c【カスミ】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Reina] Oui, oui! That's the residential area where we all live. Home sweet home!\\c[Kasumi] That Richter guy's sure got money, if nothing else.\\c[Reina] Oh, you know about Richter-san? Pourquoi?\\c[Kasumi] Well, naturally, I did my homework... I mean, I heard it from the guard at the airfield. Yeah, that's it.\\c[Reina] Ah, je vois! Richter-san is our sponsor, you know.\\c[Kasumi] I know. He's the head of some cultural foundation around here... The Richter Foundation, right? Named after the man himself.\\c[Reina] Yes.\\c[Kasumi] But up till then, that foundation never gave digs and ruins so much as a glance.\\c[Reina] Hmm...\\c[Kasumi] So why'd they start pouring in money the second ruins turned up around here? That's the part that bugs me.\\c[Reina] Oh, my...\\c[Kasumi] I can't see it being a tax dodge, so just maybe...\\s Or so the guard was saying. I had no idea what he was talking about. Ha ha ha.\\c[Reina] That guard certainly knows a lot, doesn't he?\\c[Kasumi] Ha ha ha, he sure does. (Like hell he does.)\\c[Reina] Come on, let's hurry! Ai's been waiting for you. Vite, vite!\\c[Kasumi] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -375,9 +375,9 @@
    1690
   ],
   "jp": "【カスミ】あれが‥‥居住エリアかな。\\c【カスミ】何人も住めそうな感じだ‥‥予想どおり電話もとおってる。\\c【カスミ】やっぱすごいな。リヒテルってやつのことは調査ずみだが‥‥。\\c【カスミ】たかだか遺跡発掘のために、これだけのことをするだろうか、ふつう。\\c",
-  "en": "",
+  "en": "[Kasumi] So that's... the residential area, I guess.\\c[Kasumi] Looks like plenty of people could live there... And they've got a phone line, just like I figured.\\c[Kasumi] Pretty impressive. I've already done my homework on this Richter guy, but...\\c[Kasumi] Would anybody normally go this far just for some dig?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

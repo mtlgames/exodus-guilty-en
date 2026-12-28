@@ -434,9 +434,9 @@
    2912
   ],
   "jp": "【ジジ】やっぱり来たかい‥‥あたしの言ったとおりだったね。\\c",
-  "en": "",
+  "en": "[Jiji] So you came after all... Just like I said you would.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -447,9 +447,9 @@
    2920
   ],
   "jp": "【アーレス】そうだったな。\\c【ジジ】おぬしが真の勇者たらんとするなら、もう一度あたしのとこにくる‥‥ふぇ、ふぇ、意味がわかったかい？\\c【アーレス】ああ。神に会うためには、ジジ、あんたに会って\\i5を受け取らなくてはならないとな。\\c【ジジ】フレアと、ウィンディを連れてくるとは‥‥とうとう、４神官をしたがえたかい？\\c【アーレス】主従の関係ではない。\\c【ジジ】ではなんだい。\\c【アーレス】そうだな‥‥しいていえば、仲間だな。\\c【ジジ】ふぇ、ふぇ。神官が、仲間と。\\c【アーレス】おれはそう思ってるが、ウィンディはどう思う？\\c【ウィンディ】話をふらないでちょうだい‥‥応対にきゅうするわ。\\c【アーレス】‥‥だそうだ。\\c【ジジ】アーレス。あんたはこの世界をどう思う？\\c【アーレス】意味がわからぬ。\\c【ジジ】この、世界さ。あんたが立ってる大地のことさね。思うとおりに答えてごらん。\\c【アーレス】命を生みだし、おれたちを育み、しかばねすら飲み込んでしまう‥‥ふところ広い世界だと思う。\\c【ジジ】好きかい？\\c【アーレス】ああ。\\c【ジジ】フレアと、どっちが好きかい？\\c【フレア】ジジ！　そんなことを！\\c【アーレス】‥‥比べられぬ。両方大切だと、言っておく。\\c【ジジ】あんたはその愛すべきもののためなら、何でもできるかい？\\c【アーレス】愛すべきもののためなら。\\c【ジジ】本心かね？\\c【アーレス】本心だ。この剣にちかって。\\c【ジジ】ウィンディ、そなたがここに、アーレスとともにおるということは、アーレスを認めるということさね。\\c【ウィンディ】‥‥どう受け止めてもかまわないわ。\\c【ジジ】ふぇ、ふぇ、ふぇ。いいだろう、あんたに\\i5をやろうじゃないか。\\c【アーレス】すまぬ。\\c【ジジ】ただし！\\c【アーレス】‥‥‥‥。\\c【ジジ】私が渡さなかったら、あんたはどうしたね？　あたしを斬ったかい？\\c【アーレス】いや。自力でなんとかする。\\c【ジジ】あんたなら、本気でやりそうさね‥‥ほらよ。\\c",
-  "en": "",
+  "en": "[Ales] You did say so.\\c[Jiji] \"If you mean to be a true hero, you'll come to old Jiji once more...\" Heh, heh, do you see now what I meant?\\c[Ales] Yeah. To meet God, I first have to meet you, Jiji, and get the \\i5 from you.\\c[Jiji] And you've brought Flare and Windy along... So you've finally got all Four Priests serving you?\\c[Ales] I'm not their master.\\c[Jiji] Then what are you?\\c[Ales] Let me think... If I had to put a word to it, we're friends.\\c[Jiji] Heh, heh. Friends, with priests?\\c[Ales] That's how I see it. What do you think, Windy?\\c[Windy] Please do not bring me into this... I am at a loss for an answer.\\c[Ales] ...So she says.\\c[Jiji] Ales. What do you think of this world?\\c[Ales] I don't know what you mean.\\c[Jiji] This world, dearie. The earth you're standing on. Go on, tell me just what you think.\\c[Ales] It gives birth to life, it raises us, and it even takes in our dead... I think it's a world with a big heart.\\c[Jiji] Do you love it?\\c[Ales] Yeah.\\c[Jiji] And which do you love more, it or Flare?\\c[Flare] Jiji! How can you ask that!\\c[Ales] ...I can't compare them. Let's say they're both precious to me.\\c[Jiji] For the sake of what you love, could you do anything at all?\\c[Ales] For the sake of what I love, yes.\\c[Jiji] Do you mean that?\\c[Ales] I mean it. I swear it on this sword.\\c[Jiji] Windy, if you're standing here at Ales's side, that means you accept him, doesn't it?\\c[Windy] ...You may take it however you like.\\c[Jiji] Heh, heh, heh. Very well, I'll give you the \\i5.\\c[Ales] Thank you.\\c[Jiji] However!\\c[Ales] ...\\c[Jiji] What would you have done if I'd refused? Would you have cut me down?\\c[Ales] No. I'd have found a way on my own.\\c[Jiji] And you really would have, too, knowing you... Here you are.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -460,9 +460,9 @@
    2936
   ],
   "jp": "アーレスは「\\b1\\i5\\b0」を手に入れた。\\w60\\s\\h",
-  "en": "",
+  "en": "Ales obtained the \\b1\\i5\\b0.\\w60\\s\\h",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -473,9 +473,9 @@
    2944
   ],
   "jp": "【ジジ】母なる心に人間で会った者は、ここ数百年いない‥‥。\\c【ジジ】おまえが数百年ぶりの人間ということになるね。\\c【ジジ】その\\i5は、神の石像の前で使うんだよ‥‥いいかい？\\c【アーレス】石像の前で使えばいいのだな。\\c【ジジ】ああ。あとはあんた次第さ‥‥ふぇ、ふぇ、ふぇ。\\c【ジジ】いまあんたが剣にちかったこと、ゆめゆめ忘れるんじゃないよ‥‥。\\c",
-  "en": "",
+  "en": "[Jiji] No human has met the Mother Heart in hundreds of years...\\c[Jiji] That makes you the first human in all those centuries.\\c[Jiji] You use that \\i5 in front of the stone statue of God... You hear me?\\c[Ales] I use it in front of the statue. Got it.\\c[Jiji] That's right. After that, it's all up to you... Heh, heh, heh.\\c[Jiji] And never, ever forget what you swore on your sword just now...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -486,9 +486,9 @@
    2960
   ],
   "jp": "【フレア】アーレス‥‥いよいよだ。\\c【アーレス】ああ。\\c",
-  "en": "",
+  "en": "[Flare] Ales... It's almost time.\\c[Ales] Yeah.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -499,9 +499,9 @@
    3010
   ],
   "jp": "【クエイク】よくやったぜ、おめぇ、よ。\\c【アクア】わしは信じておったぞ。\\c【クエイク】うそつけ‥‥どうしようとばかり言ってたじゃああああたたっ！　なに足をふんづけてんでぇ！\\c【アクア】よけいなことは言うでない。\\c【クエイク】へっ、アーレスよ。おめぇ、とうとう母なる心に会うんだな。\\c【アーレス】ああ。\\c【フレア】アーレス‥‥待っているからな。\\c【アーレス】とうとう、か‥‥。\\c【アクア】\\i5と、４つの聖なる道具をもってすればそれも可能じゃ。\\c【フレア】４つの道具‥‥私の\\b1\\i4\\b0。\\c【クエイク】おれの\\b1\\i2\\b0。\\c【アクア】わしの\\b1\\i1\\b0と、あと１つは‥‥。\\c【ウィンディ】‥‥‥‥。\\c【アーレス】ウィンディ。協力してくれるか。\\c",
-  "en": "",
+  "en": "[Quake] Ya did good, y'know that?\\c[Aqua] I believed in you, my boy.\\c[Quake] Liar... All ya ever said was, \"Oh, what'll we do, what'll we--\" Owowowow! What're ya stompin' on my foot for!?\\c[Aqua] You needn't say more than you have to.\\c[Quake] Heh. So, Ales. You're finally gonna meet the Mother Heart.\\c[Ales] Yeah.\\c[Flare] Ales... I'll be waiting for you.\\c[Ales] Finally, huh...?\\c[Aqua] With the \\i5 and the four holy tools, even that is possible.\\c[Flare] The four tools... My \\b1\\i4\\b0.\\c[Quake] My \\b1\\i2\\b0.\\c[Aqua] My \\b1\\i1\\b0. And the last one is...\\c[Windy] ...\\c[Ales] Windy. Will you help me?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -512,9 +512,9 @@
    3028
   ],
   "jp": "【ウィンディ】私があなたに協力するのは、母なる心があなたとの会見を望んでいるからよ。\\c【アーレス】神が、おれとの？\\c【アクア】まことか！？\\n【クエイク】本当かよ！\\n【フレア】うそ‥‥。\\c【ウィンディ】これを持っていきなさい‥‥。\\c",
-  "en": "",
+  "en": "[Windy] If I help you, it is because the Mother Heart wishes to meet with you.\\c[Ales] God wants to meet me?\\c[Aqua] Is that true!?\\n[Quake] Ya serious!?\\n[Flare] It can't be...\\c[Windy] Take this with you...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -525,9 +525,9 @@
    3040
   ],
   "jp": "【アーレス】これは‥‥。\\c【ウィンディ】\\b1\\i3\\b0よ‥‥風のエレメントが宿っているわ。\\c",
-  "en": "",
+  "en": "[Ales] This is...\\c[Windy] The \\b1\\i3\\b0... The element of wind dwells within it.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -538,9 +538,9 @@
    3056
   ],
   "jp": "アーレスは「\\b1\\i3\\b0」を手に入れた。\\w60\\s\\h",
-  "en": "",
+  "en": "Ales obtained the \\b1\\i3\\b0.\\w60\\s\\h",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -551,9 +551,9 @@
    3068
   ],
   "jp": "【ウィンディ】もう一度だけ聞かせて。あなたはこの世界を愛してるとちかえる？\\c【アーレス】ああ。ちかおう。\\c【ウィンディ】わかったわ‥‥もう何も言わない。\\c【ウィンディ】あなたの今のちかいを、一生忘れないことね。\\c【ウィンディ】あなたのそのちかいが、母なる心を動かしたということも‥‥。\\c",
-  "en": "",
+  "en": "[Windy] Let me ask you just once more. Can you swear that you love this world?\\c[Ales] Yeah. I swear it.\\c[Windy] I understand... I will say no more.\\c[Windy] Never forget the vow you have just made, as long as you live.\\c[Windy] And never forget that it was your vow that moved the Mother Heart...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -572,9 +572,9 @@
    3098
   ],
   "jp": "【ウィンディ】これから先は、４神官はついていくことができない。\\c【ウィンディ】あなたが１人で行かねばならないわ。\\c",
-  "en": "",
+  "en": "[Windy] The Four Priests cannot go with you beyond this point.\\c[Windy] You will have to go on alone.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -585,9 +585,9 @@
    3114
   ],
   "jp": "【アクア】アーレス、おぬしが１人で行くのじゃ。\\c【アクア】ジーナ＝イー山はうずがその身を隠しておる。じゃが、おぬしは先に進むことができる。\\c【アクア】選ばれた者じゃからな‥‥。\\c【アクア】何かあれば、\\i1へささやくのじゃぞ。わしの心は、おぬしとともにある。\\c",
-  "en": "",
+  "en": "[Aqua] Ales, my boy, you must go on alone.\\c[Aqua] Mount Gina Ii lies hidden inside a great swirling vortex. But you will be able to go on.\\c[Aqua] For you are the one who was chosen...\\c[Aqua] If anything happens, whisper to the \\i1. My heart is with you.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -598,9 +598,9 @@
    3130
   ],
   "jp": "【クエイク】ついに、だな。\\c【クエイク】おめぇは最初からみどころがあった。\\c【クエイク】戻ってきたら、また一緒に酒でも飲もうや‥‥。\\c",
-  "en": "",
+  "en": "[Quake] So this is it.\\c[Quake] I saw ya had somethin' in ya right from the start.\\c[Quake] When ya get back, let's you and me have another drink together...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -611,9 +611,9 @@
    3146
   ],
   "jp": "【フレア】待っている‥‥いつまでも、あなたを。\\c",
-  "en": "",
+  "en": "[Flare] I'll wait for you... However long it takes.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -624,9 +624,9 @@
    3154
   ],
   "jp": "【声】おーーーい‥‥おれを忘れてんじゃねぇよう！\\c",
-  "en": "",
+  "en": "[Voice] Heeeeey...! Don't ya go forgettin' about me!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -637,9 +637,9 @@
    3166
   ],
   "jp": "【ディー】ぜぇ、はぁ、ぜぇ、はぁ。\\c【ディー】おれも一目、神ってやつに会ってみたかったぜ‥‥。\\c【ディー】もう、おめぇには何も言わねぇ。がんばれ、以外はな。\\c【ディー】おれはこれからやるべきことがある。ウルにみんなを呼び寄せ、プレン・アークを再興させることだ。\\c【ディー】おめぇが帰ってくる場を、つくっといてやらねぇとな‥‥。\\c【ディー】おれはプレン・アークを、２度とあやまちのおきない村にするつもりだ。\\c【ディー】生まれてくる子らには、戒律をかし、神を信仰するようにな‥‥。\\c【ディー】それはずっとずっと、語り継がれるんだ‥‥。\\c【ディー】未来にまで語り継がれるようにな。\\c【ディー】ウィルは、プレン・アークをほろぼしたと言われねぇように。\\c【ディー】人間を救うために犠牲になったのだと。\\c【ディー】そう、子供らに教えこむぜ‥‥。\\c【ディー】再び杖を身に刻む者が現れたとき、人類が破滅するときだとな‥‥。\\c【ディー】そうならねぇように、アーレス、神さまを説得してきてくれ。\\c【ディー】ちゃんと、帰ってこいよ‥‥おい。\\c【ディー】絶対にな‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Di] *Pant*, *wheeze*, *pant*, *wheeze*.\\c[Di] I'd have liked to get a look at this God myself, just the once...\\c[Di] I got nothin' more to say to ya. Nothin' but good luck, that is.\\c[Di] There's somethin' I gotta do now. I'm gonna call everybody to Ul, and we're gonna build Plen Arc back up again.\\c[Di] Gotta make sure there's a place for ya to come home to, don't I...?\\c[Di] I mean to make Plen Arc a village where nobody ever makes that mistake again.\\c[Di] The children born there, I'll give 'em commandments to live by, and teach 'em to have faith in God...\\c[Di] And that'll get handed down, on and on, for ages and ages...\\c[Di] Handed down all the way into the future.\\c[Di] So nobody can ever say it was Will who destroyed Plen Arc.\\c[Di] So they'll say she gave herself up to save us humans.\\c[Di] That's what I'll teach the kids, I'll tell ya that...\\c[Di] And that when folk with the staff carved into their bodies show up again, that's when mankind meets its end...\\c[Di] So it don't come to that, Ales, you go and talk God round for us.\\c[Di] And you come back, now... Ya hear me?\\c[Di] No matter what...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -650,9 +650,9 @@
    3174
   ],
   "jp": "【アーレス】‥‥‥‥。\\c【アーレス】後戻りはできん。行くぞ。\\c",
-  "en": "",
+  "en": "[Ales] ...\\c[Ales] There's no turning back now. Let's go.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -663,9 +663,9 @@
    3326
   ],
   "jp": "【アクア】ここは聖者の墓地ではないか。\\c【クエイク】ここに野宿だってよ。な？\\c【アーレス】‥‥道を間違えただけだ。\\c",
-  "en": "",
+  "en": "[Aqua] Here, isn't this the Cemetery of the Saints?\\c[Quake] He says we're campin' out here tonight. Ain't that right?\\c[Ales] ...I took a wrong turn, that's all.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -684,9 +684,9 @@
    3530
   ],
   "jp": "【アクア】どうしても行くのじゃな。\\c【アーレス】ああ。\\c【アクア】クエイクはぶこつなヤツだが、戦いになれば非情になれる男だ。甘く見るでないぞ。\\c【アーレス】わかってる。\\c【アクア】わしは手助けすることができん。\\c【アーレス】その気持ちだけでいい。\\c【アクア】クエイクには勝てぬぞ。\\c【アーレス】万が一にも？\\c【アクア】可能性はゼロではないが‥‥。\\c【アーレス】それでは、やってみなくてはわからんな。\\c【アクア】まったく、おぬしというヤツは‥‥。\\c",
-  "en": "",
+  "en": "[Aqua] You're set on going, aren't you?\\c[Ales] Yeah.\\c[Aqua] Quake may be rough around the edges, but he's a man who can turn merciless in a fight. Don't you take him lightly.\\c[Ales] I know.\\c[Aqua] I cannot lend you a hand.\\c[Ales] The thought is enough.\\c[Aqua] You cannot beat Quake, you know.\\c[Ales] Not even one time in ten thousand?\\c[Aqua] The odds aren't zero, but...\\c[Ales] Then I won't know until I try.\\c[Aqua] Honestly, my boy, you are the limit...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -697,9 +697,9 @@
    3538
   ],
   "jp": "【アクア】もう何も言わぬ。砂の神殿は、砂漠の先にある。\\c",
-  "en": "",
+  "en": "[Aqua] I'll say no more. The Temple of Sand lies beyond the desert.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -710,9 +710,9 @@
    3806
   ],
   "jp": "【男】おう、アーレスじゃないか。\\c【男】昨日はありがとう。クエイクにきいたよ‥‥わしのためだってな。\\c【男】なに、また例の作業にさそわれたって？\\c【男】アーレス、おまえ、クエイクに気に入られたな。\\c【男】ぶこつな男だが、頼りになる男じゃ‥‥こうして、わしらに仕事をあたえてくれる。\\c【男】おっとそうそう、もう１人、ウルからやってきた者もおるんじゃぞ。\\c【男】今ごろ、浜辺で仕事をしておるのではないかな‥‥。\\c【男】えっ、ここにいる婆さんに会いたい？\\c【男】ああ、ジジという婆さんか‥‥わしが言うのもなんじゃが、変わり者でな。\\c【男】墓地奥の洞窟に住んでおるのだが、めったなことでは外にはでない‥‥。\\c【男】こちらから会いにいくしかないって話じゃが‥‥ほれ、あそこじゃよ。\\c",
-  "en": "",
+  "en": "[Man] Oh, if it isn't Ales.\\c[Man] Thank you for yesterday. Quake told me all about it... You did it for my sake, he says.\\c[Man] What's that? He's got you doing that same job again?\\c[Man] Quake's taken a shine to you, Ales.\\c[Man] He's rough around the edges, but he's a man you can count on... He gives folks like us work to do, you see.\\c[Man] Oh, that's right, there's one more fellow here who came from Ul, too.\\c[Man] I expect he's down working on the beach about now...\\c[Man] Eh? You want to meet the old woman who lives here?\\c[Man] Ah, you mean old Jiji... I'm a fine one to talk, but she's an odd duck, that one.\\c[Man] She lives in the cave at the back of the cemetery, and she hardly ever comes out...\\c[Man] They say the only way to meet her is to go in to her... Look, it's over there.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -723,9 +723,9 @@
    3814
   ],
   "jp": "【男】目の前に見えるじゃろ、あの台座が入口じゃが、開け方は誰も知らない。\\c",
-  "en": "",
+  "en": "[Man] You see it, right in front of you? That pedestal is the entrance, but nobody knows how to open it.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -736,9 +736,9 @@
    3826
   ],
   "jp": "【男】でも、ジジ婆さんに会いたいとは‥‥アーレス、おまえも変わってるのう。\\c【男】それじゃ、わしは仕事に行くぞ。\\c【男】アーレス、がんばってくれ。\\c",
-  "en": "",
+  "en": "[Man] Still, wanting to meet old Jiji... You're an odd one yourself, Ales.\\c[Man] Well, I'm off to work.\\c[Man] Good luck, Ales.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -749,9 +749,9 @@
    4238
   ],
   "jp": "【アーレス】最後の石を持ってきた‥‥。\\c",
-  "en": "",
+  "en": "[Ales] I've brought the last stone...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,9 +762,9 @@
    4254
   ],
   "jp": "【アーレス】だ、誰だ！？\\c【婆さん】フン、おまえさんかい、クエイクに頼まれて石を持ってきたのは。\\c【アーレス】あ、ああ‥‥ここに、じいさんがいたはずだが。\\c【婆さん】心配おしでないよ。別に取って食ったわけじゃない。\\c【アーレス】‥‥‥‥。\\c【婆さん】シー・アークへ、帰したのさ‥‥ふぇ、ふぇ。\\c【アーレス】あなたは。\\c【婆さん】礼儀をしらん小僧だね。人に名をきくときは自分からお名乗り。\\c【アーレス】大地の剣士アーレス。\\c【婆さん】ふぇ、ふぇ。人を剣で斬るのが、なりわいかえ？\\c【アーレス】違う。おれの剣は人を活かす剣だ。\\c【婆さん】言葉どおりだと、いいんだけどね‥‥そこに石を置いていき。\\c【アーレス】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Ales] Wh-Who's there!?\\c[Old Woman] Hmph. So you're the one Quake asked to bring the stones.\\c[Ales] Y-Yeah... There was supposed to be an old man here.\\c[Old Woman] Don't you worry. I didn't gobble him up.\\c[Ales] ...\\c[Old Woman] I sent him home to Sea Arc... Heh, heh.\\c[Ales] Who are you?\\c[Old Woman] What a rude little pup. When you ask someone's name, you give your own first.\\c[Ales] Ales, Swordsman of the Earth.\\c[Old Woman] Heh, heh. And do you cut people down with that sword for a living, dearie?\\c[Ales] No. My sword is for letting people live.\\c[Old Woman] Let's hope that's more than just words... Leave the stone there and go.\\c[Ales] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -775,9 +775,9 @@
    4266
   ],
   "jp": "アーレスは「\\b1\\i15\\b0」を失った。\\c",
-  "en": "",
+  "en": "Ales lost the \\b1\\i15\\b0.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -788,9 +788,9 @@
    4274
   ],
   "jp": "【婆さん】浜辺でクエイクが待っとるよ‥‥賃金をもらっておいで。\\c",
-  "en": "",
+  "en": "[Old Woman] Quake's waiting on the beach... Go and get your wages.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -801,9 +801,9 @@
    4282
   ],
   "jp": "【アーレス】‥‥あれ、もういなくなっている。\\c【アーレス】スキがない婆さんだったな‥‥。\\c",
-  "en": "",
+  "en": "[Ales] ...Huh, she's already gone.\\c[Ales] That old woman never let her guard down once...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -814,9 +814,9 @@
    4502
   ],
   "jp": "【男】おおう、もう石を持って‥‥と思ったら、まだだったようじゃな。\\c【男】いくらアーレスでも、ちと早すぎじゃ。\\c【男】がんばってくれ。わしはここで、待っておるからなっ。\\c",
-  "en": "",
+  "en": "[Man] Ohh, you've brought the stone alrea-- Oh. Not yet, I see.\\c[Man] That'd be a bit too quick, even for you, Ales.\\c[Man] Good luck. I'll be right here waiting!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -827,9 +827,9 @@
    4554
   ],
   "jp": "【男】もう２個目を持ってきたのか‥‥さすがに若さはちがうの。\\c【男】ご苦労、アーレス。さっ、その石をこっちに。\\c",
-  "en": "",
+  "en": "[Man] The second one already...? Ah, to be young.\\c[Man] Good work, Ales. Now, bring that stone over here.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -840,9 +840,9 @@
    4566
   ],
   "jp": "アーレスは「\\b1\\i15\\b0」を失った。\\c【男】あの男、\\b1クエイク\\b0は、悪い男じゃないんだ。\\c【男】仕事をサボったりするときびしいがな。だが、ふだんは気さくないいヤツじゃよ‥‥。\\c【男】アーレス、おまえの仕事ぶりだと、今夜あたり、酒にさそわれるかもしれんな‥‥。\\c【男】わしも一度誘われて‥‥うぷっ。二日酔いじゃよ。\\c【男】おっと、仕事仕事。アーレス、がんばってくれ。\\c",
-  "en": "",
+  "en": "Ales lost the \\b1\\i15\\b0.\\c[Man] That fellow, \\b1Quake\\b0, he's not a bad man.\\c[Man] Oh, he's hard on you if you slack off. But most of the time he's a good, friendly sort...\\c[Man] The way you work, Ales, he just might ask you out for a drink tonight...\\c[Man] He asked me once, too, and... urp. I'm still hung over.\\c[Man] Whoops, back to work, back to work. Good luck, Ales.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -853,9 +853,9 @@
    4626
   ],
   "jp": "【男】おや？　アーレス、石を持ってきていないではないか。\\c【男】クエイクに、どやしつけられるぞ。\\c【男】わしはここで、待っておるからなっ。\\c",
-  "en": "",
+  "en": "[Man] Hm? Ales, you haven't brought a stone, have you?\\c[Man] Quake's going to give you an earful.\\c[Man] I'll be right here waiting!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -866,9 +866,9 @@
    4686
   ],
   "jp": "【男】おう、アーレスじゃないか‥‥ん？　その石は？\\c【男】そうか、わしの仕事が遅いのを、アーレスが代わりに‥‥。\\c【男】すまぬ。わしのせいで、アーレスにまで迷惑をかけてしまったの。\\c【男】わしもあと２０年若ければ、おまえなどには負けぬものを。\\c【男】だが、これで作業効率が２倍以上になったわけだな‥‥。\\c【男】おう、そうそう、仕事じゃ仕事。\\c【男】わしはここにいて、墓石を立てる方にまわろう。\\c【男】とりあえず、その石をもらおうか。\\c",
-  "en": "",
+  "en": "[Man] Oh, if it isn't Ales... Hm? What's that stone?\\c[Man] I see. I was too slow at my work, so you've been doing it for me...\\c[Man] Forgive me, Ales. Now I've gone and made trouble for you, too.\\c[Man] If I were only twenty years younger, I'd never lose to the likes of you.\\c[Man] Still, I suppose this means the work's going more than twice as fast...\\c[Man] Oh, that's right. Work, work.\\c[Man] I'll stay here and take over setting up the gravestones.\\c[Man] For now, let me have that stone.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -879,9 +879,9 @@
    4698
   ],
   "jp": "アーレスは「\\b1\\i15\\b0」を失った。\\c【男】なんとか、浜辺からここまで、石をもってきてくれ。\\c",
-  "en": "",
+  "en": "Ales lost the \\b1\\i15\\b0.\\c[Man] See if you can't bring the stones here from the beach for me.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -892,9 +892,9 @@
    4786
   ],
   "jp": "【アーレス】‥‥ここが、\\b1聖者の墓地\\b0か。\\c【アーレス】石の柱が何本も立っている‥‥その数だけ人間が埋められているというわけか。\\c【アーレス】静かな場所だ‥‥。\\c",
-  "en": "",
+  "en": "[Ales] ...So this is the \\b1Cemetery of the Saints\\b0.\\c[Ales] All these stone pillars... and a human buried under every one of them.\\c[Ales] It's a quiet place...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

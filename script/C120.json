@@ -1196,9 +1196,9 @@
    5616
   ],
   "jp": "【アイ】カベに描いてある、４つの印は何かしら。\\c【カスミ】さあな。持ってきた人に、百万円ってんなら、やってやってもいいが。\\c【アイ】カスミって、そればっか‥‥。\\c【カスミ】しっ！\\c【アイ】なに？\\c【カスミ】そこに隠れてるおまえ！\\c",
-  "en": "",
+  "en": "[Ai] I wonder what those four marks on the wall are.\\c[Kasumi] Who knows? If it's \"one million yen to whoever brings them in\", I might be up for it.\\c[Ai] Kasumi, that's all you ever think about...\\c[Kasumi] Shh!\\c[Ai] What?\\c[Kasumi] You there! The one hidin'!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1209,9 +1209,9 @@
    5628
   ],
   "jp": "【兵士】うわぁぁっ、ま、まさかこの場所までっ！？\\c【兵士】‥‥ん？　と思ったら、なーんだ、リリーヌどの‥‥。\\c【兵士】ぬわぁんだってぇ！？　り、リリーヌどの！？\\c【リリーヌ】今は隠密行動中なのさ‥‥ザザンさまの命でね。\\c【兵士】やはりそうでしたか。リリーヌどのが、ザザンさまに斬られたなどというのが、あり得るわけがない。\\c【リリーヌ】‥‥‥‥。\\c【兵士】虎牢関の鍵は、王家の扉では隠しきれないと、私が持ってかけずり回っておるのですが‥‥。\\c【兵士】どうも、フェレックスという小動物にあとをつけられてるような‥‥。\\c【兵士】動物を使ったスパイ活動は常とう手段ですからな。\\c【兵士】リリーヌどの、ザザンさまの特命を受けておられるなら、この\\i31をあずかってはもらえませんか？\\c【兵士】職務を放棄するわけではありません。職務の内容を十分に理解し、よりよい方向性を考えた結果です。\\c【兵士】スィーらが監視塔で捕まったという話ですが、どこに反乱分子がいるかわかりませんからな。\\c",
-  "en": "",
+  "en": "[Soldier] Waaah! Th-They've even found this place?!\\c[Soldier] ...Hm? Oh, whew, it's only Lilean-dono...\\c[Soldier] Whaaaaat?! L-Lilean-dono?!\\c[Lilean] I'm on a secret mission... By order of Zazan-sama.\\c[Soldier] So that's it! I knew it. The idea that Zazan-sama would cut you down, Lilean-dono, is simply impossible.\\c[Lilean] ...\\c[Soldier] They said a royal door wasn't enough to hide the key to Tiger Gate, so I've been running all over the place with it, but...\\c[Soldier] I get the feeling I'm being followed by one of those little animals, a ferrex...\\c[Soldier] Using animals to spy is the oldest trick in the book, after all.\\c[Soldier] Lilean-dono, if you're on a special mission for Zazan-sama, could I ask you to take charge of this \\i31?\\c[Soldier] I am not abandoning my duty. I have fully understood the nature of my duty, and this is the result of considering how best to carry it out.\\c[Soldier] They say Sui and her gang have been caught at the watchtower, but you never know where there might be rebels.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1222,9 +1222,9 @@
    5640
   ],
   "jp": "【兵士】これを、よろしくお願いいたします！\\c【リリーヌ】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Soldier] I leave this in your capable hands!\\c[Lilean] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1235,9 +1235,9 @@
    5656
   ],
   "jp": "カスミたちは「\\b1\\i31\\b0」を手に入れた。\\w60\\s\\h",
-  "en": "",
+  "en": "Kasumi and the others obtained the \\b1\\i31\\b0.\\w60\\s\\h",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1248,9 +1248,9 @@
    5668
   ],
   "jp": "【兵士】ようやく、職務をまっとうした気分です。\\c【兵士】リリーヌどの、特命を見事はたして下さい！\\c",
-  "en": "",
+  "en": "[Soldier] At last, I feel I've done my duty to the full.\\c[Soldier] Lilean-dono, I wish you every success in your special mission!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1261,9 +1261,9 @@
    5814
   ],
   "jp": "【ラーライラ】大聖堂です‥‥。\\c",
-  "en": "",
+  "en": "[Lalaila] It is the cathedral...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1274,9 +1274,9 @@
    5938
   ],
   "jp": "【ラーライラ】ここには少しだけ、思い出がありました。\\c【スィー】一緒に、逃げてきたのよね。\\c【ラーライラ】‥‥はい。\\c",
-  "en": "",
+  "en": "[Lalaila] I had a few memories of this place.\\c[Sui] We escaped here together, didn't we?\\c[Lalaila] ...Yes.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1287,9 +1287,9 @@
    5994
   ],
   "jp": "【ティティ】少し、壁画を調べてみらん？\\c",
-  "en": "",
+  "en": "[Titi] Why don't we take a little look at the murals?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1300,9 +1300,9 @@
    6012
   ],
   "jp": "【スィー】そればっかりね。\\c",
-  "en": "",
+  "en": "[Sui] That's all you ever talk about.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1313,9 +1313,9 @@
    6046
   ],
   "jp": "【ティティ】うーん、ここはなかなか、興味深かですね。\\c【スィー】ティティ、あなたって、神さまとかも信じてるの？\\c【ティティ】うーん、そげなわけではないっちゃけどね、信仰と科学ゆーんは、実は紙一重やけんね。\\c【ティティ】ほら、あん壁に彫られちょる４つの模様、これなんて幾何学の粋をきわめてですね‥‥。\\c【スィー】‥‥よくわかんないけど、４つの何かを集めよって意味かしら。\\c【スィー】‥‥そろそろ、行かない？\\c",
-  "en": "",
+  "en": "[Titi] Hmm, now this place is mighty fascinatin'.\\c[Sui] Titi, do you believe in God and all that, too?\\c[Titi] Hmm, I wouldn't go that far, but faith and science, why, they're only a hair's breadth apart.\\c[Titi] Look, them four patterns carved in that wall there, why, they're the very pinnacle of geometry, and...\\c[Sui] ...I don't really get it, but does it mean we should gather four of something?\\c[Sui] ...Shouldn't we get going?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1326,9 +1326,9 @@
    6050
   ],
   "jp": "【ティティ】何か手がかりがなかろうか、探しちょるとです。も少し待っててほしかとですう。\\c【スィー】そのわりに、目が嬉しそうなんだけど。\\c",
-  "en": "",
+  "en": "[Titi] I'm lookin' to see if there ain't some kinda clue. Just hold on a little bit longer.\\c[Sui] For somebody hunting for clues, your eyes sure are sparkling.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1340,9 +1340,9 @@
    7136
   ],
   "jp": "【タツタ】牛乳ちゃんは、信心深いんだな‥‥。\\c【スィー】その言い方、やめてよう‥‥。\\c",
-  "en": "",
+  "en": "[Tatsuta] You're pretty religious, huh, Milky...?\\c[Sui] Would you stop calling me that...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1354,9 +1354,9 @@
    7178
   ],
   "jp": "【タツタ】なんでぃ、お祈りに来たのか？\\c【スィー】ううん、ちょっと思い出の場所なのよ‥‥。\\c【タツタ】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Tatsuta] What, didja come here to pray?\\c[Sui] No, it's just that this place has some memories for me...\\c[Tatsuta] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1367,9 +1367,9 @@
    6192
   ],
   "jp": "【ティティ】‥‥腹が、減ったとです～。\\c【スィー】ここじゃ何も食べられないわ。\\c",
-  "en": "",
+  "en": "[Titi] ...I'm staaarvin'.\\c[Sui] There's nothing to eat in here.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1380,9 +1380,9 @@
    6246
   ],
   "jp": "【ティティ】ダ、ダメです。腹が減りようて‥‥。\\c【ティティ】せっかくの学術の探究のチャンスと思いよったのに‥‥。\\c",
-  "en": "",
+  "en": "[Titi] I-It's no good. I'm so hungry...\\c[Titi] And here I thought I had me a golden chance for some scholarly research...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1393,9 +1393,9 @@
    6254
   ],
   "jp": "【スィー】とにかく、食べ物をなんとかしないとね。\\c",
-  "en": "",
+  "en": "[Sui] First things first, we have to do something about food.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1406,9 +1406,9 @@
    6346
   ],
   "jp": "【スィー】後ろをふりかえっちゃダメ。\\c【スィー】前を向いて生きていくのよ。\\c",
-  "en": "",
+  "en": "[Sui] No looking back.\\c[Sui] We have to face forward and go on living.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1419,9 +1419,9 @@
    6354
   ],
   "jp": "【ティティ】‥‥カメラ目線になりようけん、興味深かです。\\c【ラーライラ】ティティ、言っていることがわからないわ。\\c",
-  "en": "",
+  "en": "[Titi] ...You're lookin' straight into the camera. Fascinatin'.\\c[Lalaila] Titi, I do not understand what you are saying.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1432,9 +1432,9 @@
    6404
   ],
   "jp": "【スィー】確かに、褐色の扉を開いてここに来たんだけどね。\\c【スィー】もう帰れないのよ‥‥。\\c【ラーライラ】スィーさま、お察しします。\\c【スィー】ううん、ライリーもでしょ。\\c【ラーライラ】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Sui] It's true, we did come here by opening the umber door.\\c[Sui] But we can't go home anymore...\\c[Lalaila] Sui-sama, I know how you must feel.\\c[Sui] No, it's the same for you, Laily.\\c[Lalaila] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1445,9 +1445,9 @@
    6426
   ],
   "jp": "【ティティ】‥‥すんません。\\c【スィー】‥‥‥‥。\\c【ラーライラ】‥‥‥‥。\\c【スィー】‥‥行きましょ。\\c",
-  "en": "",
+  "en": "[Titi] ...Sorry, y'all.\\c[Sui] ...\\c[Lalaila] ...\\c[Sui] ...Let's go.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1458,9 +1458,9 @@
    6456
   ],
   "jp": "【ティティ】少し、休んでいかへん？\\c",
-  "en": "",
+  "en": "[Titi] Why don't we set a spell and rest?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1471,9 +1471,9 @@
    6474
   ],
   "jp": "【ティティ】それなら、壁画を‥‥。\\c",
-  "en": "",
+  "en": "[Titi] In that case, the murals...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1484,9 +1484,9 @@
    6492
   ],
   "jp": "【ティティ】この壁画あたり、なかなか興味深いですけん‥‥。\\c【スィー】ティティ、あなたって、神さまとかも信じてるの？\\c【ティティ】うーん、そげなわけではないっちゃけどね、信仰と科学ゆーんは、実は紙一重やけんね。\\c【ティティ】ほら、あん壁に彫られちょる４つの模様、これなんて幾何学の粋をきわめてですね‥‥。\\c【スィー】‥‥よくわかんないけど、４つの何かを集めよって意味かしら。\\c【ラーライラ】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Titi] This part of the mural here's mighty fascinatin'...\\c[Sui] Titi, do you believe in God and all that, too?\\c[Titi] Hmm, I wouldn't go that far, but faith and science, why, they're only a hair's breadth apart.\\c[Titi] Look, them four patterns carved in that wall there, why, they're the very pinnacle of geometry, and...\\c[Sui] ...I don't really get it, but does it mean we should gather four of something?\\c[Lalaila] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1497,9 +1497,9 @@
    6512
   ],
   "jp": "【スィー】そろそろ、行きましょ。\\c【ラーライラ】はい。\\c",
-  "en": "",
+  "en": "[Sui] Let's get going.\\c[Lalaila] Yes.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1510,9 +1510,9 @@
    6516
   ],
   "jp": "【ティティ】ショボン‥‥。\\c",
-  "en": "",
+  "en": "[Titi] Aw, shucks...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1523,9 +1523,9 @@
    6566
   ],
   "jp": "【スィー】今はここには用はないわ。\\c【ティティ】せっかく来たちゃけん‥‥。\\c",
-  "en": "",
+  "en": "[Sui] We don't need anything here right now.\\c[Titi] But we came all this way...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1536,9 +1536,9 @@
    6630
   ],
   "jp": "【ティティ】せっかく来たちゃけん‥‥も少しこん壁画を‥‥。\\c【ティティ】幾何学的文様の、機能的な意味を調べようとしとーとですね‥‥。\\c",
-  "en": "",
+  "en": "[Titi] But we came all this way... Just a little more time with this mural...\\c[Titi] I'm fixin' to look into the functional meanin' of these geometric patterns, see...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1549,9 +1549,9 @@
    6664
   ],
   "jp": "【ティティ】ここはなかなか、興味深かですね。\\c【スィー】ティティ、あなたって、神さまとかも信じてるの？\\c【ティティ】うーん、そげなわけではなかとですが、信仰と科学ていいようは、実は紙一重なんですとよ。\\c【ティティ】ほら、あん壁に彫られよう４つの模様、これなんて幾何学の粋をきわめておってですね‥‥。\\c【スィー】‥‥よくわかんないけど、４つの何かを集めよって意味かしら。\\c【ラーライラ】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Titi] Now this place is mighty fascinatin'.\\c[Sui] Titi, do you believe in God and all that, too?\\c[Titi] Hmm, I wouldn't go that far, but faith and science, why, they're only a hair's breadth apart.\\c[Titi] Look, them four patterns carved in that wall there, why, they're the very pinnacle of geometry, and...\\c[Sui] ...I don't really get it, but does it mean we should gather four of something?\\c[Lalaila] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1562,9 +1562,9 @@
    6680
   ],
   "jp": "【スィー】‥‥よくわかんないけど。\\c【ラーライラ】‥‥放っておきましょう。\\c【スィー】私たち、他に行くところがあるはずよ。\\c【スィー】せっかく関所を開けたんだからねっ。\\c",
-  "en": "",
+  "en": "[Sui] ...I don't really get it.\\c[Lalaila] ...Let us leave her be.\\c[Sui] There's somewhere else we should be going.\\c[Sui] We did go to all the trouble of opening that checkpoint!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1575,9 +1575,9 @@
    6768
   ],
   "jp": "【スィー】ティティ、来てないわね‥‥。\\c【ラーライラ】急ぎましょう。\\c",
-  "en": "",
+  "en": "[Sui] Titi's not here, is she...?\\c[Lalaila] Let us hurry.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1588,9 +1588,9 @@
    6818
   ],
   "jp": "【ラーライラ】スィーさま、こんな遠くにまで気を配るとは、さすがです。\\c【ラーライラ】あとは、開閉スイッチをもとに戻されないうちに、関所に行くだけです。\\c【スィー】いや、ティティを探しに来たんだけどね。\\c【スィー】‥‥",
-  "en": "",
+  "en": "[Lalaila] Sui-sama, to think of checking even a place this far away. I am impressed.\\c[Lalaila] Now we only need to reach the checkpoint before someone turns the switch back.\\c[Sui] Um, actually, I came to look for Titi.\\c[Sui] ...",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1601,9 +1601,9 @@
    6836
   ],
   "jp": "ここ気に入ってたみたいだけど、",
-  "en": "",
+  "en": "She seemed to like it here, but\\n",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1614,9 +1614,9 @@
    6840
   ],
   "jp": "いないみたい。\\c【ラーライラ】急ぎましょう。\\c",
-  "en": "",
+  "en": "I don't see her anywhere.\\c[Lalaila] Let us hurry.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1627,9 +1627,9 @@
    6890
   ],
   "jp": "【ラーライラ】行きましょう。\\c【ティティ】ショボン‥‥。\\c",
-  "en": "",
+  "en": "[Lalaila] Let us go.\\c[Titi] Aw, shucks...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1640,9 +1640,9 @@
    6932
   ],
   "jp": "【ティティ】天窓から光がさしてる像については、なかなか難しかとですが、私が考えるに‥‥。\\c【ティティ】って、待ってほしいとです～。\\c",
-  "en": "",
+  "en": "[Titi] Now, this statue with the light comin' down on it from the skylight, that's a real puzzler, but the way I figure it...\\c[Titi] Hey, wait for meee!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1653,9 +1653,9 @@
    6982
   ],
   "jp": "【ティティ】壁の模様のもつ意味を考えておるとですね‥‥。\\c【ラーライラ】スィーさま、行きましょう。\\c【スィー】そうね。\\c【ティティ】そんなぁ～。\\c",
-  "en": "",
+  "en": "[Titi] I'm just ponderin' what them patterns on the wall mean, see...\\c[Lalaila] Sui-sama, let us go.\\c[Sui] Good idea.\\c[Titi] Aw, c'mooon!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1666,9 +1666,9 @@
    7040
   ],
   "jp": "【ティティ】ここはなかなか、興味深かですね。\\c【スィー】ティティ、あなたって、神さまとかも信じてるの？\\c【ティティ】うーん、信仰と科学っていいようは、実は紙一重なんですよ。\\c【ティティ】ほら、あん壁に彫られよう４つの模様、これなんて幾何学の粋をきわめておってですね‥‥。\\c",
-  "en": "",
+  "en": "[Titi] Now this place is mighty fascinatin'.\\c[Sui] Titi, do you believe in God and all that, too?\\c[Titi] Hmm, faith and science, why, they're only a hair's breadth apart.\\c[Titi] Look, them four patterns carved in that wall there, why, they're the very pinnacle of geometry, and...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1679,9 +1679,9 @@
    7048
   ],
   "jp": "【スィー】壁画を見てるわ。でも、あの模様って何の意味があるのかしらね。\\c【ラーライラ】４つの何かを集めよということでしょうか。\\c【スィー】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Sui] She's looking at the mural. But I wonder what those patterns are supposed to mean.\\c[Lalaila] Perhaps that we should gather four of something.\\c[Sui] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1692,9 +1692,9 @@
    7304
   ],
   "jp": "【スィー】広いわ‥‥。\\c【ラーライラ】誰もいないようです。\\c【スィー】お祈りにきたときは、いつも不思議に思っていたの。\\c【ラーライラ】何が、でしょうか。\\c【スィー】壁に、いくつか模様が描いてあるじゃない。\\c【ラーライラ】はい。４つ描かれていますね。\\c【スィー】何かしら‥‥？\\c【ラーライラ】宗教学的に、何か意味があるのかもしれませんが‥‥。\\c【スィー】４つの何かを暗示しているのかもね。\\c【ラーライラ】はい。\\c",
-  "en": "",
+  "en": "[Sui] It's so big in here...\\c[Lalaila] There seems to be no one here.\\c[Sui] Whenever we came to pray, there was something I always wondered about.\\c[Lalaila] What was it?\\c[Sui] You see how there are some patterns drawn on the wall?\\c[Lalaila] Yes. There are four of them.\\c[Sui] I wonder what they are...\\c[Lalaila] They may have some religious meaning, but...\\c[Sui] Maybe they're hinting at four of something.\\c[Lalaila] Yes.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

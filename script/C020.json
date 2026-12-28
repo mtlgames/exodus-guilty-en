@@ -375,9 +375,9 @@
    1744
   ],
   "jp": "【ラーライラ】床に‥‥。\\n【スィー】ネーネ！\\c",
-  "en": "",
+  "en": "[Lalaila] On the floor...\\n[Sui] Nene!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -388,9 +388,9 @@
    1760
   ],
   "jp": "【ネーネ】スィーや‥‥よくお聞き。\\c【スィー】ネーネ！？　ど、どうしたのよ、この傷！？\\c【ネーネ】いいから、聞きなさい‥‥うっ。\\c【スィー】ライリー、奥から救急箱！\\c【ラーライラ】はい。\\c【ネーネ】ラーライラも‥‥ここにいて、聞きなさい。\\c【スィー】何を言ってるのよっ。死んじゃいそうじゃない。\\c【ネーネ】こんなときに、あなたの正体を話さなければならないとは‥‥。\\c【スィー】正体？　何を言っているの。そんなことより、手当をしないと‥‥。\\c【ネーネ】聞いて！\\c【スィー】‥‥ネーネ？\\c",
-  "en": "",
+  "en": "[Nene] Sui, dear... Listen carefully.\\c[Sui] Nene!? Wh-What happened? You're hurt!\\c[Nene] Never mind that. Listen... Urgh.\\c[Sui] Laily, get the first-aid kit from the back!\\c[Lalaila] Yes.\\c[Nene] You too, Lalaila... Stay here, and listen.\\c[Sui] What are you saying!? You look like you're dying!\\c[Nene] To think I would have to tell you who you really are, at a time like this...\\c[Sui] Who I really am? What are you talking about? Never mind that, we have to treat your...\\c[Nene] Listen to me!\\c[Sui] ...Nene?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -401,9 +401,9 @@
    1768
   ],
   "jp": "【ネーネ】スィー、あなたは‥‥あなた様は、この国の‥‥そして最後の‥‥。\\c【スィー】‥‥王女？　王女って、どういうことよ。\\c【ネーネ】１８になると、あなたはこの国の王女として、あらゆる知識を‥‥オホッ、オホッ。\\c【スィー】ネーネ‥‥何を言ってるのか、わからない。\\c【ネーネ】よく聞いて。ウーさまに、あなたのその、\\b1\\i30\\b0を渡しなさい。\\c【スィー】ウィルの‥‥鍵？　私の形見の？\\c【ネーネ】そう。みながねらう。絶対に他人に見せたり渡したりしてはダメ。\\c【スィー】‥‥‥‥。\\c【ネーネ】特に、ジーナ＝イー城を支配した、あのザザンには‥‥ゴホッ、ゴホッ。\\c【スィー】支配したって？　どういうことよ。\\c【ネーネ】クーデターをおこし、城を不当に支配した張本人‥‥。\\c【スィー】なんですって‥‥！？\\c",
-  "en": "",
+  "en": "[Nene] Sui, you are... Your Highness, you are this country's... its last...\\c[Sui] ...Princess? What do you mean, princess?\\c[Nene] When you turn eighteen, as the princess of this country, you will receive all the knowledge... Cough! Cough!\\c[Sui] Nene... I don't understand what you're saying.\\c[Nene] Listen closely. Give that to Uu-sama... your \\b1\\i30\\b0.\\c[Sui] Key... of Will? My keepsake?\\c[Nene] Yes. Everyone is after it. You must never show it or give it to anyone else.\\c[Sui] ...\\c[Nene] Above all, not to Zazan, who has taken control of Gina Ii Castle... Cough! Cough!\\c[Sui] Taken control? What do you mean?\\c[Nene] He is the one who staged a coup, and seized the castle unlawfully...\\c[Sui] He did WHAT...!?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -414,9 +414,9 @@
    1808
   ],
   "jp": "【スィー】（ザザン‥‥あの黄金色の仮面をした人が、クーデター？）\\c【スィー】（この国を乗っ取ったというの‥‥？）\\c【スィー】（‥‥でも、なんで私の形見を？）\\c【ネーネ】ザザンは、あなたから\\i30をうばい、邪悪なる悪魔を復活させようとしている‥‥。\\c【スィー】邪悪な‥‥悪魔？\\c【ネーネ】旧世界を滅ぼした悪魔を‥‥‥‥うっ。\\c【スィー】ネーネ！\\c【ネーネ】もう、時間がない‥‥スィー‥‥これ‥‥を‥‥。\\c",
-  "en": "",
+  "en": "[Sui] (Zazan... That man in the golden mask staged a coup?)\\c[Sui] (You mean he's taken over the country...?)\\c[Sui] (...But what would he want with my keepsake?)\\c[Nene] Zazan means to take the \\i30 from you, and bring the evil devil back to life...\\c[Sui] An evil... devil?\\c[Nene] The devil that destroyed the old world... Urgh.\\c[Sui] Nene!\\c[Nene] There's no more time... Sui... Take... this...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -427,9 +427,9 @@
    1820
   ],
   "jp": "【スィー】‥‥これは？\\c【ネーネ】王家の扉を開く鍵‥‥これで、テーブルの下から‥‥。\\c【スィー】テーブルの‥‥下‥‥から？\\c",
-  "en": "",
+  "en": "[Sui] ...What is it?\\c[Nene] The key that opens the royal door... Use it... from under the table...\\c[Sui] From... under... the table?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -440,9 +440,9 @@
    1836
   ],
   "jp": "スィーは「\\b1\\i34\\b0」を手に入れた。\\w60\\s\\h",
-  "en": "",
+  "en": "Sui obtained the \\b1\\i34\\b0.\\w60\\s\\h",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -453,9 +453,9 @@
    1848
   ],
   "jp": "【ネーネ】そこで王女のあかしとなる服を着て‥‥そして‥‥ウーさまに会って‥‥。\\c【ネーネ】この世界を‥‥すくって‥‥‥‥。\\c【スィー】世界を救う？　ウーという人に会うと、世界を救えるというの？\\c【ネーネ】そう‥‥そして邪悪な者を‥‥きっと‥‥‥うっ。\\c【スィー】ネーネ‥‥お願い、手当をさせて。\\c【ネーネ】ラーライラ‥‥。\\c【ラーライラ】ここにいます。\\c【ネーネ】あなたには‥‥スィーを守るよう、知識も、作法も‥‥体術も‥‥教えてきた‥‥わ‥‥。\\c【ラーライラ】はい。\\c【ネーネ】これからも‥‥スィーさまをお守り‥‥するのよ。\\c【ラーライラ】はい。必ず。\\c【ネーネ】スィーさま、あなたは‥‥最後の王女よ‥‥忘れないで‥‥。\\c【ネーネ】ラーライラ‥‥私の可愛い‥‥むすめ‥‥。\\c",
-  "en": "",
+  "en": "[Nene] There, put on the clothes that prove you are the princess... and then... go to Uu-sama...\\c[Nene] And save... this world...\\c[Sui] Save the world? You mean if I meet this Uu person, I can save the world?\\c[Nene] Yes... And the evil one... surely... Urgh.\\c[Sui] Nene... Please, let me treat your wounds.\\c[Nene] Lalaila...\\c[Lalaila] I am here.\\c[Nene] I've taught you... knowledge, and manners... and martial arts... all so you could protect Sui...\\c[Lalaila] Yes.\\c[Nene] From now on, too... you must protect... Sui-sama.\\c[Lalaila] Yes. Always.\\c[Nene] Sui-sama, you are... the last princess... Never forget that...\\c[Nene] Lalaila... my sweet... daughter...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -466,9 +466,9 @@
    1862
   ],
   "jp": "【スィー】い、いまなんて？　むすめ？\\c【ネーネ】‥‥‥‥。\\c【スィー】ら、ライリーが娘って、どういうこと。\\c",
-  "en": "",
+  "en": "[Sui] Wh-What did you just say? Daughter?\\c[Nene] ...\\c[Sui] L-Laily's your daughter? What does that mean?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -479,9 +479,9 @@
    1884
   ],
   "jp": "【ラーライラ】‥‥私はネーネの娘です。\\c【スィー】うそ‥‥？\\c【ラーライラ】本当です。隠していて、申しわけございませんでした。\\c【スィー】なんでよ、どうしてよ。\\c【ラーライラ】話せば長くなってしまいます‥‥。\\c【スィー】ネーネ！\\c",
-  "en": "",
+  "en": "[Lalaila] ...I am Nene's daughter.\\c[Sui] You're lying...\\c[Lalaila] It is true. I am deeply sorry for hiding it from you.\\c[Sui] But why? How come?\\c[Lalaila] It would be a long story...\\c[Sui] Nene!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -492,9 +492,9 @@
    1910
   ],
   "jp": "【スィー】ネーネ！　ねえ、何とか言ってよ。\\c【ラーライラ】もう死にました。\\c【スィー】ネーネ！　私、もうなにもわからない！！\\c【声】なるほど‥‥そういうことだったのか。\\c【スィー】‥‥！？\\c",
-  "en": "",
+  "en": "[Sui] Nene! Please, say something!\\c[Lalaila] She is already dead.\\c[Sui] Nene! I don't understand anything anymore!!\\c[Voice] I see... So that's what it was.\\c[Sui] ...!?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -505,9 +505,9 @@
    1936
   ],
   "jp": "【スィー】イイナ‥‥あなた、そこで何を？\\c【イイナ】ああ、そんなに目をはらして‥‥でも泣いてる君も可愛らしいよ。\\c【スィー】イイナ！\\c【イイナ】ずっと聞かせてもらった。悪いけどスィー、お城には連絡させてもらった。\\c【スィー】な、なんですって‥‥。\\c【イイナ】言ったろう、王家に頼らなくては我々は生きていけないと‥‥おっとラーライラ、そんな恐い顔をしないでくれ。\\c【スィー】まさか、あなたが‥‥？\\c【イイナ】その、まさかさ。ネーネを連行させたのは僕だ。\\c【スィー】なぜ！？\\c【イイナ】そんなに恐い顔でにらまないでくれ。そのネーネは、もと王室の侍女だったのは知っているだろう。\\c【スィー】えっ？\\c【イイナ】なんだ、知らなかったみたいだな。だが、ラーライラは知っていたようだ。\\c【スィー】‥‥‥‥。\\c【イイナ】密かに監視をしていたが、まさかスィー、君が最後の王女だったとは。\\c【スィー】私は‥‥。\\c【イイナ】残念だよ‥‥まったく。だが、これも王室に仕える臣民としての役目だ。\\c【スィー】いまは、ザザンって人がクーデターを起こしたんでしょう。王室なんて、もうないわよ。\\c【イイナ】人類発祥から王室があったわけじゃない。誰かが王室を作るのさ。そして今回はザザンさまなんだ。\\c【スィー】‥‥‥‥。\\c【イイナ】怒った顔も素敵だよ。さっ、\\i30をわたしてくれ。\\c【スィー】いやよ。\\c【イイナ】僕の言うとおりにするんだ。そうすれば、悪くしないようにザザンさまに頼んでやる。\\c【スィー】私は別にザザンって人が憎いわけじゃない。誰が王室になろうと私には関係ない。\\c【イイナ】だったら‥‥。\\c【スィー】でも、ネーネを殺したことで、私はザザンを許さない。私が継承者なら、継承してザザンを倒すわ。\\c【ラーライラ】スィーさま、よくぞおっしゃいました。\\c【イイナ】そんな、たわごとを‥‥。\\c【イイナ】いいか、ラーライラ。君は僕の奴隷に‥‥\\s\\n",
-  "en": "",
+  "en": "[Sui] Ina... What are you doing there?\\c[Ina] Ah, your poor eyes, all puffy like that... But you're lovely even when you cry.\\c[Sui] Ina!\\c[Ina] I've been listening this whole time. I'm sorry, Sui, but I've already sent word to the castle.\\c[Sui] Y-You did what...?\\c[Ina] I told you, didn't I? We can't survive without relying on the royal family... Whoa there, Lalaila, don't make such a scary face.\\c[Sui] It couldn't have been you...?\\c[Ina] Oh, but it could. I'm the one who had Nene taken away.\\c[Sui] Why!?\\c[Ina] Don't glare at me with such a scary face. You do know that Nene there used to be a lady-in-waiting to the royal house, don't you?\\c[Sui] What?\\c[Ina] Oh, so you didn't know. But it seems Lalaila did.\\c[Sui] ...\\c[Ina] I was watching her in secret, but I never dreamed that you were the last princess, Sui.\\c[Sui] I'm...\\c[Ina] It's a shame... It truly is. But this, too, is my duty as a subject in service to the royal house.\\c[Sui] That Zazan person staged a coup, didn't he? There is no royal house anymore.\\c[Ina] There hasn't been a royal house since the dawn of man, you know. Somebody makes one. And this time, that somebody is Zazan-sama.\\c[Sui] ...\\c[Ina] You're gorgeous when you're angry, too. Now, hand over the \\i30.\\c[Sui] No.\\c[Ina] Just do as I say. If you do, I'll ask Zazan-sama to go easy on you.\\c[Sui] It's not that I hate this Zazan person. I don't care who becomes the royal house.\\c[Ina] Well, then...\\c[Sui] But he killed Nene, and for that, I will never forgive him. If I am the heir, then I'll take up the throne and bring Zazan down.\\c[Lalaila] Well said, Sui-sama.\\c[Ina] Of all the ridiculous...\\c[Ina] Now listen, Lalaila. You are going to be my slave, and...\\s\\n",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -518,9 +518,9 @@
    1944
   ],
   "jp": "ドシッ！",
-  "en": "",
+  "en": "Thud!",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -531,9 +531,9 @@
    1960
   ],
   "jp": "\\c【ラーライラ】少し、黙っていてください。\\c【スィー】ら、ライリー、過激だわ。\\c",
-  "en": "",
+  "en": "\\c[Lalaila] Please be quiet for a while.\\c[Sui] L-Laily, that was extreme.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -544,9 +544,9 @@
    1976
   ],
   "jp": "【ラーライラ】時間かせぎです。さっきから時計ばかり気にしていました。\\c【スィー】えっ‥‥。\\c【ラーライラ】もう、追っ手が到着すると思った方がいいです。\\c【スィー】だ、だって‥‥ネーネの言うこと聞いたでしょ？\\c【ラーライラ】はい。\\c【スィー】ネーネがあなたのお母さまで‥‥ああ、何がなんだかわからないわ。\\c【ラーライラ】時間がありません。\\c【スィー】ど、どうするの？\\c【ラーライラ】私は‥‥スィーさまにしたがいます。いつまでも、どこまでも。\\c【スィー】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Lalaila] He was buying time. He kept looking at the clock.\\c[Sui] Huh...?\\c[Lalaila] We should assume that our pursuers are about to arrive.\\c[Sui] B-But... You heard what Nene said, didn't you?\\c[Lalaila] Yes.\\c[Sui] That Nene was your mother... Oh, I can't make sense of any of this.\\c[Lalaila] We have no time.\\c[Sui] Wh-What do we do?\\c[Lalaila] I... will follow you, Sui-sama. Always, and anywhere.\\c[Sui] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -557,9 +557,9 @@
    2046
   ],
   "jp": "【スィー】イイナじゃない。どうしたのよ。\\c【イイナ】いや、ネーネに会いにきたら、いないようだったので。\\c【スィー】‥‥まだ、帰っていないんだ。\\c【スィー】（どうしたんだろう‥‥。）\\c【スィー】（胸騒ぎがする‥‥。）\\c【イイナ】どうだった。お城は。\\c【スィー】さいっていだったわ。\\c【イイナ】ラーライラ、ほおにケガをしている。\\c【スィー】リリーヌって人にたたかれたの。\\c【イイナ】王侯騎士団の？　王宮の歯ブラシでも盗んだのかい？\\c【スィー】ごめんなさい、今はジョークにつきあえないわ‥‥。\\c【イイナ】ネーネに頼まれて、お城へ行ったんだろう。\\c【スィー】お花をとどけによ‥‥そのはずだったけど。\\c【イイナ】ねぇ、スィー。\\c【スィー】‥‥‥‥。\\c【イイナ】スィー。\\c【スィー】あ、ごめんなさい。なに？\\c【イイナ】どうもネーネは、王室に連れていかれたみたいなんだ。\\c【スィー】ええっ、なんで？\\c【イイナ】くわしくは僕も知らない。ただ、何かの事情を聞かれるらしい。そう兵士が言っていた。\\c【スィー】なぜよ。\\c【イイナ】うん‥‥。\\c【スィー】‥‥‥‥。\\c【イイナ】‥‥‥‥‥‥。\\c【スィー】‥‥言って。\\c【イイナ】いま、お城の状況は知ってるだろう？\\c【スィー】国王が崩御なされたそうね。\\c【イイナ】そうだ‥‥ねえ、スィー。\\c【スィー】なに。\\c【イイナ】ネーネが、キミに何かをたくしたということは、ないかい？\\c【スィー】なにかって、なに？\\c【イイナ】いいかい、よく聞いてほしいんだ。これはネーネの命にも関わることかも‥‥。\\c【スィー】ネーネの命にって‥‥どういうことよっ。\\c【イイナ】く、苦しい‥‥スィー、首‥‥くび。\\c【スィー】‥‥ご、ごめんなさい、興奮しちゃって。\\c【イイナ】ふう。身内のことになると、激しいな、スィーは。\\c【スィー】当たり前じゃない。私の育ての親よ。\\c【イイナ】‥‥血はつながっていないだったね、確か。\\c【スィー】え、ええ。幼いころにライリーと一緒に、ネーネに引き取られて‥‥。\\c【イイナ】その前は？\\c【スィー】その前は‥‥。\\c【ラーライラ】イイナさん。ネーネは、確かにお城へ連れて行かれたんですね。\\c【イイナ】あ、ああ。間違いないみたいだ。それで、ネーネがキミに何かを‥‥。\\c【ラーライラ】すみません、イイナさん。私のほおを見てください。\\c【イイナ】ほお？\\c【ラーライラ】ケガ、してます。\\c【イイナ】あ、ああ‥‥なぐられたあとみたいだ。\\c【ラーライラ】手当をしたいんです。また、今度にしてくださいますか？\\c【イイナ】‥‥わかったよ。\\c【ラーライラ】スィーさま、まいりましょう。\\c【スィー】ええ‥‥。\\c【イイナ】ネーネから手渡されたものがあったら、教えてくれ。もしかしたら、ネーネを救い出せるかもしれない。\\c【スィー】えっ、それってどういう‥‥ちょっ、ライリー、腕ひっぱらないでよ。\\c",
-  "en": "",
+  "en": "[Sui] Oh, it's Ina. What's the matter?\\c[Ina] Well, I came to see Nene, but she doesn't seem to be in.\\c[Sui] ...She's still not back?\\c[Sui] (I wonder what's wrong...)\\c[Sui] (I have an uneasy feeling...)\\c[Ina] So how was the castle?\\c[Sui] It was the WORST.\\c[Ina] Lalaila, your cheek is hurt.\\c[Sui] A woman named Lilean slapped her.\\c[Ina] The one from the Royal Knights? What did you do, steal the palace toothbrush?\\c[Sui] I'm sorry, I'm not in the mood for jokes right now...\\c[Ina] You went to the castle on an errand for Nene, right?\\c[Sui] To deliver flowers... At least, we were supposed to.\\c[Ina] Say, Sui.\\c[Sui] ...\\c[Ina] Sui.\\c[Sui] Oh, I'm sorry. What is it?\\c[Ina] It looks like Nene has been taken away by the royal house.\\c[Sui] What!? Why?\\c[Ina] I don't know the details, either. Only that they want to question her about something. That's what a soldier said.\\c[Sui] But why?\\c[Ina] Well...\\c[Sui] ...\\c[Ina] ...\\c[Sui] ...Tell me.\\c[Ina] You know what's going on at the castle right now, don't you?\\c[Sui] I hear the king has passed away.\\c[Ina] That's right... Listen, Sui.\\c[Sui] What?\\c[Ina] Has Nene entrusted you with something, by any chance?\\c[Sui] Something? Like what?\\c[Ina] Now, I want you to listen carefully. This could be a matter of life and death for Nene...\\c[Sui] Life and death...? What do you mean by that!?\\c[Ina] I c-can't breathe... Sui, my neck... Neck!\\c[Sui] ...S-Sorry, I got carried away.\\c[Ina] Phew. You're a wild one when it comes to family, Sui.\\c[Sui] Well, of course I am. She raised me.\\c[Ina] ...You're not related by blood, though, as I recall.\\c[Sui] N-No. When we were little, Nene took me in, along with Laily...\\c[Ina] And before that?\\c[Sui] Before that...\\c[Lalaila] Ina-san. You are certain that Nene was taken to the castle?\\c[Ina] Uh, yes. There seems to be no doubt about it. So, has Nene given you anything...\\c[Lalaila] Excuse me, Ina-san. Please look at my cheek.\\c[Ina] Your cheek?\\c[Lalaila] It is hurt.\\c[Ina] Y-Yes... It looks like someone hit you.\\c[Lalaila] I would like to have it treated. Could we do this another time?\\c[Ina] ...All right.\\c[Lalaila] Sui-sama, let us go.\\c[Sui] Okay...\\c[Ina] If Nene handed you anything, let me know. I might be able to get her out of there.\\c[Sui] Huh? What do you mean by... H-Hey, Laily, don't pull my arm!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -570,9 +570,9 @@
    2112
   ],
   "jp": "【スィー】ライリー、ねぇ。\\c",
-  "en": "",
+  "en": "[Sui] Laily, hey.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -583,9 +583,9 @@
    2128
   ],
   "jp": "【ラーライラ】はい。\\c【スィー】いい感じの金の花を探しましょう。\\c【ラーライラ】もう探してあります。持ちました。\\c【スィー】もう？\\c【ラーライラ】はい。\\c【スィー】ほんっとに、ライリーは。\\c【ラーライラ】なんでしょう？\\c【スィー】いいお嫁さんになるわよ。よくきがつくし。\\c【ラーライラ】そのつもりは‥‥いまのところ。\\c【スィー】私が呼ぶと、どこへでも現れるじゃない。\\c【ラーライラ】性格みたいです。\\c【スィー】じゃあ、私が今度お風呂に入ってるときに、ライリーって呼んだら現れる？\\c【ラーライラ】どこへでも。\\c【スィー】トイレでも？\\c【ラーライラ】はい。\\c【スィー】じゃあ、今度呼ぶわよ。\\c【ラーライラ】大丈夫です。\\c【スィー】私が大丈夫じゃないの！　もう。\\c【ラーライラ】はあ。\\c【スィー】例えば、私がおトイレに入ってるとき「はあ、ライリーとお買い物しなくちゃ」とつぶやいたとするわね。\\c【ラーライラ】はい。\\c【スィー】その「ライリー」って単語に反応して、ドアがガチャッとか開け放たれたら、私どうすんの。\\c【ラーライラ】どうしましょう。\\c【スィー】‥‥もういいわっ。\\c【ラーライラ】すみません。\\c【スィー】冷静に言わないでよ‥‥行きましょ。\\c",
-  "en": "",
+  "en": "[Lalaila] Yes.\\c[Sui] Let's look for some nice golden flowers.\\c[Lalaila] I have already found some. I have them here.\\c[Sui] Already?\\c[Lalaila] Yes.\\c[Sui] Honestly, Laily, you're too much.\\c[Lalaila] What is it?\\c[Sui] You'd make somebody a wonderful wife. You think of everything.\\c[Lalaila] I have no such plans... at present.\\c[Sui] And you turn up wherever I am the second I call you.\\c[Lalaila] It's just how I am.\\c[Sui] So if I climb up on the roof sometime and call out \"Laily\", will you turn up there?\\c[Lalaila] Anywhere.\\c[Sui] Even in the bathroom?\\c[Lalaila] Yes.\\c[Sui] Then I'll try it next time.\\c[Lalaila] That would be no problem.\\c[Sui] It'd be a problem for ME! Honestly!\\c[Lalaila] Oh.\\c[Sui] Look, let's say I'm in the bathroom, and I mumble to myself, \"Oh, I have to go shopping with Laily.\"\\c[Lalaila] Yes.\\c[Sui] If you hear the word \"Laily\" and the door goes bang and flies wide open, what am I supposed to do?\\c[Lalaila] What should we do?\\c[Sui] ...Oh, forget it!\\c[Lalaila] I am sorry.\\c[Sui] Don't say it so calmly... Come on, let's go.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -596,9 +596,9 @@
    2136
   ],
   "jp": "【ラーライラ】はい。\\c",
-  "en": "",
+  "en": "[Lalaila] Yes.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

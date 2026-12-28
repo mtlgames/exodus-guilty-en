@@ -429,9 +429,9 @@
    2968
   ],
   "jp": "【女性】あぁ、アーレス。\\c【女性】こんなところで出会えるなんて‥‥なんだか、古い友人に出会った気分よ。\\c【女性】あなたに一言もなく、ウルを出たことは謝るわ‥‥。\\c【女性】けれど、炎の神官がやってくると聞いて、恐くなってしまったの‥‥。\\c【女性】ここ、シー・アークは、素敵な場所だわ‥‥人々は生き生きとしている。\\c【女性】ウルはもう‥‥。\\c【女性】‥‥ごめんなさい、マーサを亡くして一番悲しんでいるのはアーレスなのにね。\\c【女性】そういえば、ここへ来る途中で商人のトレディアンという人がいたわ‥‥。\\c【女性】誰もいないウルへ行商しに行くからって、とめたんだけど‥‥。\\c【女性】だって、もうウルには、誰もいないのだから。\\c【女性】じゃあね、アーレス。あなたは、あなたの人生を精いっぱい生きてちょうだい。\\c",
-  "en": "",
+  "en": "[Woman] Oh, Ales.\\c[Woman] Imagine meeting you in a place like this... It feels like running into an old friend.\\c[Woman] I'm sorry I left Ul without a word to you...\\c[Woman] But when I heard the fire priestess was coming, I got so frightened...\\c[Woman] It's a lovely place, Sea Arc... The people here are so full of life.\\c[Woman] And Ul is already...\\c[Woman] ...I'm sorry. You're the one who's grieving most for Masa, Ales.\\c[Woman] That reminds me, on the way here I met a merchant named Tredian...\\c[Woman] She said she was off to peddle her goods in Ul, with nobody there. I tried to stop her, but...\\c[Woman] I mean, there's no one left in Ul anymore.\\c[Woman] Goodbye, Ales. Please, live your own life, as fully as you can.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
    3076
   ],
   "jp": "【男】よう。どうだ。\\c【アーレス】良好だ。\\c【男】へへっ、その調子だと、ちーとばかしキツいらしいな。\\c【アーレス】キツくなど‥‥\\s",
-  "en": "",
+  "en": "[Man] Yo. How's it goin'?\\c[Ales] Fine.\\c[Man] Heh heh, from the looks of ya, it's a little rough on ya.\\c[Ales] It's not rough at... \\s",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -455,9 +455,9 @@
    3084
   ],
   "jp": "うぐっ。\\c【男】無理すんな。つらかったら、石を置いて休むんだ。その方がかえって能率があがる。\\c【アーレス】‥‥‥‥。\\c【男】汗水たらし、苦しい仕事だが、不思議と不快じゃねぇもんだ。\\c【男】人間が一生の間にできることといったら、メシ食って、クソして、子供こさえて、老いて死ぬことくらいだ。\\c【男】そうは思わねぇか、え？\\c",
-  "en": "",
+  "en": "Urgh!\\c[Man] Don't push yourself. If it gets too much, put the stone down and take a rest. Ya get more done that way.\\c[Ales] ...\\c[Man] It's sweaty, painful work, but the funny thing is, it don't feel bad.\\c[Man] All a man can do in one lifetime is eat, shit, raise some kids, get old and die.\\c[Man] Don'tcha think so, huh?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

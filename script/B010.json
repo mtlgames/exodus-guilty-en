@@ -7,9 +7,9 @@
    66
   ],
   "jp": "【カスミ】マイカとはもう話した‥‥。\\c【カスミ】あとはブツが届くのを待つだけだ。\\c",
-  "en": "",
+  "en": "[Kasumi] I've already talked to Maika...\\c[Kasumi] Now all I gotta do is wait for the goods to show up.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -20,9 +20,9 @@
    110
   ],
   "jp": "【カスミ】中継基地から、長距離通信‥‥アメリカのニューヨークだ。\\c【カスミ】料金はコレクト。相手もちにしろ。\\c",
-  "en": "",
+  "en": "[Kasumi] Long-distance call, through the relay station... New York, U.S.A.\\c[Kasumi] Make it collect. The other side's paying.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,9 +33,9 @@
    122
   ],
   "jp": "【女性の声】はい真道ですが、どちらさま？\\c【カスミ】オレだ。マイカちゃんかい。\\c",
-  "en": "",
+  "en": "[Woman's Voice] Hello, Shindo residence. Who is calling, please?\\c[Kasumi] It's me. That you, Maika-chan?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,9 +46,9 @@
    142
   ],
   "jp": "【マイカ】あら久しぶりね。宿題は終わったの？\\c【カスミ】悪ぃが、用件を手短に言うぜ。\\c【マイカ】あなたには\\i24を盗まれたわね。１億だったかしら。\\c【カスミ】人聞きが悪ぃな。借りたといってくれ。\\c【マイカ】まずはその精算から。\\c【カスミ】利子つけて返してやるぜ。\\c【マイカ】結構。で、用件はなに？\\c【カスミ】先日、Ｔ・Ｈ・Ｏの方に、でっけぇ銃が納品されたそうじゃねぇか。\\c【マイカ】知らなくってよ。\\c【カスミ】いいや、ダイアモンドハンターなら、知ってるはずだ。\\c【マイカ】なぜあなたが知ってるの。未成年なのに。\\c【カスミ】ちーとばかし物知りな未成年でな。\\c【マイカ】‥‥それで？\\c【カスミ】通称プロトン・ガン‥‥あいつが今、いる。\\c【マイカ】あれは不良品で使いものにならないわよ。\\c【カスミ】機能制限は知ってる。今回はそれでいい。\\c【マイカ】軍隊とケンカでもしているの？\\c【カスミ】そんなところだ。すぐにここへ送ってくれ。\\c【マイカ】価格、送料、手数料は別途請求するわ。\\c【カスミ】欲の皮のつっぱったハンターめ。\\c【マイカ】ほめ言葉として受け取っておくわ。１時間後でよくって？\\c【カスミ】３０分以内だ。しかもおんびんにな。飛行場にとどけろ。\\c【マイカ】速達料金で２割増しね。\\c【カスミ】勝手にしやがれ。\\c【マイカ】それはそうと‥‥。\\c【カスミ】留年はしねぇよ。\\c【マイカ】親孝行ね‥‥で、ホリニーは？\\c【カスミ】ファントムは良くも悪くもプロだ。ホリニーを殺したところで、ヤツの益になることはねぇ‥‥多分な。\\c【マイカ】そう。\\c【カスミ】情報提供代として、もう１つ頼むぜ。\\c【マイカ】なに。\\c【カスミ】ＦＮ社製のＰ９０‥‥あれも送ってくれ。\\c【マイカ】わかったわ。\\c【カスミ】じゃ、３０分だ。頼んだぜ。\\c【マイカ】あまり遅くまで遊んでないで、早く帰ってきなさい。今晩はカレーよ。\\c",
-  "en": "",
+  "en": "[Maika] My, it has been a while. Have you finished your homework?\\c[Kasumi] Sorry, but I'm gonna keep this short.\\c[Maika] You stole a \\i24 from me, dear. Worth 100 million yen, wasn't it?\\c[Kasumi] That's an ugly way to put it. Say I borrowed it.\\c[Maika] We shall start by settling that account.\\c[Kasumi] I'll pay you back with interest.\\c[Maika] Splendid. Now, what is it you want?\\c[Kasumi] I hear T.H.O. took delivery of one hell of a big gun the other day.\\c[Maika] I wouldn't know anything about that.\\c[Kasumi] Oh, yes, you would. Any Diamond hunter would.\\c[Maika] And why do you know about it? You're a minor.\\c[Kasumi] I happen to be a pretty well-informed minor.\\c[Maika] ...And?\\c[Kasumi] They call it the Proton Gun... I need it. Now.\\c[Maika] That thing is defective, dear. It's of no use to anyone.\\c[Kasumi] I know about the limitations. It'll do for this job.\\c[Maika] Are you picking a fight with an army?\\c[Kasumi] Something like that. Send it here right away.\\c[Maika] The price, shipping and handling will be billed separately.\\c[Kasumi] You money-grubbing hunter.\\c[Maika] I'll take that as a compliment. Will an hour from now suit you?\\c[Kasumi] Thirty minutes, tops. And keep it quiet. Deliver it to the airfield.\\c[Maika] Express delivery is twenty percent extra.\\c[Kasumi] Oh, do whatever the hell you want.\\c[Maika] By the way...\\c[Kasumi] No, I'm not gonna flunk the year.\\c[Maika] Such a devoted son... And Horini?\\c[Kasumi] For better or worse, Phantom's a pro. Killing Horini wouldn't get him anything... probably.\\c[Maika] I see.\\c[Kasumi] That info's gonna cost you. One more favor.\\c[Maika] What is it?\\c[Kasumi] A P90, made by FN... Send me one of those, too.\\c[Maika] Very well.\\c[Kasumi] Thirty minutes, then. I'm counting on you.\\c[Maika] Don't stay out playing too late, dear. Come home soon. We're having curry tonight.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,9 +59,9 @@
    172
   ],
   "jp": "【マイカ】ホリニーは無事‥‥一つ借りができてしまったわ。\\c【マイカ】しっかり暴れなさいよ、可愛い私の息子。\\c",
-  "en": "",
+  "en": "[Maika] Horini is safe... It seems I owe someone a favor now.\\c[Maika] Give them a good thrashing, my darling son.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,9 +72,9 @@
    248
   ],
   "jp": "【アルゲリーチ】マイカいうたら‥‥あの世界最高いわれとる女ハンターか？\\c【カスミ】ごうつくばりの女だ。人間、ああなっちゃいけねぇな。\\c【アルゲリーチ】女性ハンターのあこがれの的やわ。真道マイカて。あらためて、カスミはあのお人の息子なんやな‥‥。\\c【カスミ】その言い方はやめろ。オレは‥‥‥‥。\\c【アルゲリーチ】あ、人が‥‥。\\c【カスミ】ん？\\c",
-  "en": "",
+  "en": "[Argerich] When ya say Maika... Ya mean that lady hunter they call the best in the world?\\c[Kasumi] She's a greedy old skinflint. Whatever you do in life, don't end up like that.\\c[Argerich] Every woman hunter there is looks up to her. Maika Shindo. It's just sinkin' in all over again, Kasumi. You're really her son...\\c[Kasumi] Don't put it like that. I'm...\\c[Argerich] Oh, somebody's...\\c[Kasumi] Hm?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,9 +85,9 @@
    264
   ],
   "jp": "【カスミ】ウィル‥‥！\\c【ウィル】そのときが、きたようです‥‥。\\c【カスミ】待ってくれ。まだ早い。オレはまだやることがある。\\c【ウィル】‥‥私は、カスミさまがお持ちになるその本を、持っていかねばなりません。\\c【カスミ】こいつを‥‥？　こいつはいったい、何だ？\\c【ウィル】神の御心にしか、その答えはありません‥‥杖の印を持つ私は、行かねばならないのです。\\c【カスミ】だが、待ってくれ。あと２時間‥‥いや、１時間でいい。\\c【ウィル】それは神にしか決められません‥‥私は呼ばれました。行かねばなりません。\\c【カスミ】‥‥あそこからか。\\c【ウィル】はい。神がさだめた地は、目の前にあります。ここが、そうなのですから‥‥。\\c【カスミ】ここが、さだめの地？\\c【ウィル】そうだとも、そうでないとも言えるのです‥‥。\\c【カスミ】オレも、行く。待っててくれ。\\c【ウィル】神の御心のままに‥‥カスミさま、あなたが選ばれた人なら、きっと。\\c",
-  "en": "",
+  "en": "[Kasumi] Will...!\\c[Will] It seems that the time has come...\\c[Kasumi] Wait. It's too soon. I've still got things to do.\\c[Will] ...I must take with me the book that you hold, Kasumi-sama.\\c[Kasumi] This thing...? What is it? What the hell is this book?\\c[Will] The answer lies only in the heart of God... I bear the mark of the staff, and so I must go.\\c[Kasumi] Just hold on, okay? Two more hours... No, one hour. That's all I need.\\c[Will] That is for God alone to decide... I have been called. I must go.\\c[Kasumi] ...From over there?\\c[Will] Yes. The land God has promised is before our eyes. For this is that very place...\\c[Kasumi] This is the Promised Land?\\c[Will] One could say that it is, and one could say that it is not...\\c[Kasumi] I'm going, too. Wait for me.\\c[Will] As God wills... Kasumi-sama, if you are the chosen one, then surely...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,9 +98,9 @@
    276
   ],
   "jp": "【カスミ】‥‥‥‥。\\c【アルゲリーチ】何を言うてるんや？\\c【カスミ】さあな‥‥なあ、アルゲリーチ。\\c【アルゲリーチ】え？\\c【カスミ】\\b1さだめの地\\b0とやらに行けると誘われたら、おまえ、行くか？\\c【アルゲリーチ】なんか、けったいな宗教の勧誘みたいやな。\\c【カスミ】だよな、普通。\\c【アルゲリーチ】‥‥？\\c【カスミ】いや、何でもねぇ。オレだって、半信半疑だからな。だが、可能性だ。オレはそうして、今まで成功してきた。\\c【アルゲリーチ】おかしいで、カスミ。あの世にでも行くみたいや。\\c【カスミ】かもな‥‥‥‥それよりも、例の強力な銃が届く。\\c【アルゲリーチ】約束しとった、あの場所やな‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] ...\\c[Argerich] What was all that about?\\c[Kasumi] Beats me... Hey, Argerich.\\c[Argerich] Huh?\\c[Kasumi] If somebody asked you along to some place called the \\b1Promised Land\\b0, would you go?\\c[Argerich] Sounds like some kooky cult lookin' for recruits.\\c[Kasumi] Yeah. That's what any normal person would say.\\c[Argerich] ...?\\c[Kasumi] Nah, forget it. I only half believe it myself. But it's a possibility. Chasing those is how I've made it this far.\\c[Argerich] You're actin' strange, Kasumi. Ya sound like you're headin' off to the next world.\\c[Kasumi] Maybe I am... Never mind that. That powerful gun I told you about is on its way.\\c[Argerich] To that spot ya agreed on, right...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,9 +111,9 @@
    432
   ],
   "jp": "【カスミ】ちわっす、ソバ屋です。ご注文をどうぞ。\\c【ファントム】《真道のところのガキだな‥‥。》\\c【カスミ】ノリが悪ぃじゃねぇか。友だち少ねぇだろ。\\c【ファントム】《この期におよんでその余裕、カラ元気でなければいいがな。ガキが‥‥。》\\c【カスミ】ただのガキだと思うなよ。\\c【ファントム】《そうらしい。ずいぶんと、方々で我々のジャマをしてるようだ。》\\c【カスミ】おめぇがトロいせいさ。\\c【ファントム】《きさまの母親は、私のジャマばかりしてくれるめざわりなヤツだったが‥‥どうやら息子の方を先に始末せねばなるまい。》\\c【カスミ】へっ、そううまくいくかな。\\c【ファントム】《タチバナ姉妹はあずかっている。例の本を持ってこい。》\\c【カスミ】エロ本ならたくさんあるぜ。パツキンか？\\c【ファントム】《これを聞いても、減らず口がたたけるかな‥‥。》\\c【アイの声】《カスミ！　フン、ケチなあんたが来るわけないわよねっ！》\\c【アイの声】《軍隊みたいな人たちが、８人くらいいるわよ。みんなすっごい銃を持って‥‥。》\\c【アイの声】《ちょっ‥‥やめて‥‥なにすんのよ！》\\c【レイナの声】《やめてください。妹にだけは、手を‥‥。》\\c",
-  "en": "",
+  "en": "[Kasumi] Hi there, noodle delivery. Can I take your order?\\c[Phantom] <The Shindo woman's brat, I presume...>\\c[Kasumi] Tough crowd. You don't have many friends, do you?\\c[Phantom] <Still so carefree, even now. Let us hope it isn't mere bravado, boy...>\\c[Kasumi] Don't go thinking I'm just some kid.\\c[Phantom] <So it would seem. You have been getting in our way at every turn.>\\c[Kasumi] That's 'cause you're slow.\\c[Phantom] <Your mother was an eyesore who did nothing but interfere with me... But it appears I must dispose of the son first.>\\c[Kasumi] Heh. Think it'll be that easy?\\c[Phantom] <I have the Tachibana sisters. Bring me the book.>\\c[Kasumi] I've got plenty of dirty books. You like blondes?\\c[Phantom] <Let us see if you still have that smart mouth after you hear this...>\\c[Ai's Voice] <Kasumi! Hmph, like a cheapskate like YOU would ever come for us!>\\c[Ai's Voice] <There's about eight of them here, like some kind of army! They've all got these huge guns...>\\c[Ai's Voice] <Hey... Stop it... What are you DOING!?>\\c[Reina's Voice] <Please, stop. Not my sister. Don't lay a hand on...>\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,9 +124,9 @@
    440
   ],
   "jp": "【レイナ】《きゃぁぁっ！》\\c【カスミ】やめろ！\\c【ファントム】《フフ‥‥そう熱くなるなよ、小僧。》\\c【カスミ】彼女らに傷を１つでもつけてみろ‥‥。\\c【ファントム】《悪いな。もう傷もんだ。》\\c【カスミ】なんだとっ！？\\c【ファントム】《だが、まだ命はある。》\\c【カスミ】‥‥‥‥。\\c【ファントム】《おまえしだいだ。》\\c【カスミ】‥‥要求は？\\c【ファントム】《おまえが持っている本だ。》\\c【カスミ】バカかてめぇは。こいつの価値は天文学的だぜ。\\c【ファントム】《フフ‥‥そうだな。》\\c【カスミ】なんせ１万数千年後の予言が書いてあるんだからな。まさに黙示録さ。\\c【カスミ】それを人命とはかりにかけるバカが、どこにいる。\\c【ファントム】《おまえの母親なら、そう言うだろうよ‥‥。》\\c【カスミ】‥‥‥‥。\\c【ファントム】《小僧、おまえにとって、どちらが重いのかな？》\\c【カスミ】‥‥場所と時間を指定しな。\\c【ファントム】《フッ、それが利口だ。が、おまえの母親、真道マイカとは雲泥の差だな‥‥ヤツなら取引には応じん。絶対にな。》\\c【カスミ】かもな。オレが人質に取られても、平気で見捨てるヤツだ。経験あるぜ。\\c【ファントム】《小僧が母親似でなくて良かったと言っておこう。》\\c【カスミ】早く言いな。\\c【ファントム】《今から１時間後、発掘現場にて待つ。》\\c",
-  "en": "",
+  "en": "[Reina] <Aaaaah!>\\c[Kasumi] Stop it!\\c[Phantom] <Heh heh... Don't get so worked up, boy.>\\c[Kasumi] You put one single scratch on those girls...\\c[Phantom] <My apologies. They are already damaged goods.>\\c[Kasumi] What!?\\c[Phantom] <But they are still alive.>\\c[Kasumi] ...\\c[Phantom] <The rest depends on you.>\\c[Kasumi] ...What do you want?\\c[Phantom] <The book you are holding.>\\c[Kasumi] Are you stupid? This thing's worth an astronomical amount.\\c[Phantom] <Heh heh... Indeed it is.>\\c[Kasumi] It's got prophecies in it from more than ten thousand years in the future. It's a genuine apocalypse.\\c[Kasumi] What kind of idiot would weigh that against a couple of lives?\\c[Phantom] <Your mother would say exactly that...>\\c[Kasumi] ...\\c[Phantom] <And you, boy? Which weighs more to you?>\\c[Kasumi] ...Name the time and place.\\c[Phantom] <Hmph, very wise. But what a far cry from your mother, Maika Shindo... She would never agree to a trade. Never.>\\c[Kasumi] Maybe not. She'd leave me to rot without blinking, even if I was the hostage. I'm speaking from experience.\\c[Phantom] <Then let me say how glad I am that you don't take after her, boy.>\\c[Kasumi] Get on with it.\\c[Phantom] <One hour from now. I will be waiting at the excavation site.>\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,9 +137,9 @@
    464
   ],
   "jp": "【カスミ】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,9 +150,9 @@
    536
   ],
   "jp": "【アルゲリーチ】カスミ、行くんか。\\c【カスミ】言っておくが、オレが行くのはあいつらのためじゃねぇ。\\c【アルゲリーチ】‥‥‥‥。\\c【カスミ】オレのお宝をねらう不届き者を、成敗しにいくのさ。ああいう輩はシメとかねぇと、あとにひく。\\c【アルゲリーチ】へぇ、そーなんか。\\c【カスミ】あんだ、文句あっか。\\c【アルゲリーチ】別に‥‥で、勝算はあるん？\\c【カスミ】ぜんっぜん。\\c【アルゲリーチ】自殺行為や。火力も人数も、なんもかも敵さんに負けとるんよ。\\c【カスミ】ああ。ヤツらが１時間ときったのは、待ち伏せを徹底するためだ。ノコノコ、本を持参していったら、本を取り上げられて殺されて終わりだ。\\c【アルゲリーチ】他に、手は考えられんの？\\c【カスミ】そうだな。レイナさんかアイのどちらかを犠牲にすりゃ、もう１時間くらいは引き延ばせるだろう。\\c【アルゲリーチ】‥‥‥‥。\\c【カスミ】こちとら、セブンファイブが一丁だからな。ははは。\\c【アルゲリーチ】ははは、やない！　行かせへんで、ええな。\\c【カスミ】行かなきゃ、あの２人は殺されて、またおどしてくるだけさ。ヤツは目的のために手段を選ばない。\\c【アルゲリーチ】拳銃一丁で、何ができるていうんよ。\\c【カスミ】手ぶらじゃいかねぇよ。そこまでバカじゃねぇ。とっておきの秘技がある。\\c【アルゲリーチ】とっておき？\\c【カスミ】ファントムはああ言っても、オレのことをガキだとなめてやがる。それは言葉のはしばしからうかがえる。\\c【アルゲリーチ】そうかもしれへんけど‥‥。\\c",
-  "en": "",
+  "en": "[Argerich] Kasumi, you're goin'?\\c[Kasumi] Just so we're clear, I'm not going for their sake.\\c[Argerich] ...\\c[Kasumi] I'm going to punish the lowlife who's after my treasure. You gotta teach that kind a lesson, or it comes back to bite you.\\c[Argerich] Oh, yeah? Is that so.\\c[Kasumi] What? You got a problem with that?\\c[Argerich] Nope... So, ya got any chance of winnin'?\\c[Kasumi] Not a one.\\c[Argerich] It's suicide. Firepower, numbers, they got ya beat on every last thing.\\c[Kasumi] Yeah. They gave me an hour so they can set up a proper ambush. If I stroll in there with the book, they take it, they kill me, the end.\\c[Argerich] Can't ya think of any other way?\\c[Kasumi] Let's see. If I sacrificed either Reina-san or Ai, I could probably stall them another hour or so.\\c[Argerich] ...\\c[Kasumi] And all I've got on my side is one Seven-Five. Ha ha ha.\\c[Argerich] Don't you \"ha ha ha\" me! I ain't lettin' ya go, ya hear?\\c[Kasumi] If I don't, he kills those two and comes back with another threat. He'll do whatever it takes to get what he wants.\\c[Argerich] And whaddaya think you can do with one pistol?\\c[Kasumi] I'm not going empty-handed. I'm not that stupid. I've got a secret trick up my sleeve.\\c[Argerich] A secret trick?\\c[Kasumi] Whatever Phantom says, he still takes me for a snot-nosed kid. You can hear it in every other word.\\c[Argerich] Well, maybe so, but...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,9 +163,9 @@
    548
   ],
   "jp": "【カスミ】そこが、唯一のねらいどこだ。もう一回、通信するぜ。\\i23を使ってくれ。\\c",
-  "en": "",
+  "en": "[Kasumi] And that's my one and only opening. I'm making another call. Use the \\i23.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,9 +176,9 @@
    556
   ],
   "jp": "【アルゲリーチ】誰に言うてるんや‥‥。\\c",
-  "en": "",
+  "en": "[Argerich] Who are ya talkin' to...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -189,9 +189,9 @@
    696
   ],
   "jp": "【カスミ】そうだ、こいつを使えば‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] That's it, if I use this...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,9 +202,9 @@
    710
   ],
   "jp": "【カスミ】オレだ。アルゲリーチか？\\c",
-  "en": "",
+  "en": "[Kasumi] It's me. Argerich, that you?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,9 +215,9 @@
    718
   ],
   "jp": "【カスミ】おい、どうした？　話せないのか？\\c",
-  "en": "",
+  "en": "[Kasumi] Hey, what's wrong? Can't you talk?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -228,9 +228,9 @@
    726
   ],
   "jp": "【アルゲリーチ】カスミ‥‥ファントムがな‥‥。\\c【カスミ】ファントムが？　そこにいるのかっ！？\\c【アルゲリーチ】‥‥アタシのスカーフがあった所や、そこから近うて‥‥きゃぁっ！\\c【カスミ】おい、アルゲリーチ！\\c【アルゲリーチ】何するんや‥‥カスミ、絶対に来たらあかん！\\c",
-  "en": "",
+  "en": "[Argerich] Kasumi... It's Phantom, he's...\\c[Kasumi] Phantom? Is he there with you!?\\c[Argerich] ...The place where my scarf was. It's close to there... Aaah!\\c[Kasumi] Hey, Argerich!\\c[Argerich] Whaddaya think you're doin'...! Kasumi, don't you come here, no matter what!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -241,9 +241,9 @@
    742
   ],
   "jp": "【カスミ】アルゲリーチ‥‥アルゲリーチ！\\c【カスミ】おい、答えろ！　どうしたっていうんだ！？\\c【カスミ】‥‥‥‥。\\c【カスミ】くそっ、通信が途絶えた‥‥アルゲリーチ。\\c【カスミ】何かあったのか‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Argerich... Argerich!\\c[Kasumi] Hey, answer me! What's going on!?\\c[Kasumi] ...\\c[Kasumi] Damn it, I lost the signal... Argerich.\\c[Kasumi] Did something happen to her...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -254,9 +254,9 @@
    784
   ],
   "jp": "【アルゲリーチ】フン、もう遅いで。今、カスミに連絡したんやから。\\c【男】よけいなことを。\\c【アルゲリーチ】いうておくけどな、あのカスミの悪知恵の前では、アタシらなんて問題にならへんで。\\c【男】知ってる。うわさはよく聞いている。\\c【アルゲリーチ】今頃はな、謎をみんなといて、ぎょうさんお宝かかえてトンズラしとる頃やろ。\\c【男】それほど、冷徹になれるヤツではなさそうだが。\\c【アルゲリーチ】モグリやな、アンタ。カスミは業界でもトップクラス、ダイアモンドにも並ぶ実力の持ち主やで。\\c【男】なるほど。すでにアレを手に入れてるというわけか。\\c【アルゲリーチ】そうに決まっとるやろ。いうておくけど、アタシは何も持ってないで。\\c【男】‥‥‥‥。\\c【アルゲリーチ】アタシはオトリがいいとこやからな。そうやろ‥‥？\\c",
-  "en": "",
+  "en": "[Argerich] Hmph, too late. I just got through to Kasumi.\\c[Man] You should not have done that.\\c[Argerich] Lemme tell ya somethin'. Next to that sly brain of Kasumi's, the likes of us don't even count.\\c[Man] I know. I have heard a great deal about him.\\c[Argerich] By now he's solved every last riddle, and he's hightailin' it outta here with his arms full of treasure.\\c[Man] He does not strike me as a man who could be quite so cold-hearted.\\c[Argerich] You don't know this business, do ya? Kasumi's top class. He's as good as any Diamond out there.\\c[Man] I see. Then he already has it in his possession.\\c[Argerich] Of course he does. And just so ya know, I ain't got a thing on me.\\c[Man] ...\\c[Argerich] 'Cause I'm nothin' but a decoy. Ain't that right...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -267,9 +267,9 @@
    802
   ],
   "jp": "【アルゲリーチ】ミスター・リヒテル‥‥いや、ファントム！\\c【リヒテル】私が、ファントムというハンターだと言うのか。\\c【アルゲリーチ】そう考えとけばつじつまもあうで‥‥。\\c【アルゲリーチ】アンタは、金も身分も充実しとる。謎のハンターとして暗躍するに必要なもんはみんな持っとるやろ。\\c【アルゲリーチ】今度の遺跡発掘も、自分の地位を使うて、えろうていねいにホントの目的を隠しとったもんや。\\c【アルゲリーチ】格下のアタシまで、呼び寄せとってからに。\\c【アルゲリーチ】カスミに近づいたんも、彼の情報を得るためやな‥‥んで、ついでに自分への疑いもかわせるやろ。\\c【アルゲリーチ】違うか？\\c【リヒテル】まことに面白い推理だ。クリスティー賞でもあげたいところだが、残念ながら違うね。\\c【アルゲリーチ】今になっていいわけか？　見苦しいわ。\\c【リヒテル】私は、伝説の行方を見守りたい文学者にすぎない。\\c【アルゲリーチ】伝説て？　アンタがアタシに聞かせた、杖の伝説かいな？　そないな伝承を真に受けとるなんて、お笑いやな。\\c【リヒテル】すぐれたハンターは、伝説をしんしに受け止めるものだそうだ。君は二流とみずから認めている。\\c【アルゲリーチ】なんとでもいうときや。カスミが助けに来てくれるわ。\\c【リヒテル】君が何も持っていないとわかったいま、もはや用はない。だがウロチョロされるのもイヤなのでね。\\c【アルゲリーチ】‥‥殺すんか？\\c【リヒテル】私は目的のために手段は選ばぬが、君を殺したところで目的への道のりは変わらん。\\c【アルゲリーチ】‥‥‥‥。\\c【リヒテル】そういうことだ。君はしょせんその程度の役割しか与えられていないのだよ。\\c【アルゲリーチ】フン、参考までに聞かせてくれへんか。アンタがそうまでして欲しがっとるあの本は、いったい何なんや？\\c【リヒテル】紀元前１千年以前に記された、黙示（もくし）だよ‥‥。\\c【アルゲリーチ】黙示‥‥黙示いうたら、聖書でいうとるやつか？\\c【リヒテル】そう。神の啓示が、天使または神の仲介者をとおして預言者につたえられる‥‥これを記してあるものが黙示録だ。\\c【アルゲリーチ】神の仲介者‥‥。\\c【リヒテル】旧約聖書の時代、この地方には神の忠実なるしもべたちがいたそうだ。４つの要素を分け与えられた者たち。\\c【アルゲリーチ】風のほこら、あそこの壁画のことやな‥‥。\\c【リヒテル】彼らは、神と悪魔の杖を交わらせ、神の審判をあおごうとした。だがそれは、１人の愚かな女のために成就されなかった‥‥。\\c【アルゲリーチ】この地に伝わる女神伝説‥‥。\\c【リヒテル】あの本は、再び神の審判をあおごうとする入り口を開くものなのだ。\\c【アルゲリーチ】‥‥‥‥。\\c【リヒテル】私は、あの本を焼き、未来永劫、この世から抹消してしまいたいのだよ。\\c【アルゲリーチ】な、なんやて！\\c【リヒテル】モーゼの十一戒目に記された場所‥‥そして、あの本の黙示‥‥この地に伝わる女神伝説、私はすべてつながると思っておる。\\c【アルゲリーチ】‥‥‥‥。\\c【リヒテル】そう。私の目的は、本の抹消、それだけだ。\\c【アルゲリーチ】あんた‥‥ファントムなん？\\c【リヒテル】どうかな？　君の恋人は、来るかな‥‥？\\c【アルゲリーチ】それは甘いやろ。アイツは利のないことには動かへん。\\c【リヒテル】そうかな‥‥？\\c【アルゲリーチ】（カスミ‥‥来たらあかん。）\\c【アルゲリーチ】（カスミ‥‥！）\\c",
-  "en": "",
+  "en": "[Argerich] Mister Richter... No. Phantom!\\c[Richter] You are saying that I am the hunter called Phantom?\\c[Argerich] If ya look at it that way, it all adds up...\\c[Argerich] Ya got money, ya got position. Everything a mystery hunter needs to work in the shadows, you got it.\\c[Argerich] Same with this dig. Ya used your standing to hide what you're really after, and ya did it real careful, too.\\c[Argerich] Ya even went and called in a small-timer like me.\\c[Argerich] Ya got close to Kasumi to pump him for information... And it kept suspicion off ya in the bargain.\\c[Argerich] Am I wrong?\\c[Richter] A most entertaining deduction. I should like to give you a Christie Award for it, but regrettably, it is wrong.\\c[Argerich] Excuses, at this point? That's just sad.\\c[Richter] I am merely a man of letters who wishes to see where a legend leads.\\c[Argerich] A legend? Ya mean that legend of the staffs ya told me? Takin' an old tale like that at face value... Don't make me laugh.\\c[Richter] A superior hunter treats legends with sincerity, I am told. You have just confessed to being second-rate.\\c[Argerich] Say whatever ya want. Kasumi's gonna come and save me.\\c[Richter] Now that I know you have nothing, I have no further use for you. But I should not like to have you scurrying about, either.\\c[Argerich] ...Ya gonna kill me?\\c[Richter] I will use any means to reach my goal, but killing you would not bring me one step closer to it.\\c[Argerich] ...\\c[Richter] So there you have it. That is as large a role as you were ever given.\\c[Argerich] Hmph. Just for reference, tell me somethin'. That book ya want so bad, what in the world is it?\\c[Richter] A revelation, set down more than a thousand years before Christ...\\c[Argerich] A revelation... Like the one they talk about in the Bible?\\c[Richter] Yes. The word of God, conveyed to a prophet by an angel or an intermediary of God... A book that records it is called an apocalypse.\\c[Argerich] An intermediary of God...\\c[Richter] In the days of the Old Testament, it is said, God had faithful servants in this region. They had each been granted one of the four elements.\\c[Argerich] The Shrine of Wind. That's what the mural there is about...\\c[Richter] They sought to cross the staff of God with the staff of the Devil, and call down God's Judgment. But because of one foolish woman, it was never fulfilled...\\c[Argerich] The legend of the goddess they tell around here...\\c[Richter] That book opens the way for those who would call down God's Judgment once more.\\c[Argerich] ...\\c[Richter] I wish to burn that book, and erase it from this world for all eternity.\\c[Argerich] Wh-what did ya say!?\\c[Richter] The place recorded in the 11th Commandment of Moses... The revelation in that book... The local legend of the goddess... I believe they are all connected.\\c[Argerich] ...\\c[Richter] Yes. My goal is to erase the book. That, and nothing more.\\c[Argerich] So are ya... Phantom?\\c[Richter] I wonder. Will that sweetheart of yours come, do you suppose...?\\c[Argerich] Dream on. He don't lift a finger unless there's somethin' in it for him.\\c[Richter] Is that so...?\\c[Argerich] (Kasumi... Don't come.)\\c[Argerich] (Kasumi...!)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -280,9 +280,9 @@
    866
   ],
   "jp": "　　　　　　　　　－　火炎の書　－\\n\\n永遠の、時の長きを地にありて、私はこの身を横たえる。ひとたび姿あらわせば、私の流れに従いて、その身をたもてる命なし。\\nただかけ抜けて地をこがし、いくたの命失われん。私もまた、冷たくなった身をさらし、彼らとともに、そなたとともに、はかなき滅びをむかえよう。\\c　　　　　　そなたは真理に近づいた。\\n\\n薄暗く、太陽の光さえもとどかぬ静寂が、じっと私を見守っている。光のかたまりを足元に、３歩しりぞき１歩すすみ、３歩すすんで１歩しりぞく。\\n\\nそなたが手にするこの本を、そこで天高くかかげよ。\\c",
-  "en": "",
+  "en": "                 - Book of Flames -\\nEternal, the long ages I have lain within the earth. Once I show my form, no life that meets my flow can keep its body. I only rush on, scorching the ground, and countless lives are lost. And I too, laying bare my body grown cold, shall meet a fleeting end, together with them, together with you.\\c      You have drawn near to the truth. In the gloom, a silence that not even the light of the sun can reach keeps still watch over me. With the mass of light at your feet, go back 3 steps and forward 1 step, then forward 3 steps and back 1 step. There, raise high to the heavens this book you hold in your hand.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,9 +294,9 @@
    1020
   ],
   "jp": "　　　　　　　　　－　火炎の書　－\\n\\n永遠の、時の長きを地にありて、私はこの身を横たえる。ひとたび姿あらわせば、私の流れに従いて、その身をたもてる命なし。\\nただかけ抜けて地をこがし、いくたの命失われん。私もまた、冷たくなった身をさらし、彼らとともに、そなたとともに、はかなき滅びをむかえよう。\\c",
-  "en": "",
+  "en": "                 - Book of Flames -\\nEternal, the long ages I have lain within the earth. Once I show my form, no life that meets my flow can keep its body. I only rush on, scorching the ground, and countless lives are lost. And I too, laying bare my body grown cold, shall meet a fleeting end, together with them, together with you.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -336,9 +336,9 @@
    1058
   ],
   "jp": "　　　　　　そなたは真理に近づいた。\\n\\n薄暗く、太陽の光さえもとどかぬ静寂が、じっと私を見守っている。光のかたまりを足元に、３歩しりぞき１歩すすみ、３歩すすんで１歩しりぞく。\\n\\nそなたが手にするこの本を、そこで天高くかかげよ。\\c",
-  "en": "",
+  "en": "      You have drawn near to the truth. In the gloom, a silence that not even the light of the sun can reach keeps still watch over me. With the mass of light at your feet, go back 3 steps and forward 1 step, then forward 3 steps and back 1 step. There, raise high to the heavens this book you hold in your hand.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -350,9 +350,9 @@
    1102
   ],
   "jp": "【カスミ】そういえば、通信機が鳴っていたんだ‥‥。\\c【カスミ】早くとろうぜ。\\c",
-  "en": "",
+  "en": "[Kasumi] Come to think of it, the radio was ringing...\\c[Kasumi] Let's hurry up and answer it.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -363,9 +363,9 @@
    1014
   ],
   "jp": "【カスミ】何か‥‥書いてある。こいつは古代ヨブ・アラビア語だ。\\c【カスミ】かなりムズい語だな。ええと、「永遠の、長き‥‥。」\\c【カスミ】翻訳すんのに、結構ホネがおれっぜ。\\c",
-  "en": "",
+  "en": "[Kasumi] There's something... written here. This is ancient Job Arabic.\\c[Kasumi] Pretty tough language, too. Let's see... \"Eternal, the long...\"\\c[Kasumi] Man, translating this is gonna be a real pain in the neck.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -376,9 +376,9 @@
    1138
   ],
   "jp": "いだいなる原初の神に備わりし力、純粋にして、絶対なるもの。　あらゆる命、この世のすべて、永遠の時、幸福のうちに統治する。\\nされど、時のはざまにありて、己の力、己の生を欲する者あり。　かの者、神にあらずして、いだいなる力ふるうことかなわず、ただ、これを望む。　慈悲深き神、いだいなる力を分かち、四の元素としてこれを与うる。\\cはげしき力のあらわれは、ゆらめく紅蓮の炎にて、怒れる神の意志にあり。　その身にまとい、滅びゆく者ありてこそ、紅蓮の姿をあらわそう。その姿、気流のうちにうごめいて、ひとつ定まることはなし。\\n\\n天空よりは慈愛の涙、地に広がりて大海となる。　地に舞い降りて、あらゆる命に恵みを与え、紅き怒りも沈めよう。\\c護りの力広がりて、命はぐくむ大地となろう。　神の愛なき地にありて、はげしき力おさえれば、熱砂ひろがり我らをはばむ。\\n\\nあらゆる生と共にあり、力運ぶは気流の流れ。　その姿、始まりも終わりも見えぬ神の御心、さばきにて、あらゆる力を従えん。\\c分かたれし力、なおいだいにして、たやすく扱いうるものならず。　これを欲する者すべて、力あふれてその身滅ぼす。　神はなげき悲しみて、力ある者をつどう。　力ある者、神官なりて力をおさめ、神に代わりて世を統治する。\\c四の神官、四の元素に現れし神の意志をつたえ、厳にしてこれを世にあらわす。　神の怒りあらわせるは激しき炎、慈愛示すは優しき水、穏やかなる護りの力は砂にありて、すべてを従え、力あらわす風のもとに、つつしみて神命を果たす。\\c",
-  "en": "",
+  "en": "Pure and absolute is the power that dwells in the great primal God. In bliss it governs all life, all things of this world, and time everlasting. Yet in the rifts of time there are those who crave a power of their own, a life of their own. Not being God, they cannot wield the great power. They can only long for it. God, in mercy, divided the great power and granted it to them as the four elements.\\cThe fierce power appears as wavering crimson flame, in the will of a wrathful God. Only when one who is to perish is cloaked in it does it show its crimson form. That form writhes upon the currents of air and never keeps one shape. From the heavens fall tears of compassion, which spread across the land and become the great sea. They descend upon the earth, bless all life, and calm even the crimson wrath.\\cThe power of protection spreads and becomes the earth that nurtures life. But in a land without God's love, where it holds the fierce power down, burning sands spread and bar our way. The flow of the air is with all that lives, and carries power. Its form is the heart of God, with no beginning and no end in sight. By its judgment, it shall make all powers obey.\\cThough divided, the power is still great, and not easily wielded. All who crave it overflow with power, and are destroyed. God grieves, and gathers those who have strength. Those who have strength become priests, master the power, and govern the world in God's stead.\\cThe Four Priests convey the will of God that appears in the four elements, and sternly reveal it to the world. Fierce flame shows the wrath of God. Gentle water shows compassion. The calm power of protection lies in the sand. And under the wind, which commands all and reveals the power, they humbly fulfill God's command.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -403,9 +403,9 @@
    1164
   ],
   "jp": "【カスミ】オレの行くべき場所は、ここじゃない‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] This ain't where I need to be...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -416,9 +416,9 @@
    1198
   ],
   "jp": "【カスミ】おいおい、方向が違うぜ‥‥。\\c【カスミ】約束の場所は‥‥あそこだ。\\c",
-  "en": "",
+  "en": "[Kasumi] Hey, hey, wrong direction...\\c[Kasumi] The place we agreed on is... over there.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -429,9 +429,9 @@
    1236
   ],
   "jp": "【アルゲリーチ】カスミ‥‥その銃て、どんなやつなんや？\\c【カスミ】ああ、結構強力なヤツだ。最近、Ｔ・Ｈ・Ｏに納品されたばかりでな。\\c【アルゲリーチ】機関銃やショットガンの類とは違うんか。\\c【カスミ】まあな。\\c【アルゲリーチ】象も殺せるマグナム？\\c【カスミ】象は殺せるが、マグナムじゃねぇ。\\c【アルゲリーチ】ぷろとん‥‥何とかて言うとったけど。\\c【カスミ】プロトン・ガンだ。正式名称は、プロトアクチニウム原子破壊砲。\\c【アルゲリーチ】ぷろとあくちにうむ‥‥なんやそれ。\\c【カスミ】フフン、まずは照準だ。超短波の電磁波を使用するからな、たとえ岩陰にかくれようが丸見えだ。\\c【カスミ】しかも弾は、プロトアクチニウムと鉄の同位体との合金弾、こいつは直径１ミリしかねぇ。\\c【カスミ】こいつを銃本体の超小型サイクロトロンで、高速に撃ち出すことができるんだよ。\\c【カスミ】なんせ弾自体が、高密度性、高運動エネルギー性、電気的に分子運動が不安定なプロトアクチニウム原子だからな。\\c【カスミ】対象物へ衝突する際、マイクロ核爆発を起こす。\\c【アルゲリーチ】か、核やて！？　Ａ兵器！？　アトミック・ウェポン！？\\c【カスミ】Ｔ・Ｈ・Ｏに納品されたヤツは、弾が銅合金だから核爆発は起こさねぇよ。\\c【カスミ】だが、厚さ数メートルの岩程度なら、ほぼ初速のまま貫通だな。\\c【アルゲリーチ】そないな銃‥‥‥‥。\\c【カスミ】おっ、来たみたいだぜ‥‥ほら。\\c",
-  "en": "",
+  "en": "[Argerich] Kasumi... What kinda gun is this, anyway?\\c[Kasumi] Oh, it's a pretty mean one. T.H.O. only just took delivery of it.\\c[Argerich] So it ain't your regular machine gun or shotgun?\\c[Kasumi] Not exactly.\\c[Argerich] A magnum that can kill an elephant?\\c[Kasumi] It'll kill an elephant, all right, but it's no magnum.\\c[Argerich] Pro-ton... somethin' or other, ya said.\\c[Kasumi] The Proton Gun. Official name, the protactinium atom-smashing cannon.\\c[Argerich] Pro-tac-what-ium...? What's that?\\c[Kasumi] Heh heh. Let's start with the sights. They use ultrashort electromagnetic waves, so a guy can hide behind a rock and you still see him plain as day.\\c[Kasumi] And the bullets are an alloy of protactinium and an isotope of iron. They're only one millimeter across.\\c[Kasumi] The gun's got an ultra-compact cyclotron built in, and that fires them off at high speed.\\c[Kasumi] Now, the bullet itself is protactinium atoms. High density, high kinetic energy, and electrically unstable molecular motion.\\c[Kasumi] So when it slams into the target, it sets off a micro nuclear explosion.\\c[Argerich] N-nuclear!? Like an A-bomb!? An atomic weapon!?\\c[Kasumi] The one T.H.O. got uses copper alloy bullets, so there's no nuclear explosion.\\c[Kasumi] But a few meters of solid rock? It'll punch right through and hardly even slow down.\\c[Argerich] A gun like that...\\c[Kasumi] Whoa, looks like it's here... See?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
    1260
   ],
   "jp": "【カスミ】穏便にって言ったんだがな‥‥ったく、超盛大にやりやがって。\\c【アルゲリーチ】あれか？\\c【カスミ】らしい。さっ、アイツを林に運ぶの、手伝ってくれ。\\c【アルゲリーチ】けが人やのに‥‥人使い荒いで。\\c【カスミ】給料分は働いてもらうぜ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] I told her to keep it quiet... Sheesh, she went and threw a whole parade.\\c[Argerich] Is that it?\\c[Kasumi] Looks like it. Come on, help me haul that thing into the woods.\\c[Argerich] And me an injured woman... You're a real slave driver.\\c[Kasumi] You're gonna earn your pay...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -455,9 +455,9 @@
    1290
   ],
   "jp": "【カスミ】ここが、こうと‥‥おい、そこの小スパナ、取ってくれ。\\c【アルゲリーチ】何なんやこの銃は。こんな大きうて。\\c【カスミ】特注だからな。なんせ、世界に１丁しかねぇぜ。\\c【アルゲリーチ】けど、不良品いうて‥‥。\\c【カスミ】ああ。高出力のバッテリーが必要だからな、連続稼働時間は３０秒間だ。それをすぎると、豆鉄砲になっちまう。\\c【アルゲリーチ】さんじゅうびょうやて～！？\\c【カスミ】いちいち、うるせぇヤツだな。\\c【アルゲリーチ】まるで役に立たへんやないの。３０秒で何ができるんや。\\c【カスミ】やるしかねぇんだよ。マグナム程度の鉄砲持ってどうなる？\\c【アルゲリーチ】‥‥‥‥。\\c【カスミ】ヤツらは岩影に隠れる。そうすりゃ撃ち合いになる。\\c【カスミ】最終的に人質を盾にとられて終わりだ。オレにはなすすべがねぇんだよ。\\c【カスミ】だから一瞬でカタをつける。ヤツらが気づいたときには、全員がブッ倒れてるってのが理想だな。\\c【アルゲリーチ】‥‥‥‥。\\c【カスミ】そんな顔すんな。オレだって、わかってるよ。\\c【アルゲリーチ】‥‥‥‥。\\c【カスミ】弾が銅合金とはいえ、当たりゃタダじゃすまねぇし、敵の腕や足をねらってる余裕はねぇ。\\c【アルゲリーチ】せやな‥‥そないなことしとったら、早々に人質を撃ち殺されて終わりやし。\\c【カスミ】へへっ、あきれたろう。これが真道カスミって人間さ。己の目的のためなら手段を選ばねぇ。\\c【アルゲリーチ】せやけど、自分の身を守るためや‥‥‥。\\c【カスミ】そうかい？　だが殺られるヤツにだって家族はいるだろうし、恋人だっているかもしれねぇぜ。\\c【アルゲリーチ】やめて、そないなこと言うんは‥‥。\\c【カスミ】だが現実だ。生き死にをかけた戦いってのは、そういうもんなんだよ。だから悔いを残したくねぇ。\\c【アルゲリーチ】‥‥‥‥。\\c【カスミ】オレが持ってる最大限の力を出して、戦ってやる。オレの守るべきもののために。\\c【カスミ】それがトレジャー・ハンターとしての、オレの尊厳だ。\\c【アルゲリーチ】カスミ！\\c",
-  "en": "",
+  "en": "[Kasumi] This goes here, like so... Hey, hand me that small wrench over there.\\c[Argerich] What is it with this gun? It's huge.\\c[Kasumi] It's custom-made. There's only one of 'em in the whole world.\\c[Argerich] But ya said it was defective...\\c[Kasumi] Yeah. It needs a high-output battery, so it only runs for thirty seconds straight. After that, it's a peashooter.\\c[Argerich] Thirty SECONDS!?\\c[Kasumi] Do you have to yell about every little thing?\\c[Argerich] It's no use at all! Whaddaya gonna do in thirty seconds?\\c[Kasumi] I've got no choice. What good would some magnum popgun do me?\\c[Argerich] ...\\c[Kasumi] They'll take cover behind the rocks. Then it turns into a shootout.\\c[Kasumi] In the end they use the hostages as shields, and it's all over. There won't be a thing I can do.\\c[Kasumi] So I settle it in a flash. Ideally, by the time they notice anything, they're all flat on the ground.\\c[Argerich] ...\\c[Kasumi] Don't make that face. I know, okay?\\c[Argerich] ...\\c[Kasumi] Copper alloy or not, nobody gets hit by this and walks it off. And I won't have the luxury of aiming for arms and legs.\\c[Argerich] Yeah... You go tryin' that, and they'd shoot the hostages before ya could blink.\\c[Kasumi] Heh heh. Disgusted, huh? Well, that's Kasumi Shindo for you. He'll do whatever it takes to get what he wants.\\c[Argerich] But you're only protectin' yourself...\\c[Kasumi] You think so? The guys I take out have probably got families, too. Maybe even a girl waiting for them.\\c[Argerich] Stop it. Don't say things like that...\\c[Kasumi] It's reality, though. That's what a fight to the death is. So I don't want to leave any regrets.\\c[Argerich] ...\\c[Kasumi] I'm gonna fight with every last thing I've got. For what I have to protect.\\c[Kasumi] That's my pride as a treasure hunter.\\c[Argerich] Kasumi!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -468,9 +468,9 @@
    1312
   ],
   "jp": "【カスミ】そんな目をすんなよ。２年前から変わってねぇな、おまえ。\\c【アルゲリーチ】カスミもな‥‥変わらへんよ。いつもそうや。アタシを置いていくんやろ。\\c【カスミ】なあに、すぐに戻るさ。\\c【アルゲリーチ】うそや。あんときもそう言うたな。すぐに戻るて。\\c【カスミ】だったっけ？\\c【アルゲリーチ】せやけどな、今やアタシもハンターのはしくれや。アンタと一緒に‥‥。\\c【カスミ】ダメだ。\\c【アルゲリーチ】なんでや！\\c【カスミ】足手まといだって、言ってんだろ。オレを殺すつもりか。おめぇまで人質になっちまったらどうするんだ。\\c【アルゲリーチ】‥‥‥‥。\\c【カスミ】（しょうがねぇな‥‥。）\\c",
-  "en": "",
+  "en": "[Kasumi] Don't look at me like that. You haven't changed in two years, you know that?\\c[Argerich] Neither have you, Kasumi... You never change. It's always the same. You're gonna leave me behind.\\c[Kasumi] Aw, I'll be right back.\\c[Argerich] Liar. Ya said that back then, too. \"I'll be right back.\"\\c[Kasumi] Did I?\\c[Argerich] But I'm a hunter now, too, even if I ain't much of one. Lemme come with ya...\\c[Kasumi] No.\\c[Argerich] Why not!?\\c[Kasumi] Because you'd slow me down, that's why. You trying to get me killed? What if they take you hostage, too?\\c[Argerich] ...\\c[Kasumi] (Guess there's no helping it...)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -481,9 +481,9 @@
    1320
   ],
   "jp": "ちゅっ。\\n【アルゲリーチ】あっ‥‥。\\c【カスミ】必ず戻るよ。大丈夫だ。\\c【アルゲリーチ】‥‥わかったわ。アンタが帰るまで、この地を動かへん。\\c【カスミ】そこまで言えれば大したもんだ‥‥さてと、組立は終わりだ。\\c【アルゲリーチ】カスミ！\\c【カスミ】装備はほとんど置いていく。おまえに預かっててもらいたい。\\c【アルゲリーチ】うん‥‥取りに戻ってな。\\c【カスミ】ああ‥‥じゃあな。\\c",
-  "en": "",
+  "en": "Smooch.\\n[Argerich] Oh...\\c[Kasumi] I'll come back, no matter what. It'll be fine.\\c[Argerich] ...Okay. I ain't budgin' from this place till ya do.\\c[Kasumi] Now that's the spirit... All right, she's all put together.\\c[Argerich] Kasumi!\\c[Kasumi] I'm leaving most of my gear here. I want you to hang on to it for me.\\c[Argerich] Okay... You come back and get it, ya hear?\\c[Kasumi] Yeah... See ya.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -494,9 +494,9 @@
    1428
   ],
   "jp": "【カスミ】もうすぐ飛行機が到着するらしいが‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] The plane's supposed to get here any minute now...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -507,9 +507,9 @@
    1462
   ],
   "jp": "【カスミ】誰もいない、か‥‥。\\c【カスミ】もうすぐ、物資を運んだ飛行機が、到着するって話だが‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Nobody here, huh...\\c[Kasumi] The plane with the supplies is supposed to get here any minute now...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -520,9 +520,9 @@
    1572
   ],
   "jp": "【警備員コスナー】フン、女の子を見つけたようだが、いい気になってはいけないのだ。\\c【警備員コスナー】どうせ私は見つけられなかったのだ‥‥グスッ。\\c",
-  "en": "",
+  "en": "[Security Guard Costner] Hmph. You may have found the girl, but do not let it go to your head, yes sir!\\c[Security Guard Costner] I never could find her anyway, yes sir... Sniffle.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -533,9 +533,9 @@
    1580
   ],
   "jp": "【カスミ】‥‥いま、泣いてなかったか？\\c",
-  "en": "",
+  "en": "[Kasumi] ...Was he crying just now?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -546,9 +546,9 @@
    1660
   ],
   "jp": "【警備員コスナー】のわわっ。\\c【警備員コスナー】言っておくが、私は関係ないのだ。\\c【警備員コスナー】もちろん、女の子など知らないのだ。私のせいではないのだ。\\c",
-  "en": "",
+  "en": "[Security Guard Costner] Gwah-wah!\\c[Security Guard Costner] Let me just say that I had nothing to do with it, yes sir!\\c[Security Guard Costner] And of course I know nothing about any girl. It is not my fault, yes sir!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -559,9 +559,9 @@
    1668
   ],
   "jp": "【カスミ】‥‥といいわけをして、行ってしまった。\\c【カスミ】しょうがねぇ、ほかをあたるか‥‥？\\c",
-  "en": "",
+  "en": "[Kasumi] ...And with that excuse, off he went.\\c[Kasumi] Oh, well. Guess I'll try somewhere else...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -572,9 +572,9 @@
    1748
   ],
   "jp": "【警備員コスナー】うおりゃ。\\c【カスミ】なんだそれは。\\c【警備員コスナー】そんなタキシードを着て、宇宙人でも攻めてきたのかと思ったではないか。\\c【警備員コスナー】近頃の子供は、色気づきおって。\\c",
-  "en": "",
+  "en": "[Security Guard Costner] Hi-YAH!\\c[Kasumi] What was that for?\\c[Security Guard Costner] You, in that tuxedo! I thought the space aliens were invading!\\c[Security Guard Costner] Children these days, all dolled up to turn heads...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -585,9 +585,9 @@
    1756
   ],
   "jp": "【カスミ】タキシードを着ると、宇宙人が攻めてきて、色気づくのか‥‥。\\c【カスミ】深いヤツだな‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] So if you put on a tuxedo, space aliens invade, and heads turn...\\c[Kasumi] The man is deep...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -598,9 +598,9 @@
    1832
   ],
   "jp": "【カスミ】なんだあ、こりゃ‥‥。\\c【カスミ】壊されてら。これって、いったい‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] What the heck happened here...?\\c[Kasumi] It's been wrecked. What in the world...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -611,9 +611,9 @@
    1844
   ],
   "jp": "【レイナ】カスミ君‥‥。\\c【カスミ】どうしたんだい、この惨状は。\\c【レイナ】何者かが、飛行機を爆破したらしいノ‥‥。\\c【カスミ】なんだって！？　マジか？\\c",
-  "en": "",
+  "en": "[Reina] Kasumi-kun...\\c[Kasumi] What's with this mess?\\c[Reina] Somebody went and blew up the airplane. Ka-BOOM...\\c[Kasumi] What!? Are you serious?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -624,9 +624,9 @@
    1860
   ],
   "jp": "【リヒテル】マジメなのだ。\\c【カスミ】おわっ。コスナーちゃんかと思ったぞ。\\c【リヒテル】真道カスミ君、何者かが、我々のやろうとしていることを妨害しているらしい。\\c【カスミ】‥‥‥‥。\\c【リヒテル】君には以前、頼んだと思う。怪しい者をそれとなくさぐってくれと。\\c【カスミ】いちいちオレが監視できるなら、ここのコスナーちゃんは失業っすね。\\c【リヒテル】怪しい者は見なかった、というのかね。\\c【カスミ】発掘現場とか、ずいぶん怪しげなヤツらはいますけどね。\\c【リヒテル】現地の誰かがやったと言いたいのかね。\\c【カスミ】可能性の問題ですね。少々の爆薬の知識さえあれば、誰でもできたってこと。\\c【リヒテル】‥‥‥‥。\\c【カスミ】いずれにせよ、爆薬が盗まれて、そいつで飛行機が爆破された。爆薬の量は？\\c【リヒテル】警備員によると、あと数回は爆破できる量だそうだ。\\c【カスミ】へぇ、そりゃすげぇ‥‥じゃなくて、恐いっすね。\\c【レイナ】カスミ君‥‥。\\c",
-  "en": "",
+  "en": "[Richter] Quite serious, yes sir.\\c[Kasumi] Whoa! For a second there I thought you were Costner-chan.\\c[Richter] Kasumi Shindo-kun, it appears that someone is interfering with what we are trying to do.\\c[Kasumi] ...\\c[Richter] I believe I once asked a favor of you. That you keep a discreet eye out for suspicious persons.\\c[Kasumi] If I could keep watch on everything, sir, Costner-chan here would be out of a job.\\c[Richter] Are you telling me you saw no one suspicious?\\c[Kasumi] Well, there's a pretty shady bunch over at the excavation site and places like that.\\c[Richter] You mean to say that one of the locals did this?\\c[Kasumi] I'm just talking possibilities. Anybody who knows a little about explosives could've done it.\\c[Richter] ...\\c[Kasumi] Either way, somebody stole explosives and used them to blow up the plane. How much did they take?\\c[Richter] According to the guard, enough for several more explosions.\\c[Kasumi] Wow, now that's something... I mean, gee, that's scary, sir.\\c[Reina] Kasumi-kun...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -637,9 +637,9 @@
    1872
   ],
   "jp": "【カスミ】大丈夫だよ、レイナさん。\\c【レイナ】だって、居住エリアとかをエクスプロージングされたりしたラ‥‥。\\c【カスミ】これは無差別テロじゃあない。オレたちの足を止めるためさ。\\c【レイナ】止めるって‥‥どういうこト？\\c【カスミ】今現在、外へ高飛びされっと困る、ってヤツがいるんだろうな。\\c【レイナ】誰？\\c【カスミ】そいつはわからないよ。だけど、理由はわかるけどね。\\c【レイナ】それって‥‥。\\c【カスミ】いやもちろん、子供の無責任な想像さ。根拠なんてありゃしない。\\c【レイナ】カスミ君‥‥私、恐いわ。\\c【カスミ】大丈夫だ。居住エリアにいれば、問題はないと思う。間違いない。\\c",
-  "en": "",
+  "en": "[Kasumi] It's okay, Reina-san.\\c[Reina] But what if they go ka-BOOM on the residential area next...\\c[Kasumi] This isn't some random terrorist attack. It was done to keep us here.\\c[Reina] Keep us here...? Comment? What do you mean?\\c[Kasumi] I figure there's somebody who'd be in trouble if a certain party skipped the country right now.\\c[Reina] Who?\\c[Kasumi] That, I don't know. But I do know the reason.\\c[Reina] And that is...?\\c[Kasumi] Oh, it's just a kid's wild imagination, of course. I've got nothing to back it up.\\c[Reina] Kasumi-kun... I'm scared.\\c[Kasumi] It's okay. As long as you stay in the residential area, I don't think there'll be a problem. I'm sure of it.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -650,9 +650,9 @@
    1884
   ],
   "jp": "【レイナ】‥‥何か、変な気分。年下の男の子を信頼しちゃうなんてネ。\\c【カスミ】だがレイナさん、気を付けなくていいってわけじゃねぇ。十分すぎるほど、注意してくれ。アイにもそう言ってくれ。\\c【レイナ】‥‥わかったわ。\\c",
-  "en": "",
+  "en": "[Reina] ...What a funny feeling. Me, leaning on a younger boy. Ooh la la.\\c[Kasumi] That doesn't mean you can let your guard down, though, Reina-san. Be careful, and then be twice as careful. Tell Ai that, too.\\c[Reina] ...All right.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -663,9 +663,9 @@
    1900
   ],
   "jp": "【リヒテル】君は、何かを知っているようだね。\\c【カスミ】おじさんほどじゃないですけどね。\\c【リヒテル】どういうことかね？\\c【カスミ】いやだなあ。年の功ってことっすよ。\\c【リヒテル】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Richter] You seem to know something.\\c[Kasumi] Not as much as you do, mister.\\c[Richter] And what do you mean by that?\\c[Kasumi] Aw, come on. Just that with age comes wisdom, sir.\\c[Richter] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -676,9 +676,9 @@
    1912
   ],
   "jp": "【カスミ】‥‥‥‥。\\c【カスミ】オレを外に出さねぇためだな‥‥。\\c【カスミ】やったのはおそらくファントム‥‥面白ぇ、相手してやるぜ。\\c",
-  "en": "",
+  "en": "[Kasumi] ...\\c[Kasumi] They did it to keep me from getting out...\\c[Kasumi] It was probably Phantom... Now this is getting fun. You want a game, you got one.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -689,9 +689,9 @@
    1994
   ],
   "jp": "【警備員コスナー】なんじゃ、またおまえか。\\c【警備員コスナー】あれだけの爆薬が盗まれたが、犯人は何も言ってこないのだ。\\c【警備員コスナー】ホッとする反面、ブキミでもあるのだ‥‥。\\c【警備員コスナー】犯人の目的はなんだろうか‥‥うーむ、がらにもなく考えると頭がウニになってしまいそうなのだ。\\c【警備員コスナー】なに、現地の伝説を知らぬかと？　女神復活の伝説？\\c【警備員コスナー】フッフッフ。よく聞いた。\\c【警備員コスナー】まったく知らん。\\c",
-  "en": "",
+  "en": "[Security Guard Costner] What, you again?\\c[Security Guard Costner] All those explosives were stolen, and still not a word from the culprit, yes sir!\\c[Security Guard Costner] It is a relief, but it is also rather creepy, yes sir...\\c[Security Guard Costner] What could the culprit be after...? Hmmm. I am not used to all this thinking. My brain is about to turn into scrambled eggs, yes sir!\\c[Security Guard Costner] What's that? Do I know the local legend? The legend of the goddess's revival?\\c[Security Guard Costner] Heh heh heh. I am glad you asked.\\c[Security Guard Costner] I have absolutely no idea.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -702,9 +702,9 @@
    2074
   ],
   "jp": "【警備員コスナー】ああ、どうしよう、どうしよう‥‥困ったのだ。\\c【カスミ】何か、あったのかい？\\c【警備員コスナー】まさか、倉庫から大量の爆発物が盗まれたなど、とても他人には‥‥。\\c",
-  "en": "",
+  "en": "[Security Guard Costner] Ohhh, what do I do, what do I do... This is terrible, yes sir!\\c[Kasumi] Something happen?\\c[Security Guard Costner] I could never tell anyone that a large quantity of explosives has been stolen from the warehouse...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -715,9 +715,9 @@
    2084
   ],
   "jp": "【カスミ】爆発物を！？\\c",
-  "en": "",
+  "en": "[Kasumi] Explosives!?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -728,9 +728,9 @@
    2092
   ],
   "jp": "【警備員コスナー】うぉぉぁぁぁっ！　いつからそこにいたのだっ！\\c【カスミ】爆発物が盗まれたって‥‥後ろの倉庫に眠ってるとかいう、ＴＮＴ１トン分か。\\c【警備員コスナー】ばばばばバカ者！　そんな大声で、大量の爆発物が盗まれた！　などと言ってはいかんのだーーっ！\\c【カスミ】あんたの声、飛行場内にひびきわたってるぜ。\\c【警備員コスナー】あわわわ‥‥これは私としたことがっ！\\c【カスミ】盗まれたって、本当なのかい。\\c【警備員コスナー】ううむ、不本意ながらそうなのだ‥‥くぅ、警備員生活２５年にして、初めての苦渋。\\c【カスミ】いつ、誰に、どのように？\\c【警備員コスナー】爆薬が、数十キロ盗まれたという以外、まるでわからないのだ。\\c【カスミ】‥‥‥‥。\\c【警備員コスナー】みけんにシワをよせて、肩をしゃくりあげないでくれ。\\c【カスミ】なるほど、だからテロリストなんて可能性が出されるわけか。\\c【警備員コスナー】ななな、なんでそのことを？\\c【カスミ】‥‥ここの飛行場の責任者は？\\c【警備員コスナー】リヒテルさまなのだ。\\c【カスミ】ヤツには、報告したのかい？\\c【警備員コスナー】当然なのだ。\\c【カスミ】で？\\c【警備員コスナー】かいげん令。誰にも言ってはいけないそうなのだ。\\c【カスミ】ま、当然だな。パニくるアホが出てくるにきまってる。だが、ちゃんと本国にも報告した方がいいな。それは？\\c【警備員コスナー】いや、まだなのだが‥‥。\\c【カスミ】そういうエマージェンシーが、マニュアルにあるはずだろう。それをちゃんと‥‥なはんて、よく映画とかでありますよねっ。\\c【警備員コスナー】‥‥‥‥。\\c【カスミ】やっぱコスナーちゃんはプロだから、それくらいのこと当然知ってるわけだしぃ。\\c【警備員コスナー】当然なのだ！\\c【カスミ】（顔がひきつってる‥‥ぜってぇ、知らなかったな。）\\c【警備員コスナー】わかったっ！\\c【カスミ】ギクッ。\\c【警備員コスナー】おまえのお父さんは、警備員なのだな！\\c【カスミ】ははは‥‥するどいっすねぇ、コスナーちゃん。\\c【警備員コスナー】フフフ、警備員生活２５年のキャリアが、そう言わせるのだ。\\c【カスミ】ははは‥‥。（ダメだ、こりゃ。）\\c【警備員コスナー】おまえは子供だからわからないだろうが、これは結構大変なことなのだ。\\c【カスミ】（小学生だってわかるよ‥‥。）\\c【警備員コスナー】まだ、誰にも言ってはならんぞ。\\c【カスミ】へい。（結構、いいこと言うじゃん。）\\c【警備員コスナー】私が、おまえにしゃべったというのも、誰にも言ってはいかんぞ。\\c【カスミ】（‥‥前言撤回。）\\c",
-  "en": "",
+  "en": "[Security Guard Costner] Uwaaaagh! How long have you been standing there, yes sir!?\\c[Kasumi] Stolen explosives... You mean that ton of TNT that's supposed to be sitting in the warehouse behind you?\\c[Security Guard Costner] Y-y-y-you fool! You must not say \"A LARGE QUANTITY OF EXPLOSIVES HAS BEEN STOLEN!\" in such a loud voice, yes sir!\\c[Kasumi] Your voice is echoing all over the airfield.\\c[Security Guard Costner] A-a-ah... How could I, of all people!\\c[Kasumi] So it's true? They got stolen?\\c[Security Guard Costner] Mmmgh, I hate to admit it, but it is so, yes sir... Ohhh, the first bitter pill in my twenty-five years as a guard.\\c[Kasumi] When, by who, and how?\\c[Security Guard Costner] Tens of kilos of explosives were stolen. Beyond that, I know nothing at all, yes sir!\\c[Kasumi] ...\\c[Security Guard Costner] Please do not knit your brow and heave your shoulders at me like that.\\c[Kasumi] I get it. So that's why people are talking about terrorists.\\c[Security Guard Costner] H-h-how do you know about that?\\c[Kasumi] ...Who's in charge of this airfield?\\c[Security Guard Costner] Richter-sama is, yes sir!\\c[Kasumi] Did you report it to him?\\c[Security Guard Costner] Naturally, yes sir!\\c[Kasumi] And?\\c[Security Guard Costner] He put my mouth under martial law. I am not to breathe a word to anyone, yes sir!\\c[Kasumi] Well, sure. Some moron's bound to panic. But you'd better report it to the home country, too. Did you do that?\\c[Security Guard Costner] No, not yet, but...\\c[Kasumi] There's gotta be an emergency procedure for this in the manual. You follow it to the letter, and... Or so they always say in the movies!\\c[Security Guard Costner] ...\\c[Kasumi] But hey, you're a pro, Costner-chan, so of course you knew all that already.\\c[Security Guard Costner] Naturally, yes sir!\\c[Kasumi] (His face is twitching... He had no clue.)\\c[Security Guard Costner] I have got it!\\c[Kasumi] Gulp.\\c[Security Guard Costner] Your father is a security guard, yes sir!\\c[Kasumi] Ha ha ha... Nothing gets past you, Costner-chan.\\c[Security Guard Costner] Heh heh heh. That is my twenty-five-year career as a guard talking, yes sir!\\c[Kasumi] Ha ha ha... (This guy's hopeless.)\\c[Security Guard Costner] You are a child, so you would not understand, but this is quite a serious matter, yes sir!\\c[Kasumi] (A grade-schooler would understand...)\\c[Security Guard Costner] You must not tell anyone yet.\\c[Kasumi] Yessir. (Hey, he can talk sense after all.)\\c[Security Guard Costner] And you must not tell anyone that I was the one who told you, either.\\c[Kasumi] (...I take it back.)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -741,9 +741,9 @@
    2104
   ],
   "jp": "【カスミ】爆薬が数十キロ盗まれた、か‥‥。\\c【カスミ】遺跡を吹き飛ばすくらいなら、朝飯前、だな‥‥。\\c【カスミ】問題は、なぜそんなことをするか、だが‥‥。\\c【カスミ】‥‥リヒテルってオッサン、結構敵も多そうだしな。\\c【カスミ】まだ、あそこで調べたいことはいくつかあるんだ。くそっ、お宝があるかもしれねぇってのに。\\c【カスミ】どこかのノータリンに、爆破などされてたまるかってんだ。\\c",
-  "en": "",
+  "en": "[Kasumi] Tens of kilos of explosives, stolen...\\c[Kasumi] That's enough to blow the ruins sky-high before breakfast...\\c[Kasumi] Question is, why would anybody want to...\\c[Kasumi] ...That Richter guy looks like he's got plenty of enemies.\\c[Kasumi] There's still stuff I want to check out in there. Damn it, there could be treasure, too.\\c[Kasumi] I'll be damned if I let some bonehead blow it all up.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -754,9 +754,9 @@
    2184
   ],
   "jp": "【警備員コスナー】言っておくが‥‥。\\c【警備員コスナー】スカーフを頭にまいてリヒテルさまが本国からまねいた女性のことを言わないように１万円を渡されたことなど、私は知らないのだ！\\c",
-  "en": "",
+  "en": "[Security Guard Costner] Let me just say this...\\c[Security Guard Costner] I know nothing about being handed 10,000 yen to keep quiet about the woman with a scarf on her head whom Richter-sama brought in from his own country, yes sir!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -767,9 +767,9 @@
    2192
   ],
   "jp": "【カスミ】‥‥言ってるぜ、はっきりと。\\c",
-  "en": "",
+  "en": "[Kasumi] ...You just did. Loud and clear.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -780,9 +780,9 @@
    2240
   ],
   "jp": "【警備員コスナー】こりゃ、怪しいヤツめ。\\c【カスミ】コスナーちゃんのハゲ頭よりは怪しくないよ。\\c【警備員コスナー】なーにを言っとるか。なに？　もっと怪しいヤツはこなかったかって？\\c【カスミ】うん。どうかな。\\c【警備員コスナー】怪しいヤツなど、私がぜったいにここに入れぬわっ。\\c【カスミ】はあ。\\c【警備員コスナー】この、警備員コスナーがいるかぎりは‥‥これ、ハナクソをほじるでないのだ。\\c【カスミ】そういえば、リヒテルのオッサンを訪ねてきたって客のことだけど‥‥。\\c【警備員コスナー】最近、物忘れがひどいのだ。何のことだかワケワカメなのだ。\\c",
-  "en": "",
+  "en": "[Security Guard Costner] You there, you suspicious character!\\c[Kasumi] Not as suspicious as that bald head of yours, Costner-chan.\\c[Security Guard Costner] What are you babbling about? Eh? Has anyone more suspicious come by?\\c[Kasumi] Yeah. How about it?\\c[Security Guard Costner] I would never let a suspicious character in here!\\c[Kasumi] Uh-huh.\\c[Security Guard Costner] So long as I, Security Guard Costner, am on duty... You there, stop picking your nose, yes sir!\\c[Kasumi] By the way, about that visitor who came to see old man Richter...\\c[Security Guard Costner] I have become terribly forgetful of late. What you are talking about is all Greek yogurt to me, yes sir!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -793,9 +793,9 @@
    2258
   ],
   "jp": "【カスミ】何だよ、いまふうの女性がヘリで来たって、言ってたじゃねぇか。\\c",
-  "en": "",
+  "en": "[Kasumi] Oh, come on. You said some trendy-looking woman came in by helicopter.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -806,9 +806,9 @@
    2280
   ],
   "jp": "【カスミ】飛行場に降りたんだぜ。見ていないはずないだろう。\\c",
-  "en": "",
+  "en": "[Kasumi] She landed at the airfield. No way you didn't see her.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -819,9 +819,9 @@
    2284
   ],
   "jp": "【警備員コスナー】フン、スカーフをかぶった女性のことなど、私は知らんのだ。\\c【カスミ】スカーフ‥‥？\\c【警備員コスナー】あわわわっ、リヒテルさまが本国からわざわざまねいたなどと、私は断じて言わないのだ！\\c【カスミ】‥‥言ってるんだけど。\\c【警備員コスナー】あわわわっ、もう知らん。見てないし聞いてないし言わないのだ。\\c【カスミ】何だよ、口止めでもされてるってのかい？\\c【警備員コスナー】ば、バカなことを言うでないのだ。私は絶対に１万円などもらっていないのだ。\\c",
-  "en": "",
+  "en": "[Security Guard Costner] Hmph. I know nothing about any woman in a scarf, yes sir!\\c[Kasumi] A scarf...?\\c[Security Guard Costner] A-a-ah! I will never, ever say that Richter-sama brought her in all the way from his own country, yes sir!\\c[Kasumi] ...You just did.\\c[Security Guard Costner] A-a-ah! That is it, I know nothing! I did not see, I did not hear, and I will not say, yes sir!\\c[Kasumi] What, did somebody pay you to keep your mouth shut?\\c[Security Guard Costner] D-do not be ridiculous! I most certainly did not receive 10,000 yen, yes sir!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -832,9 +832,9 @@
    2292
   ],
   "jp": "【カスミ】‥‥１万円で口止めかよ。ケチな野郎だぜ、リヒテルって野郎は。\\c【カスミ】しかし、スカーフをかぶって、リヒテルがわざわざ本国からまねいた女、か‥‥。\\c【カスミ】いったい、誰のことだろうな‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] ...10,000 yen for hush money? What a cheapskate, that Richter.\\c[Kasumi] Still, a woman in a scarf that Richter brought in all the way from his own country...\\c[Kasumi] Who the heck could that be...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -845,9 +845,9 @@
    2360
   ],
   "jp": "【カスミ】なに、何度も来てるんだよ‥‥。\\c【カスミ】よっぽど、７つ道具が盗まれてショックだったのかな、オレ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Why do I keep coming back here...?\\c[Kasumi] Maybe getting my seven tools stolen hit me harder than I thought...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -858,9 +858,9 @@
    2400
   ],
   "jp": "【カスミ】おいおい‥‥飛行場に７つ道具があるとは思えねぇぜ。\\c【カスミ】ちくしょう‥‥それにしても、うかつだったぜ。\\c",
-  "en": "",
+  "en": "[Kasumi] Come on, now... I don't think my seven tools are gonna be at the airfield.\\c[Kasumi] Damn it... How could I be so careless?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -871,9 +871,9 @@
    2440
   ],
   "jp": "【カスミ】誰もいねぇぜ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Nobody here...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -884,9 +884,9 @@
    2472
   ],
   "jp": "【カスミ】‥‥ありゃりゃ、誰もいねぇ。\\c【カスミ】ちっ、あの警備員、どこに行ったんだ。\\c",
-  "en": "",
+  "en": "[Kasumi] ...Whoops, nobody home.\\c[Kasumi] Tch, where'd that guard run off to?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -897,9 +897,9 @@
    2520
   ],
   "jp": "【カスミ】おわっ！　心臓に悪い出現をしないでくれ。\\c【警備員コスナー】なんじゃ、またおまえか。\\c【カスミ】ヘリが来たみたいだが？\\c【警備員コスナー】もう帰ったのだ。\\c【カスミ】なに、じゃあ何のために来たんだ。\\c【警備員コスナー】アホ者。人を乗せてきたに決まってるのだ。\\c【カスミ】誰だい？\\c【警備員コスナー】うむ。いまふうの格好をしたギャルだったのだ。\\c【カスミ】なに薄笑いうかべてやがる。気持ちわりぃな。\\c【警備員コスナー】オホン！　とにかく、ここをウロチョロしてはいけないのだ。\\c",
-  "en": "",
+  "en": "[Kasumi] Whoa! Don't pop up like that, it's bad for my heart.\\c[Security Guard Costner] What, you again?\\c[Kasumi] Looks like a helicopter came in?\\c[Security Guard Costner] It has already left, yes sir!\\c[Kasumi] What? Then what did it come here for?\\c[Security Guard Costner] Fool. It brought a passenger, obviously, yes sir!\\c[Kasumi] Who?\\c[Security Guard Costner] Mmm. A hot young thing in the latest fashions, yes sir!\\c[Kasumi] What are you smirking about? You're creeping me out.\\c[Security Guard Costner] Ahem! In any case, you must not loiter around here, yes sir!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -910,9 +910,9 @@
    2528
   ],
   "jp": "【カスミ】‥‥ギャル、ねぇ。\\c【カスミ】リヒテルの愛人でも、来たのかな？\\c",
-  "en": "",
+  "en": "[Kasumi] ...A hot young thing, huh.\\c[Kasumi] Maybe Richter's mistress came to visit?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -924,9 +924,9 @@
    2688
   ],
   "jp": "【警備員コスナー】あのな、私はヒマでいそがしいのだ。\\c【警備員コスナー】さっさと立ち去るんだぞ。\\c",
-  "en": "",
+  "en": "[Security Guard Costner] Look here, I am very busy having nothing to do, yes sir!\\c[Security Guard Costner] Now off with you, on the double.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -938,9 +938,9 @@
    2696
   ],
   "jp": "【カスミ】‥‥言ってること、矛盾してないか？\\c",
-  "en": "",
+  "en": "[Kasumi] ...Isn't that a contradiction?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -951,9 +951,9 @@
    2636
   ],
   "jp": "【警備員コスナー】こりゃっ、またここへ来たのか。\\c【警備員コスナー】さっさと立ち去るんだぞ。\\c",
-  "en": "",
+  "en": "[Security Guard Costner] Hey! Here again, are you?\\c[Security Guard Costner] Now off with you, on the double.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -964,9 +964,9 @@
    2736
   ],
   "jp": "【警備員コスナー】こりゃっ、またここへ来たのか。\\c【警備員コスナー】発掘現場は逆方向だと言っておろうが。\\c【警備員コスナー】さっさと立ち去るんだぞ。\\c",
-  "en": "",
+  "en": "[Security Guard Costner] Hey! Here again, are you?\\c[Security Guard Costner] I told you, the excavation site is in the opposite direction.\\c[Security Guard Costner] Now off with you, on the double.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -977,9 +977,9 @@
    2788
   ],
   "jp": "【警備員コスナー】こりゃっ、何をやってるのだ。\\c【警備員コスナー】なに？　発掘現場？\\c【警備員コスナー】まったく逆の方向なのだ。居住エリア内で\\b1方向キー右\\b0を押せばいいのだ。\\c【警備員コスナー】えっ\\b1方向キー右\\b0って何のことかって？\\c【警備員コスナー】君は知らなくていいのだ。\\c【警備員コスナー】さあさあ、ここは危険だから、あまり長居してはいけないのだ。\\c",
-  "en": "",
+  "en": "[Security Guard Costner] Hey! What are you doing, yes sir?\\c[Security Guard Costner] Eh? The excavation site?\\c[Security Guard Costner] It is in the exact opposite direction. When you are in the residential area, just press \\b1Right on the D-pad\\b0, yes sir!\\c[Security Guard Costner] Hm? What do I mean by \"\\b1Right on the D-pad\\b0\"?\\c[Security Guard Costner] You do not need to know, yes sir!\\c[Security Guard Costner] Now, now, it is dangerous here, so do not stay too long, yes sir!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -990,9 +990,9 @@
    2796
   ],
   "jp": "【カスミ】うーん、一方的にしゃべって去ってしまった‥‥。\\c【カスミ】とりあえず、こっちは方角が違うらしいぜ。\\c",
-  "en": "",
+  "en": "[Kasumi] Hmm, he said his piece and then just left...\\c[Kasumi] Anyway, sounds like this is the wrong direction.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1003,9 +1003,9 @@
    2836
   ],
   "jp": "【カスミ】あーりゃりゃ、また来ちまった‥‥。\\c【レイナ】カスミ君、居住エリアは逆方向よ。\\c",
-  "en": "",
+  "en": "[Kasumi] Aw, man, I ended up here again...\\c[Reina] Kasumi-kun, the residential area is the other way.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1016,9 +1016,9 @@
    2876
   ],
   "jp": "【警備員コスナー】追うのだ。\\c",
-  "en": "",
+  "en": "[Security Guard Costner] After her, yes sir!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1029,9 +1029,9 @@
    2884
   ],
   "jp": "【カスミ】‥‥というわけだ。とっとと、レイナさんを追いかけよう。\\c",
-  "en": "",
+  "en": "[Kasumi] ...You heard the man. Let's hurry up and go after Reina-san.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1042,9 +1042,9 @@
    2924
   ],
   "jp": "【警備員コスナー】こりゃ。\\c【カスミ】うわぁっ。\\c【警備員コスナー】タチバナ博士を追わなくていいのか。\\c【カスミ】これから、追おうと思ってたんだよ。\\c【警備員コスナー】フン、近頃の若もんは‥‥ぶつぶつ。\\c",
-  "en": "",
+  "en": "[Security Guard Costner] Hey!\\c[Kasumi] Waaah!\\c[Security Guard Costner] Should you not be going after Professor Tachibana?\\c[Kasumi] I was just about to.\\c[Security Guard Costner] Hmph. Young people these days... Grumble, grumble.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1055,9 +1055,9 @@
    2932
   ],
   "jp": "【カスミ】うーん、近頃の若もんに、何か言いたいことでもあんだろうか‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Hmm. I wonder if he's got something to say about young people these days...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1068,9 +1068,9 @@
    2972
   ],
   "jp": "【カスミ】あれ、また飛行場だ。なぜオレは戻ってきたんだろう。\\c",
-  "en": "",
+  "en": "[Kasumi] Huh, the airfield again. Why did I come back here?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1081,9 +1081,9 @@
    2984
   ],
   "jp": "【レイナ】ンもう、疲れちゃったワ。\\c【カスミ】ごめん。でも、足が勝手に動くというか‥‥。\\c【レイナ】ンもう、先に居住エリアに行ってるわヨ。\\c",
-  "en": "",
+  "en": "[Reina] Oh, you! I'm all pooped out.\\c[Kasumi] Sorry. It's like my feet move on their own...\\c[Reina] Oh, honestly! I'm going on ahead to the residential area. Ciao!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1094,9 +1094,9 @@
    3000
   ],
   "jp": "\\b1レイナ\\b0が仲間からいなくなった。\\c【カスミ】わわっ、レイナさん先に行っちゃったぞ。早く追いかけよう。\\c",
-  "en": "",
+  "en": "\\b1Reina\\b0 left the party.\\c[Kasumi] Uh-oh, Reina-san went on ahead. Let's hurry up and go after her.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1107,9 +1107,9 @@
    3048
   ],
   "jp": "【カスミ】おわっ！\\c【警備員コスナー】なぜ私の顔を見て驚くのだ。\\c【カスミ】人間は、醜悪なもんを見ると、叫ぶ習性があるんだよな。\\c【警備員コスナー】何か言ったかね？\\c【カスミ】いや、ぜんぜん、なにも。\\c【警備員コスナー】‥‥‥ふんっ。私は詰め所に戻る。\\c",
-  "en": "",
+  "en": "[Kasumi] Whoa!\\c[Security Guard Costner] Why are you startled at the sight of my face, yes sir?\\c[Kasumi] It's a human instinct. When people see something hideous, they scream.\\c[Security Guard Costner] Did you say something?\\c[Kasumi] Nope. Nothing. Not a word.\\c[Security Guard Costner] ...Hmph! I am returning to my post.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1120,9 +1120,9 @@
    3056
   ],
   "jp": "【カスミ】行ってしまったか。\\c",
-  "en": "",
+  "en": "[Kasumi] There he goes.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1133,9 +1133,9 @@
    3068
   ],
   "jp": "【レイナ】カスミ君、ンもう、だめじゃなイ。\\c【カスミ】へい、すんません。\\c【レイナ】悪い人ではないんだから、からかってはだめヨ。\\c",
-  "en": "",
+  "en": "[Reina] Kasumi-kun! Oh, you! That was naughty.\\c[Kasumi] Yes, ma'am. Sorry.\\c[Reina] He's not a bad man, so no teasing him. Non, non!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1146,9 +1146,9 @@
    3076
   ],
   "jp": "【カスミ】‥‥だそうだ。もういいかげん、居住エリアとやらに行こうぜ。\\c",
-  "en": "",
+  "en": "[Kasumi] ...So says the lady. Come on, let's get going to this residential area already.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1159,9 +1159,9 @@
    3116
   ],
   "jp": "【レイナ】あら、なんでこっちにきたノ？\\c【カスミ】いや、なんとなく手が勝手に方向キーの上を‥‥。\\c【レイナ】‥‥？\\c【警備員コスナー】こらこらーっ、そこの子供！\\c",
-  "en": "",
+  "en": "[Reina] Oh? Why did we come this way?\\c[Kasumi] Well, my thumb just sort of slid over the D-pad on its own...\\c[Reina] ...?\\c[Security Guard Costner] Hey, hey, heyyy! You there, child!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1172,9 +1172,9 @@
    3128
   ],
   "jp": "【警備員コスナー】勝手に出歩いちゃいかんと‥‥あ、これはタチバナ博士。\\c【レイナ】コスナーさん、お久しぶりです。カスミ君がお世話になります。\\c【警備員コスナー】最近の子供はもうワンパクで困りますな。\\c【レイナ】はあ。\\c【警備員コスナー】こらこら、鼻くそほじってるそこの坊主、おまえのことなのだ。\\c【カスミ】かたいこと、言いっこなしだぜ、コスナーちゃん。\\c【警備員コスナー】私のことをチャン付けで呼ばないでもらおう！\\c",
-  "en": "",
+  "en": "[Security Guard Costner] I told you not to go wandering off on your... Ah, Professor Tachibana!\\c[Reina] It's been a while, Costner-san. I hope Kasumi-kun hasn't been any trouble.\\c[Security Guard Costner] Children these days are such little rascals. It is a trial, I tell you.\\c[Reina] I see...\\c[Security Guard Costner] Hey, hey! You there, the boy picking his nose! I am talking about you, yes sir!\\c[Kasumi] Aw, don't be so uptight, Costner-chan.\\c[Security Guard Costner] I will thank you not to call me \"-chan\"!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1185,9 +1185,9 @@
    3136
   ],
   "jp": "【カスミ】あらあら、目を充血させて行っちまった。\\c",
-  "en": "",
+  "en": "[Kasumi] My, my. Off he goes, with his eyes all bloodshot.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1198,9 +1198,9 @@
    3148
   ],
   "jp": "【レイナ】こーら。\\c【カスミ】へい。\\c【レイナ】相変わらず、わんぱくネ。言うこときかないと、お仕置きヨ。\\c【カスミ】されてみたいねぇ。\\c【レイナ】え？\\c【カスミ】オホン！　わかったよ、静かにするって。\\c【レイナ】よろしい。じゃ、行きましょ。居住エリアに行くには、方向キーの左を押してネ。\\c",
-  "en": "",
+  "en": "[Reina] Naughty, naughty!\\c[Kasumi] Yes, ma'am.\\c[Reina] Still the same little rascal, I see! If you don't behave, I'll have to punish you.\\c[Kasumi] Promises, promises.\\c[Reina] Hm?\\c[Kasumi] Ahem! Okay, okay, I'll be quiet.\\c[Reina] Tres bien! Then off we go. To get to the residential area, press Left on the D-pad, s'il vous plait!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1211,9 +1211,9 @@
    3192
   ],
   "jp": "【カスミ】警備員はまだ帰ってないのかな‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Guess the guard's not back yet...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1224,9 +1224,9 @@
    3234
   ],
   "jp": "【カスミ】居住エリアは、けっこう近いな。\\c【カスミ】‥‥え？　これは何かって？\\c【カスミ】見りゃわかるだろ、このへんの地図だよ。\\c【カスミ】ハンターは、事前調査も大事だからな。\\c【カスミ】広げて見るなら、□ボタンだぜ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] The residential area's pretty close.\\c[Kasumi] ...Huh? What's this, you ask?\\c[Kasumi] What does it look like? It's a map of the area.\\c[Kasumi] A hunter's gotta do his homework, you know.\\c[Kasumi] If you want to open it up and take a look, hit the Square button...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

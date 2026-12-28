@@ -1196,9 +1196,9 @@
    5672
   ],
   "jp": "【アイ】炭坑みたいだったね。\\c【カスミ】かもしれねぇな‥‥。\\c【アイ】そんなわけないじゃない。後進的よ。\\c【カスミ】発達してる部分と、そうでない部分の差が激しすぎるんだよ。\\c【アイ】ふぅん。\\c【カスミ】テクノロジーを維持できるヤツはもはやいねぇ。だが今あるモンは、かろうじて使える。\\c【ウィル】過去の遺産に頼っているということですか。\\c【カスミ】かもしれねぇ‥‥と思う。\\c【アイ】なによそれ。結局何もわからないってことじゃない。\\c【カスミ】こっちにきて３か月ていど‥‥わかる方がどうかしてる。\\c",
-  "en": "",
+  "en": "[Ai] That was like a coal mine, wasn't it?\\c[Kasumi] Might've been one...\\c[Ai] Oh, it can't be. That's so backward.\\c[Kasumi] The gap's just too big between what's advanced here and what ain't.\\c[Ai] Hmm.\\c[Kasumi] There's nobody left who can keep the technology up. But what they've already got still works, just barely.\\c[Will] You mean that they are relying on the legacy of the past?\\c[Kasumi] Could be... I think.\\c[Ai] What's THAT supposed to mean? So in the end you don't know a thing.\\c[Kasumi] We've only been here about three months... You'd have to be nuts to have it figured out.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1209,9 +1209,9 @@
    5854
   ],
   "jp": "【ティティ】宣教師さん、おらんとですね‥‥。\\c【スィー】どこを探したらいいのやら‥‥。\\c",
-  "en": "",
+  "en": "[Titi] No sign of Mr. Missionary...\\c[Sui] Where in the world should we look...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1222,9 +1222,9 @@
    5952
   ],
   "jp": "【イー】おやおや、お嬢さま方‥‥‥な、なにをするのン？\\c【スィー】\\i34を、返して下さい。\\c【イー】それは無理でごじゃるよン。もう交換しましたから。\\c【スィー】返す。\\c【イー】返品は受け付けておりま‥‥\\sあわわわっ。\\c【ラーライラ】スィーさまの言うことをききなさい。\\c【イー】わわわっ、ら、乱暴はやめてほしいでごじゃる。\\c【スィー】ライリー、だめよ。\\c【ラーライラ】‥‥はい。\\c【イー】ふぅ、可愛い顔しておっかないですわン。\\c【スィー】条件くらいきかせて。イーさん、お願い。\\c【イー】そうねぇ、３つの条件のうちどれか１つを満たしたらいいわよン。\\c【スィー】なに？\\c【イー】まず１つめは‥‥\\sダメでごじゃるねン。あなたは私が追い求めるモノを持ってないわ。\\c【スィー】なによ、欲しいモノって。\\c【イー】それは４つの‥‥おぉっと。それ以上は、なーいしょ。じゃ、次の条件。\\c【スィー】そんなのズルいわ。\\c【イー】ズルはしてないわよン。本当に持ってないんだもの。\\c【スィー】‥‥‥‥。\\c【イー】次の条件。この世のどこかに\\b1\\i35\\b0と呼ばれる短剣があるの。それを持ってるかしらン？\\c【スィー】‥‥持ってないわ。\\c【イー】はーい、さ・い・ご。いい？\\c【スィー】‥‥いいわ。\\c【イー】あなたたちが持っている食料を、ぜーんぶ私にくれること。\\c【スィー】そ、それは‥‥。\\c【ティティ】い、いかんとですよ、スィーさん。そげに渡しようたら、飢え死にしてしまいようとです。\\c【スィー】で、でも‥‥実現可能なことだわ。\\c【ティティ】死んじゃったら、何にもならんとです。\\c【スィー】それはそうだけど‥‥。\\c【イー】私はどっちでもいいんだけどね。お仲間で意見が統一できたら、また話きいてあげるわン。\\c",
-  "en": "",
+  "en": "[Ii] Well, well, my dear young ladies... Wh-What are you doing, darlings?\\c[Sui] Please give back the \\i34.\\c[Ii] 'Tis quite impossible, my dears. We've already made our trade.\\c[Sui] Give it back.\\c[Ii] I'm afraid we do not accept retur...\\s Eeeeek!\\c[Lalaila] Do as Sui-sama says.\\c[Ii] Wah-wah-wah! N-No rough stuff, I beg of thee!\\c[Sui] Laily, don't.\\c[Lalaila] ...Yes, Sui-sama.\\c[Ii] Phew! Such a pretty face, and such a fright, darling!\\c[Sui] At least tell us your terms. Please, Ii-san.\\c[Ii] Let me seeee... I have three conditions. Meet any one of them and it's yours, my dears.\\c[Sui] What are they?\\c[Ii] Well, the first one is...\\s No, 'tis no good, darling. You don't have the thing I'm searching for.\\c[Sui] What do you mean? What thing?\\c[Ii] Why, the four... Oopsie! Any more than that is a seeecret. Now, the next condition.\\c[Sui] That's not fair!\\c[Ii] I'm playing perfectly fair, darling. You really don't have it.\\c[Sui] ...\\c[Ii] The next condition. Somewhere in this world is a dagger called the \\b1\\i35\\b0. Might you have it, my dear?\\c[Sui] ...No, I don't.\\c[Ii] Aaand now, the last! One! Ready?\\c[Sui] ...Ready.\\c[Ii] You give me aaall the food you're carrying.\\c[Sui] B-But that's...\\c[Titi] N-No, Sui-san, you can't! Hand that over and we'll starve to death.\\c[Sui] B-But... it's the one we can actually do.\\c[Titi] It won't do us a lick of good if we're dead.\\c[Sui] Well, that's true, but...\\c[Ii] It's all the same to me, you know. Once you and your friends can agree, I'll hear you out again, darlings.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1235,9 +1235,9 @@
    5960
   ],
   "jp": "【スィー】ちょっ、待って！\\c",
-  "en": "",
+  "en": "[Sui] W-Wait!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1248,9 +1248,9 @@
    5972
   ],
   "jp": "【イー】何でごじゃるか。私は忙しいのです。\\c【スィー】だって、あなたどこにいるかわからないじゃない。\\c【イー】私は宣教師でごじゃるよ。聖地と呼ばれる場所にいるわン。\\c",
-  "en": "",
+  "en": "[Ii] What is it, pray tell? I'm a busy man.\\c[Sui] But we never know where to find you!\\c[Ii] I'm a missionary, darling. I'll be in the place they call the holy land.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1261,9 +1261,9 @@
    5984
   ],
   "jp": "【スィー】あっ‥‥。\\c【ラーライラ】行ってしまいました。\\c【スィー】ンもう、ティティったら。\\c",
-  "en": "",
+  "en": "[Sui] Ah...\\c[Lalaila] He is gone.\\c[Sui] Oh, honestly, Titi!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1274,9 +1274,9 @@
    5996
   ],
   "jp": "【ティティ】無茶言わんといて下さい。補給と地の利は、兵法の大原則ですけん。\\c【スィー】でも‥‥あの\\i34がないと、坑道の先には行けないわ。\\c【ティティ】それは、そうですけん‥‥。\\c",
-  "en": "",
+  "en": "[Titi] Now, be reasonable. Supplies and the lay of the land, those're the first principles of the art of war.\\c[Sui] But... without that \\i34, we can't get any farther than the mine.\\c[Titi] Well, that's so, but...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1287,9 +1287,9 @@
    6100
   ],
   "jp": "【ティティ】ここがジブラール坑道ですか‥‥入ったとたんくずれそうにみえようとですね。\\c【スィー】ここをとおらないと、先へ行けないみたいね。\\c【ラーライラ】危険がなければよいのですが‥‥。\\c",
-  "en": "",
+  "en": "[Titi] So this is Gibral Mine... It looks fit to cave in the second we set foot inside.\\c[Sui] It looks like we can't get any farther without going through here.\\c[Lalaila] I only hope it is not dangerous...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -367,9 +367,9 @@
    1718
   ],
   "jp": "【ラーライラ】スィーさま、もう中に入る必要はありません。\\c【ティティ】そげんことしよるヒマ、なかとですよ。\\c",
-  "en": "",
+  "en": "[Lalaila] Sui-sama, there is no need for us to go inside anymore.\\c[Titi] We ain't got time to be doin' that.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1204,9 +1204,9 @@
    5704
   ],
   "jp": "【ラーライラ】フィールドが消失しています。\\c【スィー】さすがプロフェッサーね。\\c【ティティ】まかしとって下さい。\\c",
-  "en": "",
+  "en": "[Lalaila] The field has disappeared.\\c[Sui] That's our Professor for you.\\c[Titi] Just you leave it to me.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1217,9 +1217,9 @@
    5762
   ],
   "jp": "【ラーライラ】スィーさま。右手の扉に、王家の模様が彫られています‥‥。\\c【スィー】王家の模様が‥‥。\\c",
-  "en": "",
+  "en": "[Lalaila] Sui-sama. The royal pattern is carved into the door on the right...\\c[Sui] The royal pattern...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1230,9 +1230,9 @@
    5772
   ],
   "jp": "【ラーライラ】‥‥タツタ、無事でいて。\\c",
-  "en": "",
+  "en": "[Lalaila] ...Tatsuta, please be safe.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1243,9 +1243,9 @@
    5828
   ],
   "jp": "【ラーライラの声】スィーさま！\\c",
-  "en": "",
+  "en": "[Lalaila's Voice] Sui-sama!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1256,9 +1256,9 @@
    5840
   ],
   "jp": "【スィー】ライリー、どこへ行っていたのよっ。\\c【ラーライラ】すみません。タツタとはぐれてから、虎牢関近くで身をひそめていたのです。\\c【スィー】ンもう、連絡くらいよこしなさい。\\c【ラーライラ】はい。しかし虎牢関付近に、いま兵士たちが次々と集まっていて、出るに出られなく‥‥。\\c【スィー】いいわ。とにかく無事で良かった。\\c【ラーライラ】タツタがオトリですか。\\c【スィー】結果的にはね。タツタ、あれで責任感わりと強いじゃない。\\c【ラーライラ】私のために‥‥？　何て無謀な。\\c【スィー】そこが、あの子のいいとこなんでしょうけどね。\\c【ラーライラ】タツタ‥‥。\\c【スィー】助けに行きたいのは私もそうなんだけど、今は他にやることがあるわ。\\c【ラーライラ】はい‥‥虎牢関の突破ですね。\\c",
-  "en": "",
+  "en": "[Sui] Laily, where have you BEEN?\\c[Lalaila] I am sorry. After I lost sight of Tatsuta, I stayed hidden near Tiger Gate.\\c[Sui] Oh, honestly! You could have at least sent word.\\c[Lalaila] Yes. But soldiers are gathering around Tiger Gate one after another, and I could not get out...\\c[Sui] It's all right. You're safe, and that's what counts.\\c[Lalaila] Is Tatsuta acting as a decoy?\\c[Sui] That's how it turned out. He's got quite a sense of responsibility, that boy, in his own way.\\c[Lalaila] For my sake...? How reckless.\\c[Sui] I suppose that's what's so good about him.\\c[Lalaila] Tatsuta...\\c[Sui] I want to go and help him as much as you do. But right now there's something else we have to do.\\c[Lalaila] Yes... We must get through Tiger Gate.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1269,9 +1269,9 @@
    5872
   ],
   "jp": "\\b1ラーライラ\\b0が仲間に加わった。\\c【ティティ】ラーライラさん、ひさかたぶりになりようですね。\\c【ラーライラ】ありがとう。みんなのために身の危険をていして‥‥。\\c",
-  "en": "",
+  "en": "\\b1Lalaila\\b0 joined the party.\\c[Titi] Lalaila-san, it's been a coon's age.\\c[Lalaila] Thank you. You put yourselves in danger for all of us...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1282,9 +1282,9 @@
    5894
   ],
   "jp": "【ティティの声】スィーさーん！\\c",
-  "en": "",
+  "en": "[Titi's Voice] Sui-saaan!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1295,9 +1295,9 @@
    5906
   ],
   "jp": "【スィー】ティティ、どこへ行っていたのよっ。\\c【ティティ】タツタとはぐれようてから、虎牢関の近うあたりで隠れとったとですよ。\\c【スィー】ンもう、連絡くらいよこしなさい。\\c【ティティ】すんません。けど、虎牢関付近に、いま兵士たちが次々と集まりようて、出るに出られんで‥‥。\\c【スィー】いいわ。とにかく無事で良かった。\\c【ティティ】陽動作戦ですか？　スィーさんの使いよう兵法も興味深かですねぇ。\\c【スィー】そんなんじゃないわ。タツタ、あなたの身を案じて、単身乗り込んで行っちゃうんですもの。\\c【ティティ】タツタが‥‥そげんこつですか。\\c【スィー】彼の陽動がきいてる限りは、危険度はさがっているものの‥‥。\\c【ティティ】はい。早う、何とかせんといかんとですね。\\c",
-  "en": "",
+  "en": "[Sui] Titi, where have you BEEN?\\c[Titi] After I lost sight of Tatsuta, I was hidin' out over near Tiger Gate.\\c[Sui] Oh, honestly! You could have at least sent word.\\c[Titi] Sorry. But there's soldiers gatherin' round Tiger Gate one after another, and I couldn't get out for the life of me...\\c[Sui] It's all right. You're safe, and that's what counts.\\c[Titi] So this is a diversion, is it? Your military tactics are fascinatin', too, Sui-san.\\c[Sui] It's nothing like that. Tatsuta was so worried about you, he went charging in there all by himself.\\c[Titi] Tatsuta did...? He did that for me?\\c[Sui] As long as his diversion keeps working, we're in less danger, but still...\\c[Titi] Yep. We'd best do somethin', and quick.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

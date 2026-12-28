@@ -430,9 +430,9 @@
    2972
   ],
   "jp": "【アーレス】ここを真っ直ぐ進めば、聖者の墓地だ‥‥。\\c",
-  "en": "",
+  "en": "[Ales] The Cemetery of the Saints is straight ahead...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -443,9 +443,9 @@
    3154
   ],
   "jp": "【クエイク】どわぁぁっ！\\c【クエイク】おめぇ、よ。もしかして、おれにホレてんのか？\\c【クエイク】いっとくが、おれはノーマルだからな。\\c",
-  "en": "",
+  "en": "[Quake] Whoaaa!\\c[Quake] Say, you ain't gone and fallen for me, have ya?\\c[Quake] Just so ya know, it's the ladies I go for.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

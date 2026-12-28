@@ -434,9 +434,9 @@
    2942
   ],
   "jp": "【ジジ】砂の神官クエイクは、戦いには非情になれる男‥‥。\\c【ジジ】やめるなら、いまのうちさ‥‥。\\c",
-  "en": "",
+  "en": "[Jiji] Quake, the sand priest, is a man who can turn merciless in a fight...\\c[Jiji] If you want to quit, now's the time...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -447,9 +447,9 @@
    2998
   ],
   "jp": "【ジジ】よく来たね‥‥若き剣士。\\c【アーレス】おしかけたことは、あやまる。\\c【ジジ】ふぇ、ふぇ‥‥アクアさま、おたわむれですな。\\c【アクア】ゆるせ。この男は、放っておけぬ。\\c【ジジ】はてさて、この剣士のどこに、アクアさまを引きつけるものがあるのかね。\\c【アクア】おぬしも、アーレスと話せばわかる。\\c【ジジ】では、話してもらおうか。\\c【アーレス】ここへ来た目的を話す。\\c【ジジ】知っとるよ。砂の神殿へ行きたいんだね。\\c【アーレス】それだけじゃない。\\c【ジジ】母なる心に関してかい。\\c【アーレス】それだけでもない。\\c【ジジ】私の知識かい。\\c【アーレス】そうだ。ジジといったな。あなたは「いきじびき」らしい。\\c【ジジ】ふぇ、ふぇ‥‥多少人よりは知ってるくらいさ。\\c【アーレス】あらゆる知識を持っているそうだ。\\c【ジジ】あたしにできることは、今持ってる知識を後世に伝えることだけさ‥‥。\\c【アーレス】その知識をわけてほしい。\\c【ジジ】知識を得て、どうするね。\\c【アーレス】この世の真実を知りたい。\\c【ジジ】\\b1\\i14\\b0は知ってるだろう。\\c【アーレス】ああ。\\c【ジジ】それが真実さ。\\c【アーレス】‥‥‥‥。\\c【アクア】ジジ‥‥答えてやってくれ。\\c【ジジ】ふう‥‥アクアさまにも、困ったものさね。\\c【アクア】すまぬ。わしも、アーレスが見るものを、見てみたい。\\c【ジジ】さあ、何を聞きたい？\\c",
-  "en": "",
+  "en": "[Jiji] So you've come... young swordsman.\\c[Ales] I apologize for barging in.\\c[Jiji] Heh, heh... Aqua-sama, you will have your little games.\\c[Aqua] Forgive me. I just can't leave this man to himself.\\c[Jiji] Well, well. And what is it about this swordsman that draws you so, Aqua-sama?\\c[Aqua] Talk with Ales, and you'll see it, too.\\c[Jiji] Then let's have him talk.\\c[Ales] I'll tell you why I came here.\\c[Jiji] Oh, I know. You want to go to the sand temple.\\c[Ales] That's not all.\\c[Jiji] Is it to do with the Mother Heart?\\c[Ales] That's not all, either.\\c[Jiji] Is it my knowledge, then?\\c[Ales] Yes. You're Jiji, right? They call you a \"living dictionary\".\\c[Jiji] Heh, heh... I only know a little more than most folk, dearie.\\c[Ales] I hear you have knowledge of everything.\\c[Jiji] All I can do is pass on what I know now to those who come after...\\c[Ales] I want you to share that knowledge with me.\\c[Jiji] And what will you do with it once you have it?\\c[Ales] I want to know the truth of this world.\\c[Jiji] You know the \\b1\\i14\\b0, don't you?\\c[Ales] Yeah.\\c[Jiji] That's the truth.\\c[Ales] ...\\c[Aqua] Jiji... Please, give him an answer.\\c[Jiji] *Sigh*... You're a handful too, Aqua-sama.\\c[Aqua] I'm sorry. But I want to see what Ales sees, too.\\c[Jiji] Well, then. What do you want to ask?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -460,9 +460,9 @@
    3026
   ],
   "jp": "４人の神官に関して",
-  "en": "",
+  "en": "About the Four Priests",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -473,9 +473,9 @@
    3034
   ],
   "jp": "マーサとウィルに関して",
-  "en": "",
+  "en": "About Masa and Will",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -486,9 +486,9 @@
    3042
   ],
   "jp": "ウィルはどこにいる",
-  "en": "",
+  "en": "Where is Will?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -499,9 +499,9 @@
    3050
   ],
   "jp": "神とはいったいなんだ",
-  "en": "",
+  "en": "What exactly is God?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -512,9 +512,9 @@
    3058
   ],
   "jp": "砂の神殿への行き方",
-  "en": "",
+  "en": "How to get to the sand temple",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -525,9 +525,9 @@
    3092
   ],
   "jp": "【ジジ】４人の神官かね‥‥。\\c【アーレス】ああ。彼らはいったい、何なんだ。\\c【ジジ】‥‥‥‥。\\c【アクア】たのむ。\\c【ジジ】しょうがないね‥‥４神官とは。\\c【ジジ】水の精霊、炎の豹、砂の幻影、風のささやき‥‥。\\c【ジジ】母なる心を守る、聖なる番人のことさ‥‥。\\c【ジジ】彼らは４つのエレメント、炎、水、風、砂の魔力を与えられ、それを使ってこの世の平和と調和をたもつ‥‥。\\c【ジジ】母なる心の忠実なしもべにして、大自然の番人‥‥それが４神官さ。\\c【アーレス】４神官は、なぜおれたち人間を苦しめる。\\c【ジジ】なぜは神官にとって意味はない‥‥。\\c【ジジ】母なる心は、神官にとって絶対のことだからね‥‥。\\c【アーレス】つまり、神しかその理由を知らないということか。\\c【ジジ】そのとおり。\\c【アーレス】神の心は、神官にとって絶対か‥‥。\\c【アクア】これ、わしの方を見るでない。\\c【ジジ】アクアさま、母なる心に疑問をいだいてはなりませんぞ。\\c【アクア】わしは母なる心の忠実なしもべじゃ。だが、アーレスが見るものを、わしも見てみたいと思っておる。\\c【ジジ】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Jiji] The Four Priests, is it...?\\c[Ales] Yeah. What exactly are they?\\c[Jiji] ...\\c[Aqua] Please.\\c[Jiji] Oh, if I must... The Four Priests, you see...\\c[Jiji] The Spirit of Water, the Leopard of Flame, the Mirage of Sand, the Whisper of the Wind...\\c[Jiji] They're the holy guardians who protect the Mother Heart...\\c[Jiji] They were given the magic of the four elements, fire, water, wind and sand, and with it they keep this world in peace and harmony...\\c[Jiji] Faithful servants of the Mother Heart, and guardians of nature itself... That's what the Four Priests are.\\c[Ales] Why do the Four Priests make us humans suffer?\\c[Jiji] \"Why\" means nothing to a priest...\\c[Jiji] To a priest, the Mother Heart is absolute, you see...\\c[Ales] So only God knows the reason.\\c[Jiji] Just so.\\c[Ales] To a priest, God's heart is absolute, huh...\\c[Aqua] Here, now, don't you look at me.\\c[Jiji] Aqua-sama, you mustn't have doubts about the Mother Heart.\\c[Aqua] I'm a faithful servant of the Mother Heart. But I want to see what Ales sees, too.\\c[Jiji] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -538,9 +538,9 @@
    3180
   ],
   "jp": "【ジジ】マーサとウィルは、神の唄の称号をもつ、選ばれし者‥‥。\\c【ジジ】２人の身体には、杖が刻まれている。２つの杖が母なる心の目の前で交わったとき‥‥。\\c【ジジ】母なる心の、大いなる意志が実現されるという。\\c【アーレス】人間を滅ぼすという意志か。\\c【ジジ】ふぇ、ふぇ‥‥それは、母なる心にしかわからんことさね‥‥。\\c【アーレス】だが、マーサはすでにこの世にはいない。\\c【ジジ】そうさ。ウィルだけを残して、マーサは１人、この世を去った‥‥。\\c【ジジ】母なる心の意志は、次に何を望まれるのか‥‥。\\c【ジジ】こればかりは、あたしにもわからんよ‥‥。\\c",
-  "en": "",
+  "en": "[Jiji] Masa and Will are chosen ones, who bear the title Song of God...\\c[Jiji] Each has a staff engraved on her body. When the two staffs cross before the eyes of the Mother Heart...\\c[Jiji] The great will of the Mother Heart will be done, they say.\\c[Ales] You mean the will to destroy mankind?\\c[Jiji] Heh, heh... Only the Mother Heart knows that, dearie...\\c[Ales] But Masa isn't in this world anymore.\\c[Jiji] That's right. Masa has left this world all alone, and only Will remains...\\c[Jiji] What will the Mother Heart wish for next, I wonder...?\\c[Jiji] That's one thing even I don't know...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -551,9 +551,9 @@
    3268
   ],
   "jp": "【ジジ】ウィルは、まだ生きてるよ‥‥。\\c【ジジ】砂の神官が、その場所を知っている‥‥。\\c【ジジ】会って聞いてみることだね‥‥ふぇ、ふぇ。\\c【ジジ】ウィルに会ってどうするつもりだい？\\c【ジジ】ふぇ、ふぇ‥‥マーサの言葉を伝えるか。女々しいのお。\\c【アクア】ジジ！　言いすぎじゃ。\\c【アーレス】アクア、いいんだ。\\c【アクア】アーレス‥‥。\\c",
-  "en": "",
+  "en": "[Jiji] Will is still alive...\\c[Jiji] The sand priest knows where she is...\\c[Jiji] You'd best meet him and ask... Heh, heh.\\c[Jiji] And what do you mean to do when you meet Will?\\c[Jiji] Heh, heh... Give her Masa's message, is it? What a mama's boy.\\c[Aqua] Jiji! That's going too far.\\c[Ales] It's all right, Aqua.\\c[Aqua] Ales...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -564,9 +564,9 @@
    3356
   ],
   "jp": "【ジジ】母なる心‥‥大いなる生命の源。\\c【ジジ】神に会うためには、４人の神官の協力がなければならん‥‥。\\c【ジジ】彼らの協力を、みごと手に入れられれば、母なる心に出会うこともできるだろう‥‥。\\c【ジジ】ふぇ、ふぇ‥‥今のおまえさんは、アクアさまを味方につけただけ。\\c【ジジ】砂の神官、炎の神官、そして風の神官‥‥おまえさんが百ぺん死んでもおかしくないねぇ。\\c【ジジ】ふぇ、ふぇ‥‥。\\c",
-  "en": "",
+  "en": "[Jiji] The Mother Heart... The great source of all life.\\c[Jiji] To meet God, you must have the help of the Four Priests...\\c[Jiji] Manage to win them over, and you may well come face to face with the Mother Heart...\\c[Jiji] Heh, heh... But so far, all you've got on your side is Aqua-sama.\\c[Jiji] The priest of sand, the priest of fire, and then the priest of wind... It'd be no wonder if you died a hundred times over.\\c[Jiji] Heh, heh...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -577,9 +577,9 @@
    3444
   ],
   "jp": "【アーレス】最後の質問だ。砂の神殿への行き方を教えてくれ。\\c【ジジ】砂漠から行けるよ。\\c【アーレス】砂漠には砂嵐が‥‥。\\c【ジジ】もう、やんどるよ。\\c【アーレス】ジジ、あなたが？\\c【ジジ】砂漠を支配するは砂の神官‥‥砂嵐がとまったということは、神官がおまえさんに会う意思を示したということさ。\\c【アーレス】‥‥‥‥。\\c【ジジ】会うということは、戦うということと同じ意味さ‥‥砂の神官と戦って、勝てるかい？\\c【アーレス】わからん。だが、おれの全てをかけて倒す。\\c【ジジ】おやおや。協力をえるのではなかったのかい？\\c【ジジ】殺しあいが剣士のつとめだからねぇ。ふぇ、ふぇ‥‥。\\c【アーレス】ありがとう、ジジ。恩はわすれぬ。\\c【ジジ】行けば、殺しあいになるよ。\\c【アーレス】だが、行かねばならん。\\c【ジジ】殺しあうためにかい？\\c【アーレス】‥‥さらばだ。もう会うこともないだろう。\\c【ジジ】どうかな。おぬしが真の勇者たらんとするなら、もう一度あたしのとこにくるよ‥‥ふぇ、ふぇ、ふぇ。\\c【アーレス】どういう意味だ？　おれがもう一度、ここへ来るとは。\\c【ジジ】そのときにわかるよ‥‥。\\c",
-  "en": "",
+  "en": "[Ales] One last question. Tell me how to get to the sand temple.\\c[Jiji] You can get there through the desert.\\c[Ales] But there's a sandstorm in the desert...\\c[Jiji] It's already stopped.\\c[Ales] Jiji, did you...?\\c[Jiji] It's the sand priest who rules the desert... If the storm has stopped, it means the priest is willing to meet you.\\c[Ales] ...\\c[Jiji] And meeting him means the same thing as fighting him... Can you fight the sand priest and win?\\c[Ales] I don't know. But I'll put everything I have into beating him.\\c[Jiji] Dear, dear. Weren't you going to win his help?\\c[Jiji] Ah, but killing is a swordsman's trade, isn't it? Heh, heh...\\c[Ales] Thank you, Jiji. I won't forget this.\\c[Jiji] If you go, it'll be kill or be killed.\\c[Ales] I still have to go.\\c[Jiji] To kill or be killed?\\c[Ales] ...Farewell. I doubt we'll meet again.\\c[Jiji] I wonder. If you mean to be a true hero, you'll come to old Jiji once more... Heh, heh, heh.\\c[Ales] What does that mean? Why would I come here again?\\c[Jiji] You'll know when the time comes...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -590,9 +590,9 @@
    3452
   ],
   "jp": "【アーレス】‥‥‥‥。\\c【アクア】アーレスよ。\\c",
-  "en": "",
+  "en": "[Ales] ...\\c[Aqua] Ales, my boy.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -603,9 +603,9 @@
    3464
   ],
   "jp": "【アクア】砂の神官‥‥クエイクは手ごわいぞ。真正面から戦ったのでは、勝てぬ。\\c【アーレス】だが、真正面から戦うことに意味がある。クエイクは、そういう男ではないのか。\\c【アクア】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Aqua] The sand priest... Quake is a tough one. Fight him head-on, and you can't win.\\c[Ales] But fighting him head-on is what matters. Isn't that the kind of man Quake is?\\c[Aqua] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -616,9 +616,9 @@
    3472
   ],
   "jp": "【アーレス】倒さねばならん。おれの全霊をかけて！\\c",
-  "en": "",
+  "en": "[Ales] I have to beat him. With all my heart and soul!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -629,9 +629,9 @@
    3550
   ],
   "jp": "【フレア】なんだと！？　もう一度、言ってみるがいい！\\c【クエイク】ちっと静かにしてくれねぇか、え？\\c【フレア】クエイク、きさまの言うことは話にならんっ！\\c【クエイク】そうか、話にならんか。\\c【フレア】あの男を砂漠に入れ、あまつさえ対等に決闘だと？　ざれごとを！\\c【クエイク】ヤツの言い分は面白ぇ。うなずくところも少なくない。\\c【フレア】話にならん！　母なる心の意志を、忘れたのかっ。\\c【クエイク】忘れちゃいねぇ。\\c【フレア】きさまは神のさばきに参加せず、ウィルの身を己の手元に置き、シー・アークではのうのうと愚民どもと‥‥。\\c【クエイク】おいおい、そんなに熱くなると、こめかみから血が吹き出るぜ。\\c【フレア】弁明の１つでもしてみるがいい！\\c【クエイク】プレン・アークのことは了解ずみのはずだ。ウィルをあずかったのは自決をさせぬため。シー・アークはおれの趣味。\\c【フレア】なにを、ざれごとを‥‥。\\c【クエイク】フレア、おめぇのミスで、マーサが死んじまったこと、忘れてんじゃーねぇのか。\\c【フレア】‥‥‥‥。\\c【クエイク】１つの杖は失われた。もう１つの杖にどんな意味があるのか、そいつは誰にもわからねぇ。\\c【フレア】であるならば、神の裁決がだされるまでは、今までの勅命にしたがうが道理であろうが！\\c【クエイク】マジメっこだな相変わらず。おめぇは、よ。\\c【フレア】きさまが不真面目すぎるのだ。アーレスは殺せ！\\c【クエイク】さかずきをかわしちまったからなぁ。もういっかい、一緒に飲みてぇもんだし、よ。\\c【フレア】きさま、神官としての自覚がないのかっ。\\c【クエイク】ねーのかもなぁ。\\c【フレア】なんだと‥‥。\\c【クエイク】そんな恐ぇ顔をすんな。奇麗な顔が、だいなしだぜ。\\c【フレア】顔のことは‥‥言うな。\\c【クエイク】あいつなら、その傷も気にせず、腹をわって話し合えるぜ。\\c【フレア】この傷を見れば、誰もが顔をしかめ、まるで汚物を見るような目を私に向ける。例外はない。\\c【クエイク】‥‥‥‥。\\c【フレア】次に顔のことを言えば、たとえきさまであっても殺す。\\c【クエイク】わかったよ‥‥顔のことはもう言わねぇ。\\c【フレア】どうするつもりだ。\\c【クエイク】ヤツはジジのところへ行ってるころだ。まもなくここへ来るだろう。\\c【フレア】ジジも神から大いなる知識を与えられておいて‥‥まして神官のアクア、何を考えているのか。\\c【クエイク】あいつにゃ、あいつなりの考えでもって、一緒に行動してんだろうよ。\\c【フレア】\\b1メイルストローム\\b0に行き、ウィンディに報告をする。\\c",
-  "en": "",
+  "en": "[Flare] What!? Say that again, if you dare!\\c[Quake] Keep it down a little, will ya, huh?\\c[Flare] Quake, there is no talking to you!\\c[Quake] That so? No talkin' to me, huh?\\c[Flare] You would let that man into the desert, and then grant him a duel as your equal? What nonsense!\\c[Quake] The guy's got some interestin' things to say. And there's a fair bit of it I gotta nod along to.\\c[Flare] There is no talking to you! Have you forgotten the will of the Mother Heart!?\\c[Quake] I ain't forgotten.\\c[Flare] You took no part in God's Judgment. You keep Will in your own hands. And in Sea Arc you idle away your days with that foolish rabble...\\c[Quake] Whoa, whoa. Get that steamed up, and the blood's gonna come spurtin' outta your temples.\\c[Flare] Let me hear you say one word in your own defense!\\c[Quake] You all signed off on me and Plen Arc. I took Will in to keep her from killin' herself. And Sea Arc's my hobby.\\c[Flare] What nonsense is this...?\\c[Quake] Flare, ya ain't forgettin' that it was your slip-up that got Masa killed, are ya?\\c[Flare] ...\\c[Quake] One of the staffs is lost. What the other one's good for now, there ain't nobody who knows.\\c[Flare] Then until God hands down a decision, reason demands that we obey the commands we were given!\\c[Quake] Same old goody two-shoes. That's you all over, y'know.\\c[Flare] It is you who are not serious enough. Kill Ales!\\c[Quake] Thing is, I already shared a drink with him. And I'd kinda like to have another one with him, y'know.\\c[Flare] Have you no sense of what it is to be a priest!?\\c[Quake] Maybe I ain't.\\c[Flare] What did you say...?\\c[Quake] Don't make such a scary face. Ya'll ruin those pretty looks.\\c[Flare] Do not... speak of my face.\\c[Quake] That guy wouldn't care about any scar. He'd have a real heart-to-heart with ya.\\c[Flare] All who see this scar grimace, and look upon me as though I were filth. There are no exceptions.\\c[Quake] ...\\c[Flare] Speak of my face again, and I shall kill even you.\\c[Quake] All right, all right... Not another word about your face.\\c[Flare] What do you intend to do?\\c[Quake] He oughta be at Jiji's place about now. He'll be here before long.\\c[Flare] Jiji, too, after God granted her such great knowledge... And Aqua, a priestess no less! What can she be thinking?\\c[Quake] I figure she's got her own ideas, and that's why she's goin' around with him.\\c[Flare] I go to \\b1Maelstrom\\b0, to report to Windy.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -642,9 +642,9 @@
    3564
   ],
   "jp": "【クエイク】けっ、あの女か。無慈悲ってー言葉を絵に描くと、あの女になるな。\\c【フレア】母なる心の、忠実なるしもべだ。\\c【クエイク】プレン・アーク壊滅を指揮したのは、あいつだったな‥‥念の入ったこわしようだ。性格あらわれてんなぁ。\\c【フレア】４神官を統括する風の神官ウィンディを、そこまで悪し様に言える度胸が、きさまにあるとはな。\\c【クエイク】ま、ここはおれのテリトリーだ。ウィンディにも、文句は言わせねぇ。\\c【フレア】なぜそこまで、アーレスのことを。\\c【クエイク】さあな。だが放っておけねぇなにかを持ってるんだよ、アイツは。\\c【フレア】そこに、アクアもひかれたというのか。\\c",
-  "en": "",
+  "en": "[Quake] Tch, that woman? If ya drew a picture of the word \"merciless\", it'd come out lookin' like her.\\c[Flare] She is a faithful servant of the Mother Heart.\\c[Quake] She's the one who ran the show when Plen Arc got wiped out, right...? Real thorough job of wreckin' it. Shows ya what she's like.\\c[Flare] Windy, the wind priestess, commands the Four Priests. I did not think you had the nerve to speak so ill of her.\\c[Quake] Well, this here's my territory. I ain't takin' any lip, not even from Windy.\\c[Flare] Why do you go so far for Ales?\\c[Quake] Beats me. But he's got somethin', that guy. Somethin' that won't let ya leave him be.\\c[Flare] And you say that is what drew Aqua to him as well?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -655,9 +655,9 @@
    3578
   ],
   "jp": "【クエイク】かもな‥‥だがおれは、手加減はしねぇ。男同士の話し合いは、まず殴り合いからだ。生き死にをかけた、な。\\c【フレア】私には‥‥わからぬ。\\c【クエイク】フレア、あそこには行くな。メイルストロームに行くのはやめておけ。\\c【フレア】フッ、ウィンディを恐れたか。\\c【クエイク】バカ。たぶん、おめぇ、殺されるぜ。\\c",
-  "en": "",
+  "en": "[Quake] Could be... But I ain't gonna go easy on him. When men talk things out, they start with their fists. With their lives on the line, y'know.\\c[Flare] That is... beyond me.\\c[Quake] Flare, don't go there. Forget about goin' to Maelstrom.\\c[Flare] Hmph. Has Windy frightened you?\\c[Quake] Dummy. Odds are you're gonna get yourself killed.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -668,9 +668,9 @@
    3586
   ],
   "jp": "【フレア】ざれごとを。\\c【クエイク】そうかい。いちおう、忠告はしたぜ‥‥。\\c",
-  "en": "",
+  "en": "[Flare] Nonsense.\\c[Quake] That so? Well, I warned ya...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

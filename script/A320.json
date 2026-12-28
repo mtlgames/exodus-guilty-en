@@ -434,9 +434,9 @@
    2984
   ],
   "jp": "【フレア】アーレス‥‥ここはシー・アークだ。\\c【アーレス】ああ。少し、寄ってみたかったんだ‥‥いろいろと思い出もあるしな。\\c【フレア】だが、アクアやクエイクが、炎の神殿で待っている。\\c【アーレス】わかった‥‥寄り道もこれくらいにしよう。\\c",
-  "en": "",
+  "en": "[Flare] Ales... This is Sea Arc.\\c[Ales] Yeah. I just wanted to stop by... I have a lot of memories here.\\c[Flare] But Aqua and Quake are waiting at the fire temple.\\c[Ales] All right... Enough detours, then.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -447,9 +447,9 @@
    3092
   ],
   "jp": "【男】おう、アーレスではないか。\\c【男】クエイクどのまで‥‥しかも美人のおなごを２人もつれて。\\c【男】えらく出世したみたいだぞ、アーレス。\\c【男】えっ、クエイクどのと、そこのおなごは、神官だって？\\c【男】またまた、わしをかつごうとしてもダメじゃぞ。神官がそんな、にこやかにしてるはずないじゃろ。\\c【男】おや、クエイクどの、そんな悲しい顔をしてどうなされた。\\c【男】でもアーレス。おまえはいい仲間に恵まれてるようじゃな。生き生きしとる。\\c【男】静かに暮らせ‥‥平和こそが一番じゃ。\\c",
-  "en": "",
+  "en": "[Man] Oh, if it isn't Ales.\\c[Man] And Master Quake, too... And you've two fine ladies along with you, no less.\\c[Man] You seem to have come up in the world, Ales.\\c[Man] Eh? Master Quake and that lady there are priests?\\c[Man] Oh, come now, you can't pull my leg. No priest would ever be that cheerful.\\c[Man] My, Master Quake, why such a sad face?\\c[Man] Still, Ales, it looks like you're blessed with good friends. You're full of life.\\c[Man] Live quietly... Peace is the best thing there is.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -460,9 +460,9 @@
    3192
   ],
   "jp": "【アーレス】ここが‥‥シー・アークか。\\c【アーレス】確かに、のどかで平穏な集落という感じだ‥‥。\\c【アーレス】波の音が心地いい‥‥確かに、ウルにはなかった雰囲気だ。\\c",
-  "en": "",
+  "en": "[Ales] So this is... Sea Arc.\\c[Ales] It really does feel like a calm, peaceful village...\\c[Ales] The sound of the waves is soothing... Ul never had this kind of air about it, that's for sure.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -473,9 +473,9 @@
    3204
   ],
   "jp": "【男】よう、兄さん。いい身体してんなぁ。\\c【アーレス】‥‥？\\c【男】へっへっへ、ほれぼれする。うーん‥‥肉づきもいい。\\c【アーレス】あまり、身体をさわられたくないのだが。\\c【男】んじゃあ、こうやってさすったりすると‥‥わっはっは、そんな殺気をはなつな、冗談だ。\\c【アーレス】何の用だ。\\c【男】よしっ、決まった。合格。\\c【アーレス】‥‥？\\c【男】ついてきな。\\c",
-  "en": "",
+  "en": "[Man] Yo, buddy. That's some build ya got there.\\c[Ales] ...?\\c[Man] Heh heh heh, a real beauty. Hmm... Good meat on them bones, too.\\c[Ales] I'd rather not be touched.\\c[Man] So if I was to give ya a little rub like this... Wah ha ha, don't look at me like you're gonna kill me. I'm kiddin'.\\c[Ales] What do you want?\\c[Man] All right, that settles it. Ya pass.\\c[Ales] ...?\\c[Man] Follow me.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -494,9 +494,9 @@
    3224
   ],
   "jp": "【男】何をやってる。男だろう、おめぇ。\\c【アーレス】何の話だ。\\c【男】決まってる、コレよコレ。おめぇなら合格だ。賃金もはずむぜ。\\c【アーレス】賃金‥‥？\\c",
-  "en": "",
+  "en": "[Man] What are ya doin'? You're a man, ain't ya?\\c[Ales] What are you talking about?\\c[Man] What else? This, this right here. You'll do just fine. And the pay's good, too.\\c[Ales] Pay...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -429,9 +429,9 @@
    2948
   ],
   "jp": "【ウィンディ】なぜ、ここへ来たの‥‥？\\c【アーレス】‥‥色々な場所に色々な思い出がある。のうりに焼きつけておきたくてな。\\c【ウィンディ】それは、死を覚悟しているということ？\\c【アーレス】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Windy] Why have you come here...?\\c[Ales] ...Different places hold different memories. I wanted to burn them into my mind.\\c[Windy] Does that mean you are prepared to die?\\c[Ales] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
    3032
   ],
   "jp": "【アクア】アーレス、なにをウロウロしてるのじゃ。\\c【アクア】シー・アークは反対方向じゃぞ。\\c",
-  "en": "",
+  "en": "[Aqua] Ales, what are you wandering around for?\\c[Aqua] Sea Arc is in the opposite direction, my boy.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -455,9 +455,9 @@
    3070
   ],
   "jp": "【アクア】アーレス、なんでヘビークエイクへ来たのじゃ。\\c【クエイク】アーレスは、ここがいいんだとよ。\\c【アクア】アーレスはそんな男じゃない。のう、アーレス。\\c【クエイク】そんな男って、どんな男だよ‥‥。\\c",
-  "en": "",
+  "en": "[Aqua] Ales, why have you come to Heavy Quake?\\c[Quake] Ales says he likes it here.\\c[Aqua] Ales isn't that kind of man. Are you, Ales?\\c[Quake] Whaddaya mean, \"that kind of man\"...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -468,9 +468,9 @@
    3198
   ],
   "jp": "【声】よく来たな、アーレス。\\c",
-  "en": "",
+  "en": "[Voice] Glad ya could make it, Ales.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -481,9 +481,9 @@
    3210
   ],
   "jp": "【クエイク】待ちわびたぜ。\\c【アーレス】ああ、望みどおり来た。\\c【クエイク】おめぇとはやりあいたくなかったぜ。だが、むしょうにやりたくなるときもある。今がそんなときだ。\\c【アクア】‥‥クエイク。久しぶりじゃの。\\c【クエイク】アクアか。久しぶりだな。こいつのどこにホレた？\\c【アクア】おぬしもわかっておろう。放っておけなくなる男なのじゃ。\\c【クエイク】へへっ‥‥そいつはまぁ、やりあってからの話だな。\\c【アクア】どうあっても、やりあうか。\\c【クエイク】おう。久々に身体を動かせる気分だぜ‥‥言っておくがアクア。\\c【アクア】手出しはせん。だが、アーレスに勝てるかな。\\c【クエイク】言ってくれるじゃねぇか‥‥おいアーレス！\\c【アーレス】うむ。\\c【クエイク】どっちが勝っても、恨みっこなしだぜ。\\c【アーレス】わかっている。だがおれが勝ったときは‥‥。\\c【クエイク】おめぇに協力しよう。多少、な。\\c【アーレス】十分だ。\\c【クエイク】いくぜ‥‥一瞬で決めてやる、若造。\\c",
-  "en": "",
+  "en": "[Quake] I got tired of waitin'.\\c[Ales] Well, I'm here, just as you wanted.\\c[Quake] I didn't wanna fight ya. But there's times when I'm just itchin' to. And this is one of 'em.\\c[Aqua] ...Quake. It's been a long time.\\c[Quake] Aqua, huh? Long time no see. What'd ya see in this guy?\\c[Aqua] You know it as well as I do. He's a man you just can't leave to himself.\\c[Quake] Heh heh... Well, we can talk about that after we fight.\\c[Aqua] So you're set on fighting, no matter what?\\c[Quake] You bet. I feel like stretchin' my muscles for the first time in ages... And I'm tellin' ya now, Aqua.\\c[Aqua] I won't interfere. But can you beat Ales, I wonder?\\c[Quake] Now them's fightin' words... Hey, Ales!\\c[Ales] Yeah.\\c[Quake] No hard feelings, whoever wins.\\c[Ales] I know. But if I win...\\c[Quake] I'll help ya out. A little, y'know.\\c[Ales] That's enough.\\c[Quake] Here I come... I'll finish this in a flash, kid.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -494,9 +494,9 @@
    3252
   ],
   "jp": "【アーレス】‥‥勝負あったな。\\c【クエイク】ピョンピョン、バッタみてぇなヤツだぜ‥‥太陽光を背に、上から来るたぁ。\\c【アーレス】破壊力が全てと思ってるヤツには、この戦法は有効でね。しかもあんたはこのおれを、あまくみすぎた。\\c【クエイク】だが、なぜおれを殺らん。\\c【アーレス】あんたは、殺りたくない。\\c【クエイク】ほう‥‥だったら、まだ勝負はついてねぇ。\\c【アーレス】‥‥なに？\\c【クエイク】うおりゃっ！\\c",
-  "en": "",
+  "en": "[Ales] ...It's over.\\c[Quake] Hoppin' around like some grasshopper... Comin' down from above, with the sun at your back.\\c[Ales] It works well on a man who thinks brute force is everything. And you took me too lightly.\\c[Quake] But why don't ya kill me?\\c[Ales] You, I don't want to kill.\\c[Quake] Oh...? Then this fight ain't over yet.\\c[Ales] ...What?\\c[Quake] Uoooryah!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -507,9 +507,9 @@
    3280
   ],
   "jp": "【クエイク】あめぇんだよ、おめぇは、よ！\\c【アーレス】‥‥‥‥。\\c【クエイク】剣を突きつけたら、迷わず斬れ！　それが戦いだろうが！\\c【アーレス】だがそうすれば、クエイク、あんたは死んでいるぞ。\\c【クエイク】くっ‥‥そりゃそうだが、そうじゃねぇんだ！\\c【アーレス】では、あのまま斬れば、あんたは本望だったというのか。\\c【クエイク】ちっがうんだよ。わっかんねぇかな。おれは剣士としての心得をだな‥‥。\\c【アクア】フフフ‥‥クエイク、おぬしの負けじゃ。\\c【クエイク】ちっ‥‥。\\c【アクア】アーレスは、おぬしを殺したくなかった。だから、すんでのところで剣をとめた。\\c【クエイク】わかってら。だが、その甘さがおめぇに、いつか死をまねくぜ。\\c【アーレス】気をつけよう‥‥ときに。\\c【クエイク】わぁってるよ。約束は守ってやる。\\c【アクア】クエイク、いさぎよいぞ。\\c【クエイク】とにかく、いつまでも女みてぇに座り込んでるんじゃねぇ。\\c",
-  "en": "",
+  "en": "[Quake] You're soft, y'know that!? Way too soft!\\c[Ales] ...\\c[Quake] When ya got your sword at a man's throat, ya cut! No hesitatin'! That's what a fight is!\\c[Ales] But if I'd done that, Quake, you'd be dead.\\c[Quake] Urgh... Well, yeah, but that ain't the point!\\c[Ales] So you'd have been satisfied if I'd gone ahead and cut you down?\\c[Quake] Nooo! Ya just don't get it, do ya? I'm talkin' about how a swordsman oughta think, and...\\c[Aqua] Hee hee hee... Quake, you lose this one.\\c[Quake] Tch...\\c[Aqua] Ales had no wish to kill you. That's why he stopped his blade at the very last moment.\\c[Quake] I know that. But that soft streak's gonna get ya killed someday.\\c[Ales] I'll be careful... By the way.\\c[Quake] Yeah, yeah, I know. I'll keep my promise.\\c[Aqua] Quake, you're a good loser.\\c[Quake] Anyhow, quit sittin' there on the ground like some dainty maiden.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -520,9 +520,9 @@
    3304
   ],
   "jp": "【クエイク】いいか、今度戦うときは、迷わず剣を振り下ろせ！　でないと、おめぇ、死ぬぜ。\\c【アーレス】ああ。気をつけよう。\\c【クエイク】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Quake] Listen up. Next time ya fight, ya bring that sword down and ya don't hesitate! Or else you're gonna die.\\c[Ales] Right. I'll be careful.\\c[Quake] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -533,9 +533,9 @@
    3318
   ],
   "jp": "【クエイク】協力はしてやる。これがそのあかしだ。\\c",
-  "en": "",
+  "en": "[Quake] I'll help ya out. Here's the proof.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -546,9 +546,9 @@
    3334
   ],
   "jp": "アーレスは「\\b1\\i2\\b0」を手に入れた。\\w60\\s\\h",
-  "en": "",
+  "en": "Ales obtained the \\b1\\i2\\b0.\\w60\\s\\h",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -559,9 +559,9 @@
    3348
   ],
   "jp": "【クエイク】だがな、まだ全面的にとは言えねぇ。\\c【アクア】クエイク、おぬし！\\c【クエイク】おれは多少、協力すると言っただけだぜ。\\c【アーレス】‥‥どうすれば、全面的に協力してもらえる。\\c【クエイク】こいつを。\\c",
-  "en": "",
+  "en": "[Quake] But I ain't sayin' I'm with ya all the way. Not yet.\\c[Aqua] Quake, you...!\\c[Quake] All I ever said was I'd help ya some.\\c[Ales] ...What do I have to do to get you with me all the way?\\c[Quake] Take this.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -572,9 +572,9 @@
    3366
   ],
   "jp": "【アーレス】‥‥これは？\\c【クエイク】おめぇに、貸しといてやる。こいつで、みずからの行き先を、切り開いてみな‥‥。\\c【アーレス】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Ales] ...What is it?\\c[Quake] I'm lendin' it to ya. See if you can use it to carve out your own road...\\c[Ales] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -585,9 +585,9 @@
    3382
   ],
   "jp": "アーレスは「\\b1\\i10\\b0」を手に入れた。\\w60\\s\\h",
-  "en": "",
+  "en": "Ales obtained the \\b1\\i10\\b0.\\w60\\s\\h",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -598,9 +598,9 @@
    3396
   ],
   "jp": "【クエイク】おれもアクアも、当然そいつがどういう意味をもつかは知っている。だが、それは教えねぇ。\\c【アーレス】‥‥わかった。これを使って、道を切り開くんだな。\\c【クエイク】そうよ。だが、そいつの使い道、わかるかな？\\c",
-  "en": "",
+  "en": "[Quake] Me and Aqua know what that thing means, 'course we do. But I ain't tellin'.\\c[Ales] ...All right. So I use this to carve out a road.\\c[Quake] You got it. But can ya figure out what it's for, I wonder?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -611,9 +611,9 @@
    3482
   ],
   "jp": "【アクア】アーレス、クエイクの出した問題を、みごと解決してみよ。\\c【アーレス】わかった。なんとかやってみる。しばし、おわかれだな。\\c【アクア】アーレス‥‥少しさびしいぞ。\\c",
-  "en": "",
+  "en": "[Aqua] Ales, let me see you solve this riddle of Quake's, and solve it well.\\c[Ales] All right. I'll manage somehow. I guess this is goodbye for a while.\\c[Aqua] Ales... I'll be a little lonely, you know.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -624,9 +624,9 @@
    3498
   ],
   "jp": "\\b1アクア\\b0が仲間からはずれた。\\c",
-  "en": "",
+  "en": "\\b1Aqua\\b0 left the party.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -637,9 +637,9 @@
    3510
   ],
   "jp": "【クエイク】こらこらこらぁ！　妙な雰囲気になってんじゃねぇ。\\c【アーレス】‥‥‥‥。\\c【クエイク】いいか、アーレス。おめぇの男気ってのを、おれに見せてみろ。\\c【アーレス】わかった。必ず、おれの手で切り開いてみせる。\\c",
-  "en": "",
+  "en": "[Quake] Hey, hey, hey! Enough with the soppy goodbyes, you two!\\c[Ales] ...\\c[Quake] Listen, Ales. You show me what kinda man ya are.\\c[Ales] All right. I'll carve out that road with my own two hands. Count on it.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -650,9 +650,9 @@
    3530
   ],
   "jp": "【アクア】行ってしまったな‥‥。\\c【クエイク】そうだな。\\c【アクア】おぬし、アーレスの何を見たがっている。\\c【クエイク】別に。ヤツがおれを倒したから、約束を守っただけだ。\\c【アクア】何を言う。おぬしが本気を出せば、アーレスは今ごろ‥‥。\\c【クエイク】勝負は勝負だ。おれはマジだったぜ。\\c【アクア】そういうことにしておくか。だがおぬし、アーレスが去ってさびしそうな顔をしておる。\\c【クエイク】バカ言うんじゃねぇ。だが、どうしようもねぇ甘ちゃんだぜ、やつは。\\c【アクア】うむ。それがいつか、アーレス自身を苦しめねばいいが‥‥。\\c【クエイク】ウィンディが出てきたら、確実に殺されるぜ。\\c【アクア】‥‥あやつが、出てくるか。\\c【クエイク】ああ。フレアと一緒に、やってくるんじゃねぇのか。\\c【アクア】それが運命なら、しかたあるまい。\\c【クエイク】しかたねぇ、か。\\c【アクア】わしらに手出しはできぬ。\\c【クエイク】‥‥‥‥。\\c【アクア】アーレス‥‥みごと母なる心に、出会ってみよ。おのれ自身の力で。\\c",
-  "en": "",
+  "en": "[Aqua] And there he goes...\\c[Quake] Yep.\\c[Aqua] What is it you're hoping to see in Ales, eh?\\c[Quake] Nothin'. He beat me, so I kept my promise. That's all.\\c[Aqua] Nonsense. If you'd fought in earnest, Ales would be, by now...\\c[Quake] A fight's a fight. I was dead serious.\\c[Aqua] We'll leave it at that, then. But my, what a lonely face you're making now that Ales is gone.\\c[Quake] Don't talk stupid. But man, that guy's a hopeless softie.\\c[Aqua] Mm. I only hope it doesn't bring him suffering one day...\\c[Quake] If Windy shows up, he's dead for sure.\\c[Aqua] ...You think she'll come?\\c[Quake] Yep. Wouldn't surprise me if she turned up with Flare.\\c[Aqua] If that is fate, it can't be helped.\\c[Quake] Can't be helped, huh?\\c[Aqua] We may not lift a finger.\\c[Quake] ...\\c[Aqua] Ales... Go and meet the Mother Heart, my boy. By your own strength.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

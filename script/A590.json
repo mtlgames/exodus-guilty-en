@@ -434,9 +434,9 @@
    2956
   ],
   "jp": "【アクア】アーレス‥‥。\\c",
-  "en": "",
+  "en": "[Aqua] Ales...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -447,9 +447,9 @@
    2972
   ],
   "jp": "【アクア】よいのか、もう。\\c【アーレス】ああ。待たせたな。\\c【アクア】フレアとの結びつきを、強く心にとめておくのじゃぞ。最後におぬしを救うのは、その想いじゃ。\\c【アーレス】‥‥わかった。クエイクは？\\c【アクア】母なる心からの干渉を、はいじょしておる。\\c【アーレス】防御ってことか‥‥。\\c【アクア】だが、そう長くはもつまい。\\c【アーレス】どうすればいい？\\c【アクア】わしが手をかせば、あるいはもう少しはもつやもしれぬ。\\c【アーレス】それも、気休めにすぎないのか。\\c【アクア】うむ。直接母なる心に会って説くしか手はない。\\c【アーレス】どうやって会う。\\c【アクア】ジーナ＝イー山へ行かねばならん。だがおぬしは人間じゃ。人間が行くには４つの聖なる道具が必要じゃ。\\c【アーレス】‥‥ウィンディが持っているものは？\\c【アクア】わからぬ。\\c【アーレス】直接会って、話をするしかないな。\\c【アクア】ウィンディはいま、精神的に不安定じゃ。おぬしが行けばどうなるか‥‥。\\c【アーレス】だが行くしかない。\\c【アクア】わしとクエイクは、母なる心からの干渉を極力はいじょする努力をしている。\\c【アーレス】ウィンディは？\\c【アクア】風の神殿におる。\\c【アーレス】わかった‥‥。\\c【アクア】ウィンディには気をつけろ。おぬしをあと十回は殺せるだけの体力は残っておる。\\c【アーレス】気をつけよう‥‥。\\c",
-  "en": "",
+  "en": "[Aqua] Are you ready to go?\\c[Ales] Yeah. Sorry to keep you waiting.\\c[Aqua] Hold your bond with Flare firmly in your heart, my boy. In the end, it is that feeling that will save you.\\c[Ales] ...All right. Where's Quake?\\c[Aqua] He's keeping out the Mother Heart's interference.\\c[Ales] Defending us, you mean...\\c[Aqua] But he won't hold out for very long.\\c[Ales] What should I do?\\c[Aqua] If I lend him a hand, it may be that he can hold out a little longer.\\c[Ales] But even that's only buying time?\\c[Aqua] Mm. The only way is to meet the Mother Heart face to face and reason with her.\\c[Ales] How do I meet her?\\c[Aqua] You must go to Mount Gina Ii. But you are human. For a human to go there, he needs the four holy tools.\\c[Ales] ...What about the one Windy has?\\c[Aqua] I don't know.\\c[Ales] Then I'll have to see her and talk to her myself.\\c[Aqua] Windy's heart is unsteady just now. If you go to her, there's no telling what may happen...\\c[Ales] I still have to go.\\c[Aqua] Quake and I are doing all we can to keep out the Mother Heart's interference.\\c[Ales] And Windy?\\c[Aqua] She's in the temple of wind.\\c[Ales] All right...\\c[Aqua] Be careful of Windy. She has enough strength left to kill you ten times over.\\c[Ales] I'll be careful...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -460,9 +460,9 @@
    3062
   ],
   "jp": "【アーレス】‥‥なるほど、少しだけ熱い、な。\\c【フレア】あぁぁ‥‥生命の源が私にそそぎ込まれてくる。\\c【アーレス】大丈夫か？\\c【フレア】まだ、歩けるほどではないが、ずいぶんと楽にはなった‥‥。\\c【アーレス】どこへ運べばいいのだ。\\c【フレア】私の私室へ‥‥そこの扉を‥‥。\\c",
-  "en": "",
+  "en": "[Ales] ...I see. A little hot, huh?\\c[Flare] Ahh... The source of life is flowing into me.\\c[Ales] Are you all right?\\c[Flare] I can't walk yet, but I feel much better...\\c[Ales] Where should I carry you?\\c[Flare] To my own room... That door there...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -473,9 +473,9 @@
    3086
   ],
   "jp": "【アーレス】なんだ、どうした？\\c【フレア】‥‥‥‥。\\c【アーレス】フレア、どうしたんだ？\\c【フレア】母なる心‥‥。\\c【アーレス】なに！？\\c",
-  "en": "",
+  "en": "[Ales] What is it? What's wrong?\\c[Flare] ...\\c[Ales] Flare, what's the matter?\\c[Flare] The Mother Heart...\\c[Ales] What!?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -486,9 +486,9 @@
    3092
   ],
   "jp": "\\b1【声】フレア‥‥。\\c\\b0【フレア】母なる心よ‥‥私は‥‥。\\c\\b1【声】何ということでしょう。私が、病み、疲れているときに‥‥。\\c\\b0【フレア】母なる心よ、アーレスとお会い下さい！\\c\\b1【声】フレア‥‥その男ですね。あなたをそそのかし、傷ついたあなたの顔と心をもてあそんだのは。\\b0\\c【フレア】ち、違います！　アーレスは私のことを心から‥‥。\\c\\b1【声】神の唄のマーサがいなくなり、ウィルをかの地へ送り届けたのは何のため‥‥おお、どうすればよいのでしょう。\\c\\b0【アーレス】（ウィルを‥‥かの地へ、送り届けた？）\\c\\b1【声】２本の杖がなければ、私のこの身が滅んでしまう‥‥なにもかも、その者のせいなのですね。\\c\\b0【フレア】違います！　違うっ！\\c\\b1【声】大いなる大地の雷撃をもって、かの者にしょく罪をあたえん‥‥るろうの民アーレスに安らかな眠りを。\\c\\b0【フレア】アーレス、逃げてっ！\\c\\b1【声】ラー・ハーレー・エイーダ・ウー・スー‥‥‥‥。\\b0\\c【フレア】雷撃の呪文だっ！　アーレス逃げてっ！！\\c",
-  "en": "",
+  "en": "\\b1[Voice] Flare...\\c\\b0[Flare] O Mother Heart... I...\\c\\b1[Voice] How can this be? At a time when I am sick and weary...\\c\\b0[Flare] O Mother Heart, please, meet with Ales!\\c\\b1[Voice] Flare... It is that man, is it not? The one who tempted you, and toyed with your wounded face and heart.\\b0\\c[Flare] N-No! Ales truly, with all his heart...\\c\\b1[Voice] Masa, the Song of God, is gone, and for what did I have Will sent to that land...? Oh, what am I to do?\\c\\b0[Ales] (She had Will... sent to that land?)\\c\\b1[Voice] Without the two staffs, this body of mine will perish... And all of it, all of it, is that man's doing.\\c\\b0[Flare] It is not! It's not true!\\c\\b1[Voice] With the thunderbolt of the great earth, I shall grant him atonement... May the wanderer Ales sleep in peace.\\c\\b0[Flare] Ales, run!\\c\\b1[Voice] Ra Harlay Eida Uu Suu...\\b0\\c[Flare] It's the lightning spell! Ales, run!!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -499,9 +499,9 @@
    3110
   ],
   "jp": "【フレア】うわぁぁぁぁぁぁっっ！！！！\\c【アーレス】フレア！！\\c",
-  "en": "",
+  "en": "[Flare] Aaaaaaaaaagh!!!!\\c[Ales] Flare!!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -512,9 +512,9 @@
    3124
   ],
   "jp": "【フレア】‥‥アーレス‥‥‥‥。\\c【フレア】２人で一緒に‥‥ずっと一緒に‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Flare] ...Ales...\\c[Flare] The two of us, together... Always together...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -525,9 +525,9 @@
    3142
   ],
   "jp": "【アーレス】フレア！\\c【アーレス】くそっ、神め！\\c【アーレス】おれはここだ、どこにいる！　出てこい！！\\c【アーレス】フレアを‥‥フレアをこんなめにあわせやがって！！\\c【アーレス】神が、いったいなんだっていうんだ！！\\c【アーレス】フレア‥‥フレア！！\\c【声】アーレス‥‥。\\c",
-  "en": "",
+  "en": "[Ales] Flare!\\c[Ales] Damn you, God!\\c[Ales] I'm right here! Where are you!? Come out!!\\c[Ales] Look what you did to Flare... to Flare!!\\c[Ales] What the hell is God, anyway!?\\c[Ales] Flare... Flare!!\\c[Voice] Ales...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -538,9 +538,9 @@
    3166
   ],
   "jp": "【アーレス】アクア‥‥。\\c【アクア】今‥‥わしとクエイクで、何とか防御した。\\c【アーレス】アクアが助けてくれたのか。\\c【アクア】母なる心はお怒りじゃ‥‥もはや猶予はない。一刻も早く、母なる心に謁見せよ。\\c【アーレス】フレアを‥‥。\\c【アクア】‥‥‥‥。\\c【アーレス】置いていけない。フレアはおれの伴侶（はんりょ）だ。死ぬときは一緒だとちかった。\\c【アクア】わかった‥‥じゃが、時間の猶予はないと思え。\\c",
-  "en": "",
+  "en": "[Ales] Aqua...\\c[Aqua] Just now... Quake and I managed to shield you, if only barely.\\c[Ales] So you saved us, Aqua.\\c[Aqua] The Mother Heart is angry... There's no more time to spare. You must have your audience with her as soon as you can.\\c[Ales] But Flare...\\c[Aqua] ...\\c[Ales] I can't leave her here. Flare is my partner for life. We swore that when we die, we die together.\\c[Aqua] Very well... But don't think you have time to spare.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -551,9 +551,9 @@
    3174
   ],
   "jp": "【アーレス】‥‥フレアの自室へ連れていこう。\\c",
-  "en": "",
+  "en": "[Ales] ...I'll take Flare to her room.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

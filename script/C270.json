@@ -1196,9 +1196,9 @@
    5606
   ],
   "jp": "【アイ】カスミ、道ばたに‥‥。\\c【カスミ】ああ。\\c【アイ】あの人が‥‥。\\c",
-  "en": "",
+  "en": "[Ai] Kasumi, by the side of the road...\\c[Kasumi] Yeah.\\c[Ai] It's that woman...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1209,9 +1209,9 @@
    5636
   ],
   "jp": "【リリーヌ】ついてくるなと、言ったはずだよ‥‥。\\c【リリーヌ】今度、来たら‥‥ころ‥‥。\\c",
-  "en": "",
+  "en": "[Lilean] I told you... not to follow me...\\c[Lilean] Come near me again... and I'll ki...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1222,9 +1222,9 @@
    5648
   ],
   "jp": "【カスミ】無理してんな、相当。\\c【ウィル】今にも倒れそうです‥‥。\\c【アイ】よっぽど、カスミがイヤなんだわ。\\c【カスミ】‥‥なぜそうなる。\\c",
-  "en": "",
+  "en": "[Kasumi] She's pushin' herself. Hard.\\c[Will] She looks as if she may collapse at any moment...\\c[Ai] She must really, really hate you, Kasumi.\\c[Kasumi] ...How'd you get THAT out of it?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1235,9 +1235,9 @@
    5756
   ],
   "jp": "【ティティ】も、もうダメ‥‥死にますけん。\\c【スィー】そんな空腹で死ぬもんですか。\\c【ティティ】私、普通の人よりたくさん頭使いようけん、食事も普通の人よかたくさん食べようとです。\\c【ラーライラ】ですがスィーさま、もう食料はありません。\\c",
-  "en": "",
+  "en": "[Titi] I-I can't go on... I'm fixin' to die.\\c[Sui] Nobody dies from being a little hungry.\\c[Titi] I use my head a whole lot more'n regular folks, so I eat a whole lot more'n regular folks, too.\\c[Lalaila] But Sui-sama, we have no food left.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1248,9 +1248,9 @@
    5768
   ],
   "jp": "【スィー】‥‥ゴメン。結構、深刻な問題だわ。\\c【ティティ】とりあえず、ヴィレッジに行かんとですか。\\c【スィー】そうね‥‥お金を支払って、食事をわけてもらいましょう。\\c【ティティ】そ、そげん決まりようたら、急ぐとです！\\c【スィー】ライリー、お金ある？\\c【ラーライラ】まったくありません。\\c【スィー】‥‥力強く言わないでよ。\\c【ラーライラ】性格みたいです。\\c",
-  "en": "",
+  "en": "[Sui] ...Sorry. That's actually a pretty serious problem.\\c[Titi] Why don't we head on to the Village, for starters?\\c[Sui] Good idea... We'll pay them some money and have them share their food with us.\\c[Titi] W-Well, if that's settled, let's get a move on!\\c[Sui] Laily, do you have any money?\\c[Lalaila] None whatsoever.\\c[Sui] ...Don't say it so proudly.\\c[Lalaila] It's just how I am.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1261,9 +1261,9 @@
    5860
   ],
   "jp": "【ティティ】道が、ふたまたにわかれようとです。道しるべがあるとですね。\\c【スィー】真っ直ぐ行くと‥‥ヴィレッジ・ギルドって書いてあるわ。\\c【ラーライラ】左は\\b1ジブラール坑道\\b0と書いてあります。\\c【スィー】じぶらーる？　なにかしら。\\c【ティティ】きいたことがあるとです。王室のエネルギー源ば採掘しよう場所ですとよ。\\c【スィー】エネルギーって‥‥？\\c【ティティ】昔で言う石炭みたいなんを採掘しとるようです。ただ、もう廃坑されたとききようたですが。\\c【スィー】ふぅん‥‥とりあえず、ヴィレッジね。お腹もすいたし。\\c【ティティ】そういや、腹ぺこです～。\\c【ラーライラ】少しだけ、お腹がすきましたね。\\c【ティティ】またまた～、さっきラーライラさんのお腹のムシ、ききようたです。グーって。\\c【ラーライラ】‥‥何か、言った？\\c【ティティ】目が恐かとです‥‥食料はたーんと持ってきたっちゃけん、あとでお食事にするとですよ。\\c【スィー】ティティったら、目がいきいきしてるわ‥‥。\\c",
-  "en": "",
+  "en": "[Titi] The road forks in two here. There's a signpost, too.\\c[Sui] Straight ahead is... Village Guild, it says.\\c[Lalaila] To the left, it says \\b1Gibral Mine\\b0.\\c[Sui] Gib-ral? What's that?\\c[Titi] I've heard tell of it. It's where they dig up the royal family's energy source.\\c[Sui] Energy source...?\\c[Titi] Seems they mine somethin' like what folks used to call coal. Only I heard the place got shut down.\\c[Sui] Hmm... Well, the Village first. I'm hungry, too.\\c[Titi] Come to think of it, I'm plumb starved.\\c[Lalaila] I am a little hungry myself.\\c[Titi] Aw, go on. I heard your stomach a minute ago, Lalaila-san. Went \"grrrowl\", it did.\\c[Lalaila] ...Did you say something?\\c[Titi] Those are some scary eyes... I brought a whole heap of food along, so let's us have a meal later on.\\c[Sui] Titi, your eyes are positively sparkling...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

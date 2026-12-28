@@ -252,9 +252,9 @@
    1228
   ],
   "jp": "【ウィル】‥‥あれは、なんでしょうか？\\c【カスミ】風のほこら‥‥って言われてる場所だ。\\c【ウィル】‥‥‥‥。\\c【カスミ】見てみたいのかい？\\c【ウィル】はい‥‥。\\c",
-  "en": "",
+  "en": "[Will] ...What is that?\\c[Kasumi] It's a place they call the Shrine of Wind...\\c[Will] ...\\c[Kasumi] You want to take a look?\\c[Will] Yes...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,9 +265,9 @@
    1316
   ],
   "jp": "【アイ】何か、見えてきたわ‥‥。\\c【カスミ】ああ。あれが\\b1風のほこら\\b0ってヤツだな‥‥。\\c",
-  "en": "",
+  "en": "[Ai] I can see something up ahead...\\c[Kasumi] Yeah. That must be the \\b1Shrine of Wind\\b0...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

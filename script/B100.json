@@ -245,9 +245,9 @@
    1172
   ],
   "jp": "【カスミ】（おいおい、今その装置を使うときか‥‥？）\\c【カスミ】（ベルマーはカベの中にはいねぇぜ‥‥。）\\c",
-  "en": "",
+  "en": "[Kasumi] (Whoa, whoa, is this really the time to use that gizmo...?)\\c[Kasumi] (Bellmer's not inside the wall, you know...)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -258,9 +258,9 @@
    1220
   ],
   "jp": "【カスミ】‥‥もう、ここには何もねぇな。\\c【カスミ】カベの中に意味のない亀裂があるだけだ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] ...There's nothing left here.\\c[Kasumi] Just some meaningless cracks inside the wall...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -271,9 +271,9 @@
    1270
   ],
   "jp": "【カスミ】\\i24を使用するんだな。\\c【カスミ】よし‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] So I use the \\i24, right?\\c[Kasumi] Okay...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -284,9 +284,9 @@
    1286
   ],
   "jp": "【カスミ】‥‥\\s‥‥\\s‥‥おっ、出た。速いな、さすが１億円。\\c【カスミ】カベの奥に、ところどころ空洞がある。\\c【カスミ】ほとんどが、亀裂ってやつだが‥‥\\sおっ。\\c【カスミ】右前２メートル‥‥こいつは亀裂じゃない。人工の穴だ。\\c【カスミ】中に何か、ある。\\c",
-  "en": "",
+  "en": "[Kasumi] ...\\s ...\\s ...Oh, there it is. That's fast. You can tell it cost 100 million yen.\\c[Kasumi] There are hollow spots here and there, deep in the wall.\\c[Kasumi] Most of 'em are what you'd call cracks, but...\\s Oh!\\c[Kasumi] Two meters ahead, to the right... This one's not a crack. It's a man-made hole.\\c[Kasumi] And there's something in it.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -297,9 +297,9 @@
    1334
   ],
   "jp": "【カスミ】ヘックション！！\\c",
-  "en": "",
+  "en": "[Kasumi] Ah-CHOO!!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -310,9 +310,9 @@
    1358
   ],
   "jp": "【カスミ】オホン！　あー、あー、オホンっと。\\c",
-  "en": "",
+  "en": "[Kasumi] Ahem! Ah, ah, a-HEM!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -323,9 +323,9 @@
    1366
   ],
   "jp": "【カスミ】‥‥ちょっと手荒かったかな。\\c【カスミ】だがこれだけ待って、人がやってこないとこを見るとバレなかったみたいだな。\\c",
-  "en": "",
+  "en": "[Kasumi] ...Maybe that was a little rough.\\c[Kasumi] But I've waited this long and nobody's come, so I guess I got away with it.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -336,9 +336,9 @@
    1386
   ],
   "jp": "【カスミ】ま、これだけガタがきてる建物だ。跳弾はない。\\c",
-  "en": "",
+  "en": "[Kasumi] Well, with a building this rickety, there's no ricochet.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -349,9 +349,9 @@
    1400
   ],
   "jp": "【カスミ】さてと‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Now, then...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -362,9 +362,9 @@
    1408
   ],
   "jp": "【カスミ】‥‥これは。\\c",
-  "en": "",
+  "en": "[Kasumi] ...What's this?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -375,9 +375,9 @@
    1426
   ],
   "jp": "【カスミ】太陽の模様が書いてある‥‥いったい何なんだ。\\c",
-  "en": "",
+  "en": "[Kasumi] It's got a picture of the sun on it... What the heck is it?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -388,9 +388,9 @@
    1438
   ],
   "jp": "カスミは「\\b1\\i7\\b0」を手に入れた。\\w60\\s\\h",
-  "en": "",
+  "en": "Kasumi obtained the \\b1\\i7\\b0.\\w60\\s\\h",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -401,9 +401,9 @@
    1452
   ],
   "jp": "【カスミ】あとは‥‥‥‥ここか。\\c",
-  "en": "",
+  "en": "[Kasumi] That just leaves... right here, huh.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -414,9 +414,9 @@
    1502
   ],
   "jp": "【カスミ】もう必要ないみたいだな‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Looks like I don't need this anymore...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -427,9 +427,9 @@
    1526
   ],
   "jp": "【カスミ】よし、こいつで‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Okay, now with this...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -440,9 +440,9 @@
    1558
   ],
   "jp": "【カスミ】しかし、妙なカベだな‥‥\\i19をてらしたとたん、ボーっと光りはじめやがった。\\c【カスミ】‥‥何か、カベの成分かなにかに原因があるんだろうか。\\c【カスミ】とりあえず、これで先に進めるみたいだが‥‥。\\c【声】カスミくーん！\\c",
-  "en": "",
+  "en": "[Kasumi] This is one weird wall, though... The second I shined the \\i19 on it, it started giving off this faint glow.\\c[Kasumi] ...Is it something in the wall, what it's made of or something?\\c[Kasumi] Anyway, looks like I can keep going now...\\c[Voice] Kasumi-kuuun!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -453,9 +453,9 @@
    1574
   ],
   "jp": "【レイナ】あーよかった。明るくて。\\c【カスミ】そんなにふるえて。本当に閉所恐怖症なんだな。\\c【レイナ】よかったわ。ライトがあてられていて‥‥あら、そういえば。\\c【カスミ】準備万端でね。\\i19は自前のがあるんだ。\\c【レイナ】気づいた？\\c【カスミ】ああ。ライトでてらしたとたん、ボーっと。\\c【レイナ】現代の技術でも、このくらいはやれるんだけどネ。\\c【カスミ】問題はこの遺跡が、紀元前１千年以上前ということか。\\c【レイナ】イエース。\\c【カスミ】岩の成分は？\\c【レイナ】まったく普通の。このへんによくある岩の成分ね。\\c【カスミ】（‥‥ってーことは、岩自体が光るというわけじゃないのか。）\\c【カスミ】（だが、この光はいったいどこから‥‥。）\\c【カスミ】（この原理がわかるだけでも、何億とかせげそうだぜ。）\\c【レイナ】なに、ニヤニヤしちゃって。\\c【カスミ】いや、ウキウキしてるんだ。なんせ、宝物を見つけた気分だからね。\\c【レイナ】ウフフ、まだまだ子供ネ。\\c【カスミ】ちがいない。\\c【レイナ】ウフフ、カスミ君と一緒だと、安心だワ。\\c【カスミ】もしかして、先に中へオレ行かせたの、そのため？\\c【レイナ】ち、違うわよ。ええと、そう、ライトとマップを取りに、ネ。\\c【カスミ】（ぜったい、恐かったからオレを先に行かせたな‥‥。）\\c【レイナ】さっ、案内するわヨ。ゴー。\\c【カスミ】へーへー。\\c【カスミ】（閉所恐怖症の発掘調査ってーのも、面白いもんだ。）\\c",
-  "en": "",
+  "en": "[Reina] Ahh, thank goodness. It's nice and bright.\\c[Kasumi] Look at you shake. You really are claustrophobic, huh?\\c[Reina] I'm so glad there's a light on in here... Oh, wait a minute.\\c[Kasumi] I came prepared. Brought my own \\i19.\\c[Reina] Did you notice?\\c[Kasumi] Yeah. Soon as I shone my light on it, it started glowing, all soft.\\c[Reina] Mind you, modern technology can manage this much, too.\\c[Kasumi] The problem is, these ruins go back to before 1000 B.C.\\c[Reina] Mais oui!\\c[Kasumi] What's the rock made of?\\c[Reina] Nothing special at all. It's the same stuff as any other rock around here.\\c[Kasumi] (...Which means it's not the rock itself that's glowing.)\\c[Kasumi] (So where the heck is this light coming from...?)\\c[Kasumi] (Just figuring out how it works could make me a few hundred million, easy.)\\c[Reina] What's that big grin for?\\c[Kasumi] I'm just excited. Feels like I found myself a treasure, y'know?\\c[Reina] Hee hee, you're still such a kid!\\c[Kasumi] Guilty as charged.\\c[Reina] Hee hee, I feel so safe when I'm with you, Kasumi-kun!\\c[Kasumi] Is that by any chance why you sent me in first?\\c[Reina] N-no, of course not! Um, it was, let's see, to get the light and the map! Voila!\\c[Kasumi] (She sent me in first 'cause she was scared. No doubt about it...)\\c[Reina] Now then, I'll show you around! Allons-y!\\c[Kasumi] Yeah, yeah.\\c[Kasumi] (A claustrophobic running an excavation. Now there's a good one.)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -466,9 +466,9 @@
    1612
   ],
   "jp": "【カスミ】確かに\\i23が有効だが‥‥。\\c【カスミ】誰かに会ったときにマズいぜ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Sure, the \\i23 would do the job, but...\\c[Kasumi] It'd be bad news if I ran into somebody...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -492,9 +492,9 @@
    1644
   ],
   "jp": "【カスミ】動くなっ！\\c",
-  "en": "",
+  "en": "[Kasumi] Freeze!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -505,9 +505,9 @@
    1656
   ],
   "jp": "【レイナ】キャァァァァーーーーーっ！！！！！\\n【カスミ】うわっ！\\c【レイナ】か、か、か、カスミ君！\\c【カスミ】れ、レイナさん？\\c【レイナ】び、ビックリしたワ‥‥心臓が口から出ちゃいそう。\\c【カスミ】ったく何やってるんだよ、こんなとこで。\\c【レイナ】だって‥‥カスミ君のことが心配で‥‥。\\c【カスミ】だってじゃねぇぞ。あやうく撃つとこだった。\\c【レイナ】うつって‥‥なにを？\\c【カスミ】そう、つまり、こんな暗がりで叫ぶから、転んであやうく尻をうっちゃうところだった。\\c【レイナ】ソリィ‥‥心配だったノ。カスミ君に何かあったら、お母さまに申しわけがたたないワ。\\c【カスミ】閉所恐怖症のくせして、ムリすんじゃないよ。ベルマーがおどろいて爆破したらどうする。\\c【レイナ】そう、ベルマー君のことなんだけど‥‥何だか変なノ。\\c【カスミ】ああ、わかってる。\\c【レイナ】さっきから、同じことをくりかえしていて‥‥ベリーストレインジ。\\c【カスミ】外に設置されてるスピーカーは？\\c【レイナ】配線はむき出しだから、ケーブルやアンプさえあれば誰でもスピークできると思う‥‥。\\c【カスミ】どっからでもってことか。\\c【レイナ】ノノ、ケーブルは中に入ってるワ。だから絶対にこの遺跡の中からヨ。設計したの私だもノ。\\c【カスミ】だが、気配はない。さて、どういうことだろうな。\\c【レイナ】どういうことなノ？\\c【カスミ】それを考えるのが、オレたちの役目らしいぜ‥‥。\\c【ベルマーの声】《金だっ、金をよこせぇぇぇ！！》\\c【レイナ】きゃっ！\\c【カスミ】奥だ‥‥入口はここしかない。ベルマーは奥にいる。\\c【レイナ】でも‥‥ノーパーソンだったんでショ？\\c【カスミ】声はする。\\c【レイナ】身体がイレースされちゃったとか。\\c【カスミ】かもしれない。\\c【レイナ】声だけ人間になっちゃったとか。\\c【カスミ】かもしれない。\\c【レイナ】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Reina] EEEEEEEEEEEK!!!!!\\n[Kasumi] Whoa!\\c[Reina] K-K-K-Kasumi-kun!\\c[Kasumi] R-Reina-san?\\c[Reina] Y-you scared me... My heart just about jumped out of my mouth!\\c[Kasumi] Sheesh, what are you doing in a place like this?\\c[Reina] But... I was worried about you, Kasumi-kun...\\c[Kasumi] Don't you \"but\" me. I nearly shot you.\\c[Reina] Shot... me?\\c[Kasumi] Shot right past you, I mean. You go screaming in the dark like that, I nearly shot past you, tripped, and landed on my butt.\\c[Reina] Pardon... I was just so worried. If anything happened to you, Kasumi-kun, I could never face your mother.\\c[Kasumi] You're claustrophobic, so don't push yourself. What if you startle Bellmer and he sets off the explosives?\\c[Reina] Yes, about Bellmer-kun... Something's funny.\\c[Kasumi] Yeah, I know.\\c[Reina] He's been repeating the same thing over and over... It's tres, tres strange.\\c[Kasumi] What about the loudspeakers set up outside?\\c[Reina] The wiring's exposed, so with a cable and an amp, I think anybody could talk through them...\\c[Kasumi] So it could be from anywhere.\\c[Reina] Non, non, the cable runs inside. So it HAS to be from in these ruins. I designed the setup, after all!\\c[Kasumi] But there's no sign of him. So what's that supposed to mean?\\c[Reina] What DOES it mean?\\c[Kasumi] Sounds like figuring that out is our job...\\c[Bellmer's Voice] <Money! Gimme the moneeey!!>\\c[Reina] Eek!\\c[Kasumi] Farther in... This is the only entrance. Bellmer's in the back.\\c[Reina] But... there was nobody there, n'est-ce pas?\\c[Kasumi] There's a voice.\\c[Reina] Maybe his body got, you know... pouf! Erased.\\c[Kasumi] Could be.\\c[Reina] Maybe he turned into a man who's nothing but a voice.\\c[Kasumi] Could be.\\c[Reina] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -526,9 +526,9 @@
    1712
   ],
   "jp": "【カスミ】‥‥意外に静かだ。冷え冷えとしてる。\\c【カスミ】誰もいないみたいだが‥‥。\\c【カスミ】いや、どこかに隠れてるって可能性もある‥‥慎重に行こうぜ。\\c",
-  "en": "",
+  "en": "[Kasumi] ...Quieter than I expected. Chilly, too.\\c[Kasumi] Doesn't look like anybody's here, but...\\c[Kasumi] Nah, they could be hiding someplace... Let's take it slow and careful.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -539,9 +539,9 @@
    1836
   ],
   "jp": "【カスミ】相変わらず、うすっきみ悪ぃところだぜ‥‥。\\c【カスミ】バケモンが出てきてもおかしくない雰囲気だ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] This place is as creepy as ever...\\c[Kasumi] With a mood like this, I wouldn't be surprised if a monster popped out...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -552,9 +552,9 @@
    1852
   ],
   "jp": "【カスミ】おわぁぁぁっ！！\\cぉゎぁぁぁ‥‥\\sぉゎぁぁぁ‥‥\\sぉゎぁぁぁ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Gwaaaaah!!\\cgwaaaaah...\\s gwaaaah...\\s gwaaah...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -565,9 +565,9 @@
    1860
   ],
   "jp": "【ベルマー】ちっ、観光客のガキか‥‥静かにしろ、反響してんだろ。\\c【カスミ】ったく、心臓に悪ぃ出現をするヤツだな。\\c【ベルマー】なんだぁ、人をゴリラか何かみてぇに。\\c【カスミ】にたようなもんだろ‥‥。\\c【ベルマー】あんか言ったかぁ！？\\c【カスミ】あんたがゴリラのようにブサイクでうるさくて足がくせぇなんて、誰も言ってないから安心してくれ。\\c【ベルマー】けっ、ワッツの野郎、あんな大発見をしやがって‥‥くそっ。\\c【カスミ】おっ、始まったな、ヒガミ野郎。\\c【ベルマー】墓地に古代ヘブライ文字だとう！？　くそっ、あんなド新人の後輩など、目じゃねぇんだ。\\c【カスミ】そのド新人に負けたのはあんただぞ。\\c【ベルマー】くっ。あいつが、あんな発見をするわけがねぇんだ。\\c【カスミ】ま、そりゃ正しい。発見したのはオレだからな。\\c【ベルマー】だがオレの助教授の野望が、これでうちくだかれたわけじゃない。\\c【カスミ】そんなもんに、野望を持つなよ‥‥。\\c【ベルマー】次に新発見をすんのは、このおれだっ。\\c【カスミ】ムリムリ。\\c【ベルマー】‥‥おい、おまえ。\\c【カスミ】あー、はい、なんざんしょ。社長。あんたならきっと、助教授にでも国連事務総長にでもなれまっせ。\\c【ベルマー】そ、そうか？\\c【カスミ】なわけねぇーだろ。\\c【ベルマー】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Bellmer] Tch, it's the tourist kid... Pipe down. It echoes in here.\\c[Kasumi] Sheesh. You've got a way of showing up that's bad for the heart.\\c[Bellmer] What's that? You make me sound like a gorilla or somethin'.\\c[Kasumi] Not much difference, if you ask me...\\c[Bellmer] You say somethin'!?\\c[Kasumi] Relax. Nobody said you're ugly as a gorilla, loud as a gorilla, and your feet stink.\\c[Bellmer] Tch, that damn Watts, makin' a big discovery like that... Damn it.\\c[Kasumi] Here we go. Mr. Sour Grapes is off and running.\\c[Bellmer] Ancient Hebrew in the cemetery!? Damn it, some wet-behind-the-ears rookie ain't even in my league!\\c[Kasumi] That wet-behind-the-ears rookie just beat you.\\c[Bellmer] Ngh... No way that guy could make a discovery like that.\\c[Kasumi] Well, you're right about that. I'm the one who discovered it.\\c[Bellmer] But this ain't the end of my dream of makin' assistant professor!\\c[Kasumi] That's your big dream...?\\c[Bellmer] The next new discovery's gonna be made by ME!\\c[Kasumi] Not a chance.\\c[Bellmer] ...Hey, you.\\c[Kasumi] Yessir, what can I do for ya, boss? A man like you could make assistant professor, or even secretary-general of the U.N.!\\c[Bellmer] Y-ya think so?\\c[Kasumi] As if.\\c[Bellmer] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -578,9 +578,9 @@
    1872
   ],
   "jp": "【カスミ】‥‥なんか、目に涙をためてたぞ。\\c【カスミ】あいつ、意外にオチャメなヤツなのかも‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] ...I think he had tears in his eyes.\\c[Kasumi] Maybe the guy's got a cute side after all...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -591,9 +591,9 @@
    1888
   ],
   "jp": "【カスミ】どわっ！\\cどゎゎゎ‥‥\\sどゎゎゎ‥‥\\sどゎゎゎ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Whoa!\\cwhoaaa...\\s whoaaa...\\s whoaaa...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -604,9 +604,9 @@
    1896
   ],
   "jp": "【ベルマー】いいか、壁画の向こうに部屋があるってこと、誰にも言うんじゃねぇぞ。\\c【カスミ】何それ？\\c【ベルマー】‥‥話してなかったか？\\c【カスミ】うん。\\c",
-  "en": "",
+  "en": "[Bellmer] Listen, don't you tell nobody there's a room behind that mural.\\c[Kasumi] What room?\\c[Bellmer] ...Didn't I tell ya about it?\\c[Kasumi] Nope.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -617,9 +617,9 @@
    1912
   ],
   "jp": "【カスミ】‥‥嵐のように去っていったぞ。\\c【カスミ】壁画の向こうに、部屋‥‥？\\c",
-  "en": "",
+  "en": "[Kasumi] ...And he's gone, like a hurricane.\\c[Kasumi] A room... behind the mural?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -630,9 +630,9 @@
    2020
   ],
   "jp": "【ベルマー】ちっ、観光客のガキか‥‥。\\c【ベルマー】最近は部外者が多く入り込んでるって話だからな‥‥。\\c【ベルマー】まったく、リヒテルさんもお宝なんて夢物語を語るから、こんなことになるんだよ‥‥。\\c【ベルマー】盗掘屋が、このテの遺跡に目をつけてるようだからな‥‥気をつけなくちゃなんねぇ。\\c【ベルマー】ま、おめぇはどう見てもただのガキだからな、心配はねぇだろうが‥‥。\\c【ベルマー】うろちょろ、すんじゃねぇぞ。\\c",
-  "en": "",
+  "en": "[Bellmer] Tch, it's the tourist kid...\\c[Bellmer] I hear there's been a lot of outsiders gettin' in here lately...\\c[Bellmer] It's all 'cause Richter-san goes around tellin' fairy tales about treasure...\\c[Bellmer] Looters got their eye on ruins like this one... Gotta watch out for 'em.\\c[Bellmer] Well, anybody can see you're just a kid, so I guess I got nothin' to worry about...\\c[Bellmer] Just don't go pokin' around.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -643,9 +643,9 @@
    2128
   ],
   "jp": "【カスミ】真っ暗だ‥‥先に進むことはできない。\\c",
-  "en": "",
+  "en": "[Kasumi] It's pitch-black... I can't go any farther.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -656,9 +656,9 @@
    2168
   ],
   "jp": "【カスミ】うわわっ、真っ暗じゃないか。\\c【カスミ】何も見えないぜ‥‥光源ゼロ状態だ。\\c【カスミ】これじゃあ、調べるどころか、観光だってできやしない。\\c【カスミ】このままだと、先には進めないぜ‥‥どうする。\\c",
-  "en": "",
+  "en": "[Kasumi] Whoa, it's pitch-black in here!\\c[Kasumi] I can't see a thing... There's zero light.\\c[Kasumi] Forget investigating. I can't even sightsee like this.\\c[Kasumi] I'm not getting any farther this way... What do I do?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

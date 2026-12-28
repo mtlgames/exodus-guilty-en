@@ -429,9 +429,9 @@
    2964
   ],
   "jp": "【女性】あぁ、アーレス！\\c【女性】恐ろしい‥‥恐ろしいことだわ。\\c【女性】神のさばきが、ああもかこくなものだったなんて‥‥。\\c【女性】神よ、お許しを‥‥！\\c",
-  "en": "",
+  "en": "[Woman] Oh, Ales!\\c[Woman] It's horrible... Just horrible.\\c[Woman] I never dreamed that God's Judgment could be so cruel...\\c[Woman] God, forgive us...!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
    2972
   ],
   "jp": "【アーレス】‥‥かこくな、神のさばき？\\c【アーレス】どういうことなんだ‥‥。\\c",
-  "en": "",
+  "en": "[Ales] ...God's Judgment, so cruel?\\c[Ales] What does she mean...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

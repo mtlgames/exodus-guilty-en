@@ -28,7 +28,7 @@ Speaker labels are in `tbl/speakers.tsv`.
 | クエイク | Quake | | official; sand priest, male | |
 | ウィンディ | Windy | | official; wind priestess | Windi |
 | ディー | Di | | official; past, male, one eye | Dee, Dii |
-| ジジ | Jiji | | past, old woman | Gigi |
+| ジジ | Jiji / coot | | past, old woman; ジジい (present) = old coot | Gigi |
 | アブラーム | Abrahm | | official; dead hero, male | Abraham, Abram |
 | トレディアン | Tredian | | past, travelling merchant, female | Trediane, Tradian |
 | デ・ス | De-Us | | the god's own name (Deus / death); keep the hyphen | Des, Death |
@@ -132,11 +132,11 @@ Speaker labels are in `tbl/speakers.tsv`.
 | フェレックス | ferrex | | weasel-fox crossbreed | |
 | 四神官 | Four Priests | | | |
 | エレメント | element | | the four elements | |
-| 契約 | covenant | | with God / the Mother Heart | contract |
+| 契約 | covenant / it's a deal | | with God / the Mother Heart; a deal only for Kasumi's business with Richter | contract |
 | 王家 | royal | | the royal family; ジーナ王家 = the Gina royal family | |
 | 紋章 | crest / mark / emblem | | Tiger Crest, Lion Crest; on a body: mark | |
 | 短剣 | dagger | | | |
-| 神殿 | temple | | past: Temple of Flame / Water / Sand / Wind | |
+| 神殿 | temple | | past: Temple of Flame / Water / Sand / Wind; also "fire temple", "sand temple" in casual speech | |
 | 聖地 | holy land / sanctuary | | future: the Holy Land of Fire / Water / Sand / Wind / Uu; La Mu is a sanctuary | |
 | クーデター | coup | | | |
 | 居住エリア | residential area | | map name: Residential Area | |

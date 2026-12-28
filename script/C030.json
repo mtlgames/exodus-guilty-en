@@ -375,9 +375,9 @@
    1778
   ],
   "jp": "【スィー】なんだか、店先に人はいないかわりに‥‥。\\c【ラーライラ】兵の数は多いですね。\\c【スィー】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Sui] There's nobody in front of the shops, but instead...\\c[Lalaila] There are a great many soldiers.\\c[Sui] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -388,9 +388,9 @@
    1790
   ],
   "jp": "【スィー】きゃっ。\\c【兵士】ブツブツ‥‥もう持ち出されたのかな‥‥。\\c【兵士】しかし、いったいどこに‥‥。\\c【スィー】何か用ですか？\\c【兵士】ぬおっ‥‥おまえたち、この店の者か？\\c【ラーライラ】いいえ。とおりすがりです。何かあったのですか？\\c【兵士】フン、やじうまは家に帰ってろ。\\c",
-  "en": "",
+  "en": "[Sui] Eek!\\c[Soldier] Mutter, mutter... Did somebody already take it out of here...?\\c[Soldier] But where in blazes could it be...?\\c[Sui] Can we help you?\\c[Soldier] Gwah... You two, do you belong to this shop?\\c[Lalaila] No. We were just passing by. Has something happened?\\c[Soldier] Hmph. No gawkers. Go on home.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -401,9 +401,9 @@
    1798
   ],
   "jp": "【ラーライラ】お店から出てきましたね‥‥。\\c【スィー】うちに、何の用かしら。\\c【ラーライラ】何か、よくない予感がするんです。\\c【スィー】‥‥‥‥。\\c【ラーライラ】すみません。とっさにウソをついてしまって。\\c【スィー】いいわ。私もなんだか胸がドキドキするもの。\\c【ラーライラ】そうですね。\\c【スィー】とにかく、ネーネに会って話をしましょう。\\c",
-  "en": "",
+  "en": "[Lalaila] He came out of the shop...\\c[Sui] What would he want with our place?\\c[Lalaila] I have a bad feeling about this.\\c[Sui] ...\\c[Lalaila] I am sorry. The lie just slipped out.\\c[Sui] It's okay. My heart's pounding, too.\\c[Lalaila] I see.\\c[Sui] Anyway, let's find Nene and talk to her.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -414,9 +414,9 @@
    1886
   ],
   "jp": "【男】おや、どこかへお出かけかい、レディたち。\\c【スィー】あら、イイナじゃない。\\c【イイナ】レイルルも、そしてラーライラ、こんにちは。\\c【ラーライラ】‥‥どうも。\\c【イイナ】きれいな花だな。まさか、僕に？\\c【スィー】ぶー。\\c【イイナ】なんだ、残念だな。僕がキミを想う気持ちは‥‥。\\c【スィー】はい、ストップ。\\c【イイナ】せっかく、こんなにいい天気だというのに。キミの心は雨のようだ。\\c【スィー】そういえば、久しぶりにいい天気。酸性雨もふらずに。\\c【イイナ】王室の発表だと、酸性雨の濃度がまた上昇したそうだ。雨よけの必然性が高くなるよ。\\c【スィー】そうね‥‥。\\c【イイナ】このあいだなんて、地震が起きるわ、雷が落ちるわで大変だったじゃないか。\\c【スィー】‥‥‥‥。\\c【イイナ】何かあれば、手伝うよ。男手が必要になるときもあるだろう。\\c【スィー】イイナは、ジーナ＝イー城のお手入れという仕事があるでしょ？\\c【イイナ】つまらない仕事さ‥‥。\\c【スィー】そんなこと言って。食料の配給、お城から止められてもしらないわよ。\\c【イイナ】確かにね。王室なしでは我々の生活は考えられない。\\c【スィー】この街にかぎらず、ほとんどの人々が、何らかの形で王室に関わって生きているものね‥‥。\\c【イイナ】ネーネと、キミと、ラーライラの３人では大変だろう。\\c",
-  "en": "",
+  "en": "[Man] Well, well. Are you ladies off somewhere?\\c[Sui] Oh, it's Ina.\\c[Ina] Hello, Reilulu, and hello to you too, Lalaila.\\c[Lalaila] ...Hello.\\c[Ina] What beautiful flowers. Don't tell me they're for me?\\c[Sui] Bzzzt. Wrong.\\c[Ina] Oh, what a pity. And here my feelings for you are...\\c[Sui] Okay, stop right there.\\c[Ina] Such glorious weather, and yet your heart is as cold as the rain.\\c[Sui] Now that you mention it, it's been ages since we had nice weather. No acid rain, even.\\c[Ina] The royal house announced that the acid rain has gotten stronger again. We'll need our rain gear more than ever.\\c[Sui] I guess so...\\c[Ina] And just the other day, what with the earthquake and the lightning, it was simply dreadful.\\c[Sui] ...\\c[Ina] If anything comes up, I'll lend a hand. There must be times when you need a man around the place.\\c[Sui] Don't you have a job, Ina? Looking after the grounds at Gina Ii Castle?\\c[Ina] It's a boring job...\\c[Sui] Listen to you. Don't blame me if the castle cuts off your food rations.\\c[Ina] True enough. Life without the royal house is unthinkable.\\c[Sui] Not just in this town, either. Almost everybody depends on the royal house in one way or another...\\c[Ina] It must be hard, with only Nene, you, and Lalaila.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -427,9 +427,9 @@
    1894
   ],
   "jp": "【レイルル】クククッ、クク。\\c【スィー】レイルルも、手伝ってくれるもんね。\\c【ラーライラ】でも、北のタウン・ギルドでは、自活の道をさがしてるといいます。\\c【イイナ】ムダさ。王室の助けがなければ、僕らはのたれ死にだ。自活を気どってるだけだよ、北のやつらは。\\c【スィー】‥‥‥‥。\\c【イイナ】彼らなしでは、生きていけない。それを忘れてはいけないんだ。\\c【スィー】イイナは、王室ファンなんだものね。\\c【イイナ】単なる現実主義者さ‥‥だから、キミも現実に目を向けてほしい。\\c【スィー】どんな？\\c【イイナ】ボクと一緒になることさ。\\c【スィー】フフ、考えさせてね。\\c【イイナ】‥‥‥‥。\\c【スィー】王室といえば、なんだかお城の方が騒がしいみたいね。\\c【イイナ】誰がそんなことを？\\c【スィー】誰って‥‥。\\c【ラーライラ】スィーさま、そろそろ行かないと。\\c【イイナ】‥‥これから、どこへ？　花を持って。\\c【ラーライラ】お話する必要はないと思いますが。\\c【イイナ】そうツンツンしないでくれよ、ライリー。\\c【ラーライラ】私をライリーと呼べるのは、スィーさまだけです。\\c【イイナ】‥‥どうもやりにくいな、キミは。\\c【ラーライラ】性格ですから。\\c【イイナ】君たちは幼なじみなんだろう？　なぜスィーさまって呼ぶんだい？　いつも気になっていた。\\c【ラーライラ】それも教える必要をみとめません。\\c【イイナ】ま、しょうがない。スィー、帰ってきたらどうだい、今晩一緒に食事でも。\\c【スィー】ごめんなさい、食事当番なのよ、今晩は。\\c【イイナ】ネーネは、どうしてるんだい？\\c【スィー】たぶん、私の誕生日の用意じゃないかしらね。\\c【イイナ】そうか。もうすぐ‥‥。\\c【ラーライラ】スィーさま、先をいそがないと。\\c【スィー】えっ、そうね。じゃ、イイナ、悪いけど急ぐから。\\c【イイナ】ああ。それじゃ、また。\\c",
-  "en": "",
+  "en": "[Reilulu] Kyu-kyu-kyu, kyu-kyu.\\c[Sui] You help out too, don't you, Reilulu?\\c[Lalaila] But I hear that in Town Guild, to the north, they are looking for ways to support themselves.\\c[Ina] It's no use. Without help from the royal house, we'd all die in a ditch. Those people up north are only playing at self-sufficiency.\\c[Sui] ...\\c[Ina] We can't live without them. We must never forget that.\\c[Sui] You really are a fan of the royal house, Ina.\\c[Ina] Just a realist... And I'd like you to face reality, too.\\c[Sui] What reality?\\c[Ina] The one where you and I end up together.\\c[Sui] Hee hee, I'll have to think about it.\\c[Ina] ...\\c[Sui] Speaking of the royal house, there seems to be some kind of commotion over at the castle.\\c[Ina] Who told you that?\\c[Sui] Who? Well...\\c[Lalaila] Sui-sama, we should be going.\\c[Ina] ...And where are you off to? With those flowers?\\c[Lalaila] I do not believe there is any need to tell you.\\c[Ina] Don't be so prickly, Laily.\\c[Lalaila] Only Sui-sama may call me Laily.\\c[Ina] ...You really are hard to deal with, aren't you?\\c[Lalaila] It's just how I am.\\c[Ina] You two are childhood friends, aren't you? So why do you call her Sui-sama? I've always wondered.\\c[Lalaila] I see no need to tell you that, either.\\c[Ina] Well, so be it. Sui, when you get back, how about having dinner with me tonight?\\c[Sui] Sorry, it's my turn to cook tonight.\\c[Ina] What is Nene up to?\\c[Sui] Getting ready for my birthday, I'd guess.\\c[Ina] I see. It's almost...\\c[Lalaila] Sui-sama, we must hurry.\\c[Sui] Huh? Oh, right. Well, Ina, sorry, but we're in a rush.\\c[Ina] Of course. See you later, then.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -440,9 +440,9 @@
    1902
   ],
   "jp": "【スィー】‥‥どうしたのよ、ライリー。\\c",
-  "en": "",
+  "en": "[Sui] ...What's gotten into you, Laily?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -453,9 +453,9 @@
    1914
   ],
   "jp": "【ラーライラ】あまり好きになれないんです。\\c【スィー】イイナは、悪気があるわけじゃないのよ。\\c【ラーライラ】私をライリーと呼ぶのも、好きじゃないです。\\c【スィー】今度、言っておくわ。ライリーと呼べるのは私だけって。\\c【ラーライラ】はい。\\c【スィー】じゃ、行きましょう。\\c",
-  "en": "",
+  "en": "[Lalaila] I can't bring myself to like him.\\c[Sui] Ina doesn't mean any harm, you know.\\c[Lalaila] I do not like it when he calls me Laily, either.\\c[Sui] I'll tell him next time. I'm the only one who gets to call you Laily.\\c[Lalaila] Yes.\\c[Sui] Okay, let's go.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

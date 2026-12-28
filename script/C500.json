@@ -1191,9 +1191,9 @@
    5668
   ],
   "jp": "【兵士】ブツブツブツ‥‥。\\c【兵士】あのイイナって軟弱なヤツが、スィー一味をとらえたんだとよ‥‥けっ。\\c【兵士】おれらにもチャンスがあればなぁ‥‥。\\c【兵士】あんな軟弱野郎に、賞金首をとられなかったものを。\\c【兵士】‥‥ブツブツブツ。\\c",
-  "en": "",
+  "en": "[Soldier] Grumble, grumble...\\c[Soldier] They say that wimp Ina caught Sui and her gang... Tch.\\c[Soldier] If only we'd had a shot at it...\\c[Soldier] We'd never have lost the bounty to a wimp like that.\\c[Soldier] ...Grumble, grumble.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1204,9 +1204,9 @@
    5820
   ],
   "jp": "【スィー】問題は、どうやって虎牢関を開けるか、よね‥‥。\\c【ティティ】以前、記録室で読んだことあるけん、手がかりになりよるかもしれんとです。\\c【スィー】\\b1２つの紋章を、所定の位置におさめよ。さすれば道は開かれん‥‥。\\b0\\c【ティティ】そんとおりですとよ。\\c【タツタ】道が開かれるって言やぁ、１っこだけだよな。\\c",
-  "en": "",
+  "en": "[Sui] The question is how to open Tiger Gate...\\c[Titi] I read somethin' once in the records room. It might could be a clue.\\c[Sui] \\b1Set the two crests in their appointed places, and the way shall open...\\b0\\c[Titi] That's exactly right.\\c[Tatsuta] If it's a way that opens, there's only one it could be.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1217,9 +1217,9 @@
    5928
   ],
   "jp": "【タツタの声】‥‥くそっ、はなっせよ！\\c【タツタの声】イテテテッ！　クソババぁ、なにしやがんでぃ！\\c【スィー】タツタの声だわ。\\c【ラーライラ】苦しんでるようです‥‥。\\c【ティティ】どげんからきこえてきようとですかね。\\c",
-  "en": "",
+  "en": "[Tatsuta's Voice] ...Dang it, lemme GO!\\c[Tatsuta's Voice] Ow, ow, ow! What're ya doin', ya old hag?!\\c[Sui] That's Tatsuta's voice!\\c[Lalaila] He sounds as if he is in pain...\\c[Titi] Now where's that comin' from?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1230,9 +1230,9 @@
    5994
   ],
   "jp": "【スィー】‥‥遠くで兵士の叫び声がきこえてくる。\\c【スィー】どうすれば、虎牢関を抜けられるの‥‥。\\c",
-  "en": "",
+  "en": "[Sui] ...I can hear soldiers shouting in the distance.\\c[Sui] How do we get through Tiger Gate...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1243,9 +1243,9 @@
    6046
   ],
   "jp": "【スィー】虎牢関の入口だわ‥‥。\\c",
-  "en": "",
+  "en": "[Sui] It's the entrance to Tiger Gate...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1256,9 +1256,9 @@
    6064
   ],
   "jp": "【ラーライラ】兵士たちが騒々しいです‥‥。\\c【スィー】結果的に、タツタがおとりのようになってしまったわね‥‥。\\c【ラーライラ】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Lalaila] The soldiers are making a commotion...\\c[Sui] So Tatsuta ended up being a decoy for us...\\c[Lalaila] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1269,9 +1269,9 @@
    6086
   ],
   "jp": "【ティティ】兵士がさわぎようとです。\\c【スィー】タツタの陽動に、兵士が引きつけられているのよ。\\c",
-  "en": "",
+  "en": "[Titi] Them soldiers are makin' a ruckus.\\c[Sui] Tatsuta's diversion is drawing them away.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1282,9 +1282,9 @@
    6166
   ],
   "jp": "【スィー】こ、これが虎牢関だというの‥‥。\\c",
-  "en": "",
+  "en": "[Sui] Th-This is Tiger Gate...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1295,9 +1295,9 @@
    6184
   ],
   "jp": "【ラーライラ】関所の中が、さらにこんな広いなんて‥‥。\\c",
-  "en": "",
+  "en": "[Lalaila] I never thought the inside of a checkpoint could be so vast...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1308,9 +1308,9 @@
    6206
   ],
   "jp": "【ティティ】興味深かですねぇ。どんだけ人件費をかけようとですかね。\\c",
-  "en": "",
+  "en": "[Titi] Fascinatin'. How much d'y'all reckon they spend on wages?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1321,9 +1321,9 @@
    6210
   ],
   "jp": "【兵士の声Ａ】なんだとぅ、ガキが入り込んだ？\\c【兵士の声Ｂ】冗談言ってる場合じゃ‥‥なに本当？\\c【兵士の声Ｃ】そんなガキの侵入を、なぜ許したのだ！\\c【兵士の声Ｄ】いやそれが、せまいすき間をとおってきたらしく‥‥。\\c【兵士の声Ｂ】とにかく、さっさと捕獲せよ。リリーヌさまが視察に来ているのだぞ！\\c【兵士の声Ｃ】‥‥ったく、凶悪犯の警戒と思えば、ガキを追いかけ回したり‥‥。\\c【兵士の声Ａ】どうなってんだろうな‥‥うぉっ。\\c",
-  "en": "",
+  "en": "[Soldier A's Voice] What?! Some brat got inside?\\c[Soldier B's Voice] This is no time for jokes... What, really?\\c[Soldier C's Voice] How could you let a brat like that get in?!\\c[Soldier D's Voice] Well, sir, it seems he came in through a narrow gap...\\c[Soldier B's Voice] Just hurry up and catch him! Lilean-sama is here on inspection!\\c[Soldier C's Voice] ...Sheesh. First we're on guard for vicious criminals, now we're chasing some brat around...\\c[Soldier A's Voice] What's going on around here...? Whoa!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1334,9 +1334,9 @@
    6222
   ],
   "jp": "【兵士】誰だおまえたちは‥‥‥‥ん？　何だ、花屋か。\\c【スィー】（ほっ。）そ、そうです。ええと、花を届けにきてくれという話でしたから‥‥。\\c【兵士】フン、花を、な‥‥いいだろう。だが、このホール以外への出入りは禁止するぞ。\\c【スィー】はい、それはもう。\\c【他の兵士】たいちょーっ、早く来て下さい！\\c【兵士】わかった！　いいか、花をそえたらすぐに帰れ。今はとりこんでおる。\\c",
-  "en": "",
+  "en": "[Soldier] Who are you people...? Hm? Oh, the florists.\\c[Sui] (Phew.) Th-That's right. Um, you did say you wanted some flowers delivered, so...\\c[Soldier] Hmph. Flowers, eh...? Very well. But you're not to set foot outside this hall.\\c[Sui] Oh, no, of course not.\\c[Another Soldier] Captaaain! Come quick!\\c[Soldier] On my way! Now, you, arrange your flowers and go straight home. We've got our hands full here.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1347,9 +1347,9 @@
    6256
   ],
   "jp": "【ラーライラ】今の人、隊長だったのですね。\\c【スィー】よかったわ、話のわかる人で。\\c【ラーライラ】結果的に、タツタがおとりになってしまったのですね。\\c【スィー】ええ。\\c【ラーライラ】スィーさま、この状況を最大限活かすべきです。\\c【スィー】タツタを見殺しにしろというの？\\c【ラーライラ】そうではありません。ですがここでタツタを追いかけても、虎牢関は開きません。\\c【スィー】‥‥‥‥。\\c【ラーライラ】‥‥‥‥。\\c【スィー】ライリーの言うことは多分、正しいわ。タツタと通信でもできたら、恐らく彼もそう言う。\\c【ラーライラ】はい。\\c【スィー】ライリー、それでいいの？\\c【ラーライラ】虎牢関を開けたら、スィーさまが必ず助けると信じています。\\c【スィー】ええ。もちろんそのつもりよ。私の王女としての威信と全生命をかけても、ね。\\c【ラーライラ】‥‥ありがとうございます。スィーさま。\\c【スィー】フフ、ほんとに、手の掛かる弟みたいだわ‥‥。\\c",
-  "en": "",
+  "en": "[Lalaila] So that man was a captain.\\c[Sui] I'm glad he was someone we could talk to.\\c[Lalaila] So Tatsuta ended up being a decoy for us.\\c[Sui] Yes.\\c[Lalaila] Sui-sama, we should make the very most of this situation.\\c[Sui] Are you telling me to leave Tatsuta to die?\\c[Lalaila] No. But even if we go after Tatsuta now, that will not open Tiger Gate.\\c[Sui] ...\\c[Lalaila] ...\\c[Sui] You're probably right, Laily. If we could get through to Tatsuta, I'm sure he'd say the same.\\c[Lalaila] Yes.\\c[Sui] Laily, are you all right with that?\\c[Lalaila] I believe that once Tiger Gate is open, you will save him without fail, Sui-sama.\\c[Sui] Yes. I fully intend to. I stake my honor as a princess on it, and my life.\\c[Lalaila] ...Thank you very much, Sui-sama.\\c[Sui] Hee hee. He really is like a little brother who's always getting into trouble...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1360,9 +1360,9 @@
    6290
   ],
   "jp": "【スィー】隊長、か‥‥話のわかる人でよかったわ。\\c【ティティ】ん～、結果的にタツタが陽動作戦を実行しよったみたくなりようとですね～。\\c【スィー】そうね‥‥皮肉なものだわ。\\c【ティティ】どうしようとですか。\\c【スィー】どうするって‥‥。\\c【ティティ】つまり、この状況を最大限活かしよるか、それともあくまでタツタの人命を優先しよるか。\\c【スィー】‥‥‥‥。\\c【ティティ】言うまでもなかとですが、タツタを追いかけていきよう場合‥‥。\\c【スィー】全員、捕獲される可能性がある‥‥でしょ。\\c【ティティ】そです。おまけに虎牢関は開かんとですし。\\c【スィー】わかってるわ。その程度の損益勘定はできるわよ‥‥でも‥‥。\\c【ティティ】人情がジャマしとるとですね。ま、そこがスィーさんのよかとこかもしれんのやけど。\\c【スィー】‥‥‥‥。\\c【ティティ】私はスィーさんに従うとです。\\c【スィー】虎牢関を‥‥先に開けるわ。\\c【ティティ】はい。\\c【スィー】でも、必ずタツタも助け出すわよ。王女としての威信と、全生命をかけて。\\c【ティティ】よくおっしゃったとです。わかりましたけん。\\c",
-  "en": "",
+  "en": "[Sui] A captain, huh...? I'm glad he was someone we could talk to.\\c[Titi] Hmm, looks like Tatsuta wound up runnin' a diversion for us after all.\\c[Sui] He did... It's ironic, isn't it?\\c[Titi] What're we gonna do?\\c[Sui] What do you mean, do...?\\c[Titi] I mean, do we make the very most of this situation, or do we put Tatsuta's life first, no matter what?\\c[Sui] ...\\c[Titi] I don't need to tell ya, but if we go chasin' after Tatsuta...\\c[Sui] We could all get caught... Right?\\c[Titi] Right. And Tiger Gate won't be open, neither.\\c[Sui] I know. I can add up the gains and losses that well, at least... But...\\c[Titi] But your heart's gettin' in the way. Well, could be that's what's good about ya, Sui-san.\\c[Sui] ...\\c[Titi] I'll go along with whatever you say, Sui-san.\\c[Sui] We'll open... Tiger Gate first.\\c[Titi] Yep.\\c[Sui] But we WILL rescue Tatsuta, too. I stake my honor as a princess on it, and my life.\\c[Titi] Well said. I'm with ya.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1373,9 +1373,9 @@
    6402
   ],
   "jp": "【スィー】こ、これが虎牢関だというの‥‥。\\c【タツタ】ああ。ここを開けんのは、ホネがおれるぜい。\\c【スィー】関所の中が、さらにこんな広いなんて‥‥。\\c【タツタ】関所じゃねぇよ。要塞だ。\\c【スィー】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Sui] Th-This is Tiger Gate...?\\c[Tatsuta] Yep. Gettin' this thing open's gonna be a real pain.\\c[Sui] I never thought the inside of a checkpoint could be so vast...\\c[Tatsuta] This ain't no checkpoint. It's a fortress.\\c[Sui] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

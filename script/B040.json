@@ -252,9 +252,9 @@
    1242
   ],
   "jp": "【アルゲリーチ】どこ行くんや‥‥カスミ。\\c【アルゲリーチ】通信機、鳴ってんよ。\\c",
-  "en": "",
+  "en": "[Argerich] Where ya goin'... Kasumi?\\c[Argerich] Your communicator's ringin'.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,9 +265,9 @@
    1342
   ],
   "jp": "【カスミ】‥‥どうする。\\c【カスミ】アルゲリーチは、スカーフを置いた場所に‥‥そう言っていた。\\c【カスミ】とすれば、あそこしかない‥‥。\\c【カスミ】だが、来るなと言っていた‥‥もしかすると、ワナか。\\c【カスミ】クソったれ。こんな一文にもならねぇことを！\\c",
-  "en": "",
+  "en": "[Kasumi] ...What do I do?\\c[Kasumi] Argerich said she was... at the place where she left her scarf.\\c[Kasumi] If that's so, there's only one place it can be...\\c[Kasumi] But she told me not to come... Could be a trap.\\c[Kasumi] Damn it all. And there's not a dime in it for me!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -278,9 +278,9 @@
    1420
   ],
   "jp": "【カスミ】おいおい、外に出てどうするんだ。早く通信機に出よう。\\c【カスミ】え、なに？　通信機なんて持ってないって？\\c【カスミ】持ってるだろう。ほら、アレだよ。通信機能もついてる、アレを使えばいいんだ。\\c",
-  "en": "",
+  "en": "[Kasumi] Hey, hey, what are we going outside for? Hurry up and answer the communicator.\\c[Kasumi] Huh, what? You say you don't have a communicator?\\c[Kasumi] Sure you do. You know, that thing. It's got a communicator built in, too. Just use that.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -291,9 +291,9 @@
    1552
   ],
   "jp": "【レイナ】‥‥ウィルって、あの女の子の名前？\\c【レイナ】なんでカスミ君が知ってるのかしら‥‥。\\c",
-  "en": "",
+  "en": "[Reina] ...Will? Is that the girl's name?\\c[Reina] I wonder how Kasumi-kun knows it...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -304,9 +304,9 @@
    1626
   ],
   "jp": "【レイナ】カスミ君‥‥あの女の子が！\\c【カスミ】トイレに行けるようになったのかい。\\c【レイナ】違うわ！　いなくなってしまったのヨ。\\c【カスミ】よく探したのかい？　散歩かもしれないぜ。\\c【レイナ】ううん、扉をこじ開けたあとがあるノ。外から。\\c",
-  "en": "",
+  "en": "[Reina] Kasumi-kun... That girl, she's...!\\c[Kasumi] Well enough to go to the bathroom by herself?\\c[Reina] No! She's gone! She's disappeared!\\c[Kasumi] Did you take a good look around? Maybe she went for a walk.\\c[Reina] Uh-uh. There are marks where the door was forced open. From the outside.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,9 +317,9 @@
    1634
   ],
   "jp": "【カスミ】‥‥‥‥。\\c【レイナ】私の責任よ‥‥責任なのっ。\\c【カスミ】レイナさんが気にやむこと、ねぇだろう。\\c【レイナ】だって、あの子は私が‥‥。\\c【カスミ】とりあえず、オレの自室へ行こう。ここはまだ、人目が多い。\\c【レイナ】で、でも‥‥。\\c【カスミ】オレの今の格好を見てくれ。イキすぎるんでね。ふつうの格好に着替えたいんだ。\\c【レイナ】オッケ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] ...\\c[Reina] It's my responsibility... It's all my responsibility!\\c[Kasumi] It's nothing for you to beat yourself up over, Reina-san.\\c[Reina] But I was the one who was supposed to...\\c[Kasumi] Let's go to my room for now. There's still too many eyes around here.\\c[Reina] B-but...\\c[Kasumi] Look what I'm wearing. I'm way too dashing like this. I want to change into something normal.\\c[Reina] Okay...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,9 +330,9 @@
    1762
   ],
   "jp": "【アイ】フン、最低男っ。\\c【アイ】ワッツさん、行こう。\\c",
-  "en": "",
+  "en": "[Ai] Hmph! You are the LOWEST!\\c[Ai] Watts-san, let's go.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,9 +343,9 @@
    1770
   ],
   "jp": "【カスミ】‥‥クスン。\\c",
-  "en": "",
+  "en": "[Kasumi] ...Sniff.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -356,9 +356,9 @@
    1788
   ],
   "jp": "【レイナ】カスミ君、アイに何をしたの？\\c",
-  "en": "",
+  "en": "[Reina] Kasumi-kun, what did you do to Ai?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -369,9 +369,9 @@
    1848
   ],
   "jp": "【ワッツ】わぁ、レイナさん、見違えましたよ！\\c【レイナ】センキュウ、ワッツ君。\\c【ワッツ】博士‥‥遺跡は残念でしたね。\\c【レイナ】そうね‥‥でも、リヒテルさんもおっしゃっていたわ。命にまさるものはないって。\\c【ワッツ】確かにそうですね。しかしまだ信じられません。あのベルマーが殺人を犯して‥‥。\\c【カスミ】ワッツさん、今は楽しいパーティなんだ。楽しまなきゃ損だぜ。\\c【ワッツ】そ、そうだね。カスミ君もレイナさんのツバメみたいだ。\\c【カスミ】なにぬかす。\\c【レイナ】フフ、私の愛人ナノ。よろしくネ。\\c【声】ちょっとお姉ちゃん。\\c",
-  "en": "",
+  "en": "[Watts] Oh, wow, Reina-san, I hardly recognized you!\\c[Reina] Merci beaucoup, Watts-kun!\\c[Watts] Professor... I'm sorry about the ruins.\\c[Reina] Yes, it's a shame... But Richter-san said so himself. Nothing is worth more than a life.\\c[Watts] That's certainly true. But, um, I still can't believe it. Bellmer, of all people, a murderer...\\c[Kasumi] Watts-san, this is a party. It's supposed to be fun. Enjoy it or you're missing out.\\c[Watts] Y-you're right. Gosh, Kasumi-kun, you look just like Reina-san's boy toy.\\c[Kasumi] What're you talking about?\\c[Reina] Hee hee, he's my lover! Be nice to him, okay?\\c[Voice] Now just a minute, Sis.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -382,9 +382,9 @@
    1864
   ],
   "jp": "【アイ】冗談でもそういうこと言うと、このウスラトンカチが調子にのるわよ。\\c【カスミ】ウスラトンカチとは、このオレのことか。\\c【アイ】他に誰がいるっていうの・よ！　フン！\\c",
-  "en": "",
+  "en": "[Ai] Don't say things like that, even as a joke. You'll only give this blockhead a swelled head.\\c[Kasumi] And would this blockhead be me, by any chance?\\c[Ai] Who ELSE would it be!? Hmph!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -395,9 +395,9 @@
    1872
   ],
   "jp": "【カスミ】なに怒ってんだ、アイツ。\\c【レイナ】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] What's she so mad about?\\c[Reina] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -408,9 +408,9 @@
    1884
   ],
   "jp": "【ワッツ】博士は、これからどうするおつもりですか？\\c【レイナ】後かたづけネ。それが終わったら、いったんゴーホーム。\\c【ワッツ】結局、遺跡からは何も見つかりませんでしたね。\\c【レイナ】あの遺跡自体が、大きな遺産なノ。金目のものがないかとか、そういう考え方は、墓荒らしと同じだワ。\\c【カスミ】（キッツいね‥‥相変わらず。）\\c【ワッツ】わかりました。ボクはできる限り、博士をお手伝いしますよ。\\c【レイナ】サンクス‥‥。\\c【アイ】ワッツさん、早く行こう。２人き・り・で！\\c【ワッツ】う、うん。\\c",
-  "en": "",
+  "en": "[Watts] Professor, um, what do you plan to do now?\\c[Reina] Clean up the mess! And once that's done, it's home sweet home for a while.\\c[Watts] So in the end, nothing was found in the ruins.\\c[Reina] Those ruins are a great big treasure all by themselves! Hunting for things that'll fetch money, that way of thinking is no better than grave robbing.\\c[Kasumi] (Ouch... She doesn't pull her punches. Same as ever.)\\c[Watts] I understand. I'll help you in any way I can, Professor.\\c[Reina] Merci...\\c[Ai] Watts-san, come on, let's go. Just. The TWO. Of us!\\c[Watts] O-okay.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -421,9 +421,9 @@
    1892
   ],
   "jp": "【カスミ】ちぇっ、これみよがしにってやつか。\\c【カスミ】しょうがねぇな。\\c",
-  "en": "",
+  "en": "[Kasumi] Tch, gotta rub my nose in it, huh?\\c[Kasumi] Oh, well.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -434,9 +434,9 @@
    1904
   ],
   "jp": "【レイナ】まだ、子供なの。許してあげてね。許嫁さん。\\c【カスミ】あ、ああ。\\c【レイナ】とんでもないことになってしまったけど、あと少しだけ、バカンスを楽しみましょう。\\c【カスミ】決まったのかい。正式に。\\c【レイナ】イエ。近日中にはここを引き上げることになるワ。\\c【カスミ】それまでは、オレも観光できるんだろ？\\c【レイナ】ええ、でも近日中には。\\c【カスミ】（‥‥ってことは、あと数日くらい、オレはここに公然といられるわけか。）\\c【声】失礼‥‥。\\c",
-  "en": "",
+  "en": "[Reina] She's still a child. Forgive her, won't you? Mr. Fiance.\\c[Kasumi] Uh, yeah.\\c[Reina] Things have turned out just awful, but let's enjoy our vacances for the little time that's left.\\c[Kasumi] So it's settled? Officially?\\c[Reina] Oui. We'll be pulling out of here in the next few days.\\c[Kasumi] And I can keep on sightseeing until then, right?\\c[Reina] Yes, but only for the next few days.\\c[Kasumi] (...So I can stick around here out in the open for a few more days, huh?)\\c[Voice] Excuse me...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -447,9 +447,9 @@
    1920
   ],
   "jp": "【女】‥‥‥‥。\\c【カスミ】（あれ？　この女、どこかで‥‥。）\\c【女】《外国人墓地に来て‥‥。》\\c",
-  "en": "",
+  "en": "[Woman] ...\\c[Kasumi] (Huh? This woman, haven't I seen her somewhere...?)\\c[Woman] <Come to the Foreigners' Cemetery...>\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -460,9 +460,9 @@
    1928
   ],
   "jp": "【カスミ】あっ‥‥。\\c【カスミ】（あんな金髪美人に、知り合いなんかいたかな？）\\c【カスミ】（外国人墓地‥‥？　あいびきの、お誘い、かな？）\\c【カスミ】（うーん、美人なら一度覚えたら忘れねぇんだが‥‥。）\\c【カスミ】イテテテっ。レイナさん、腕つねらないでくれ。\\c【レイナ】女性をエスコートしてるときに、他の女性を目でおわない。オーケイ？\\c【カスミ】オッケ。\\c",
-  "en": "",
+  "en": "[Kasumi] Ah...\\c[Kasumi] (Do I even know any blonde beauties like that?)\\c[Kasumi] (The Foreigners' Cemetery...? Is she asking me to a secret rendezvous?)\\c[Kasumi] (Hmm, I never forget a beautiful woman once I've seen her, but...)\\c[Kasumi] Ow, ow, ow! Reina-san, quit pinching my arm.\\c[Reina] When you're escorting a lady, your eyes do NOT go following other ladies. Comprende?\\c[Kasumi] Got it.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -473,9 +473,9 @@
    2014
   ],
   "jp": "【カスミ】まさか、あいつが元エメラルドだったとはな。\\c【カスミ】ランク２とはいえ、プロのハンターだ。あのごうつくばりのジジイ、みてろよ‥‥。\\c【カスミ】行き先は、わかってるよな？\\c【カスミ】ごうつくばりのジジイのいるとこって言ったら、１つしかないぜ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] So he used to be an Emerald. Who'd have thought?\\c[Kasumi] It's only rank 2, but that's still a pro hunter. That greedy old geezer. Just you wait...\\c[Kasumi] You know where we're headed, right?\\c[Kasumi] When it comes to where that greedy old geezer hangs out, there's only one place...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -486,9 +486,9 @@
    2124
   ],
   "jp": "【カスミ】（レイナさん‥‥誰かと話し合ってる。）\\c【カスミ】（そういえば、来客とか言ってたな‥‥あいつがそうなのか。）\\c【カスミ】（なんだか、深刻そうだが‥‥\\sあっ！！）\\c【カスミ】（あの野郎、いつもオレの行く先々にいた、ネクタイ野郎だ！）\\c",
-  "en": "",
+  "en": "[Kasumi] (Reina-san... She's talking with somebody.)\\c[Kasumi] (Come to think of it, she said something about a visitor... Is that him?)\\c[Kasumi] (Looks kinda serious...\\s Ah!!)\\c[Kasumi] (That bastard! He's the necktie guy who keeps turning up everywhere I go!)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -499,9 +499,9 @@
    2142
   ],
   "jp": "【カスミ】（なおかつ、１億円の\\i24を、オレから盗みやがったあの野郎だぞ‥‥。）\\c",
-  "en": "",
+  "en": "[Kasumi] (And on top of that, he's the bastard who stole my \\i24, worth 100 million yen...)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -512,9 +512,9 @@
    2146
   ],
   "jp": "【カスミ】（レイナさんと、いったい何を話してやがる‥‥くそっ。）\\c",
-  "en": "",
+  "en": "[Kasumi] (What the heck is he talking about with Reina-san...? Damn it.)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -525,9 +525,9 @@
    2160
   ],
   "jp": "【カスミ】（れ、レイナさん‥‥。）\\c【カスミ】（なんだよこれ‥‥あいつ、レイナさんにいったい何を‥‥。）\\c【カスミ】（わっ、こっちへ来る！）\\c",
-  "en": "",
+  "en": "[Kasumi] (R-Reina-san...)\\c[Kasumi] (What is this...? What the heck did he do to Reina-san...?)\\c[Kasumi] (Yikes, he's coming this way!)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -538,9 +538,9 @@
    2188
   ],
   "jp": "【レイナ】あ‥‥か、カスミ君。\\c【カスミ】れ、レイナさん‥‥。\\c【カスミ】（涙うかべてる女を前にして、何を言えばいいんだ。）\\c【レイナ】ち、違うのヨ。彼、国際科学アカデミーの人で‥‥。\\c【カスミ】科学‥‥あかでみぃ？\\c【レイナ】そ、そう。この発掘調査を視察にこられたのヨ。\\c【カスミ】視察？\\c【レイナ】え、ええ。だから、何でもないの‥‥ホントよ。\\c【カスミ】何でもないのに、レイナさん、涙が出るのかい。\\c【レイナ】これは‥‥私‥‥今まで何やってきたのかって思っていたら、なんだか急に‥‥。\\c【カスミ】レイナさん‥‥。\\c【レイナ】エクスキューズミー。\\c",
-  "en": "",
+  "en": "[Reina] Oh... K-Kasumi-kun.\\c[Kasumi] R-Reina-san...\\c[Kasumi] (What are you supposed to say to a woman with tears in her eyes?)\\c[Reina] N-no, it's not what you think! He's from the International Academy of Sciences...\\c[Kasumi] The Academy of... whatsits?\\c[Reina] Th-that's right. He came to inspect our excavation, you see.\\c[Kasumi] Inspect it?\\c[Reina] Y-yes. So it's nothing... Really.\\c[Kasumi] It's nothing, and it makes you cry, Reina-san?\\c[Reina] It's just... I got to wondering what I've been doing all this time, and all of a sudden, I...\\c[Kasumi] Reina-san...\\c[Reina] Excusez-moi.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -551,9 +551,9 @@
    2200
   ],
   "jp": "【カスミ】‥‥‥‥。\\c【カスミ】あ、あんにゃろ、宿舎の中に入りやがった。\\c",
-  "en": "",
+  "en": "[Kasumi] ...\\c[Kasumi] Th-that bastard, he went into the lodgings.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -564,9 +564,9 @@
    2462
   ],
   "jp": "【カスミ】（レイナさんに‥‥リヒテルってオッサンだぞ。）\\c【リヒテル】‥‥君には大変期待しておるぞ、タチバナ君。\\c【レイナ】あ、ありがとうございます。貴族のリヒテルさんがバックアップをして下さるからですわ。\\c【リヒテル】この遺跡の謎がとければ、君は一躍学会の有名人だ。名誉と金を手に入れることができるだろう。\\c【レイナ】はあ‥‥あまりそういうのに、興味はなくて。\\c【リヒテル】学会は利権と欲のうずまく団体だ。名誉と金は君がこれからやろうとすることに、大きく役立つはずだ。\\c【レイナ】はい‥‥リヒテルさんのおっしゃるとおりです。あっ。\\c【カスミ】（やろう！　キスしやがった！？）\\c【リヒテル】貴族の挨拶だよ。気にしないでくれたまえ。\\c【レイナ】は、はあ‥‥。\\c【カスミ】（何が貴族だ、けっ。）\\c【カスミ】（レイナさん、スキがあるからうばわれちまうんだよ‥‥。）\\c【カスミ】（あれ、あそこに立ってるヤツ‥‥。）\\c",
-  "en": "",
+  "en": "[Kasumi] (That's Reina-san... and that Richter guy.)\\c[Richter] ...I expect great things of you, Tachibana-kun.\\c[Reina] Th-thank you very much. It's all thanks to the backing of a nobleman like you, Richter-san.\\c[Richter] If you solve the mystery of these ruins, you will be famous in academic circles overnight. Honor and money will be yours.\\c[Reina] Well... I'm not all that interested in that sort of thing.\\c[Richter] The academic world is a whirlpool of privilege and greed. Honor and money will be of great use in what you mean to do from here on.\\c[Reina] Yes... It's just as you say, Richter-san. Oh!\\c[Kasumi] (That bastard! He kissed her!?)\\c[Richter] A nobleman's greeting. Pray do not let it trouble you.\\c[Reina] I-I see...\\c[Kasumi] (Nobleman, my foot. Tch.)\\c[Kasumi] (Reina-san, you leave yourself wide open. That's how he stole one...)\\c[Kasumi] (Hey, that guy standing over there...)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -577,9 +577,9 @@
    2474
   ],
   "jp": "【カスミ】（よく会う、怪しげなネクタイ男だぜ‥‥。）\\c【カスミ】（リヒテルとレイナさんのことをうかがってるのか‥‥。）\\c【カスミ】（これはいったい‥‥。）\\c",
-  "en": "",
+  "en": "[Kasumi] (It's that shady necktie guy I keep running into...)\\c[Kasumi] (Is he spying on Richter and Reina-san...?)\\c[Kasumi] (What's going on here...?)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -590,9 +590,9 @@
    2480
   ],
   "jp": "【レイナ】それでは、作業に戻ります。\\c",
-  "en": "",
+  "en": "[Reina] Well then, I'll get back to work.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -603,9 +603,9 @@
    2488
   ],
   "jp": "【リヒテル】うむ。期待しておるぞ。\\c",
-  "en": "",
+  "en": "[Richter] Very good. I expect great things of you.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -616,9 +616,9 @@
    2516
   ],
   "jp": "【カスミ】うわっとっと。やあ、本日はおひがらもよく。\\c【リヒテル】ふむ、子供とはいえ、のぞきはあまりほめられることではないな。\\c【カスミ】いやぁ、財団の総帥さまが、うら若き女性博士にブチュだもんな。オレのような子供の情操教育を、考えてほしいっスよ。\\c【リヒテル】ふむ‥‥君は子供とはいえ、何か違ったものを感じる。君は観光客と聞いたが、とてもそうは見えないが。\\c【カスミ】へぇ、何に見えます？\\c【リヒテル】そうだね。宝欲しさでスコップ片手にしのびこむ、貧乏な現地人のようだ。\\c【カスミ】（‥‥言ってくれるじゃねぇか。）\\c",
-  "en": "",
+  "en": "[Kasumi] Whoa, whoopsie! Well, hello there. Lovely weather we're having today.\\c[Richter] Hmm. Even in a child, peeping is not a very praiseworthy habit.\\c[Kasumi] Well, gee, there's the head of the foundation, smooching a lady professor in the flower of her youth. Think of what that does to an impressionable child like me, sir.\\c[Richter] Hmm... Child or not, I sense something different about you. I was told you are a tourist, but you hardly look like one to me.\\c[Kasumi] Oh? What do I look like, sir?\\c[Richter] Let me see. Like a penniless local, sneaking in with a shovel in his hand because he covets the treasure.\\c[Kasumi] (...You sure know how to flatter a guy.)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -629,9 +629,9 @@
    2524
   ],
   "jp": "【カスミ】（ん？　ヘリだ‥‥飛行場の方へ行ったぞ。）\\c【リヒテル】どうやら、私のまねいた客が来たようだ‥‥おっと。\\c",
-  "en": "",
+  "en": "[Kasumi] (Hm? A helicopter... It went toward the airfield.)\\c[Richter] It would seem that the guest I invited has arrived... Oh, dear.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -642,9 +642,9 @@
    2558
   ],
   "jp": "【カスミ】（杖、か‥‥。）\\c【カスミ】（面白い形をしている‥‥。）\\c",
-  "en": "",
+  "en": "[Kasumi] (A staff, huh...)\\c[Kasumi] (Funny shape it's got...)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -655,9 +655,9 @@
    2576
   ],
   "jp": "【リヒテル】すまんな‥‥客が来たようだから失礼するよ。\\c",
-  "en": "",
+  "en": "[Richter] My apologies... My guest seems to be here, so if you will excuse me.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -668,9 +668,9 @@
    2588
   ],
   "jp": "【カスミ】客、ね‥‥。\\c【カスミ】いったいどんな客なのやら‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] A guest, huh...\\c[Kasumi] Wonder what kind of guest it is...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -681,9 +681,9 @@
    2642
   ],
   "jp": "【リヒテル】待っておったぞ。\\c【リヒテル】君が一流とみこんでの仕事だ。\\c【リヒテル】仕事は‥‥わかっておるな。\\c",
-  "en": "",
+  "en": "[Richter] I have been waiting for you.\\c[Richter] I have a job for you, because I judge you to be first-rate.\\c[Richter] You know... what the job is, I take it.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -694,9 +694,9 @@
    2656
   ],
   "jp": "【女】彼は？\\c【リヒテル】君の言ったとおりだ。一介の学生を演じておるようだ。\\c【女】相変わらずやな。\\c【リヒテル】トレジャー・ハンターとしての、君の才能に期待しておる。\\c【女】フフ、まかせとき。\\c",
-  "en": "",
+  "en": "[Woman] What about him?\\c[Richter] It is as you said. He appears to be playing the part of an ordinary student.\\c[Woman] Ain't changed a bit, that one.\\c[Richter] I expect great things of your talents as a treasure hunter.\\c[Woman] Heh heh, you just leave it to me, hon.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -707,9 +707,9 @@
    2692
   ],
   "jp": "【カスミ】‥‥リヒテルのオッサンは、あわただしく飛行場へ行っちまったからな。\\c【カスミ】どうする？\\c",
-  "en": "",
+  "en": "[Kasumi] ...Well, old man Richter went rushing off to the airfield.\\c[Kasumi] What do I do?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -720,9 +720,9 @@
    2780
   ],
   "jp": "【カスミ】さてと‥‥ガイドの女の子は、ぷりぷり怒って出て行っちまったからな。\\c【カスミ】自分の足でガイドするほかないか‥‥。\\c【カスミ】ま、今からキバったんじゃ、もらえるモンも、もらえなくなっちまう。リラックスしようぜ。\\c【カスミ】初日は、このへんの地理の確認ってとこだな。\\c【カスミ】このあたりは、\\b1シー・ムゥート地方\\b0とか言ったはずだ。海と山に囲まれた、のどかな場所だ。\\c【カスミ】道にまよったら、気軽に聞くさ。このあたりは英語でＯＫだし、なんだったらフランス語できくさ。\\c【カスミ】確か‥‥北の方へ行くと\\b1遺跡発掘現場\\b0、だったかな。\\c【カスミ】そういえば、きれいな湖があるとか、ないとか‥‥行ってみたいもんだ。\\c【カスミ】北、か‥‥よっしゃ、いっちょう行ってみっか。\\c",
-  "en": "",
+  "en": "[Kasumi] Now, then... My tour guide got all huffy and stormed out on me.\\c[Kasumi] Guess I've gotta be my own guide, on my own two feet...\\c[Kasumi] Well, if I go all out from the get-go, I'll miss the goodies that are there for the taking. Let's relax.\\c[Kasumi] First day, I'd say we just get the lay of the land.\\c[Kasumi] I think they call this area the \\b1Seamoot region\\b0. Peaceful spot, with the sea and the mountains all around.\\c[Kasumi] If I get lost, I'll just ask somebody. English works fine around here, and if it doesn't, I'll ask in French.\\c[Kasumi] If I remember right... go north and there's the \\b1excavation site\\b0, I think.\\c[Kasumi] And I heard there's a pretty lake, or maybe there isn't... I'd like to go see it.\\c[Kasumi] North, huh... All right, let's give it a shot.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -733,9 +733,9 @@
    2866
   ],
   "jp": "【レイナ】この建物ね。\\c【カスミ】２階建てか。プレハブにしちゃ、悪くないな。\\c【レイナ】カスミ君の部屋は、１階の奥よ。\\c【カスミ】おお、いい場所を。\\c【レイナ】倉庫だったとこを、急きょ改造したから。\\c【カスミ】ガクッ。ま、雨つゆをしのげれば結構。\\c【レイナ】ウェル、レッツゴー。\\c",
-  "en": "",
+  "en": "[Reina] This is the building!\\c[Kasumi] Two floors, huh? Not bad for a prefab.\\c[Reina] Your room's on the first floor, all the way in the back, Kasumi-kun.\\c[Kasumi] Ooh, prime location.\\c[Reina] It used to be the storeroom, but we fixed it up in a hurry.\\c[Kasumi] Oof. Well, if it keeps the rain off, it'll do.\\c[Reina] Well then, allons-y! Let's go!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

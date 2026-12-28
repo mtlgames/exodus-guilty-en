@@ -429,9 +429,9 @@
    2942
   ],
   "jp": "【フレア】ここは、私とアーレスが心を通じ合わせた場所‥‥。\\c【アーレス】そうだった。考えるよりも先に身体が動いた‥‥。\\c【フレア】でも、だからこそ、いまアーレスと私は‥‥。\\c",
-  "en": "",
+  "en": "[Flare] This is the place where Ales and I came to know each other's hearts...\\c[Ales] That's right. My body moved before I could think...\\c[Flare] But that is exactly why Ales and I are now...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,9 +450,9 @@
    3018
   ],
   "jp": "【アーレス】下には深い森が広がっている‥‥。\\c",
-  "en": "",
+  "en": "[Ales] There's a deep forest spread out below...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,9 +463,9 @@
    3050
   ],
   "jp": "【アーレス】‥‥ものすごく切り立った断崖だ。\\c【アーレス】下には深い森が広がっている‥‥。\\c【アーレス】とても、先へ行けそうもないな‥‥。\\c",
-  "en": "",
+  "en": "[Ales] ...That's one sheer cliff.\\c[Ales] There's a deep forest spread out below...\\c[Ales] No way I can go any farther here...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

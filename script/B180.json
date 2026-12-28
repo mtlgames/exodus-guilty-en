@@ -252,9 +252,9 @@
    1164
   ],
   "jp": "【カスミ】おいおい、こんなとこにきてどうするんだ。\\c【カスミ】オレの行くべき場所は、違うところだぜ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Hey, hey, what good is it coming here?\\c[Kasumi] The place I need to be is somewhere else...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,9 +265,9 @@
    1252
   ],
   "jp": "【カスミ】そうだ、ここからウィルがダイブしたかも‥‥。\\c【カスミ】‥‥よく考えたら、そんなことする必要ねぇぞ。\\c【カスミ】ウィルはここにはいない‥‥ってことは‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] That's it! Maybe Will took a dive from here...\\c[Kasumi] ...Come to think of it, she'd have no reason to do that.\\c[Kasumi] Will isn't here... Which means...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -278,9 +278,9 @@
    1388
   ],
   "jp": "【カスミ】この先に、マリーン湖ってのがあるらしいんだが‥‥。\\c【カスミ】くそっ、橋さえ落ちてなければな‥‥。\\c【カスミ】どうにか、この先に行く方法はないんだろうか‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] There's supposed to be a place called Lake Marine up ahead...\\c[Kasumi] Damn it, if only the bridge wasn't down...\\c[Kasumi] There's gotta be some way to get across...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -291,9 +291,9 @@
    1428
   ],
   "jp": "【カスミ】橋が落ちている。先には進めないぜ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] The bridge is down. I can't go any farther...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -304,9 +304,9 @@
    1460
   ],
   "jp": "【カスミ】ありゃりゃ‥‥さっきのオバサンの言うとおり、橋が落ちてら。\\c【カスミ】マリーン湖ってのを見てみたかったんだが‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Well, whaddaya know... The bridge is down, just like that lady said.\\c[Kasumi] I kinda wanted to see this Lake Marine, too...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

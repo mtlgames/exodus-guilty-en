@@ -1191,9 +1191,9 @@
    5664
   ],
   "jp": "【兵士】ふぅ‥‥あそこで隠れてる兵士に、弁当をもっていかなくては。\\c【兵士】たくぅ、タウンとヴィレッジの間なんだからよ、どっちかの常勤兵士にやらせりゃいいじゃんか。\\c【兵士】たくぅ、なんでわざわざ城から弁当を運ばにゃ‥‥。\\c【兵士】洞窟内は、フェレックスによく会うとか、訳わからんこと言いおってからに。\\c【兵士】ぬぉぉっ！　ふぇ、フェレックス‥‥。\\c【兵士】‥‥‥‥まさかな、フッ。\\c",
-  "en": "",
+  "en": "[Soldier] Phew... I've got to take this lunch to the soldier who's hiding in there.\\c[Soldier] Sheesh, it's right between Town and Village. Why can't they have one of the regulars from either place do it?\\c[Soldier] Sheesh, why do I have to haul a lunch all the way from the castle...?\\c[Soldier] And then he goes on with some nonsense about running into ferrexes all the time in the cave.\\c[Soldier] Whoooa! A f-ferrex...!\\c[Soldier] ...Nah, couldn't be. Heh.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1204,9 +1204,9 @@
    5682
   ],
   "jp": "【兵士】それよりも、リリーヌさまが生きてるらしいという、あのうわさは真実なんだろうか‥‥。\\c【兵士】怪しげな一団と、行動をともにしていたというが‥‥。\\c",
-  "en": "",
+  "en": "[Soldier] Never mind that. I wonder if that rumor's true, the one about Lilean-sama being alive...\\c[Soldier] They say she was traveling with some shady bunch, but...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1217,9 +1217,9 @@
    5766
   ],
   "jp": "【声】ごじゃる、ごじゃるよン。\\c",
-  "en": "",
+  "en": "[Voice] 'Tis I, darlings, 'tis I!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1230,9 +1230,9 @@
    5782
   ],
   "jp": "【イー】お久しぶりですわン。\\c【イー】また、あなたがたに会えるなんて‥‥‥‥ひっ！\\c【タツタ】あ、おめーは！？\\c【イー】そ、その小僧がいたでごじゃるかっ！\\c",
-  "en": "",
+  "en": "[Ii] It's been simply aaages, my dears!\\c[Ii] To think that I'd meet you all again... Eek!\\c[Tatsuta] Hey, it's you!\\c[Ii] Th-That brat was with you?!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1243,9 +1243,9 @@
    5794
   ],
   "jp": "【スィー】‥‥行っちゃったわ。なんだったのかしら？\\c【タツタ】オイラからある短剣を、捨て値で買い取ったヤツだぜ。\\c【スィー】ある、短剣？\\c【タツタ】結構、奇麗な短剣だったんだけどよ。たった２晩ほどの食事代で、買われちまった。\\c【スィー】ふぅん‥‥。\\c",
-  "en": "",
+  "en": "[Sui] ...And there he goes. What was that all about?\\c[Tatsuta] That's the guy who bought a certain dagger off me for next to nothin'.\\c[Sui] A certain dagger?\\c[Tatsuta] It was a real pretty dagger, too. And he got it for about two nights' worth of supper.\\c[Sui] Hmm...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1256,9 +1256,9 @@
    5878
   ],
   "jp": "【ラーライラ】誰とも会いませんね。\\c【スィー】こんなところをトボトボ歩いてるの、私とライリーくらいかも‥‥。\\c",
-  "en": "",
+  "en": "[Lalaila] We have not met a soul.\\c[Sui] We might be the only ones trudging along in a place like this, Laily...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1269,9 +1269,9 @@
    5886
   ],
   "jp": "【レイルル】ククク‥‥。\\c【スィー】そうそう、レイルルもねっ。\\c【ラーライラ】あと、ザザンの手の者‥‥。\\c【スィー】ねぇ、ライリー、疲れてない？\\c【ラーライラ】大丈夫です。それに、疲れたなんて言っている場合ではないと思います。\\c【スィー】それは、そうだけど‥‥。\\c",
-  "en": "",
+  "en": "[Reilulu] Kyu-kyu-kyu...\\c[Sui] Oh, right, and you, too, Reilulu!\\c[Lalaila] And Zazan's men...\\c[Sui] Say, Laily, aren't you tired?\\c[Lalaila] I am all right. Besides, I do not think this is the time to be saying we are tired.\\c[Sui] Well, that's true, but...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

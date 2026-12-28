@@ -1191,9 +1191,9 @@
    5576
   ],
   "jp": "【ウー】旅人よ‥‥ここは聖なる神殿。\\c【ウー】早々に立ち去られよ‥‥。\\c",
-  "en": "",
+  "en": "[Uu] Travelers... This is a sacred temple.\\c[Uu] Depart from here at once...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1204,9 +1204,9 @@
    5674
   ],
   "jp": "【ウー】よくぞ戻られた、若き王女よ‥‥。\\c【ウー】おぬしだけが頼りじゃ。\\c",
-  "en": "",
+  "en": "[Uu] You have done well to return, young princess...\\c[Uu] You are our only hope.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1217,9 +1217,9 @@
    5704
   ],
   "jp": "【スィー】ここが‥‥ウーさまの神殿。\\c【ラーライラ】スィーさま、お気をつけ下さい。\\c【ティティ】すさまじか科学技術ですね‥‥どげな原理で動きようとですかね。\\c【スィー】あ、ここのカベにも‥‥。\\c【ラーライラ】４つの紋章が彫られてます。\\c【ティティ】何か意味があるとですかね‥‥。\\c",
-  "en": "",
+  "en": "[Sui] So this is... Uu-sama's temple.\\c[Lalaila] Sui-sama, please be careful.\\c[Titi] This is some incredible science... What kinda principle you reckon it runs on?\\c[Sui] Oh, on this wall, too...\\c[Lalaila] There are four crests carved here.\\c[Titi] Wonder if they mean somethin'...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1230,9 +1230,9 @@
    5712
   ],
   "jp": "【声】よくぞ来られた、若き王女よ。\\c【ティティ】よっく見よれば、あそこに人が座っとりますね。もしやあの方がウーさんでは？\\c",
-  "en": "",
+  "en": "[Voice] You have done well to come, young princess.\\c[Titi] If you look reeeal close, there's somebody sittin' over there. You reckon that's Uu-san?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1243,9 +1243,9 @@
    5738
   ],
   "jp": "【ウー】よくぞ来られた、若き王女よ。\\c【スィー】あなたが、ウーさま‥‥？\\c【ウー】そのとおりじゃ。\\c【スィー】なぜ、表へ出られなかったのですか。ウーさまを心待ちにしていた人たちが‥‥。\\c【ウー】すまぬ。ザザンにこの神殿へ軟禁され、表へ出ることがかなわなかったのじゃ。\\c【スィー】軟禁‥‥？\\c【ウー】外のミスティック・フォレスト‥‥あれは神殿を隠すためのものではない。\\c【スィー】ウーさまを閉じこめるため‥‥！\\c【ウー】ザザンのクーデターにより、わしは王室顧問の職をおわれ、ここへ軟禁をよぎなくされておったのじゃ。\\c【スィー】‥‥‥‥。\\c【ウー】周りは死海にかこまれ、ミスティック・フォレストが眼前に広がるために外へ出ることもかなわぬ。\\c【ティティ】ミスティック・フォレストは、すでに機能停止しとるとです。\\c【ウー】うむ。そなたたちのおかげじゃ。\\c【スィー】ウーさまには、その‥‥言いたいことが山ほどあるんです。\\c【ウー】わかっておる。すべての非難はわしが受けよう。\\c【スィー】ライリーに‥‥あやまって下さい！\\c【ラーライラ】スィーさま‥‥。\\c【スィー】ライリーはずっと、ずーっと、私のためだけに‥‥。\\c【ウー】ネーネの娘じゃな‥‥ネーネは残念なことをした。あれは私によく仕えてくれた。\\c【ラーライラ】母はやはり王室の‥‥。\\c【ウー】スィーが王位を継承すると同時に、知識の扉を開けはなち、きゃつを倒すという計画が、事前にザザンにもれたのじゃ。\\c【スィー】きゃつを倒す？　ザザンではないのですか？\\c",
-  "en": "",
+  "en": "[Uu] You have done well to come, young princess.\\c[Sui] Are you... Uu-sama?\\c[Uu] I am indeed.\\c[Sui] Why did you never show yourself? There were people out there waiting and hoping for you...\\c[Uu] Forgive me. Zazan confined me to this temple, and I could not set foot outside.\\c[Sui] Confined...?\\c[Uu] Mystic Forest, out there... It is not meant to hide the temple.\\c[Sui] It's meant to lock you in...!\\c[Uu] In Zazan's coup I was driven from my post as royal adviser, and have been held captive here ever since.\\c[Sui] ...\\c[Uu] The Dead Sea lies all around, and Mystic Forest stretches out before my eyes. There was no way for me to leave.\\c[Titi] Mystic Forest's already stopped workin'.\\c[Uu] Mm. And I have all of you to thank for it.\\c[Sui] Uu-sama, there's, um... There's a whole mountain of things I want to say to you.\\c[Uu] I know. I shall accept every reproach.\\c[Sui] Then apologize... to Laily!\\c[Lalaila] Sui-sama...\\c[Sui] All this time, all this looong time, Laily has lived only for me...\\c[Uu] Nene's daughter, are you not...? What befell Nene is a great pity. She served me well.\\c[Lalaila] Then my mother truly was with the royal...\\c[Uu] The moment Sui succeeded to the throne, we were to throw open the Door of Knowledge and defeat that thing. But word of the plan reached Zazan beforehand.\\c[Sui] Defeat that thing? You don't mean Zazan?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1256,9 +1256,9 @@
    5746
   ],
   "jp": "【ウー】話せば長くなる‥‥一つずつ、おぬしの疑問をといてやろう。\\c【スィー】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Uu] It is a long story... I shall answer your questions, one at a time.\\c[Sui] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1269,9 +1269,9 @@
    5802
   ],
   "jp": "【ザザン】ミスティック・フォレストが解除された‥‥。\\c【ザザン】知識の扉は、開け放たれたと考えるべきか‥‥‥‥。\\c【ザザン】もはや一刻の猶予もない‥‥。\\c",
-  "en": "",
+  "en": "[Zazan] Mystic Forest has been unsealed...\\c[Zazan] Must I take it that the Door of Knowledge has been thrown open...?\\c[Zazan] There is not a moment left to lose...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1282,9 +1282,9 @@
    5846
   ],
   "jp": "神殿を出る",
-  "en": "",
+  "en": "Leave the temple",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1303,9 +1303,9 @@
    5862
   ],
   "jp": "ここにとどまる",
-  "en": "",
+  "en": "Stay here",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1316,9 +1316,9 @@
    5892
   ],
   "jp": "【ウー】うむ、使わぬのも良いじゃろう。\\c【ウー】頼んだぞ、スイー‥‥。\\c",
-  "en": "",
+  "en": "[Uu] Mm. Not using it may be just as well.\\c[Uu] I am counting on you, Sui...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1329,9 +1329,9 @@
    5930
   ],
   "jp": "【ウー】頼んだぞ、スィー‥‥。\\c",
-  "en": "",
+  "en": "[Uu] I am counting on you, Sui...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1342,9 +1342,9 @@
    6022
   ],
   "jp": "【ウー】スィー‥‥おぬしの好きにするがよい。\\c",
-  "en": "",
+  "en": "[Uu] Sui... Do as you see fit.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1355,9 +1355,9 @@
    6044
   ],
   "jp": "【ウー】おぬしたち、この世界がなぜ滅びたか、その理由を知っておるのかな。\\c【ティティ】神と悪魔が交戦し、神が破れ悪魔が世界を滅ぼしよった‥‥これをアルマゲドンと呼びよると。\\c【ウー】そのとおり。博学じゃな。\\c【スィー】違うというのですか。\\c【ウー】正しくもあり、間違いでもある。\\c【スィー】‥‥‥‥。\\c【ウー】正しくもある、というのは、そのような言い方で意図的に伝承を作ったのじゃ。王家がな。\\c【スィー】伝承が、意図的に‥‥？\\c【ウー】そう。間違いでもあるというのは、文字通り、真実は別にある。\\c【ウー】伝承を意図的にねじ曲げたのは、恐るべき\\b1きゃつ\\b0から、人類の英知を守るため‥‥。\\c【ウー】そう。旧世界と呼ばれた数百年前‥‥。\\c【ウー】人間の英知は文明を発達させ、空に見える星まで行動範囲は広がっておった。\\c【ウー】あらゆることを人間は知った。その究極たる神論にまでふみこんでおったという。\\c【ティティ】神の存在定義と言いようですか‥‥？\\c【スィー】数百年前に、いったい何があったのですか。\\c【ウー】すべてを知るために、人類はタブーとされておる領域にまで踏み込んだ。\\c【ウー】きゃつが、自らを隠ぺいするために人類に課した戒律‥‥だが人類の英知はそれを知った。\\c【ウー】この世を支配する\\b1あるモノ\\b0の存在に気づいたのじゃ‥‥。\\c【スィー】あるモノ‥‥？　いったい何者ですか？\\c【ウー】人間ではない。\\b1きゃつ\\b0じゃよ。\\c【ウー】自ら神を名のる、まがまがしいモノ‥‥例えて形容するならば\\b1悪魔\\b0。\\c【スィー】あ、悪魔‥‥。\\c【ウー】旧世界が滅んだのは、確かに神と悪魔の戦いと言ってよいじゃろう。人類の英知と、きゃつの戦いなのじゃ。\\c【ウー】だが、きゃつには人類を一瞬にして滅ぼす力がある‥‥それが神と悪魔の杖。\\c【スィー】神と‥‥悪魔の、杖？\\c",
-  "en": "",
+  "en": "[Uu] Do you know the reason this world was destroyed?\\c[Titi] God and the devil went to war, God lost, and the devil destroyed the world... Folks call it Armageddon.\\c[Uu] Just so. You are well read.\\c[Sui] Are you saying that's wrong?\\c[Uu] It is right, and it is also mistaken.\\c[Sui] ...\\c[Uu] It is right in that the legend was made to be told that way, on purpose. By the royal family.\\c[Sui] They made up the legend... on purpose?\\c[Uu] Yes. And it is mistaken in the plainest sense: the truth lies elsewhere.\\c[Uu] They twisted the legend on purpose, to protect the wisdom of mankind from \\b1that thing\\b0, that dreadful thing...\\c[Uu] Yes. Centuries ago, in what we call the old world...\\c[Uu] Human wisdom had brought civilization so far that people traveled even to the stars you see in the sky.\\c[Uu] Mankind came to know all things. They say it went so far as to enter upon the ultimate question, that of God.\\c[Titi] You mean definin' the existence of God...?\\c[Sui] What on earth happened, all those centuries ago?\\c[Uu] In order to know everything, mankind stepped even into the realm that was held to be taboo.\\c[Uu] That thing laid commandments upon mankind to keep itself concealed... But human wisdom found it out.\\c[Uu] They became aware of the existence of \\b1a certain something\\b0 that rules this world...\\c[Sui] A certain something...? Who in the world is it?\\c[Uu] It is no human. It is \\b1that thing\\b0.\\c[Uu] An abomination that calls itself God... If I were to liken it to anything, it would be \\b1the devil\\b0.\\c[Sui] The d-devil...\\c[Uu] You may indeed say that the old world perished in a war between God and the devil. It was a war between the wisdom of mankind and that thing.\\c[Uu] But that thing has the power to destroy mankind in an instant... The staff of God and the staff of the Devil.\\c[Sui] The staff of God... and the staff of the Devil?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1368,9 +1368,9 @@
    6074
   ],
   "jp": "【ウー】人類を皆殺しにする、究極の破壊と言えるじゃろう。\\c【ウー】いく万年にもおよぶ長い歴史の中で、この２つの杖は、絶滅のかげに常に見え隠れしておった‥‥。\\c【ウー】最古の歴史では、ソドミーとゴモーラを滅ぼしたメキドの炎として記されておる‥‥。\\c",
-  "en": "",
+  "en": "[Uu] You might call them the ultimate destruction, one that slaughters all of mankind.\\c[Uu] Through a long history of tens of thousands of years, these two staffs have always been glimpsed in the shadow of extinction...\\c[Uu] In the most ancient of histories, they are recorded as the fire of Megiddo, which destroyed Sodom and Gomorrah...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1381,9 +1381,9 @@
    6092
   ],
   "jp": "【ウー】なぜこれらの杖が出現するのか‥‥。\\c【ウー】どのような原理、どのような理論で杖が生まれ出るのか‥‥。\\c【ウー】どのようにしたら防げるのか‥‥。\\c【ウー】旧世界の賢者たちは、英知のかぎりをつくして、その究明にあたった‥‥。\\c",
-  "en": "",
+  "en": "[Uu] Why do these staffs appear...?\\c[Uu] By what principle, by what theory, do the staffs come into being...?\\c[Uu] How can they be prevented...?\\c[Uu] The sages of the old world strove to find the answers, with all the wisdom they possessed...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1394,9 +1394,9 @@
    6106
   ],
   "jp": "【ウー】何が、どのように、どういった作用をして、世界が滅びるのか‥‥。\\c【ウー】人類学者、歴史学者、物理、化学、生物、宗教学まで‥‥。\\c【ウー】あらゆる分野の賢者たちが、知識を出し合い、人類絶滅を阻止せんと人事を尽くした。\\c",
-  "en": "",
+  "en": "[Uu] What acts, and how, and to what effect, so that the world is destroyed...?\\c[Uu] Anthropologists, historians, scholars of physics, chemistry, biology, even religion...\\c[Uu] Sages of every field pooled their knowledge and did all that man can do to stop the extinction of mankind.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1407,9 +1407,9 @@
    6120
   ],
   "jp": "【ウー】だが天命は、人類の滅亡を望んだ‥‥杖たちは交わってしまったのじゃよ。\\c【ウー】それが\\b1さばきの日\\b0‥‥。\\c【ウー】きゃつが人類を滅ぼした日‥‥。\\c【ウー】人類の歴史は一度、幕をおろした‥‥わずかばかりの人間を残すのみ。\\c",
-  "en": "",
+  "en": "[Uu] But heaven willed the ruin of mankind... The staffs came together.\\c[Uu] And that was \\b1Judgment Day\\b0...\\c[Uu] The day that thing destroyed mankind...\\c[Uu] The curtain fell on human history once... and only a scant few people were left.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1420,9 +1420,9 @@
    6156
   ],
   "jp": "【ウー】そしてその杖の１つが、スィー、おぬしなのじゃ。\\c【スィー】わ、私が‥‥杖。\\c【ウー】もう１つの杖がどこにあるのかはわからぬ‥‥。\\c【ウー】ザザンはその前に、自らと、きゃつをおびやかす\\b1フィフス＝セラフィー\\b0を奪う画策をしておった。\\c【ティティ】今んところ、\\i30のオトリが功を奏しているとですかね。\\c【ウー】そのとおり。じゃが、もはやオトリは必要ない。\\c【ウー】\\b1フィフス＝セラフィー\\b0の真の力で、きゃつをうち破るのじゃ。\\c【ウー】ジーナ＝イー城のはるか地下に眠る、きゃつを‥‥。\\c【ウー】人類の明日のためにも‥‥それがスィー、おぬしの親たち、王室の望みだった。\\c【ウー】そして、人類再興を願う、民たちの心の声なのじゃ！\\c【スィー】私が‥‥悪魔を、うち破る‥‥。\\c【ウー】このままでは、人類は絶滅してしまう。いや、もう絶滅しつつある。\\c【ウー】この世界を見るのじゃ。酸化した死の海、草木はかれ、空はよどみ、人間は死なぬために生きておる。\\c【ウー】すべて、きゃつのために‥‥‥‥くっ。\\c【スィー】ウーさま‥‥。\\c【ウー】おぬしの母上、父上の無念を、はらしてはくれぬか。スィー。\\c【スィー】わかりました。ザザンと、彼をあやつる者を、必ず。\\c【ウー】そのためには、きゃつのいる、はるか地下のかなたへいかなくてはならぬ。\\c【スィー】ジーナ＝イー城の地下、ですか？\\c【ウー】その行き方はわからぬ。旧世界の知識が消えてしまったためじゃ。\\c【ウー】だが、きゃつは、おる。最深部で、人類をほろぼすことを考えておる。\\c【ウー】\\b1４つの聖なるアイテム\\b0があれば、神への道はおのずと開かれるときいておる。\\c【ウー】しかし、どのようにすればよいのか、その知識は失われてしまった‥‥残念なことじゃ。\\c【ウー】なんとか、\\b1きゃつ\\b0のいる場へ行ってほしい。\\c【ウー】そして\\b1フィフス＝セラフィー\\b0を‥‥光とともに身にまとい、邪悪なる者の前で、こうとなえよ。\\c【ウー】\\b1「ザール、エル、ルシフェール、デル、ライトニング。」\\b0\\c【ウー】聖なる光が、必ずや邪悪なる者をうち破り、人類の未来が開けるであろう。\\c【ウー】その\\b1フィフス＝セラフィー\\b0は、旧世界の英知が生み出した、最後の遺産じゃ‥‥。\\c【ウー】最後の目的を達成するまで、おぬしを守り続けるであろう‥‥。\\c【ウー】だが、くれぐれも気をつけよ。もう１つの杖‥‥これとともに行動してはならぬ。\\c【ウー】人類がなぜ滅びたのか‥‥同じてつをふんではならぬ。\\c【ウー】スィー、人類を救ってくれ‥‥。\\c【スィー】はい。どこまでやれるかわかりません。ですが、このままでは世界は滅びます。\\c【ウー】そのとおりじゃ。\\c【スィー】私のお父さまお母さま、ネーネ、タツタ、リリィ‥‥みんなの願いを私が引き継ぎます。\\c【ウー】よくぞおっしゃった。おぬしこそまことの王女。\\c【ウー】これを‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Uu] And one of those staffs, Sui, is you.\\c[Sui] I'm... I'm a staff?\\c[Uu] Where the other staff may be, I do not know...\\c[Uu] Before it came to that, Zazan was scheming to seize the \\b1Fifth Seraph\\b0, which threatens both him and that thing.\\c[Titi] So far, I reckon usin' the \\i30 as a decoy's done the trick.\\c[Uu] Just so. But we no longer need a decoy.\\c[Uu] With the true power of the \\b1Fifth Seraph\\b0, you must strike that thing down.\\c[Uu] That thing, asleep far beneath Gina Ii Castle...\\c[Uu] For the sake of mankind's tomorrow... That, Sui, was the wish of your parents, of the royal family.\\c[Uu] And it is the cry from the hearts of the people, who long to see mankind rise again!\\c[Sui] I'm to... strike down... the devil...\\c[Uu] If things go on this way, mankind will die out. No, it is dying out already.\\c[Uu] Look at this world. A dead sea, oxidized. Trees and grass withered, the sky murky, and people who live only so as not to die.\\c[Uu] All of it because of that thing... Ngh.\\c[Sui] Uu-sama...\\c[Uu] Your mother and father died with their hopes unfulfilled. Will you not set that right for them, Sui?\\c[Sui] I understand. I'll defeat Zazan, and the one who's controlling him. I promise.\\c[Uu] To do so, you must go to where that thing is, far, far beneath the earth.\\c[Sui] You mean below Gina Ii Castle?\\c[Uu] How to get there, I do not know. The knowledge of the old world has vanished.\\c[Uu] But that thing is there. In the deepest depths, it is thinking of how to destroy mankind.\\c[Uu] I have heard that with the \\b1four holy items\\b0, the way to God will open of its own accord.\\c[Uu] But the knowledge of how it is to be done has been lost... A great pity.\\c[Uu] Somehow, I want you to reach the place where \\b1that thing\\b0 is.\\c[Uu] Then clothe yourself in the \\b1Fifth Seraph\\b0... and in its light, and before the wicked one, chant these words.\\c[Uu] \\b1\"Saar, El, Lucifer, Del, Lightning.\"\\b0\\c[Uu] The holy light will surely strike down the wicked one, and the future of mankind will open.\\c[Uu] That \\b1Fifth Seraph\\b0 is the last legacy born of the wisdom of the old world...\\c[Uu] Until its final purpose is achieved, it will go on protecting you...\\c[Uu] But take the greatest care. The other staff... You must not travel together with it.\\c[Uu] Remember why mankind was destroyed... You must not go down that same road.\\c[Uu] Sui, save mankind...\\c[Sui] Yes. I don't know how far I can go. But if things stay like this, the world will be destroyed.\\c[Uu] Just so.\\c[Sui] My father and mother, Nene, Tatsuta, Lily... I'll carry on what all of them wished for.\\c[Uu] Well spoken. You are a true princess indeed.\\c[Uu] Take this...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1433,9 +1433,9 @@
    6168
   ],
   "jp": "【スィー】これは‥‥。\\c【ウー】\\i35じゃ‥‥漆黒の、王家の扉をこれで開けられるじゃろう。\\c【スィー】（漆黒の扉を‥‥。）\\c",
-  "en": "",
+  "en": "[Sui] What's this...?\\c[Uu] The \\i35... With this you should be able to open the royal door, the ebony one.\\c[Sui] (The ebony door...)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1446,9 +1446,9 @@
    6184
   ],
   "jp": "スィーは「\\b1\\i35\\b0」を手に入れた。\\w60\\s\\h",
-  "en": "",
+  "en": "Sui obtained the \\b1\\i35\\b0.\\w60\\s\\h",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1459,9 +1459,9 @@
    6210
   ],
   "jp": "【ウー】そして、これを‥‥。\\c",
-  "en": "",
+  "en": "[Uu] And take this as well...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1472,9 +1472,9 @@
    6222
   ],
   "jp": "【ウー】いにしえの預言を伝える書じゃ‥‥何かの役に立つかもしれぬ。\\c【スィー】（いにしえの預言を‥‥。）\\c",
-  "en": "",
+  "en": "[Uu] A book that hands down the prophecies of old... It may be of some use to you.\\c[Sui] (The prophecies of old...)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1485,9 +1485,9 @@
    6238
   ],
   "jp": "スィーは「\\b1\\i39\\b0」を手に入れた。\\w60\\s\\h",
-  "en": "",
+  "en": "Sui obtained the \\b1\\i39\\b0.\\w60\\s\\h",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1498,9 +1498,9 @@
    6250
   ],
   "jp": "【ウー】遠路はるばるご苦労じゃった‥‥目の前にある\\b1転移の扉\\b0を活用せよ。\\c【ウー】おぬしたちを、導いてくれるじゃろう‥‥。\\c",
-  "en": "",
+  "en": "[Uu] You have come a long way, and I thank you... Make use of the \\b1transfer door\\b0 before you.\\c[Uu] It will guide you on your way...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1511,9 +1511,9 @@
    6268
   ],
   "jp": "【ウー】スィー‥‥おぬしたちだけが頼りじゃ。\\c",
-  "en": "",
+  "en": "[Uu] Sui... You and your friends are our only hope.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1524,9 +1524,9 @@
    6280
   ],
   "jp": "【ラーライラ】スィーさま、転移の扉をお使いになりますか？\\c【スィー】転移の扉‥‥。\\c【ティティ】目の前にありよう扉ですね。\\c【スィー】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Lalaila] Sui-sama, will you use the transfer door?\\c[Sui] The transfer door...\\c[Titi] That's the door right there in front of us.\\c[Sui] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1537,9 +1537,9 @@
    6318
   ],
   "jp": "まず、クーデターのいきさつを‥‥",
-  "en": "",
+  "en": "First, how the coup came about...",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1550,9 +1550,9 @@
    6326
   ],
   "jp": "知識の扉とは‥‥",
-  "en": "",
+  "en": "What is the Door of Knowledge...?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1563,9 +1563,9 @@
    6334
   ],
   "jp": "アレがワナって‥‥",
-  "en": "",
+  "en": "That was the bait for a trap...?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1576,9 +1576,9 @@
    6342
   ],
   "jp": "聖なるアイテム‥‥",
-  "en": "",
+  "en": "The holy item...",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1589,9 +1589,9 @@
    6350
   ],
   "jp": "私に意味がある‥‥",
-  "en": "",
+  "en": "I'm the one that matters...?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1602,9 +1602,9 @@
    6388
   ],
   "jp": "【スィー】まず、クーデターのいきさつを教えて下さい。\\c【ウー】話すと長くなるがな‥‥今はそのときじゃろう。\\c【ウー】スィー、おぬしが女王として即位すると同時に、\\b1知識の扉\\b0が開けられるはずじゃった‥‥。\\c【ウー】その情報を事前に察知したザザンは、王侯騎士団とともに一斉ほう起し、王家の者をことごとく‥‥。\\c【ウー】これがクーデターの経緯じゃよ。知識の扉を危ぐしたザザンが、王室の者どもを全滅させたのじゃ。\\c【スィー】その中には、ネーネも‥‥。\\c【ウー】残念じゃった‥‥わしがもう少し早く、動けておればな‥‥。\\c【ウー】ザザンが一番危ぐしておるのが、王家の者が知識の扉を開けることじゃ。\\c【ウー】そこで\\b1アレ\\b0をワナに、ザザンの目をかく乱したのじゃ‥‥。\\c【スィー】アレをワナに‥‥？　ザザンをかく乱‥‥？\\c",
-  "en": "",
+  "en": "[Sui] First, please tell me how the coup came about.\\c[Uu] It is a long story... But now must be the time for it.\\c[Uu] Sui, the moment you took the throne as queen, the \\b1Door of Knowledge\\b0 was to be opened...\\c[Uu] Zazan got wind of this beforehand. He and the Royal Knights rose up all at once, and every last member of the royal family was...\\c[Uu] That is how the coup came about. Zazan feared the Door of Knowledge, and so he wiped out the royal household.\\c[Sui] And Nene was one of them...\\c[Uu] It was a great pity... If only I had been able to act a little sooner...\\c[Uu] What Zazan fears most is that one of royal blood will open the Door of Knowledge.\\c[Uu] So we used \\b1that\\b0 as the bait for a trap, to lead Zazan's eyes astray...\\c[Sui] That was the bait for a trap...? To lead Zazan astray...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1615,9 +1615,9 @@
    6434
   ],
   "jp": "【スィー】知識の扉とは、何の意味があるのですか。\\c【ウー】うむ。\\c【スィー】この扉を開けることによって、いったい何が得られるんですか。\\c【ウー】知識の扉とは、あくまで例えの表現にすぎぬ。\\c【ウー】そこで得られるモノこそが、意味のあるものなのじゃ。\\c【ウー】知識の扉が開け放たれ、旧世界を滅ぼした悪魔をうち破る、\\b1聖なるアイテム\\b0が降臨する。\\c【ウー】王家のみが持ち得る、究極のアイテムじゃよ‥‥ふっふっふ。\\c【ウー】そして、知識の扉はすでに開かれておる。\\c【ウー】そう‥‥おぬしはすでにそれを得ているのじゃよ。\\c【ウー】わからぬか？　ザザンとその悪魔をうち破る聖なるアイテムじゃよ‥‥。\\c",
-  "en": "",
+  "en": "[Sui] What is the Door of Knowledge? What does it mean?\\c[Uu] Mm.\\c[Sui] What on earth do you gain by opening this door?\\c[Uu] The Door of Knowledge is no more than a figure of speech.\\c[Uu] It is the thing gained there that has meaning.\\c[Uu] When the Door of Knowledge is thrown open, the \\b1holy item\\b0 that can strike down the devil who destroyed the old world will descend.\\c[Uu] The ultimate item, one that only the royal family may possess... Heh, heh, heh.\\c[Uu] And the Door of Knowledge has already been opened.\\c[Uu] Yes... You have already gained it.\\c[Uu] Do you not see? The holy item that can strike down Zazan and that devil...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1628,9 +1628,9 @@
    6472
   ],
   "jp": "【スィー】アレがワナって、どういうことなんですか？\\c【ウー】アレとは\\i30のこと、王室の苦肉の策じゃよ‥‥フッフッフ。\\c【ウー】ザザンは、まんまとハマったようじゃがな。\\c【ウー】\\i30は確かにおぬしの父上‥‥今は亡き国王の形見じゃ。\\c【ウー】伝説にそった彫刻をほどこし、女神をあがめるための彫刻品じゃ‥‥。\\c【ウー】だが、それ以上の意味はない。\\c【スィー】意味はないって‥‥。\\c【ラーライラ】オトリ、ですね。\\c【ウー】そのとおりじゃ。\\i30単体には何の意味もない。意味があるのは、スィー、おぬし自身じゃよ‥‥。\\c【スィー】私自身‥‥？\\c【ウー】ザザンからねらいをそらすための、な‥‥。\\b1おぬし自身\\b0こそがザザンの目的なのじゃ。\\c【スィー】私自身が‥‥ザザンの目的？\\c",
-  "en": "",
+  "en": "[Sui] That was the bait for a trap...? What do you mean?\\c[Uu] \"That\" is the \\i30. It was a desperate measure on the part of the royal family... Heh, heh, heh.\\c[Uu] And Zazan, it seems, walked right into it.\\c[Uu] It is true that the \\i30 is a keepsake of your father... the late king.\\c[Uu] A carving, worked after the legends and made to revere the goddess...\\c[Uu] But it has no meaning beyond that.\\c[Sui] No meaning...?\\c[Lalaila] It was a decoy.\\c[Uu] Just so. By itself, the \\i30 means nothing at all. The one that matters, Sui, is you yourself...\\c[Sui] Me...?\\c[Uu] It was to draw Zazan's aim away, you see... It is \\b1you yourself\\b0 that Zazan is after.\\c[Sui] I'm... what Zazan is after?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1641,9 +1641,9 @@
    6510
   ],
   "jp": "【スィー】聖なるアイテム‥‥知識の扉から得られたアイテムって、いったい何なんですか？\\c【ウー】わからぬか。\\c【スィー】わかりません。私がそれを得ているだなんて‥‥。\\c【ウー】おぬしが着ている、その聖衣じゃよ。\\c【スィー】ええっ！？　こ、これが‥‥。\\c【ウー】旧世界の英知が生み出した究極の聖衣、光をまとう者‥‥\\b1フィフス＝セラフィー\\b0。\\c【ウー】その強大な力は、神の力にも匹敵する。\\c【ウー】強大な悪魔をうち破ることのできる、唯一の可能性‥‥それがおぬしの着ているものじゃ。\\c【ウー】旧世界の英知が生んだ、我が人類に残された最後の可能性‥‥。\\c【ウー】ザザンが唯一恐れておるのが、その\\b1フィフス＝セラフィー\\b0。\\c【ウー】きゃつの復活を阻止することのできる、唯一無二の、聖なるアイテムじゃ。\\c【スィー】そ、そんなすごいものだったなんて‥‥ザザンが恐れるわけだわ。\\c【ウー】そう。それを詳しく説明するには、この世界がなぜ滅びたのか、その原因から説明せねばなるまい‥‥。\\c",
-  "en": "",
+  "en": "[Sui] The holy item... The item gained from the Door of Knowledge... What on earth is it?\\c[Uu] Do you not see?\\c[Sui] No, I don't. You say I've already gained it, but...\\c[Uu] It is the holy garment you are wearing.\\c[Sui] WHAT!? Th-This is...?\\c[Uu] The ultimate holy garment, born of the wisdom of the old world. The one who is clothed in light... the \\b1Fifth Seraph\\b0.\\c[Uu] Its mighty power rivals even the power of God.\\c[Uu] The one possibility of striking down the mighty devil... That is what you are wearing.\\c[Uu] Born of the wisdom of the old world, the last possibility left to us, to mankind...\\c[Uu] The one thing Zazan fears is that \\b1Fifth Seraph\\b0.\\c[Uu] It is the one and only holy item that can prevent the revival of that thing.\\c[Sui] I h-had no idea it was something so incredible... No wonder Zazan is afraid of it.\\c[Uu] Yes. To explain it in full, I must begin with the cause, with why this world was destroyed...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1655,9 +1655,9 @@
    6634
   ],
   "jp": "【ウー】そのまえに、おぬしにはまだ説明せねばならんことがある‥‥。\\c【ウー】選択肢をえらぶのじゃ。\\c",
-  "en": "",
+  "en": "[Uu] Before that, there are still things I must explain to you...\\c[Uu] Choose an option.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1668,9 +1668,9 @@
    6594
   ],
   "jp": "【スィー】私に意味がある‥‥どういうことなんですか。\\c【ウー】うむ‥‥おぬしの背中にあるアザじゃよ。\\c【スィー】‥‥！\\c【ウー】ネーネからきいておる。それは非常に恐ろしくつらい運命をおぬしにあたえるのじゃ。かこくでつらい運命をな‥‥。\\c【スィー】このアザが‥‥かこくでつらい運命？\\c【ウー】それを説明するには、この世界がなぜ滅びたのか、その原因から説明せねばなるまい‥‥。\\c",
-  "en": "",
+  "en": "[Sui] I'm the one that matters...? What do you mean by that?\\c[Uu] Mm... It is the birthmark on your back.\\c[Sui] ...!\\c[Uu] Nene told me of it. It will bring you a most terrible and painful fate. A harsh and painful fate...\\c[Sui] This birthmark... will bring me a harsh and painful fate?\\c[Uu] To explain that, I must begin with the cause, with why this world was destroyed...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

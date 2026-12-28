@@ -429,9 +429,9 @@
    2958
   ],
   "jp": "【フレア】このまま真っ直ぐ進めば、プレン・アークの西へ出られるはずだ。\\c",
-  "en": "",
+  "en": "[Flare] If we go straight on from here, we should come out to the west of Plen Arc.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
    3056
   ],
   "jp": "【アーレス】炎が‥‥ない。\\c【フレア】私が消した‥‥今なら、さほど難なく中へ入れる。\\c【アーレス】わかった。中へ運べばいいんだな。\\c【フレア】でも、中は少しだけ熱い。\\c【アーレス】わかった。\\c",
-  "en": "",
+  "en": "[Ales] The flames... are gone.\\c[Flare] I put them out... You can get inside now without much trouble.\\c[Ales] All right. I just have to carry you in, right?\\c[Flare] But it is a little hot inside.\\c[Ales] All right.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -429,9 +429,9 @@
    2948
   ],
   "jp": "【アーレス】ここへ来ると、盾がかすかにふるえるようだ‥‥。\\c",
-  "en": "",
+  "en": "[Ales] When I come here, the shield seems to tremble a little...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
    3180
   ],
   "jp": "【アーレス】‥‥盾がかすかにふるえている。\\c【アーレス】この場所に、何かあるのか‥‥。\\c【ディー】もしかしたら、ここで盾を使えってことなんじゃねぇのか。\\c【アーレス】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Ales] ...The shield is trembling a little.\\c[Ales] Is there something about this spot...?\\c[Di] Maybe it's tellin' ya to use the shield here.\\c[Ales] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

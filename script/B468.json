@@ -252,9 +252,9 @@
    1164
   ],
   "jp": "【カスミ】組み合わせだ‥‥くそっ。\\c【カスミ】プレイン・ヴィレッジにまつわる、何か数字があったかな‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] It's a combination... Damn it.\\c[Kasumi] Was there some number connected with Plein Village...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,9 +265,9 @@
    1196
   ],
   "jp": "【カスミ】あの盤上の模様が、何かの数字を表してるんじゃないかってのはわかるんだが‥‥。\\c【カスミ】問題は、どのような組み合わせか、だな‥‥。\\c【カスミ】くそっ、プレイン・ヴィレッジにまつわる、何か数字があったかな‥‥。\\c【カスミ】うーん‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] I can tell the patterns on that board probably stand for some kind of numbers...\\c[Kasumi] The question is, what's the combination...?\\c[Kasumi] Damn it, was there some number connected with Plein Village...?\\c[Kasumi] Hmm...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -278,9 +278,9 @@
    1236
   ],
   "jp": "【カスミ】アイが眠ってるうちに、何とかしたいんだが‥‥。\\c【カスミ】何かあるはずだが‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] I'd like to get this sorted out while Ai's asleep...\\c[Kasumi] There's gotta be something...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

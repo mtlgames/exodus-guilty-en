@@ -434,9 +434,9 @@
    2956
   ],
   "jp": "【ディー】アーレス、やったな！　おれは見ていたぞ！\\c【ディー】あの砂の神官に勝とうとは‥‥正直言って、おまえがやられるんじゃないかと、ひそかに心配していた。\\c【ディー】だがおまえは、己の手で、みずからの運命を切り開いたんだ！\\c【ディー】ジジって婆さんに、墓地であったよ‥‥ことごとく、先を越されたな。\\c【ディー】神に会えるのは、おまえをおいて他にいない。\\c【ディー】おれは、\\b1迷いの森\\b0をぬける方法を、なんとしてもつかんでみせる！\\c【ディー】ジジって婆さんをムチうってでも、その方法をつかみ出すぜ。\\c",
-  "en": "",
+  "en": "[Di] Ya did it, Ales! I saw the whole thing!\\c[Di] Beatin' the sand priest, of all people... Tell ya the truth, I was secretly worried you'd be the one to go down.\\c[Di] But ya carved out your own fate, lad, with your own two hands!\\c[Di] I met that old lady Jiji in the graveyard... Ya beat me to it every single time.\\c[Di] If anyone's gonna meet God, it's you and nobody else.\\c[Di] Me, I'm gonna find a way through the \\b1Wandering Woods\\b0, whatever it takes!\\c[Di] I'll get it outta that old lady Jiji, even if I gotta take a whip to her.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -447,9 +447,9 @@
    2964
   ],
   "jp": "【ディー】アーレス、そのときにまた会おう！\\c",
-  "en": "",
+  "en": "[Di] Let's meet again when I do, Ales!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -460,9 +460,9 @@
    3060
   ],
   "jp": "【アーレス】砂嵐が‥‥やんでる。\\c【アクア】つまり、宣戦布告というわけじゃな。\\c【アーレス】ああ、わかってる。\\c【アクア】気をつけるのじゃぞ。あやつは汚い手こそつかわぬが、ここはもう戦場じゃ。ひきしめていくのじゃ。\\c【アーレス】わかった‥‥。\\c【アーレス】（砂の神官、クエイクか‥‥。）\\c",
-  "en": "",
+  "en": "[Ales] The sandstorm... It's stopped.\\c[Aqua] In other words, it's a declaration of war.\\c[Ales] Yeah, I know.\\c[Aqua] Be careful, my boy. He's not one for dirty tricks, but this is a battlefield now. Keep your wits about you.\\c[Ales] All right...\\c[Ales] (Quake, the sand priest...)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -473,9 +473,9 @@
    3158
   ],
   "jp": "【クエイク】おわっ、アーレスじゃねぇか。\\c【クエイク】ったく、おれを追いかけてんのかよ‥‥おれは忙しい。じゃあな。\\c",
-  "en": "",
+  "en": "[Quake] Whoa, if it ain't Ales.\\c[Quake] Sheesh, are ya chasin' me or somethin'...? I'm a busy man. See ya.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -486,9 +486,9 @@
    3214
   ],
   "jp": "【アーレス】砂嵐がはげしい‥‥先へは進めないぞ。\\c",
-  "en": "",
+  "en": "[Ales] The sandstorm's fierce... I can't go any farther.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -499,9 +499,9 @@
    3258
   ],
   "jp": "【アーレス】どうやら、砂漠のようだが‥‥すごい砂嵐だ。\\c",
-  "en": "",
+  "en": "[Ales] This must be the desert... That's an incredible sandstorm.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

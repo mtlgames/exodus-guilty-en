@@ -6,5 +6,8 @@ per file; a font with no known licence doesn't go into a release.
 | File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
 |---|---|---|---|---|---|
 | tools/markers.py | Two original 8×16 bitmaps drawn for the project | MIT | yes | Tilde and literal backslash | Replace slots 0x7E and 0x7F |
+| fonts/LiberationSans-Bold.ttf | https://github.com/liberationfonts/liberation-fonts (2.1.5) | OFL 1.1 (`fonts/LICENSE-Liberation.txt`) | yes | Redrawn graphics text (`tools/gfx.py`) | none; drawn into images |
+| fonts/LiberationSans-BoldItalic.ttf | same | OFL 1.1 | yes | same | none |
+| fonts/LiberationSerif-Bold.ttf | same | OFL 1.1 | yes | same | none |
 
-Other Latin glyphs use the game's existing font in place. No external font is bundled in the marker build.
+Dialogue and menus use the Latin glyphs of the game's own font in place.

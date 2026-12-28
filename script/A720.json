@@ -429,9 +429,9 @@
    2922
   ],
   "jp": "\\b1【デ・ス】私は《デ・ス》‥‥。\\b0\\c\\b1【デ・ス】母なる心、《デ・ス》。\\b0\\c\\b1【デ・ス】よくぞ来ましたね、アーレス。\\b0\\c\\b1【デ・ス】私は、あなたを待っていました‥‥。\\b0\\c",
-  "en": "",
+  "en": "\\b1[De-Us] I am <De-Us>...\\b0\\c\\b1[De-Us] The Mother Heart, <De-Us>.\\b0\\c\\b1[De-Us] You have done well to come, Ales.\\b0\\c\\b1[De-Us] I have been waiting for you...\\b0\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
    2982
   ],
   "jp": "【アーレス】あなたが‥‥神だというのか‥‥。\\c",
-  "en": "",
+  "en": "[Ales] You're telling me... you're God...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -455,9 +455,9 @@
    2996
   ],
   "jp": "\\b1【デ・ス】人々はそう私を呼び、あがめています。\\b0\\c【アーレス】神だというなら、証拠を見せられるのか。\\c\\b1【デ・ス】私は神という概念を知りません‥‥あなたの質問には答えられません。\\b0\\c【アーレス】‥‥‥‥。\\c\\b1【デ・ス】‥‥‥‥。\\b0\\c【アーレス】あなたは、おれとの会見を望んでいたと聞く。\\c\\b1【デ・ス】そうです‥‥墓守のジジは、私の分身。\\b0\\c【アーレス】なんだって！？\\c\\b1【デ・ス】あの者が見聞きしたことは、私に伝えられます。\\b0\\c【アーレス】‥‥会見の理由は？\\c\\b1【デ・ス】アーレス‥‥あなたはこの世界を愛すると言ってくれた。だからです。\\b0\\c【アーレス】おれがこの世を愛するのと、あなたと会見することと、どうつながるというのだ。\\c\\b1【デ・ス】アーレス‥‥この世を愛するということは、あなたが立っているその大地を愛するということ。\\b0\\c【アーレス】そのとおりだ。だがそれは、あなたを尊重することと同じではない。\\c\\b1【デ・ス】わかっています。あなたが私を殺したいほど憎んでいたことは。\\b0\\c【アーレス】‥‥‥‥。\\c\\b1【デ・ス】アーレス‥‥私は疲れ病んでいます。そして、どうしようもない運命にほんろうされようとしています。\\b0\\c【アーレス】意味がわからぬ。\\c\\b1【デ・ス】私の話を聞き、それからどうするかをお決めなさい。\\b0\\c【アーレス】どうするかを‥‥決める？\\c\\b1【デ・ス】あなたが、私を殺すというなら、甘んじて受け入れましょう。\\b0\\c【アーレス】神が‥‥死を受け入れるというのか。おれごとき人間の手にかかり‥‥。\\c\\b1【デ・ス】私の話を聞きますか。\\b0\\c【アーレス】‥‥聞こう。あなたは、いったい何者なのだ。神だというのか？\\c\\b1【デ・ス】私は‥‥‥‥。\\c\\b0",
-  "en": "",
+  "en": "\\b1[De-Us] That is what people call me, and they worship me.\\b0\\c[Ales] If you're God, can you show me proof?\\c\\b1[De-Us] I do not know the concept of a god... I cannot answer your question.\\b0\\c[Ales] ...\\c\\b1[De-Us] ...\\b0\\c[Ales] I hear you wanted to meet with me.\\c\\b1[De-Us] Yes... Jiji, the grave keeper, is my other self.\\b0\\c[Ales] What!?\\c\\b1[De-Us] All that she sees and hears is conveyed to me.\\b0\\c[Ales] ...Why did you want to meet me?\\c\\b1[De-Us] Ales... You told me that you love this world. That is why.\\b0\\c[Ales] What does my loving this world have to do with you meeting me?\\c\\b1[De-Us] Ales... To love this world is to love the earth on which you stand.\\b0\\c[Ales] That's true. But that's not the same as respecting you.\\c\\b1[De-Us] I know. I know that you hated me so much that you wished to kill me.\\b0\\c[Ales] ...\\c\\b1[De-Us] Ales... I am weary and sick. And I am about to be swept away by a fate I am powerless to change.\\b0\\c[Ales] I don't follow.\\c\\b1[De-Us] Listen to my story, and then decide what you will do.\\b0\\c[Ales] Decide... what I'll do?\\c\\b1[De-Us] If you say that you will kill me, I shall accept it willingly.\\b0\\c[Ales] God would... accept death? At the hands of a mere human like me...?\\c\\b1[De-Us] Will you listen to my story?\\b0\\c[Ales] ...I'll listen. What are you? Are you really God?\\c\\b1[De-Us] I am...\\c\\b0",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -468,9 +468,9 @@
    3024
   ],
   "jp": "【ウィンディ】‥‥母なる心が、全てをアーレスに話したようだわ。\\c【クエイク】どうなる。\\c【アクア】あやつ次第じゃな‥‥。\\c【フレア】‥‥アーレス‥‥‥‥。\\c【ウィンディ】皆の者、母なる心のもとへ行く用意を。\\c",
-  "en": "",
+  "en": "[Windy] ...It seems the Mother Heart has told Ales everything.\\c[Quake] So what happens now?\\c[Aqua] That's up to the boy, now, isn't it...\\c[Flare] ...Ales...\\c[Windy] Everyone, prepare to go before the Mother Heart.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -481,9 +481,9 @@
    3050
   ],
   "jp": "【アーレス】‥‥そうだったのか‥‥。\\c【アーレス】マーサの言いたいこととは、このことだったのか‥‥。\\c【アーレス】おれは‥‥‥‥。\\c【アーレス】ちかいのためなら、あらゆる犠牲をいとわぬということか‥‥。\\c\\b1【デ・ス】あなたは、私をまだ斬るつもりですか。\\b0\\c【アーレス】‥‥母なる心よ、あなたの命にしたがおう。この剣にかけて。\\c\\b1【デ・ス】ありがとう、アーレス‥‥。\\b0\\c\\b1【デ・ス】四の神官たちよ‥‥。\\b0\\c【声】ここにっ。\\c",
-  "en": "",
+  "en": "[Ales] ...So that's how it is...\\c[Ales] This is what Masa was trying to tell me...\\c[Ales] I...\\c[Ales] For the sake of the vow, no sacrifice is too great. Is that it...\\c\\b1[De-Us] Do you still intend to cut me down?\\b0\\c[Ales] ...Mother Heart, I will do as you command. I swear it on this sword.\\c\\b1[De-Us] Thank you, Ales...\\b0\\c\\b1[De-Us] My Four Priests...\\b0\\c[Voice] We are here!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -494,9 +494,9 @@
    3064
   ],
   "jp": "\\b1【デ・ス】アーレスはこれから、遠い遠い世界へ旅立ちます‥‥。\\b0\\c\\b1【デ・ス】この私を救うために‥‥。\\b0\\c【四神官】はっ。\\c\\b1【デ・ス】精霊のやどった各々の証を、さだめの地へ‥‥。\\b0\\c【四神官】まちがいなく、送り届けましょう‥‥。\\c\\b1【デ・ス】私と、アーレスのあいだに結ばれた、これは契約‥‥。\\b0\\c\\b1【デ・ス】アーレス、私の述べた１０の戒律をみずからにかしなさい。これはあなたと私を守るでしょう‥‥。\\b0\\c\\b1【デ・ス】この契約をあなたがはたしたとき‥‥。\\b0\\c\\b1【デ・ス】アーレス、あなたとマーサの望みどおり、真の平和へとみちびきましょう。\\b0\\c\\b1【デ・ス】四の神官と同様、あなたには大地の精霊がやどる剣をたくします‥‥。\\b0\\c\\b1【デ・ス】この\\i9\\b1をあなたに‥‥。\\b0\\c",
-  "en": "",
+  "en": "\\b1[De-Us] Ales will now set out for a far, far world...\\b0\\c\\b1[De-Us] In order to save me...\\b0\\c[Four Priests] Yes.\\c\\b1[De-Us] Carry your tokens, in which the spirits dwell, to the Promised Land...\\b0\\c[Four Priests] We shall deliver them without fail...\\c\\b1[De-Us] This is a covenant, made between myself and Ales...\\b0\\c\\b1[De-Us] Ales, bind yourself to the ten commandments I have spoken. They will protect both you and me...\\b0\\c\\b1[De-Us] And when you have fulfilled this covenant...\\b0\\c\\b1[De-Us] Ales, I will lead the world to true peace, just as you and Masa wished.\\b0\\c\\b1[De-Us] As with the Four Priests, I entrust to you a sword in which the spirit of the earth dwells...\\b0\\c\\b1[De-Us] This \\i9\\b1 is yours...\\b0\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -507,9 +507,9 @@
    3072
   ],
   "jp": "アーレスは「\\b1\\i9\\b0」を手に入れた！\\s\\h",
-  "en": "",
+  "en": "Ales obtained the \\b1\\i9\\b0!\\s\\h",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -520,9 +520,9 @@
    3086
   ],
   "jp": "【アーレス】母なる心よ‥‥。\\c【アーレス】おれは必ず契約をはたし、帰ってくる。\\c【アーレス】人間を‥‥永遠の平和へみちびくために。\\c【アーレス】おれは必ず、ここへ‥‥帰ってくる！\\c",
-  "en": "",
+  "en": "[Ales] Mother Heart...\\c[Ales] I will fulfill the covenant, and I will come back.\\c[Ales] To lead mankind... to everlasting peace.\\c[Ales] I will come back... here, to this place!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -1191,9 +1191,9 @@
    5712
   ],
   "jp": "【タツタの声】なにしやがんでぃ‥‥！\\c【ラーライラ】タツタの声が、少し遠くなりました。\\c【スィー】とすれば、タツタがどこにいるのか‥‥一ヶ所しかないじゃない。\\c【ティティ】行きようとですか？\\c【スィー】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Tatsuta's Voice] What're ya doin'...?!\\c[Lalaila] Tatsuta's voice is a little farther away now.\\c[Sui] Then as for where Tatsuta is... there's only one place he could be.\\c[Titi] Are we goin'?\\c[Sui] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1204,9 +1204,9 @@
    5792
   ],
   "jp": "【スィー】歩けば歩くほど‥‥ここが要塞というのがわかる。\\c【スィー】タツタ、こんなとこに入り込んで、大丈夫かしら‥‥。\\c",
-  "en": "",
+  "en": "[Sui] The more we walk... the clearer it is that this place is a fortress.\\c[Sui] Tatsuta, getting into a place like this... I hope he's all right.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1217,9 +1217,9 @@
    5810
   ],
   "jp": "【ラーライラ】タツタ‥‥。\\c【スィー】大丈夫よ、ライリー。必ず助けましょう。\\c【ラーライラ】はい。\\c",
-  "en": "",
+  "en": "[Lalaila] Tatsuta...\\c[Sui] It'll be okay, Laily. We'll save him, no matter what.\\c[Lalaila] Yes.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1230,9 +1230,9 @@
    5832
   ],
   "jp": "【ティティ】すばしっこい子やけん、大丈夫やなかですか。\\c【スィー】ティティが言うと、そう思えてくるわ。\\c",
-  "en": "",
+  "en": "[Titi] He's a quick little fella. I reckon he'll be all right.\\c[Sui] When you say it, Titi, I start to believe it.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1243,9 +1243,9 @@
    5886
   ],
   "jp": "【兵士】んんっ、何ヤツだ！？\\c【スィー】え、ええと‥‥通りすがりの旅人ですが。\\c【タツタ】バカッ、なにやってんだ。逃げんだよ！\\c",
-  "en": "",
+  "en": "[Soldier] Hm?! Who goes there?!\\c[Sui] U-Um... Just some travelers passing through.\\c[Tatsuta] Stupid! What're ya doin'?! Run for it!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1256,9 +1256,9 @@
    5910
   ],
   "jp": "【スィー】ちょ、ちょっと待って、タツタ！\\c【兵士】待てぇ、怪しいヤツらめ！\\c",
-  "en": "",
+  "en": "[Sui] W-Wait, Tatsuta!\\c[Soldier] Halt, you shady characters!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

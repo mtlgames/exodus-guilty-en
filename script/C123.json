@@ -1191,9 +1191,9 @@
    5680
   ],
   "jp": "【ウィル】黒い扉ですね‥‥。\\c",
-  "en": "",
+  "en": "[Will] It is a black door...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1204,9 +1204,9 @@
    5698
   ],
   "jp": "【カスミ】かたそうな扉だな‥‥分厚いぜ。\\c",
-  "en": "",
+  "en": "[Kasumi] Looks like one tough door... It's thick, all right.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1217,9 +1217,9 @@
    5720
   ],
   "jp": "【リリーヌ】王家の鍵がないと、開かずの扉さ‥‥。\\c",
-  "en": "",
+  "en": "[Lilean] Without the royal key, that door will never open...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1230,9 +1230,9 @@
    5738
   ],
   "jp": "【アイ】開けるには、当然鍵が必要よね。\\c【カスミ】じゃあ、だせ。\\c【アイ】持ってるわけないでしょ！\\c",
-  "en": "",
+  "en": "[Ai] We need a key to open it, obviously.\\c[Kasumi] Okay, hand it over.\\c[Ai] Like I'd have one!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1243,9 +1243,9 @@
    5760
   ],
   "jp": "【アイ】王家の扉？\\c【リリーヌ】\\i35という短剣がないと、ここを開けることはできないわよ。\\c",
-  "en": "",
+  "en": "[Ai] A royal door?\\c[Lilean] You can't open it without a dagger called the \\i35.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1256,9 +1256,9 @@
    5828
   ],
   "jp": "【ラーライラ】黒い扉があります。\\c【スィー】ってことは、アレを使えば‥‥。\\c",
-  "en": "",
+  "en": "[Lalaila] There is a black door.\\c[Sui] Which means, if we use that thing...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1269,9 +1269,9 @@
    5924
   ],
   "jp": "【スィー】黒い扉だわ‥‥。\\c【スィー】この模様、王家のものかしら‥‥？\\c",
-  "en": "",
+  "en": "[Sui] It's a black door...\\c[Sui] Could this pattern be the royal family's...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1282,9 +1282,9 @@
    5956
   ],
   "jp": "【スィー】黒い扉だわ‥‥。\\c【ラーライラ】私たちの家にあった模様と、似ています。\\c【スィー】まさか、王家の‥‥？\\c【ラーライラ】わかりません‥‥。\\c",
-  "en": "",
+  "en": "[Sui] It's a black door...\\c[Lalaila] It resembles the pattern that was in our house.\\c[Sui] Could it be the royal family's...?\\c[Lalaila] I do not know...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1295,9 +1295,9 @@
    5964
   ],
   "jp": "【スィー】ものすっごく丈夫そう。ライリーが得意のハイキックをしても、びくともしないわ。\\c【ラーライラ】‥‥私、別にハイキックが得意なわけじゃありません。\\c",
-  "en": "",
+  "en": "[Sui] It looks suuuper sturdy. Even one of your famous high kicks wouldn't make a dent in it, Laily.\\c[Lalaila] ...I am not especially famous for my high kicks.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

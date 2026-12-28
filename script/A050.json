@@ -434,9 +434,9 @@
    3044
   ],
   "jp": "【アーレス】なに、おれはウロウロしているんだ。\\c【アーレス】マーサが危ない。早く集落に戻ろう！\\c",
-  "en": "",
+  "en": "[Ales] What am I doing, wandering around?\\c[Ales] Masa's in danger. I've got to get back to the village, fast!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -447,9 +447,9 @@
    3092
   ],
   "jp": "【アーレス】なに、おれはウロウロしているんだ。\\c【アーレス】集落の中が、さわがしい。なにかあったんだ！\\c",
-  "en": "",
+  "en": "[Ales] What am I doing, wandering around?\\c[Ales] There's some kind of commotion in the village. Something's happened!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -460,9 +460,9 @@
    3140
   ],
   "jp": "【声】‥‥逃げるんだ！　ここにいる‥‥！！\\c【声】助けてっ‥‥神官が‥‥だめっ！！\\c",
-  "en": "",
+  "en": "[Voice] ...Run! They're here...!!\\c[Voice] Help...! The priest is... No!!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -473,9 +473,9 @@
    3148
   ],
   "jp": "【アーレス】なんだ‥‥集落の中が、さわがしいぞ。\\c【アーレス】煙が見える‥‥なにかあったんだ！\\c",
-  "en": "",
+  "en": "[Ales] What's that...? There's some kind of commotion in the village.\\c[Ales] I can see smoke... Something's happened!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -486,9 +486,9 @@
    3240
   ],
   "jp": "【アーレス】ウル・アーク‥‥おれの故郷だ。\\c",
-  "en": "",
+  "en": "[Ales] Ul Arc... My home.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -499,9 +499,9 @@
    3320
   ],
   "jp": "【アーレス】ウル・アーク‥‥おれの故郷だ。\\c【アーレス】おれはまだウィルに会っていないはずだ。なぜ戻ってきたんだ。\\c【アーレス】プレン・アークは逆方向だ‥‥。\\c",
-  "en": "",
+  "en": "[Ales] Ul Arc... My home.\\c[Ales] I still haven't met Will. So why did I come back?\\c[Ales] Plen Arc is the other way...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

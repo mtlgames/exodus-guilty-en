@@ -1191,9 +1191,9 @@
    5646
   ],
   "jp": "【スィー】今は、タウンの中の、あそこに用事があるはずよ。\\c【スィー】お色気大作戦ですからねっ。\\c",
-  "en": "",
+  "en": "[Sui] Right now, we've got business at that place inside Town.\\c[Sui] It's time for Operation Charm Offensive, after all!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1204,9 +1204,9 @@
    5692
   ],
   "jp": "【スィー】あらら‥‥外に出ちゃったわ。\\c【ティティ】お色気大作戦は、どげんばしたとですか。\\c【ラーライラ】お色気大作戦は、詰め所で決行する予定です。\\c【スィー】あ、あまりその作戦名、言わないで‥‥なんか、恥ずかし。\\c",
-  "en": "",
+  "en": "[Sui] Oh, dear... We've come outside.\\c[Titi] What happened to Operation Charm Offensive?\\c[Lalaila] Operation Charm Offensive is scheduled to be carried out at the guardhouse.\\c[Sui] C-Could you not say that name so much...? It's kind of embarrassing.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1217,9 +1217,9 @@
    5788
   ],
   "jp": "【スィー】大聖堂は南‥‥関所は西。\\c【スィー】どうするの‥‥？\\c",
-  "en": "",
+  "en": "[Sui] The cathedral's to the south... The checkpoint's to the west.\\c[Sui] What should we do...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

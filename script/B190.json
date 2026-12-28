@@ -257,9 +257,9 @@
    1354
   ],
   "jp": "【カスミ】早く先に行こう。方向キーの上だぞ。\\c",
-  "en": "",
+  "en": "[Kasumi] Let's hurry up and move on. That's Up on the D-pad.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,9 +270,9 @@
    1406
   ],
   "jp": "【カスミ】‥‥おいおい、オレは前に進みたかったんだよ。\\c【カスミ】方向キーの上だぞ。\\c",
-  "en": "",
+  "en": "[Kasumi] ...Hey, hey, I wanted to go forward.\\c[Kasumi] That's Up on the D-pad.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -283,9 +283,9 @@
    1648
   ],
   "jp": "【女観光客】あらら、あのお墓って、観光名所なのかしら？\\c【女観光客】いえね。さっきも、ネクタイした男の人とすれ違ったから‥‥。\\c【女観光客】あのお墓、何かあるのかしらね。\\c",
-  "en": "",
+  "en": "[Woman Tourist] Oh, my. Is that graveyard some sort of tourist spot?\\c[Woman Tourist] It's just that I passed a man in a necktie a moment ago, too...\\c[Woman Tourist] I wonder if there's something special about that graveyard.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -296,9 +296,9 @@
    1744
   ],
   "jp": "【カスミ】おっ、何か見えてきたぞ。\\c【カスミ】あそこは‥‥発掘現場ってわけじゃなさそうだ。\\c",
-  "en": "",
+  "en": "[Kasumi] Oh, I can see something up ahead.\\c[Kasumi] That's... not the dig site, by the look of it.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -309,9 +309,9 @@
    1824
   ],
   "jp": "【カスミ】おっ、何か見えてきたぞ。\\c【カスミ】しかし‥‥遺跡の発掘現場って感じじゃなさそうだが。\\c",
-  "en": "",
+  "en": "[Kasumi] Oh, I can see something up ahead.\\c[Kasumi] But... it doesn't look much like an excavation site.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

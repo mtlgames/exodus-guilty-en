@@ -421,9 +421,9 @@
    2914
   ],
   "jp": "【アーレス】そうだ。アクアが言っていた炎とは、ここのことなんじゃないか？\\c【アーレス】つまり炎を持っていくとは、炎の神殿の熔岩を持っていくこと‥‥。\\c【アーレス】よし、やってみよう。だが‥‥。\\c",
-  "en": "",
+  "en": "[Ales] That's it. Maybe this is the fire Aqua was talking about.\\c[Ales] So bringing fire means bringing lava from the Temple of Flame...\\c[Ales] All right, let's try it. But...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -434,9 +434,9 @@
    2918
   ],
   "jp": "【アーレス】このツボに‥‥熔岩が入れられるのか？\\c",
-  "en": "",
+  "en": "[Ales] Can this pot... really hold lava?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -447,9 +447,9 @@
    2926
   ],
   "jp": "【アーレス】くっ‥‥手が焼けるようだ。\\c【アーレス】ツボはずいぶんと丈夫だ。熔岩がどんどん入っていく。\\c【アーレス】手が‥‥焼ける。くそっ。\\c【アーレス】よし‥‥これでツボが炎で満たされたぞ。\\c",
-  "en": "",
+  "en": "[Ales] Ngh... My hands are burning up.\\c[Ales] This pot's a tough one. The lava just keeps pouring in.\\c[Ales] My hands... They're burning. Damn it.\\c[Ales] There... The pot's full of fire.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -460,9 +460,9 @@
    2944
   ],
   "jp": "「\\b1\\i12\\b0」が「\\b1\\i13\\b0」になりました。\\w60\\c",
-  "en": "",
+  "en": "The \\b1\\i12\\b0 became the \\b1\\i13\\b0.\\w60\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -481,9 +481,9 @@
    3118
   ],
   "jp": "【男】‥‥ん？　なんだおまえか。\\c【男】おまえに聞きたいことがあってな。ウル・アークって集落の場所を‥‥へっ、知るわけねぇよな。\\c【男】ま、しょうがねぇ。自分で探すさ‥‥。\\c【男】わかっておろうが、ここはフレイム＝タンだぜ‥‥。\\c",
-  "en": "",
+  "en": "[Man] ...Hm? Oh, it's just you.\\c[Man] There's somethin' I wanted to ask ya. There's this village called Ul Arc, and I'm lookin' for... Heh, nah, you wouldn't know.\\c[Man] Ah, well. I'll find it myself...\\c[Man] I'm sure ya know this, but you're at Flame Tongue...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -494,9 +494,9 @@
    3126
   ],
   "jp": "【男】危険だから、とっとと帰った方が身のためだ‥‥さもないと、恐い女に顔を焼かれるぜ。\\c",
-  "en": "",
+  "en": "[Man] It's dangerous here, so get on home if ya know what's good for ya... or a scary woman's gonna burn that face of yours.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -507,9 +507,9 @@
    3242
   ],
   "jp": "【アーレス】これが炎の神殿‥‥フレイム＝タンか。\\c【アーレス】想像以上の熱さだ‥‥はだが焼けそうだ。\\c【アーレス】どうやって、神殿にまで行けばいいかわからないな‥‥。\\c【アーレス】この上をとおっていったら、あっというまに燃えつきそうだ‥‥。\\c【アーレス】‥‥‥‥。\\c【アーレス】ここにヤツがいるってわけか‥‥神官フレアが。\\c【アーレス】くそっ、ヤツのせいでマーサが‥‥‥。\\c【アーレス】‥‥いや、落ちつくんだ、アーレス。\\c【アーレス】おれの今の目的は、ウィルという女性を捜すことだ。フレアと戦うことではない。\\c【アーレス】だが、いつかきっと‥‥。\\c",
-  "en": "",
+  "en": "[Ales] So this is the Temple of Flame... Flame Tongue.\\c[Ales] It's even hotter than I imagined... My skin feels like it's burning.\\c[Ales] I don't see any way to get to the temple...\\c[Ales] If I tried to walk across this, I'd burn to nothing in seconds...\\c[Ales] ...\\c[Ales] So this is where she is... The priestess Flare.\\c[Ales] Damn it, because of her, Masa is...\\c[Ales] ...No. Calm down, Ales.\\c[Ales] Right now I'm here to find that woman, Will. Not to fight Flare.\\c[Ales] But one day, I swear...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

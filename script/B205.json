@@ -245,9 +245,9 @@
    2256
   ],
   "jp": "【ブナン】おおう、どうやら見つけたようじゃの。\\c",
-  "en": "",
+  "en": "[Bunan] Oho! Looks like you've found it, sonny.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,9 +259,9 @@
    2282
   ],
   "jp": "【ブナン】おまえさんが一番じゃ‥‥わしの見込んだとおりじゃ。\\c【カスミ】約束どおり、もらおうか。\\c【ブナン】いいじゃろ。金は？\\c【カスミ】心配すんな。ちゃんと振り込んでやる。オレはこのてのことに関しては、だましたりはしねぇ。\\c【ブナン】‥‥いいじゃろ。これじゃ。\\c",
-  "en": "",
+  "en": "[Bunan] You're the first... I knew I had you pegged right.\\c[Kasumi] Hand it over, like you promised.\\c[Bunan] Very well. And the money?\\c[Kasumi] Don't worry. I'll wire it to you, every yen. I don't cheat people when it comes to this kind of thing.\\c[Bunan] ...Very well. Here it is.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -273,9 +273,9 @@
    2296
   ],
   "jp": "【カスミ】‥‥これが、\\i8か。\\c",
-  "en": "",
+  "en": "[Kasumi] ...So this is the \\i8.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -287,9 +287,9 @@
    2312
   ],
   "jp": "カスミは「\\b1\\i8\\b0」を手に入れた。\\w60\\s\\h",
-  "en": "",
+  "en": "Kasumi obtained the \\b1\\i8\\b0.\\w60\\s\\h",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -301,9 +301,9 @@
    2322
   ],
   "jp": "【ブナン】これで老後の楽しみが、また１つ増えたわい‥‥ふぉっふぉっふぉ。\\c",
-  "en": "",
+  "en": "[Bunan] That's one more thing to enjoy in my old age... Ho, ho, ho.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -322,9 +322,9 @@
    1542
   ],
   "jp": "【声】どこ向いてるんや。\\c【カスミ】うおっ！\\c",
-  "en": "",
+  "en": "[Voice] Where are ya lookin'?\\c[Kasumi] Whoa!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -335,9 +335,9 @@
    1576
   ],
   "jp": "【女】何や、ちいと驚かしただけでそないな恐い顔して‥‥その拳銃、早うさげて。\\c【カスミ】なんだぁ？　そのけったいな関西弁はまさか‥‥。\\c",
-  "en": "",
+  "en": "[Woman] What's with the scary face? All I did was give ya a little scare... Hurry up and put that gun down, will ya?\\c[Kasumi] What the...? That screwy drawl... Don't tell me it's...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -348,9 +348,9 @@
    1584
   ],
   "jp": "【女】まさかも何も、アタシよ、アルゲリーチ。\\c【カスミ】（しかし‥‥。）\\c【カスミ】（アルゲリーチって、よく見ると‥‥。）\\c【アルゲリーチ】なんや、そないにマジマジと見つめてからに。\\c【カスミ】いや、マゴにも衣装ってね。\\c【アルゲリーチ】なんや、それ？\\c【カスミ】知らんのか。日本のことわざで、とても素敵ってことだ。\\c【アルゲリーチ】えっ、う、うん‥‥おおきにな。\\c【カスミ】（良い子のみんなは信じちゃダメだぞ。ちゃんと辞書をひけよ。）\\c【カスミ】（‥‥って、誰に言ってるんだろうな、オレは。）\\c【カスミ】それよりも、呼び出して何の用だ。こう見えてもオレの人件費は安くねぇ。時給１００万円だ。\\c【アルゲリーチ】ええよ。\\c【カスミ】大きく出たな。だが、おまえの支払い能力などたかが知れてる。払えなかったらどうするつもりだ、ああ？\\c【アルゲリーチ】アタシの身体で払うとくわ。\\c【カスミ】‥‥‥‥。\\c【アルゲリーチ】フフ、そこで困った顔するアンタが、好きやったけど。\\c【カスミ】逆接の接続詞が続きそうだな。今は？\\c【アルゲリーチ】大っきらいや。\\c【カスミ】いいだろう。話を聞いてやる。\\c",
-  "en": "",
+  "en": "[Woman] Don't tell ya? I'm tellin' ya. It's me, Argerich.\\c[Kasumi] (But man...)\\c[Kasumi] (When you take a good look at Argerich...)\\c[Argerich] What? Whaddaya starin' at me like that for?\\c[Kasumi] Oh, just thinking. Fine feathers make fine birds.\\c[Argerich] What's that mean?\\c[Kasumi] You don't know that one? It's an old saying. It means you look lovely.\\c[Argerich] Huh? O-oh... Well, thanks, hon.\\c[Kasumi] (All you good little boys and girls, don't believe a word of it. Look it up in the dictionary.)\\c[Kasumi] (...Who am I even talking to?)\\c[Kasumi] Never mind that. What'd you call me out here for? I may not look it, but my time ain't cheap. I'm 1 million yen an hour.\\c[Argerich] Fine by me.\\c[Kasumi] Big talk. But I know about how much you're good for. What are you gonna do if you can't pay, huh?\\c[Argerich] Guess I'll just hafta work it off.\\c[Kasumi] ...\\c[Argerich] Heh heh. That stumped look on your face... I used to love that about ya.\\c[Kasumi] I can hear a \"but\" coming. And now?\\c[Argerich] I can't stand ya.\\c[Kasumi] Good enough. I'll hear you out.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -361,9 +361,9 @@
    1610
   ],
   "jp": "【カスミ】なるほどな‥‥そういう経緯があったわけか。\\c【アルゲリーチ】久しぶりやな、こうして話するんも。最近は暗がりばかりやったから。\\c【カスミ】そのおかげで、おまえのプロポーションが一目瞭然だ。少し腹に肉がついたな。６２センチか？\\c【アルゲリーチ】ばっ‥‥６０を上回ったこと、あらへん！\\c【カスミ】ずいぶんと筋肉質になった。身体がシェイプアップされてる。いい身体だ。\\c【アルゲリーチ】胸も、おっきくなっとるわ。\\c【カスミ】ビルドアップされたからだ。あまりやりすぎると、カップがなくなっちまうぜ。\\c【アルゲリーチ】なんやそれ‥‥。\\c【カスミ】男はな、胸囲がほしいんじゃねぇ。カップがほしいんだ。ふくよかな‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] I see... So that's how it all happened.\\c[Argerich] Been a while since we talked like this, ain't it? Lately it's always been someplace dark.\\c[Kasumi] And now that it ain't, I can see your figure at a glance. You've put on a little around the middle. What is that, twenty-five inches?\\c[Argerich] Wha...! It ain't NEVER been over twenty-four!\\c[Kasumi] You've gotten pretty muscular, too. All toned up. That's a good body you've got there.\\c[Argerich] My chest's gotten bigger, too.\\c[Kasumi] That's because you've bulked up. Overdo it, and you'll have no cup left.\\c[Argerich] What's that supposed to mean...?\\c[Kasumi] Listen, what a man wants ain't chest size. It's the cup. Nice and full...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -374,9 +374,9 @@
    1618
   ],
   "jp": "【カスミ】‥‥痛い。\\c【アルゲリーチ】握りこぶしで演説せんとき。そないに恥ずかしいこと言うとると、蹴るよ。\\c【カスミ】蹴ってから言うな。\\c【アルゲリーチ】で、話はわかってんか？\\c【カスミ】ああ、おまえはいま、８４のＣ‥‥こぶしを振り上げるな。ジョークだ。\\c【アルゲリーチ】もちろん、話は聞いとったな。聞いてへんかったら‥‥。\\c【カスミ】聞いてたよ。リヒテルに、ほされたんだろ。\\c【アルゲリーチ】そ。遺跡発掘は当分なし、お宝もなし、アタシもなし。\\c【カスミ】遺跡がなくなりゃカモフラージュも必要ねぇ。客引きパンダのおまえも用済みってわけだ。\\c【アルゲリーチ】トゲがあるな‥‥。\\c【カスミ】事実だろう？\\c【アルゲリーチ】確かにそうやけど。リヒテルは宝をあきらめたんやな、きっと。\\c【カスミ】おまえなに言ってんの。\\c【アルゲリーチ】なに言うてるて‥‥。\\c【カスミ】逆だろうが。\\c【アルゲリーチ】え？\\c【カスミ】カモフラージュのために呼んだおまえが用済みってことは、それはつまり、リヒテルが目的のものを手に入れつつあるということだ。\\c【アルゲリーチ】‥‥‥‥。\\c【カスミ】遺跡があるときは、何かを探していた。だが遺跡がぶっ壊れたあとは、もう手に入れつつある。\\c【アルゲリーチ】壊れて、手にいれるて、けったいな話やな。\\c【カスミ】そう、おかしな話だ。ってことは‥‥壊れた原因かっ。\\c【アルゲリーチ】壊れた原因？　ベルマーって助手のこと？\\c【カスミ】違う。あの女の子だ。間違いねぇ！\\c【アルゲリーチ】アンタが遺跡で保護した子‥‥誰なんや？\\c【カスミ】オレの隠し子。\\c【アルゲリーチ】‥‥アンタなら、ありそうやな。\\c【カスミ】なんだとう。\\c【アルゲリーチ】現地人て話やけど、もちろんウソやな。\\c【カスミ】だったら何だと思うんだ？　宇宙人か？\\c【アルゲリーチ】‥‥それはわからん。せやけど、一般人でもないで。\\c【カスミ】というと軍人かもな。\\c【アルゲリーチ】せいぜいバカにしたらええ。怒る元気もあらへん。\\c【カスミ】おまえ、このあいだ本と言ったな。\\c【アルゲリーチ】えっ？\\c【カスミ】あのことを教えろ。知ってることを、すべてだ。\\c【アルゲリーチ】イヤ。\\c【カスミ】あんだとこらっ。\\c【アルゲリーチ】カスミ流に言うただけや。アタシの情報料は高いんや。\\c【カスミ】おまえにとって必要のねぇもんを、オレがもらってやろうってんだ。感謝しろ。\\c【アルゲリーチ】リヒテルさんなんて、ずっとよう支払うてくれてん。\\c【カスミ】なんだ、リヒテルの方が高かったのか？　今までの仕事でいくらだ？\\c【アルゲリーチ】‥‥これくらいや。\\c【カスミ】指１本ってーと、１億か。まぁまぁだな。\\c【アルゲリーチ】そないな額、もらえるわけないやろ。\\c【カスミ】じゃあ、１千万か？\\c【アルゲリーチ】もいっこ下。\\c【カスミ】‥‥百万？\\c【アルゲリーチ】そ。\\c【カスミ】ひゃくまんんんっ！？　なんじゃそりゃ！！\\c【アルゲリーチ】な、なんや‥‥。\\c【カスミ】んな、はした金で動くんじゃねぇ。トレジャー・ハンター自体が軽く見られるじゃねぇか。\\c【アルゲリーチ】せやかて‥‥。\\c【カスミ】せやかて、じゃねぇ。あのケチなオフクロなんざ、宝の交渉んとき１秒１００万って切り出したぜ。\\c【アルゲリーチ】アタシはまだサファイアやて。格が違うわ。\\c【カスミ】オレが言ってるのは、ハンターの心構えの問題だ。\\c【アルゲリーチ】せやかて、なんも見つけられへんかったから。\\c【カスミ】あれはどうした？　プレイン・ヴィレッジで見つけた。\\c【アルゲリーチ】せやからあれを、１００万円で買い取ってもろたんや。\\c【カスミ】バカ！　トレジャー・ハンターなんてやめちまえっ。\\c【アルゲリーチ】バカバカ言わんときっ！　しかたないやないか、Ｔ・Ｈ・Ｏでの規定額もあるんやから。\\c【カスミ】バカか。じゃあおまえは赤信号は絶対に待つんだなっ。止まれの前で、いつも一時停止すんだなっ。\\c【アルゲリーチ】‥‥‥‥。\\c【カスミ】このバカ！\\c【アルゲリーチ】どうせアタシはバカな貧乏ハンターや。画材屋でも営んどった方が、なんぼかマシやったわ。\\c【アルゲリーチ】アンタに会いとうてハンターになったのに！\\c【カスミ】‥‥‥‥。\\c【アルゲリーチ】‥‥‥‥。\\c【カスミ】おまえいま、フリーだったな。\\c【アルゲリーチ】な、何や、急に。\\c【カスミ】日給１００万円でやとってやる。\\c【アルゲリーチ】な、なんやそれ‥‥冗談やろ？\\c【カスミ】オレは金に関してジョークは言わねぇ。知ってるよな。\\c【アルゲリーチ】バカやないの。大赤字もええとこや。アンタ、損益勘定もできへんようになったんか？\\c【カスミ】おまえには、それだけの価値がある。\\c【アルゲリーチ】ばっ‥‥なに言うてるんや。やめとき。そないな同情なんていらへんわ。\\c【カスミ】これは完全にビジネスだ。おまえにやる気があんなら、やとってやる。\\c【アルゲリーチ】同情やないていうんか。\\c【カスミ】オレをなめんなよ。同情で金なんて誰がやるかっ。\\c【アルゲリーチ】‥‥‥‥。\\c【カスミ】返事は？\\c【アルゲリーチ】‥‥わかったわ。けど、高いで。\\c【カスミ】よし。これからおまえは、オレのためだけに動け。\\c【アルゲリーチ】成功報酬は？\\c【カスミ】２割やる。残りの５割がオレんだ。\\c【アルゲリーチ】アタシが２割で、アンタが５割‥‥あと３割はどこいくんや。\\c【カスミ】先約があんだよ。がめついヤツにな。\\c【アルゲリーチ】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] ...Ow.\\c[Argerich] Don't go makin' speeches with your fist in the air. Keep talkin' embarrassin' stuff like that and I'll kick ya.\\c[Kasumi] Say that BEFORE you kick me.\\c[Argerich] So, did ya get what I was tellin' ya?\\c[Kasumi] Yeah. Right now you're a 34C... Put the fist down. I'm kidding.\\c[Argerich] Ya WERE listenin' to me, right? 'Cause if ya weren't...\\c[Kasumi] I was listening. Richter gave you the boot, right?\\c[Argerich] Yep. No more diggin' for a while, no more treasure, no more me.\\c[Kasumi] No more ruins, no more need for camouflage. And no more need for you, the panda that pulls in the crowds.\\c[Argerich] That one had thorns on it...\\c[Kasumi] It's true, isn't it?\\c[Argerich] Well, sure it is. I bet Richter's given up on the treasure.\\c[Kasumi] What are you talking about?\\c[Argerich] Whaddaya mean, what am I...\\c[Kasumi] You've got it backwards.\\c[Argerich] Huh?\\c[Kasumi] He hired you as camouflage, and now he doesn't need you. That means Richter's about to get his hands on what he's after.\\c[Argerich] ...\\c[Kasumi] While the ruins were there, he was searching for something. But now that they've been blown to bits, he's already closing in on it.\\c[Argerich] It gets wrecked, so he gets his hands on it? That's a screwy story.\\c[Kasumi] Right, it's a weird story. Which means... It's what caused the wreck!\\c[Argerich] What caused it? Ya mean that assistant, Bellmer?\\c[Kasumi] No. That girl. It's gotta be her!\\c[Argerich] The kid ya took in at the ruins... Who is she?\\c[Kasumi] My secret love child.\\c[Argerich] ...With you, I could believe it.\\c[Kasumi] What was that!?\\c[Argerich] The story is she's a local, but that's a lie, a'course.\\c[Kasumi] Then what do you think she is? An alien?\\c[Argerich] ...That, I dunno. But she ain't no ordinary civilian.\\c[Kasumi] Then maybe she's in the army.\\c[Argerich] Go ahead, make fun of me all ya want. I ain't even got the energy to get mad.\\c[Kasumi] The other day, you said something about a book.\\c[Argerich] Huh?\\c[Kasumi] Tell me about it. Everything you know.\\c[Argerich] No.\\c[Kasumi] What'd you say!?\\c[Argerich] Just doin' it Kasumi-style. My information don't come cheap.\\c[Kasumi] I'm offering to take something you don't need off your hands. Be grateful.\\c[Argerich] Richter-san always paid me a whole lot better than that.\\c[Kasumi] What, Richter was paying more? How much for the whole job so far?\\c[Argerich] ...This much.\\c[Kasumi] One finger... So, 100 million? Not too bad.\\c[Argerich] Like I'd ever get that kinda money.\\c[Kasumi] Then 10 million?\\c[Argerich] Knock off one more zero.\\c[Kasumi] ...One million?\\c[Argerich] Yep.\\c[Kasumi] One MILLIONNN!? What the hell is that!?\\c[Argerich] Wh-what's the matter...?\\c[Kasumi] Don't you lift a finger for peanuts like that! You're making all treasure hunters look cheap!\\c[Argerich] But hon...\\c[Kasumi] Don't you \"but hon\" me. Even that tightwad mom of mine opened with 1 million a second when she was negotiating over a treasure.\\c[Argerich] I'm still just a Sapphire. I ain't in her class.\\c[Kasumi] I'm talking about having the right attitude as a hunter.\\c[Argerich] But I didn't find nothin'.\\c[Kasumi] What about that thing? The one you found in Plein Village.\\c[Argerich] That's what I'm tellin' ya. That's what he bought off me for a million yen.\\c[Kasumi] You idiot! Quit treasure hunting right now!\\c[Argerich] Quit callin' me an idiot! What was I supposed to do? T.H.O.'s got its set rates, ya know!\\c[Kasumi] Are you stupid? So you always wait at a red light, huh? You always come to a full stop at a stop sign, huh?\\c[Argerich] ...\\c[Kasumi] You idiot!\\c[Argerich] Fine, so I'm a dumb, broke hunter! I'd've been a whole lot better off runnin' an art supply shop!\\c[Argerich] And I only became a hunter 'cause I wanted to see you!\\c[Kasumi] ...\\c[Argerich] ...\\c[Kasumi] You're a free agent right now, aren't you?\\c[Argerich] Wh-what's this, all of a sudden?\\c[Kasumi] I'll hire you. 1 million yen a day.\\c[Argerich] Wh-whaddaya mean...? You're jokin', right?\\c[Kasumi] I don't joke about money. You know that.\\c[Argerich] Are ya nuts? You'd be swimmin' in red ink. Did ya forget how to count profit and loss?\\c[Kasumi] You're worth that much.\\c[Argerich] Wha... What are ya sayin'? Cut it out. I don't need your pity.\\c[Kasumi] This is strictly business. If you're up for it, you're hired.\\c[Argerich] You're tellin' me it ain't pity?\\c[Kasumi] Don't insult me. Who the hell hands out money for pity?\\c[Argerich] ...\\c[Kasumi] What's your answer?\\c[Argerich] ...All right. But I don't come cheap.\\c[Kasumi] Good. From now on, you work for me and nobody else.\\c[Argerich] And if we pull it off, what's my cut?\\c[Kasumi] You get twenty percent. The other fifty's mine.\\c[Argerich] Twenty for me, fifty for you... Where's the last thirty goin'?\\c[Kasumi] It's already promised to somebody. Somebody real greedy.\\c[Argerich] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -387,9 +387,9 @@
    1650
   ],
   "jp": "【カスミ】本とは何のことだ。\\c【アルゲリーチ】リヒテルが携帯に向こうて言うとったんよ。伝説を語るものかもしれへんて‥‥。\\c【カスミ】話し相手は？\\c【アルゲリーチ】多分‥‥。\\c【カスミ】‥‥ファントムか。\\c【アルゲリーチ】本は、あのさびれた教会から見つかったらしいで。現地のコミューンが見つけたらしいてな。\\c【カスミ】教会か‥‥なるほど。だからあんな惨状なわけか。床板から何から、いっさいがっさい、はがしてある。\\c【アルゲリーチ】本には、はるかなる未来に起きる預言が記されとるそうや。リヒテルは、そう言うとった。\\c【カスミ】はるかなる未来の預言‥‥？\\c【アルゲリーチ】遠い地で、あの本に記されとるとおりにやると、何かが見つかるてな。\\c【カスミ】‥‥\\b1さだめの地\\b0ってやつか？\\c【アルゲリーチ】そこまではわからへん。\\c【カスミ】いま、誰が持ってる？\\c【アルゲリーチ】墓守のブナンという老人が‥‥。\\c【カスミ】ヤツはもう死んだ。だが死体から本は出なかった。\\c【アルゲリーチ】ちうことは、リヒテルが？\\c【カスミ】いや。だったら、オレたちを野放しにするわけがねぇ。だがリヒテルは本に近づきつつある‥‥そんなとこだろう。\\c【アルゲリーチ】なら、だれが持ってるんや？\\c【カスミ】そいつが謎だ。ブナンは確かに持っていた。オレはそれを買う約束までした。\\c【アルゲリーチ】ファントム？\\c【カスミ】目当てのもんを見つけたら、さっさとトンズラするさ。ヤツはまだここにいる。\\c【アルゲリーチ】ちうことは、まだ手に入れてへん‥‥。\\c【カスミ】可能性は大だな。\\c【アルゲリーチ】わかったわ‥‥カスミ、言うとくわ。\\c【カスミ】なんじゃい。\\c【アルゲリーチ】これは完全にビジネスやな。同情なんて、まっぴらや。\\c【カスミ】当たり前だ。おまえも、甘い考えは捨てろ。\\c【アルゲリーチ】望むトコよ。まずは？\\c【カスミ】プレイン・ヴィレッジだ。おまえはここをあたれ。\\c【アルゲリーチ】民家にまた侵入するんか？\\c【カスミ】おまえにイヤなんて言える権利はねぇ。やれ。\\c【アルゲリーチ】‥‥わかったわ。せやけど、ボケ気味のばあさんがいるだけやで。あのカラクリの中にも、大したもん入ってへんかったし。\\c【カスミ】いや、何かある‥‥オレはそう思う。\\c【アルゲリーチ】‥‥‥‥。\\c【カスミ】オレは、あのウィルって女の子だ。\\c【アルゲリーチ】ウィル‥‥どこぞで聞いたことあるわ。\\c【カスミ】ほう。やるじゃねぇか。\\c【アルゲリーチ】誰なん？\\c【カスミ】あのあと、Ｔ・Ｈ・Ｏに、Ｓの調査をかけた。\\c【アルゲリーチ】スペシャル？　アンタがダイアモンドてうわさは、本当だったんやな。\\c【カスミ】アホぬかせ。オレは未成年だからな、ライセンスはねぇ。地獄の何とかも金次第なのさ。\\c【アルゲリーチ】ランクＳいうたら、最高レベルの調査要求や‥‥。\\c【カスミ】そのへんの説明はハショるぜ。プレイン・ヴィレッジに根付く女神伝説の調査だ。\\c【アルゲリーチ】女神伝説‥‥で、どうやったん？\\c【カスミ】あの村は神のさばきをかつて受けたそうだ。\\c【アルゲリーチ】知っとるわ。１５日間の罰を胸にきざむ、ちうやつやな。\\c【カスミ】そのていどは調べたらしいな。だが、さばきの原因となった女神‥‥こいつが問題だ。\\c【アルゲリーチ】原因となった‥‥女神て、まさか、あの子なんか？\\c【カスミ】少なくとも名前は同じだ。古代ヘブライ語で、\\b1神の唄のウィル\\b0と、はっきりそう言ったぜ。\\c【アルゲリーチ】‥‥どういうことや？\\c【カスミ】だから、調べるのさ。\\c【アルゲリーチ】このことはまだ‥‥。\\c【カスミ】オレと、おまえしかしらない。\\c【アルゲリーチ】こん悪党が。\\c【カスミ】ほめ言葉と受け取るぜ。一度、会ってみるかい？\\c【アルゲリーチ】古代ヘブライ語なんて、話せへんよアタシ。\\c【カスミ】そうか。ならいい。\\c【アルゲリーチ】彼女、どこにいるん？\\c【カスミ】居住エリアの一室で、眠っているぜ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] What's this about a book?\\c[Argerich] I heard Richter talkin' about it into his cell phone. He said it might be somethin' that tells the legend...\\c[Kasumi] Who was he talking to?\\c[Argerich] Probably...\\c[Kasumi] ...Phantom?\\c[Argerich] Seems the book turned up in that run-down church. They say the local commune found it.\\c[Kasumi] The church... I see. So that's why the place is such a disaster. Floorboards and all, every last thing's been ripped out.\\c[Argerich] And in that book, there's prophecies about what's gonna happen in the far, far future. That's what Richter said.\\c[Kasumi] Prophecies of the far, far future...?\\c[Argerich] If ya go to some faraway land and do just what the book says, you'll find somethin'.\\c[Kasumi] ...You mean the \\b1Promised Land\\b0?\\c[Argerich] That much, I dunno.\\c[Kasumi] Who's got it now?\\c[Argerich] An old fella named Bunan, the grave keeper...\\c[Kasumi] He's already dead. But there was no book on the body.\\c[Argerich] So that means Richter's got it?\\c[Kasumi] No. If he did, he'd never leave us running loose. But Richter's getting close to the book... That's about where things stand.\\c[Argerich] Then who's got it?\\c[Kasumi] That's the mystery. Bunan had it, no question. I'd even made a deal to buy it from him.\\c[Argerich] Phantom?\\c[Kasumi] Phantom would skip town the second he found what he was after. And he's still here.\\c[Argerich] Which means he ain't got it yet...\\c[Kasumi] Odds are good.\\c[Argerich] Got it... Kasumi, lemme say one thing.\\c[Kasumi] What now?\\c[Argerich] This is strictly business. I don't want none of your pity.\\c[Kasumi] Damn right. And don't you go getting soft, either.\\c[Argerich] Just how I like it. So, what's first?\\c[Kasumi] Plein Village. You work that end.\\c[Argerich] Ya want me to break into somebody's house again?\\c[Kasumi] You don't have the right to say no. Do it.\\c[Argerich] ...All right. But all that's there is an old lady who's goin' a little senile. And there wasn't nothin' much inside that contraption, neither.\\c[Kasumi] No, there's something there... That's what I think.\\c[Argerich] ...\\c[Kasumi] I'll take that girl, Will.\\c[Argerich] Will... I've heard that name someplace.\\c[Kasumi] Oh, yeah? Not bad.\\c[Argerich] Who is she?\\c[Kasumi] After that, I put in a request with T.H.O. for an S investigation.\\c[Argerich] A Special? So the rumors about you bein' a Diamond were true.\\c[Kasumi] Don't be stupid. I'm a minor, so I've got no license. But money talks, even in hell.\\c[Argerich] Rank S... That's the highest level of investigation there is...\\c[Kasumi] I'll skip the explanations. I had them look into the goddess legend that's rooted in Plein Village.\\c[Argerich] The goddess legend... So, what'd they find?\\c[Kasumi] They say that village once suffered God's Judgment.\\c[Argerich] I know that one. \"Carve the 15 days of punishment into your heart\", right?\\c[Kasumi] So you did that much homework. But the goddess who brought on the Judgment... She's the problem.\\c[Argerich] The goddess who brought it on... Ya don't mean that kid?\\c[Kasumi] The name's the same, at least. She said it loud and clear, in ancient Hebrew: \\b1Will, the Song of God\\b0.\\c[Argerich] ...What's goin' on here?\\c[Kasumi] That's what I'm gonna find out.\\c[Argerich] And the only ones who know this so far...\\c[Kasumi] Are you and me.\\c[Argerich] You crook.\\c[Kasumi] I'll take that as a compliment. Want to meet her sometime?\\c[Argerich] I can't speak no ancient Hebrew.\\c[Kasumi] No? Never mind, then.\\c[Argerich] Where is she?\\c[Kasumi] In a room in the residential area, asleep...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -400,9 +400,9 @@
    1790
   ],
   "jp": "【カスミ】いずれにせよ、定期的に連絡を入れるようにしろ。\\c【アルゲリーチ】カスミの\\i23には、通信機能がついとったな。\\c【カスミ】よく知ってんな。\\c",
-  "en": "",
+  "en": "[Kasumi] Either way, make sure you check in with me regularly.\\c[Argerich] Your \\i23's got a radio built in, right, Kasumi?\\c[Kasumi] You sure know your stuff.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,9 +413,9 @@
    1808
   ],
   "jp": "【アルゲリーチ】そのタイプは、仲間内じゃよう使われとるさかい。\\c",
-  "en": "",
+  "en": "[Argerich] Everybody in the business uses that model.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -426,9 +426,9 @@
    1830
   ],
   "jp": "【アルゲリーチ】もろたとき、調べといたんや。何かあったら、そこへ連絡するで。そんとき、アイテムで使ってえな。\\c",
-  "en": "",
+  "en": "[Argerich] I checked it out back when I got my hands on it. Anything happens, I'll call ya on that. When I do, use it from your items, okay?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -439,9 +439,9 @@
    1842
   ],
   "jp": "【カスミ】いちいち説明的なやつだな。テレビの前のみんな、わかったかい？\\c【カスミ】\\i23の通信機に連絡があったら、アイテムで使うんだぜ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] You and your instruction-manual talk. Did everybody in front of the TV get that?\\c[Kasumi] When a call comes in on the \\i23's radio, use it from your items...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -452,9 +452,9 @@
    1946
   ],
   "jp": "【カスミ】！！？\\c【カスミ】おい、じいさん‥‥。\\c【カスミ】‥‥おい‥‥死んでたら返事してくれ。\\c【カスミ】‥‥‥‥。\\c【カスミ】死因は言うまでもねぇ。このおびただしい血を見ろ。\\c【カスミ】さっきの銃声は、こいつだったのか‥‥。\\c【カスミ】だが、いったいなぜ殺された？\\c【カスミ】ブナンがオレに渡そうとした\\b1本\\b0‥‥？\\c【カスミ】いったい、どんな本なんだ‥‥誰が持っている？\\c【カスミ】くそっ、ブナンがこのために殺されたのは、確かなんだ‥‥。\\c【アイ】カスミ！\\c【カスミ】バカ、来るな！\\c【アイ】きゃっ！！！\\c",
-  "en": "",
+  "en": "[Kasumi] !!?\\c[Kasumi] Hey, old man...\\c[Kasumi] ...Hey... If you're dead, say something.\\c[Kasumi] ...\\c[Kasumi] No need to ask about the cause of death. Just look at all this blood.\\c[Kasumi] So that's what the gunshot was...\\c[Kasumi] But why the heck was he killed?\\c[Kasumi] The \\b1book\\b0 Bunan was going to give me...?\\c[Kasumi] What kind of book is it...? And who's got it?\\c[Kasumi] Damn it, this is what Bunan was killed for, I'm sure of it...\\c[Ai] Kasumi!\\c[Kasumi] Stay back, you idiot!\\c[Ai] Eeeek!!!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -465,9 +465,9 @@
    1992
   ],
   "jp": "【アイ】み、見ちゃった‥‥あんなに血がいっぱい。\\c【カスミ】バカ。だから来るなと言っただろ。\\c【アイ】ワッツさん、大丈夫だって言うから‥‥。\\c【カスミ】ついてろって言っただろ！　バカ！！\\c【アイ】ばかばか言わないでよっ！　だって、大丈夫って言うんですもの！\\c【カスミ】‥‥‥‥。\\c【アイ】いったい誰があんなひどいことを‥‥。\\c【カスミ】決まってる。ファントムってヤツだ。\\c【アイ】ふぁんとむ？\\c【カスミ】ダイアモンドのトレジャー・ハンターさ。目的のためには手段を選ばねぇ。\\c【アイ】手段を選ばない‥‥。\\c【カスミ】そう。だから良くも悪くもこうよばれる。ハンターの中のハンターだと。\\c【アイ】‥‥‥‥。\\c【カスミ】言ってみれば、トレジャー・ハンターの模範生かもしれないな。\\c【アイ】カスミは‥‥どうなの？\\c【カスミ】自慢じゃねぇが、オレは二流の仕事はしねぇ。\\c【アイ】違う！\\c【カスミ】なにが。\\c【アイ】カスミは‥‥人、殺したこと、あるの？\\c【カスミ】‥‥‥‥。\\c【アイ】こたえて。\\c【カスミ】人はいつか死ぬさ。\\c【アイ】なによそれ！\\c【カスミ】つまりだ、財宝の奪い合いは、命の奪い合いになりやすいってことは確かだな。\\c【アイ】答えになってないっ。\\c【カスミ】答えをオレの口から言わせたいのかい。\\c【アイ】‥‥‥‥。\\c【カスミ】‥‥‥‥。\\c【アイ】ごめんなさい‥‥聞かない。\\c【カスミ】それがいい。聞いたら婚約破棄になっちまう。\\c【アイ】バカ‥‥‥。\\c【声】カスミ君！\\c",
-  "en": "",
+  "en": "[Ai] I-I saw it... There was so much blood...\\c[Kasumi] You idiot. That's why I told you to stay back.\\c[Ai] But Watts-san said he was all right, so...\\c[Kasumi] I told you to stay with him! You idiot!!\\c[Ai] Stop calling me an idiot! He SAID he was all right!\\c[Kasumi] ...\\c[Ai] Who would do such a horrible thing...?\\c[Kasumi] That's obvious. A guy called Phantom.\\c[Ai] Phan... tom?\\c[Kasumi] A treasure hunter. A Diamond. He'll use any means to get what he wants.\\c[Ai] Any means...\\c[Kasumi] Yeah. So for better or worse, here's what they call him: the hunter among hunters.\\c[Ai] ...\\c[Kasumi] You could say he's the model student of treasure hunting.\\c[Ai] And you, Kasumi...? What about you?\\c[Kasumi] I don't like to brag, but I don't do second-rate work.\\c[Ai] That's not what I mean!\\c[Kasumi] Then what?\\c[Ai] Kasumi... Have you ever killed anyone?\\c[Kasumi] ...\\c[Ai] Answer me.\\c[Kasumi] Everybody dies someday.\\c[Ai] What kind of answer is THAT!?\\c[Kasumi] What I'm saying is, when people fight over treasure, it's easy to end up fighting for your life. That much is for sure.\\c[Ai] That's not an answer.\\c[Kasumi] You really want to hear the answer from my own mouth?\\c[Ai] ...\\c[Kasumi] ...\\c[Ai] I'm sorry... I won't ask.\\c[Kasumi] Smart move. If you heard it, the engagement would be off.\\c[Ai] Idiot...\\c[Voice] Kasumi-kun!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -478,9 +478,9 @@
    2008
   ],
   "jp": "【カスミ】ワッツさん、頭、大丈夫かい？\\c【ワッツ】ああ‥‥それよりも、レイナさんが大変なことを！\\c【カスミ】レイナさん？\\c",
-  "en": "",
+  "en": "[Kasumi] Watts-san, how's your head?\\c[Watts] Oh, it's... Never mind that, Reina-san's got terrible news!\\c[Kasumi] Reina-san?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -491,9 +491,9 @@
    2020
   ],
   "jp": "【レイナ】た、た、た、大変なノ！\\c【カスミ】どうしたんだい、大統領が求婚にきたとか？\\c【レイナ】ノウ！　大統領じゃない！\\c【カスミ】ジョークをそんな否定せんでも‥‥。\\c【レイナ】た、大変ヨ！　ベルマー君がっ！！\\c【カスミ】ベルマー？　あの偏屈あんちゃんが、どうした？\\c【レイナ】は、は、は‥‥。\\c【カスミ】犬じゃねぇんだから‥‥落ち着いてくれよ。大丈夫だ、な？\\c【レイナ】は、発掘現場の遺跡に‥‥たてこもったの！　大量の爆薬を持って！\\c",
-  "en": "",
+  "en": "[Reina] It's t-t-t-terrible!\\c[Kasumi] What's the matter? Did the president show up to propose?\\c[Reina] Non! Not the president!\\c[Kasumi] You don't have to shoot the joke down that hard...\\c[Reina] It's t-terrible! Bellmer-kun, he...!!\\c[Kasumi] Bellmer? That sourpuss? What about him?\\c[Reina] The d-... the d-... the d-...\\c[Kasumi] You're not a drum... Calm down, will you? It's okay. All right?\\c[Reina] The d-dig site... He's barricaded himself inside the ruins! With a whole load of explosives!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -504,9 +504,9 @@
    2032
   ],
   "jp": "【カスミ】なにっ！？\\n【アイ】ええっ！？\\n【ワッツ】そんなことって！？\\c",
-  "en": "",
+  "en": "[Kasumi] What!?\\n[Ai] Whaaat!?\\n[Watts] That can't be!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -517,9 +517,9 @@
    2040
   ],
   "jp": "【レイナ】も、もう発掘現場はアップダウンの大騒ぎ‥‥。\\c【カスミ】ベルマーが、いったい何で‥‥。\\sあっ！\\c【カスミ】（ワッツさんは、背の高いヤツとか言っていた‥‥。）\\c【カスミ】（このあたりで、ワッツさんより背が高いといったら、オレかリヒテルか、ホリニーか‥‥。）\\c【カスミ】（ベルマー‥‥？）\\c【カスミ】（まさか、ヤツがファントム‥‥。）\\c【カスミ】（いや‥‥遺跡に立てこもったとか言っていたぞ。）\\c【カスミ】（んなマヌケなヤツだったら、苦労はしねぇ‥‥。）\\c【カスミ】（ってことは、この事件‥‥ブナン殺人とベルマーは無関係なのか？）\\c【カスミ】（くそっ、こんがらがってきた‥‥。）\\c",
-  "en": "",
+  "en": "[Reina] Th-the whole dig site's in an uproar! Everything's topsy-turvy...\\c[Kasumi] Bellmer? Why the heck would he...\\s Ah!\\c[Kasumi] (Watts-san said it was somebody tall...)\\c[Kasumi] (The only people around here taller than Watts-san are me, Richter, Horini...)\\c[Kasumi] (Bellmer...?)\\c[Kasumi] (Don't tell me he's Phantom...)\\c[Kasumi] (No... She said he's barricaded himself in the ruins.)\\c[Kasumi] (If Phantom was that big a bonehead, my life would be a lot easier...)\\c[Kasumi] (So does that mean this case... Bunan's murder and Bellmer have nothing to do with each other?)\\c[Kasumi] (Damn it, this is getting all tangled up...)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -530,9 +530,9 @@
    2056
   ],
   "jp": "【ワッツ】か、カスミ君、ボクいま気づいたんだけど‥‥。\\c【カスミ】ああ、わかってる。\\c【ワッツ】ベルマーは、どうも誰かに何かを頼まれてたというか、動かされていたようなところがあったよ。\\c【カスミ】らしいな‥‥だが、シナリオに変更があった。だからパニクってるわけか。\\c【ワッツ】まさかっ、本当にベルマーが？　信じられないよ！\\c",
-  "en": "",
+  "en": "[Watts] K-Kasumi-kun, something just occurred to me...\\c[Kasumi] Yeah, I know.\\c[Watts] With Bellmer, it always seemed like somebody had asked him to do something. Like somebody was pulling his strings.\\c[Kasumi] Looks that way... But then the script got changed on him. So now he's panicking. Is that it?\\c[Watts] No! Could Bellmer really have done it? I can't believe it!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -543,9 +543,9 @@
    2072
   ],
   "jp": "【レイナ】どうしたというの？\\c【カスミ】ここにいたジイさん、覚えてるかい？\\c【レイナ】え、ええ。\\c【カスミ】殺された。\\c【レイナ】ノー！\\c【カスミ】向こうでおっ死んでるぜ‥‥おっと、行かない方がいい。かなりショッキングだからな。\\c【レイナ】なんだって、こんなことに‥‥ベルマー君なのっ！？\\c【カスミ】という可能性が高い。\\c【カスミ】（いずれにせよマズい。あの遺跡を爆破されたら‥‥。）\\c【カスミ】（まだあそこは調べたいことがある‥‥だがいまはベルマーの野郎が爆薬もって立てこもりか。）\\c【カスミ】（くそっ、どうすりゃいいんだ‥‥。）\\c【レイナ】カスミ君！\\c【カスミ】おわっ‥‥な、なに。\\c【レイナ】どうしちゃったのヨ。突然だまりこんで‥‥恐い顔をして。\\c【アイ】それ、墓泥棒のクセみたいよ、お姉ちゃん。\\c【カスミ】うるせこのバカ。\\c【アイ】あによっ。\\c【レイナ】カスミ君‥‥大丈夫？\\c【カスミ】ああ。最近、ちーとばかし取り込んでるんでね。\\c【カスミ】とにかく、現場へ行ってみようぜ。話はそれからだ。\\c【レイナ】え、ええ‥‥私の教え子があんな大それたことを‥‥あぁ、もう終わりだワ！\\c【カスミ】終わらせねぇよ。さっ。\\c【レイナ】わかったわ‥‥先に行ってるわね。\\c",
-  "en": "",
+  "en": "[Reina] What's going on?\\c[Kasumi] You remember the old guy who was here?\\c[Reina] Y-yes.\\c[Kasumi] He's been murdered.\\c[Reina] Non!\\c[Kasumi] He's lying dead over there... Whoa, you'd better not go look. It's a pretty big shock.\\c[Reina] How could this happen...? Was it Bellmer-kun!?\\c[Kasumi] Odds are good.\\c[Kasumi] (Either way, this is bad. If he blows up those ruins...)\\c[Kasumi] (There's still stuff I want to check out in there... But right now that jerk Bellmer's holed up inside with explosives.)\\c[Kasumi] (Damn it, what am I supposed to do...?)\\c[Reina] Kasumi-kun!\\c[Kasumi] Whoa... Wh-what?\\c[Reina] What's wrong with you? You went all quiet all of a sudden... and with such a scary face.\\c[Ai] I think it's a habit grave robbers have, Sis.\\c[Kasumi] Shut it, you idiot.\\c[Ai] What was THAT!?\\c[Reina] Kasumi-kun... Are you all right?\\c[Kasumi] Yeah. Things have been a little hectic lately, that's all.\\c[Kasumi] Anyway, let's get over to the site. We can talk after that.\\c[Reina] Y-yes... To think a student of mine would do such an outrageous thing... Ohhh, it's all over!\\c[Kasumi] I won't let it be over. Come on.\\c[Reina] All right... I'll go on ahead.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -556,9 +556,9 @@
    2088
   ],
   "jp": "【アイ】オレのお宝が！って顔してるわよ。\\c【カスミ】あんだとこらぁ。\\c【アイ】フン！\\c",
-  "en": "",
+  "en": "[Ai] \"My precious treasure!\" It's written all over your face.\\c[Kasumi] What'd you say!?\\c[Ai] Hmph!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -569,9 +569,9 @@
    2096
   ],
   "jp": "【カスミ】‥‥とにかく、ベルマーがとちくるった現場へ、行ってみようぜ。\\c",
-  "en": "",
+  "en": "[Kasumi] ...Anyway, let's get over to the site and see what made Bellmer flip his lid.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -582,9 +582,9 @@
    2398
   ],
   "jp": "【カスミ】しかし、見れば見るほど、妙ちきりんな墓石だぜ‥‥。\\c【カスミ】『紅蓮の炎が、静かなる輝きにてらされるとき、さらに奥へとみちびかれん‥‥』か。\\c【カスミ】「紅蓮の炎」そして「静かなる輝き」‥‥何かをはめるための２つのくぼみ‥‥。\\c【カスミ】こいつを結びつけねぇのは、悪ぃが、学術がどうとか言ってるアホくれぇなもんだ。\\c【声】では、おまえさんは結びつけるってーのかい。\\c【カスミ】‥‥誰だ！？\\c",
-  "en": "",
+  "en": "[Kasumi] But man, the more I look at this tombstone, the screwier it gets...\\c[Kasumi] 'When the crimson flame is lit by the silent light, the way shall open deeper within...' Huh.\\c[Kasumi] \"The crimson flame\", and \"the silent light\"... Two hollows, made to have something fitted into them...\\c[Kasumi] No offense, but the only people who wouldn't put those together are the idiots who go on and on about scholarship.\\c[Voice] And you would put them together, would you, sonny?\\c[Kasumi] ...Who's there!?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -595,9 +595,9 @@
    2424
   ],
   "jp": "【目の前のジジイ】ふぉっふぉっ、獣の目じゃな、おまえさん。\\c【カスミ】きいてたのか。\\c【目の前のジジイ】きこえたんじゃよ。\\c【カスミ】ちっ‥‥じいさん、あんたにゃ関係ねぇことだ。ジャマすんな。昼寝でもしてな。\\c【目の前のジジイ】この台座が気に入ったようじゃな。\\c【カスミ】うるせぇ、昼寝でもしてろって、言ったろ。\\c【目の前のジジイ】台座の上のヘブライ語を解読したのは、おまえさんじゃろ。\\c【カスミ】‥‥‥‥。\\c【目の前のジジイ】ぷりちぃなオナゴと話してるのを、物陰できいてしまっての。\\c【カスミ】そうかい。だが、他人に言わねぇ方がいいぜ。\\c【目の前のジジイ】ほう、そうかいそうかい。まるで盗人じゃなあ。\\c【カスミ】‥‥何が言いてぇんだ。\\c【目の前のジジイ】フン、おまえさんは見た目ほどの子供ではないようだ。かといって調査団の連中とも違う。\\c【カスミ】‥‥‥‥。\\c【目の前のジジイ】どうじゃ、わしの話をきかんか。\\c【カスミ】帰ってクソして寝な。\\c【目の前のジジイ】これを見てもかい？\\c",
-  "en": "",
+  "en": "[Old Man] Ho, ho. You've got the eyes of a wild beast, sonny.\\c[Kasumi] You were listening in?\\c[Old Man] I just happened to hear.\\c[Kasumi] Tch... This is none of your business, old man. Stay out of my way. Go take a nap or something.\\c[Old Man] You seem to have taken a shine to this pedestal.\\c[Kasumi] Shut up. I told you to go take a nap.\\c[Old Man] It was you who deciphered the Hebrew on top of it, wasn't it?\\c[Kasumi] ...\\c[Old Man] You were chatting with that cutie-pie of a girl, and I happened to be in the shadows, you see.\\c[Kasumi] Is that right? Well, you'd better not go telling anybody.\\c[Old Man] Oh, is that so, is that so? Why, you sound just like a thief.\\c[Kasumi] ...What are you getting at?\\c[Old Man] Hmph. You're not as much of a child as you look. But you're not like that expedition bunch, either.\\c[Kasumi] ...\\c[Old Man] What do you say? Care to hear me out?\\c[Kasumi] Go home, take a dump, and go to bed.\\c[Old Man] Even if I show you this?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -608,9 +608,9 @@
    2438
   ],
   "jp": "【カスミ】こ、これは‥‥。\\c【目の前のジジイ】\\i8じゃよ‥‥古くから、\\b1静かなる輝き\\b0と言われ続けておる。\\c【カスミ】\\b1\\i8\\b0‥‥ちょ、ちょっと見せてくれ。\\c",
-  "en": "",
+  "en": "[Kasumi] Th-that's...\\c[Old Man] The \\i8... Since the old days, it's been known as the \\b1silent light\\b0.\\c[Kasumi] The \\b1\\i8\\b0... L-let me have a look at it.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -621,9 +621,9 @@
    2448
   ],
   "jp": "【目の前のジジイ】ダメじゃ。\\c【カスミ】んだとっ、このクソジジイ。\\c【目の前のジジイ】どうじゃ、わしの話を少しはきく気になったかい？\\c【カスミ】‥‥‥‥。\\c【目の前のジジイ】ま、リヒテルとかいう男に、見せてもいいのだがな。\\c【カスミ】てめぇをぶっとばして、今ここでオレが奪うかもしれねぇぜ。\\c【目の前のジジイ】ほう、ヨレヨレのジジイをぶっとばして、か。\\c【カスミ】ああ、そうだ。\\c【目の前のジジイ】おまえさんに、できんのかね？\\c【カスミ】（‥‥の野郎、完全にオレの足もとを見てやがる。）\\c【カスミ】話をきこう。\\c【目の前のジジイ】ふぉっふぉっふぉ、そうこなくてはな。\\c【カスミ】（ちっ、くえねぇジジイだぜ‥‥。）\\c【カスミ】（だが、こいつが持ってるあの石‥‥。）\\c【カスミ】（形といい、大きさといい、あの台座に‥‥‥‥。）\\c",
-  "en": "",
+  "en": "[Old Man] No.\\c[Kasumi] What!? Why, you lousy old geezer!\\c[Old Man] Well? Feel a bit more like hearing what I've got to say?\\c[Kasumi] ...\\c[Old Man] Of course, I could always show it to that Richter fellow instead.\\c[Kasumi] Or maybe I knock your block off and take it from you right here and now.\\c[Old Man] Oho. Knock the block off a doddering old man, would you?\\c[Kasumi] Yeah, that's right.\\c[Old Man] And could you really do it, sonny?\\c[Kasumi] (...Why, that old... He knows he's got me over a barrel.)\\c[Kasumi] Let's hear it.\\c[Old Man] Ho, ho, ho. Now that's more like it.\\c[Kasumi] (Tch, this old man's a sly one...)\\c[Kasumi] (But that stone he's got...)\\c[Kasumi] (The shape, the size... In that pedestal, it'd...)\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -634,9 +634,9 @@
    2484
   ],
   "jp": "【目の前のジジイ】わしのことはな、そうさのう、ブナンと呼べ。\\c【カスミ】ぶなんな名前だな。\\c【ブナン】おーふぉっふぉ、おまえさん、いいセンスしとる。\\c【カスミ】ははは‥‥はあ。んで、ジジイ、おめぇの持ってるその石の意味とそれをオレにわたすか否かの返答を、いましろ。\\c【ブナン】イヤじゃ。\\c【カスミ】（んだと、こんにゃろう‥‥。）\\c【ブナン】ひたいに青すじたておって、若いのう。アッチの方も、たまっておるじゃろ。\\c【カスミ】ああ、ストレスがたまってるよ。あんたと話してるとな。\\c【ブナン】これはの、商談じゃ。\\c【カスミ】しょうだん？　冗談だろ。\\c【ブナン】冗談ではなく、商談じゃ。\\c【カスミ】けっ、まさかそいつを、このオレに売りつけるってのか。\\c【ブナン】そういうことじゃ。\\c【カスミ】いくらだ。\\c【ブナン】１千万円。\\c【カスミ】ぶへぇぇぇぇっっくしょん！　ちくしょう、え、何か言ったか？\\c【ブナン】１千万円。ビタ１文、まけんぞ。\\c【カスミ】顔洗って出直しな。バカらしい。んなのに１千万円払うすいきょうなヤツがどこにいる。\\c【ブナン】ふぉっふぉっふぉ。\\c【カスミ】‥‥いるのか。\\c【ブナン】すでに注文は２件。\\c【カスミ】すいきょうなヤツがいるな。\\c【ブナン】いずれも、例のヘブライ文字を看破しおったわ。無論、おまえさんよりも前にな。\\c【カスミ】オレより先に‥‥あのヘブライ語を読んだヤツがいるってのか！？\\c【ブナン】そうじゃ。\\c【カスミ】‥‥ネクタイをしめた、やさ男か？\\c【ブナン】１人は女じゃ。\\c【カスミ】女‥‥？\\c【ブナン】スカーフを、こう頭に巻いておったわ。\\c【カスミ】（リヒテルの客って女だ‥‥。）\\c【ブナン】知っておるのかい？\\c【カスミ】知らねぇ。あと１人は？\\c【ブナン】男じゃ。\\c【カスミ】今度こそ、ネクタイをしめてる‥‥。\\c【ブナン】ネクタイはしめておらん。じゃが切れ者じゃな。\\c【カスミ】‥‥誰だ？\\c【ブナン】これ以上は言えんの。顧客の秘密をまもるのも、企業家の節度というものじゃて。\\c【カスミ】いいだろう。オレがヤツらの倍の金額で買ってやる。\\c【ブナン】それはイカンな。わしは平等に公平に、チャンスを与えておる。\\c【カスミ】チャンスだと？\\c【ブナン】何かたりないと、思わんか？\\c",
-  "en": "",
+  "en": "[Old Man] As for me, let's see now... You can call me Bunan.\\c[Kasumi] Bunan, huh? Sounds pretty boo-nign.\\c[Bunan] Oh, ho, ho! You've got a fine sense of humor, sonny.\\c[Kasumi] Ha ha ha... Oh, brother. All right, old man. Tell me what that stone of yours means, and whether you're handing it over. Right now.\\c[Bunan] Don't want to.\\c[Kasumi] (Why, you little...)\\c[Bunan] Look at that vein popping out on your forehead. Ah, youth. I'll wager you're all pent up in other places, too.\\c[Kasumi] Yeah, I've got plenty of stress pent up. That's what talking to you does.\\c[Bunan] What we have here, sonny, is a deal.\\c[Kasumi] A deal? Get real.\\c[Bunan] Not real. A DEAL.\\c[Kasumi] Tch. Don't tell me you're trying to sell me that thing.\\c[Bunan] That's about the size of it.\\c[Kasumi] How much?\\c[Bunan] 10 million yen.\\c[Kasumi] Ah... ah... ah-CHOOOO! Damn it! Uh, did you say something?\\c[Bunan] 10 million yen. And I won't come down by a single one.\\c[Kasumi] Go wash your face and try again. This is ridiculous. What kind of screwball would pay 10 million yen for that?\\c[Bunan] Ho, ho, ho.\\c[Kasumi] ...There is one?\\c[Bunan] I've had two orders already.\\c[Kasumi] So there really are screwballs out there.\\c[Bunan] And they both saw right through that Hebrew writing. Before you did, needless to say.\\c[Kasumi] Before me...? Somebody read that Hebrew before I did!?\\c[Bunan] That's right.\\c[Kasumi] ...A smooth-looking guy in a necktie?\\c[Bunan] One of them's a woman.\\c[Kasumi] A woman...?\\c[Bunan] She had a scarf wrapped around her head, like so.\\c[Kasumi] (It's the woman who came to see Richter...)\\c[Bunan] Know her, do you?\\c[Kasumi] Nope. Who's the other one?\\c[Bunan] A man.\\c[Kasumi] Now THAT one's gotta be the guy in the necktie...\\c[Bunan] No necktie on him. But he's a sharp one.\\c[Kasumi] ...Who is he?\\c[Bunan] I can't say any more than that. Keeping a client's secrets is just good manners for a businessman.\\c[Kasumi] Fine. I'll buy it for double what they're paying.\\c[Bunan] Now, that won't do. I give everybody a chance, fair and equal.\\c[Kasumi] A chance?\\c[Bunan] Doesn't it strike you that something's missing?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -647,9 +647,9 @@
    2502
   ],
   "jp": "【カスミ】‥‥そうか、石が１つしかない。だが台座の穴は２つだ。\\c【ブナン】そうじゃ。わしが持っているのは\\i8‥‥こいつは代々、わしの家系に受け継がれてきたもんじゃ。\\c【カスミ】もう１つはどこにある。\\c【ブナン】それがわからん。\\c【カスミ】なんだって？\\c【ブナン】はるか昔、聖書の時代にそれは失われてしまったのじゃ。\\c",
-  "en": "",
+  "en": "[Kasumi] ...That's it. There's only one stone. But the pedestal's got two holes.\\c[Bunan] That's right. What I've got is the \\i8... It's been handed down in my family for generations.\\c[Kasumi] Where's the other one?\\c[Bunan] That, I don't know.\\c[Kasumi] What'd you say?\\c[Bunan] It was lost long, long ago, in the days of the Bible.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -660,9 +660,9 @@
    2524
   ],
   "jp": "【カスミ】もう１つの石‥‥ってわけかい。\\c【ブナン】そうじゃ。\\c【カスミ】（なら話は早いぜ‥‥。）\\c【ブナン】はるか昔、聖書の時代にそれは失われてしまったのじゃ。\\c",
-  "en": "",
+  "en": "[Kasumi] So there's another stone, huh...\\c[Bunan] That's right.\\c[Kasumi] (Well, that makes things easy...)\\c[Bunan] It was lost long, long ago, in the days of the Bible.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -673,9 +673,9 @@
    2528
   ],
   "jp": "【カスミ】‥‥読めたぜ。もう１つを見つけたヤツに、セットで売るってこんたんか。\\c【ブナン】そういうことじゃな。ふぉっふぉっふぉ。\\c【カスミ】欲張りジジイめ。いいだろう、倍払ってやる。だが、これだけじゃ少々たけぇ。\\c【ブナン】オマケでもつけろというのかい。\\c【カスミ】情報でいい。何かねぇのか。\\c【ブナン】何かとは、何じゃ。\\c【カスミ】例えば言い伝えや、伝承なんかでもいい。どうもこの地方は、歴史や伝承を調べても、うまくみえてこねぇ。\\c",
-  "en": "",
+  "en": "[Kasumi] ...I get it. Whoever finds the other one, you'll sell them yours to make the set. That's your game, huh?\\c[Bunan] That's about the size of it. Ho, ho, ho.\\c[Kasumi] Greedy old geezer. All right, I'll pay you double. But for this alone, that's a little steep.\\c[Bunan] You want me to throw in a little extra, is that it?\\c[Kasumi] Information will do. Haven't you got anything?\\c[Bunan] Anything like what?\\c[Kasumi] Old stories, say, or local legends. I've looked into the history and the legends around here, but I just can't get a clear picture.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -686,9 +686,9 @@
    2536
   ],
   "jp": "【ブナン】ほう、おまえさん、タダもんじゃないね。何者だい？\\c【カスミ】オレの正体なんかどうだっていい。あんたの知ってることをききたい。\\c【ブナン】言い伝えや伝承と言ってものう‥‥。\\c【カスミ】少なくとも１千万円分は話してもらうぜ。\\c【ブナン】ワシはずっと東にあるプレイン・ヴィレッジの出身でな。\\c【カスミ】プレイン・ヴィレッジ‥‥きいたことがある。妙な工芸品や、怪しげな土着信仰をやっている村、だったかな。\\c【ブナン】半分くらい当たりじゃな。\\c【カスミ】じゃあその半分をきこう。\\c",
-  "en": "",
+  "en": "[Bunan] Oho, you're no ordinary youngster. What are you, sonny?\\c[Kasumi] Never mind what I am. I want to hear what you know.\\c[Bunan] Old stories and legends, you say? Let me see now...\\c[Kasumi] You're gonna give me at least 10 million yen's worth.\\c[Bunan] I come from Plein Village, a long way east of here.\\c[Kasumi] Plein Village... I've heard of it. Weird handicrafts and some kind of shady local religion, wasn't it?\\c[Bunan] You're about half right.\\c[Kasumi] Then let's hear about that half.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -699,9 +699,9 @@
    2544
   ],
   "jp": "【ブナン】あそこは工芸品が特産物での。無論、村で作ったやつじゃが。\\c【カスミ】どう、妙なんだ。\\c【ブナン】この地に伝わる\\b1杖伝説\\b0というのがあっての‥‥。\\c【カスミ】杖‥‥？　リヒテルも同じ様なことを言っていたな。\\c【ブナン】あやつも、この地方出身じゃよ。\\c【カスミ】‥‥続けてくれ。\\c【ブナン】杖と言っても、ただの杖ではない。神と、悪魔の杖じゃ。\\c【カスミ】神と悪魔‥‥。\\c【ブナン】それを信仰し、工芸品として作ったり、それを祭ったりする習慣が現地にはあるんじゃよ。\\c【カスミ】神と、悪魔の杖を信仰するのが、現地人か。\\c【ブナン】世の中のものは、すべてが二面性をもっておる。男と女、右と左、昼と夜、太陽と月、そして善と悪。\\c【カスミ】なるほど。そこの墓石の２つの穴も、そうしたもんというわけか。\\c【ブナン】かどうかはわからんが、結びつけてもおかしくあるまい。\\c【カスミ】‥‥で？\\c【ブナン】昔からの言い伝えでな。２つの杖を交わらせてはいかんという。\\c【カスミ】交わると、どうなるんだ？\\c【ブナン】世界が滅びるそうじゃ。\\c【カスミ】終末伝説ってやつか。そんな話なら、世界各地にゴロゴロしてら。\\c【ブナン】そりゃご挨拶じゃな。わしは知ってることを言ったまでじゃ。\\c【カスミ】‥‥いいだろう。神と悪魔の杖、それらはこの地方では信仰されていると。んで、２本の杖が一緒になると世界が滅びるか。\\c【ブナン】そう言うと、みもふたもないがの‥‥。\\c【カスミ】フン。\\c",
-  "en": "",
+  "en": "[Bunan] Handicrafts are the village's specialty. All made right there in the village, of course.\\c[Kasumi] Weird how?\\c[Bunan] There's a \\b1legend of the staffs\\b0 that's been handed down in these parts...\\c[Kasumi] Staffs...? Richter said something along those lines, too.\\c[Bunan] He's from these parts himself, that one.\\c[Kasumi] ...Go on.\\c[Bunan] Now, these are no ordinary staffs. They're the Staff of God and the Staff of the Devil.\\c[Kasumi] God and the Devil...\\c[Bunan] The folks there have a custom of worshipping them. They make them as handicrafts, hold rites for them, that sort of thing.\\c[Kasumi] So the locals worship the staffs of God and the Devil, huh.\\c[Bunan] Everything in this world has two sides to it. Man and woman, right and left, day and night, sun and moon... and good and evil.\\c[Kasumi] I see. So the two holes in that tombstone are the same sort of thing.\\c[Bunan] Whether they are or not, I couldn't say. But it wouldn't be strange to connect them.\\c[Kasumi] ...And?\\c[Bunan] There's an old saying, you see. The two staffs must never be allowed to cross.\\c[Kasumi] What happens if they do?\\c[Bunan] The world comes to an end, they say.\\c[Kasumi] One of those doomsday legends, huh. Those are a dime a dozen all over the world.\\c[Bunan] Well, that's a fine thing to say. I'm only telling you what I know.\\c[Kasumi] ...All right. So people around here worship the staffs of God and the Devil. And if the two staffs come together, the world ends.\\c[Bunan] When you put it like that, it does take all the romance out of it...\\c[Kasumi] Hmph.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -712,9 +712,9 @@
    2564
   ],
   "jp": "【ブナン】じゃあ、もう１つオマケをつけておこう。\\c【カスミ】オマケ？\\c【ブナン】これじゃ。\\c",
-  "en": "",
+  "en": "[Bunan] Well then, I'll throw in one more little extra.\\c[Kasumi] An extra?\\c[Bunan] This.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -725,9 +725,9 @@
    2576
   ],
   "jp": "【カスミ】こ、これは\\i21じゃねぇか！\\c【ブナン】ほう、知っておったか。\\c【カスミ】知ってるも何も、こりゃオレんだ！\\c【ブナン】ほう。こいつは顧客の１人が、わしに手渡したもんでな。\\c",
-  "en": "",
+  "en": "[Kasumi] H-hey, that's an \\i21!\\c[Bunan] Oho, so you know what it is.\\c[Kasumi] Know what it is? It's MINE!\\c[Bunan] Is it, now? One of my clients handed it over to me, you see.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -738,9 +738,9 @@
    2584
   ],
   "jp": "【カスミ】顧客の１人‥‥女の方か、男の方か。\\c【ブナン】言えんなあ。顧客の秘密保持は第一じゃ。\\c【カスミ】てめぇは、そいつから巻き上げたもんを、持ち主のオレに売りつけようってのか。\\c【ブナン】今はワシんじゃ。\\c【カスミ】ざけんじゃねぇ！\\c【ブナン】ほう、イヤか。んじゃそれを持って、とっとと帰れ。\\c【カスミ】（んにゃろ‥‥。）\\c【ブナン】そんな物欲しそうな目でにらんでも、ダメなもんはダメじゃ。\\c【カスミ】わかった。で、いくらだ？\\c【ブナン】１千万円じゃ。\\c【カスミ】いいだろう、買ってやる。だが、その石も、キッチリと売ってもらうぜ。\\c【ブナン】もう１つを、見つけてきたらな。\\c【カスミ】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] One of your clients... The woman or the man?\\c[Bunan] Oh, I couldn't say. A client's privacy comes first.\\c[Kasumi] So you squeezed it out of that client, and now you're gonna sell it to me, the guy who owns it?\\c[Bunan] It's mine now.\\c[Kasumi] Don't give me that crap!\\c[Bunan] Oh, you don't want to? Then take your business and go on home.\\c[Kasumi] (Why, you...)\\c[Bunan] You can glare at me with those hungry eyes all you like. No means no.\\c[Kasumi] All right. So, how much?\\c[Bunan] 10 million yen.\\c[Kasumi] Fine, I'll buy it. But you're gonna sell me that stone too, no funny business.\\c[Bunan] Once you've found the other one.\\c[Kasumi] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -759,9 +759,9 @@
    2628
   ],
   "jp": "【ブナン】お互い、いいビジネスをしたいもんじゃな。\\c",
-  "en": "",
+  "en": "[Bunan] Here's hoping we can do some good business together, sonny.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -772,9 +772,9 @@
    2636
   ],
   "jp": "【カスミ】くそっ、欲の深いジジイだぜ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Damn it, that's one greedy old geezer...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -785,9 +785,9 @@
    2656
   ],
   "jp": "【カスミ】あとは、もう１つの石‥‥\\b1紅蓮の炎\\b0とかいうやつだが‥‥。\\c【カスミ】やはり、オレが持ってるこれのことかな‥‥。\\c【カスミ】遺跡に埋まっていた、コレだよ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] That leaves the other stone... The one they call the \\b1crimson flame\\b0...\\c[Kasumi] It's gotta be this one I've got here...\\c[Kasumi] The one that was buried in the ruins. This baby...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -798,9 +798,9 @@
    2692
   ],
   "jp": "【カスミ】あとは、もう１つの石‥‥\\b1紅蓮の炎\\b0とかいうのを探さなくちゃならねぇ。\\c【カスミ】いったい、どこにあるっていうんだ‥‥どっかに埋まってたりしたら、見つけられねぇぜ。\\c",
-  "en": "",
+  "en": "[Kasumi] Now I've gotta find the other stone... The one they call the \\b1crimson flame\\b0.\\c[Kasumi] Where the heck could it be...? If it's buried someplace, I'll never find it.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -811,9 +811,9 @@
    2714
   ],
   "jp": "【カスミ】だがもう１つの石って‥‥オレがはめた、あれのことじゃねぇか？\\c",
-  "en": "",
+  "en": "[Kasumi] But the other stone... Wouldn't that be the one I fitted into place?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -824,9 +824,9 @@
    2802
   ],
   "jp": "【カスミ】どうすれば、いいんだ‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] What am I supposed to do...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -837,9 +837,9 @@
    2842
   ],
   "jp": "【カスミ】古代ヘブライ語が彫られてる‥‥。\\c【カスミ】何か意味がありそうだが‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] There's ancient Hebrew carved on it...\\c[Kasumi] Looks like it means something, but...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -850,9 +850,9 @@
    2878
   ],
   "jp": "【カスミ】なんだろう、これ‥‥。\\c【カスミ】妙な墓石だな‥‥２つのくぼみがある。\\c【カスミ】その周りに、何か文字が彫ってある‥‥なんだ。\\c【カスミ】待てよ‥‥見覚えがあるぞ、こいつは。\\c【カスミ】そう‥‥確か\\b1古代ヘブライ文字\\b0だ。\\c【カスミ】なんだってこんなところに‥‥。\\c【カスミ】かすんでいて、よく読めないな‥‥ええと‥‥。\\c【カスミ】『ぐれんのほのおが、しずかなる‥‥』ムズいな、結構。\\c【カスミ】『かがやき‥‥に、てらされるとき‥‥さらにおくへとみちびかれん』ってところか。\\c【カスミ】『紅蓮の炎が、静かなる輝きにてらされるとき、さらに奥へとみちびかれん‥‥』か。\\c【カスミ】単なる外国人墓地だと思えば‥‥墓石に古代ヘブライ語か。\\c【カスミ】なんだか、ワクワクしちまうじゃねぇか‥‥。\\c【カスミ】にらんだとおりだぜ‥‥ここには何かある。\\c【声】何があるのよ。\\c",
-  "en": "",
+  "en": "[Kasumi] What's this...?\\c[Kasumi] That's one weird tombstone... It's got two hollows in it.\\c[Kasumi] And there's some kind of writing carved around them... What is it?\\c[Kasumi] Hold on... I've seen this before.\\c[Kasumi] Yeah... I'm pretty sure it's \\b1ancient Hebrew script\\b0.\\c[Kasumi] What's it doing in a place like this...?\\c[Kasumi] It's so faint, I can hardly read it... Let's see...\\c[Kasumi] 'When the... crimson flame... is lit by the... silent...' Man, this is pretty tough.\\c[Kasumi] '...light... the way shall open... deeper within.' Something like that.\\c[Kasumi] 'When the crimson flame is lit by the silent light, the way shall open deeper within...' Huh.\\c[Kasumi] And here I thought it was just a foreigners' cemetery... Ancient Hebrew on a tombstone.\\c[Kasumi] Now this is getting my blood pumping...\\c[Kasumi] Just like I figured... There's something here.\\c[Voice] There's WHAT here?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -863,9 +863,9 @@
    2904
   ],
   "jp": "【カスミ】なんだ、おまえか。ビックリさせんなよ。\\c【アイ】ちょっと、あなたに「おまえ」なんて呼ばれるすじあい、ありませんからねっ。\\c【カスミ】へーへー。\\c【アイ】ニコニコしちゃって、宝物でも見つけた子供みたい。\\c【カスミ】顔に出ちまうんだよな、オレ。\\c【アイ】何か、あったの？\\c【カスミ】いや、奥の墓石がな‥‥ちょっと来てみな。\\c【アイ】‥‥‥‥。\\c",
-  "en": "",
+  "en": "[Kasumi] Oh, it's just you. Don't scare me like that.\\c[Ai] \"Just you\"? Excuse me, but you've got no business talking to me like that!\\c[Kasumi] Yeah, yeah.\\c[Ai] Look at you, grinning away. You're like a little kid who just found some treasure.\\c[Kasumi] It always shows on my face, huh.\\c[Ai] Did you find something?\\c[Kasumi] Well, there's this tombstone in the back... Come here a second.\\c[Ai] ...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -876,9 +876,9 @@
    2922
   ],
   "jp": "【アイ】これが、なに？\\c【カスミ】妙な墓石だろ？\\c【アイ】それが？\\c【カスミ】ほら、くぼみのそばに、文字が彫ってあるだろう。\\c【アイ】プロテスタントのお墓じゃ、よくあるじゃない。\\c",
-  "en": "",
+  "en": "[Ai] What about it?\\c[Kasumi] Weird tombstone, isn't it?\\c[Ai] And?\\c[Kasumi] Look, there's writing carved next to the hollows, see?\\c[Ai] You see that all the time on Protestant graves.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -889,9 +889,9 @@
    2930
   ],
   "jp": "【カスミ】それが、古代ヘブライ文字でもか。\\c【アイ】古代‥‥なんですって？\\c",
-  "en": "",
+  "en": "[Kasumi] Even when it's ancient Hebrew script?\\c[Ai] Ancient... what did you say?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -902,9 +902,9 @@
    2950
   ],
   "jp": "【カスミ】古代ヘブライ文字だよ‥‥聖書ヘブライ文字とも言われる、聖書の時代の文字さ。\\c【アイ】聖書の時代って、２千年くらい前？\\c【カスミ】そりゃ新約だ。オレが言ってるのは\\b1旧約聖書\\b0、ユダヤ教の聖典のこった。\\c【アイ】だって、旧約聖書の時代っていったら、紀元前じゃない。\\c【カスミ】さすが考古学者の妹だな。だいたい紀元前１２～１３世紀あたりで実際に使われてた文字だ。\\c【アイ】なんで、そんなのがここに書いてあるのよ。\\c【カスミ】わからねぇ。だが、この石に２つあいたくぼみと、何か関係があるのかもしれねぇ。\\c【アイ】何でそんなことがわかるのよ。\\c【カスミ】そう書いてある。いいか、よく見てみろ。ちなみにヘブライ語は、右から左へ読まなきゃならねぇ。中国語と同じだな。\\c【カスミ】『紅蓮の炎が、静かなる輝きにてらされるとき、さらに奥へとみちびかれん‥‥』。\\b1炎\\b0と\\b1輝き\\b0、この２つがキーだ。\\c",
-  "en": "",
+  "en": "[Kasumi] Ancient Hebrew script... They call it Biblical Hebrew, too. It's the writing from the time of the Bible.\\c[Ai] The time of the Bible... So, about two thousand years ago?\\c[Kasumi] That's the New Testament. I'm talking about the \\b1Old Testament\\b0, the holy scriptures of Judaism.\\c[Ai] But the time of the Old Testament, that's B.C.!\\c[Kasumi] That's an archaeologist's sister for you. This script was in actual use around the 12th or 13th century B.C.\\c[Ai] Why would something like that be written here?\\c[Kasumi] Beats me. But it might have something to do with these two hollows in the stone.\\c[Ai] How could you possibly know that?\\c[Kasumi] It says so. Here, take a good look. By the way, you've gotta read Hebrew from right to left. Same as Chinese.\\c[Kasumi] 'When the crimson flame is lit by the silent light, the way shall open deeper within...' \\b1Flame\\b0 and \\b1light\\b0. Those two are the key.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -915,9 +915,9 @@
    2968
   ],
   "jp": "【アイ】うそっ、なんで？\\c【カスミ】さあな。多分、何らかのセキュリティかもしれねぇ。炎と輝きって２つのファクターが必要に‥‥。\\c【アイ】違うわよっ！\\c",
-  "en": "",
+  "en": "[Ai] No way! But why?\\c[Kasumi] Who knows? Maybe it's some kind of security. You need two factors, a flame and a light...\\c[Ai] That's not what I mean!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -928,9 +928,9 @@
    2986
   ],
   "jp": "【カスミ】へ？\\c【アイ】なんで、あなたがそんな難しいこと知ってる、わ・け！？\\c【カスミ】そりゃおまえ‥‥荻窪駅前の本屋で買ったやつに、そう書いてあったからに決まってら。\\c【アイ】ふぅん。本屋さんで、古代ヘブライ語とかいうのの本が、売っちゃってるわけ。\\c【カスミ】それ以外に何がある。オレが古代ヘブライ人とでもいうか。\\c【アイ】ま、いいわ。どうせほとんど適当なんだろうし。\\c【カスミ】はっはっは、バレたか。いま言ったのは口からでまかせだ。\\c【アイ】でも、お姉ちゃんにいちおう、知らせておくわ。なんだか、私も気になるし。\\c",
-  "en": "",
+  "en": "[Kasumi] Huh?\\c[Ai] Why would YOU know such complicated things!?\\c[Kasumi] Well, uh... Because it said so in a book I bought at the shop by Ogikubo Station. What else?\\c[Ai] Hmm. So your corner bookshop just happens to sell books on ancient Hebrew, does it?\\c[Kasumi] Where else would I get it? You think I'm an ancient Hebrew myself?\\c[Ai] Oh, fine. You probably made most of it up, anyway.\\c[Kasumi] Ha ha ha, you got me. I was just talking off the top of my head.\\c[Ai] But I'm going to let Sis know, just in case. I'm kind of curious about it, too.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -941,9 +941,9 @@
    3002
   ],
   "jp": "【カスミ】お、おいちょっと待てったら！\\c",
-  "en": "",
+  "en": "[Kasumi] H-hey, wait a second, I said!\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -954,9 +954,9 @@
    3014
   ],
   "jp": "【アイ】なによ。\\c【カスミ】ダメだ、そんなことしちゃ。\\c【アイ】なんでよ。\\c【カスミ】その‥‥マズいんだよ。レイナさんに知られちゃ。\\c【アイ】だからなんでよ。お姉ちゃんのためになること、したいんでしょ？\\c【カスミ】いやその‥‥ほらアレだ。あまりにチョー適当なんでな、レイナさんが混乱するかもしれねぇ。\\c【アイ】そんなの、お姉ちゃんが判断することじゃない。\\c【カスミ】いやそうなんだが‥‥ったくう、しょうがねぇな。\\c【アイ】‥‥？\\c【カスミ】わかったよ。ただ、オレがいま、ここで話したことは言わねぇでくれ。\\c【アイ】なんで？\\c【カスミ】レイナさんを混乱させねぇためだったら。\\c【アイ】ま、いいけど‥‥そういえばリヒテルさんが、カスミのこと捜してたわ。\\c【カスミ】あのオッサンが？\\c【アイ】ええ。居住エリアで。\\c【カスミ】ふぅん‥‥わかった、行ってみるか。\\c【アイ】ちょ、ちょっと待ってよ。\\c【カスミ】なんだよ、まだ何かあるのか。\\c【アイ】お姉ちゃんに、一緒にいるように言われてるの。\\c【カスミ】んなガキじゃねぇんだ。それに１人の方が都合がいいしな。\\c【アイ】都合がいい？\\c",
-  "en": "",
+  "en": "[Ai] What?\\c[Kasumi] You can't. You can't do that.\\c[Ai] Why not?\\c[Kasumi] It's just... It'd be bad. If Reina-san found out.\\c[Ai] And I'm asking you WHY. You want to do something to help Sis, don't you?\\c[Kasumi] Well, uh... You know how it is. I made up, like, totally all of it, so it might just confuse Reina-san.\\c[Ai] Well, that's for Sis to decide, isn't it?\\c[Kasumi] I mean, sure, but... Oh, man. I give up.\\c[Ai] ...?\\c[Kasumi] All right, all right. Just don't tell her it was me who told you all this.\\c[Ai] Why?\\c[Kasumi] So Reina-san doesn't get confused, I said.\\c[Ai] Well, okay... Oh, that reminds me. Richter-san was looking for you, Kasumi.\\c[Kasumi] That old guy was?\\c[Ai] Yes. In the residential area.\\c[Kasumi] Hmm... Got it. Guess I'll go see him.\\c[Ai] H-hey, wait a minute.\\c[Kasumi] What? There's more?\\c[Ai] Sis told me to stay with you.\\c[Kasumi] I'm not a little kid. Besides, it suits me better to be on my own.\\c[Ai] Suits you better HOW?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -967,9 +967,9 @@
    3022
   ],
   "jp": "【カスミ】子供に見られないってことだ。じゃあな。\\c",
-  "en": "",
+  "en": "[Kasumi] Nobody takes me for a kid that way. See ya.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

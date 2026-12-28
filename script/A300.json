@@ -429,9 +429,9 @@
    2958
   ],
   "jp": "【ディー】いよう、アーレス‥‥なんだよ、あわただしい。\\c【ディー】昨晩は、野宿したせいか‥‥ぶへっくしょん！\\c【ディー】ううう‥‥ちーとばかし、カゼひいちまったみてぇだ。\\c【ディー】えっ、クエイクを見なかったかって？\\c【ディー】誰だいそりゃ‥‥おれはとにかく、ジジって婆さんを探さなくちゃなんねぇからな。\\c",
-  "en": "",
+  "en": "[Di] Yo, Ales... What's all the rush?\\c[Di] Must be from sleepin' rough last night... Ah-CHOO!\\c[Di] Ugh... Looks like I've gone and caught me a bit of a cold.\\c[Di] Huh? Have I seen Quake?\\c[Di] Who's that...? Me, I gotta find that old lady Jiji, and that's all there is to it.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,9 +442,9 @@
    2966
   ],
   "jp": "【ディー】アーレスとは競争してんだからな‥‥負けねぇぞ。\\c",
-  "en": "",
+  "en": "[Di] You and me are in a race, Ales... I ain't gonna lose.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -455,9 +455,9 @@
    3078
   ],
   "jp": "【ディー】おう、アーレスじゃねぇか！\\c【アーレス】ディーか‥‥。\\c【ディー】おめぇ、いつの間にここまで‥‥あなどれねぇ。\\c【アーレス】ふつうに歩いてきただけだ。\\c【ディー】いや、ここまで来るのにそうとう時間がかかるはずだ。道ならぬ道をかきわけながら、森を進むんだからな。\\c【アーレス】ディーはそうして来たというのか。\\c【ディー】なにぃ？　じゃあ、アーレスは？\\c【アーレス】東から、道なりに。\\c【ディー】ウソをつけ。水の聖地をとおらねばならんぞ。\\c【アーレス】とおってきた。\\c【ディー】結界は？\\c【アーレス】なくなった。\\c【ディー】なぜ？\\c【アーレス】水の神官に会ってきたから。\\c【ディー】なんだって！！？\\c【アーレス】‥‥少し、小声でたのむ。今は少し、疲れてる。\\c【ディー】み、水の神官に会ったって‥‥よく命があったな。\\c【アーレス】正直な話、どっちに転んでもおかしくなかった。\\c【ディー】だろうな。\\c【アーレス】だが、アクアは‥‥。\\c【ディー】ふむ。\\c【アーレス】彼女も、神のやり方に疑問を持っている。\\c【ディー】本当か！？\\c【アーレス】ああ。それで、協力してくれることになった。\\c【ディー】マジかよ、おい、適当いってんじゃねーぞ。\\c【アーレス】ディー、言葉が変だぞ。\\c【ディー】水の神官がおれたちの味方に‥‥水の神官っていやぁ、神官の中では一番の年の功だ。\\c【アーレス】そうらしい。そうは見えなかったが。\\c【ディー】夢みてぇだな。１万の兵士よりも力強いぜ。\\c【アーレス】そう楽観的でもない。アクアは、あくまで神の忠実なるしもべだ。少なくともそう言っていた。\\c【ディー】‥‥‥‥。\\c【アーレス】おれが神を斬ろうとすれば、ちゅうちょなくおれを殺す。\\c【ディー】なるほどな‥‥だが、前進は前進だ。しかも、いちじるしい、な。\\c【アーレス】そうかもしれない。\\c【ディー】アーレス‥‥やはり亡き英雄の意志をつぐ者は、おめぇのようだぜ。\\c【アーレス】大げさだな。\\c【ディー】いいや。おれはいま確信した。よしっ、さっそく今から‥‥。\\c【アーレス】いや、今は‥‥ちょっといそがしい。\\c【ディー】はん？　そりゃそうと‥‥そのかついでるでっけえ石はいったい何だ？\\c【アーレス】石の運ぱん作業を、手伝ってる。\\c【ディー】石の運ぱん作業う？\\c【アーレス】‥‥‥‥。\\c【ディー】おいおい、そんなんで‥‥。\\c【アーレス】大丈夫だ。忘れはしない。\\c【ディー】なら、いいがな‥‥ったく、アーレス、おめぇはもとから変なヤツだったからな。今さらおどろかねぇが‥‥。\\c【アーレス】‥‥‥‥。\\c【ディー】ついでだ。おれはいま、ここに到着したばかりでな。このあたりで\\b1ジジ\\b0って婆さんの話を聞いたことはねぇか？\\c【アーレス】ジジ？　男？\\c【ディー】ジジって名前の、婆さんなんだよ。ややこしいが。\\c【アーレス】知らない。おれもシー・アークへきてから、まだそう間がない。\\c【ディー】そうか‥‥くそう。\\c【アーレス】それが？\\c【ディー】いや。そのジジって婆さんが、いわゆる\\b1いきじびき\\b0ってやつらしい。\\c【アーレス】例の、シー・アーク付近に住んでるとかいう、物知りか。\\c【ディー】そうだ。例の砂漠、見たか？\\c",
-  "en": "",
+  "en": "[Di] Hey, if it ain't Ales!\\c[Ales] Di, huh...?\\c[Di] When did ya get all the way out here...? Gotta watch my back with you around.\\c[Ales] I just walked here like anyone would.\\c[Di] Nah, it oughta take a good long while to get this far. Ya gotta push through the forest where there ain't no path at all.\\c[Ales] Is that how you got here?\\c[Di] What? Then how'd you do it?\\c[Ales] I came from the east. Along the road.\\c[Di] Quit lyin'. Ya'd have to go through the Holy Land of Water.\\c[Ales] I did.\\c[Di] What about the barrier?\\c[Ales] It's gone.\\c[Di] How come?\\c[Ales] Because I went and met the water priestess.\\c[Di] Ya did WHAT!!?\\c[Ales] ...Keep your voice down a little, please. I'm a bit tired right now.\\c[Di] Y-Ya met the water priestess...? It's a wonder you're still alive.\\c[Ales] To be honest, it could have gone either way.\\c[Di] I'll bet.\\c[Ales] But Aqua...\\c[Di] Uh-huh.\\c[Ales] She has her doubts about the way God does things, too.\\c[Di] Is that the truth!?\\c[Ales] Yeah. So she's agreed to help us.\\c[Di] For real!? No way! Quit yankin' my chain, dude!\\c[Ales] Di, you're talking funny.\\c[Di] The water priestess, on our side... They say she's got more years and wisdom on her than any of the other priests.\\c[Ales] So I hear. She didn't look it, though.\\c[Di] It's like a dream. That's better than ten thousand soldiers.\\c[Ales] I wouldn't be that optimistic. Aqua is still a faithful servant of God. At least, that's what she said.\\c[Di] ...\\c[Ales] If I try to cut God down, she'll kill me without hesitating.\\c[Di] I get ya... But progress is progress. And a whole heap of it, too.\\c[Ales] Maybe so.\\c[Di] Ales... Looks to me like you're the one who's meant to carry on our late hero's will after all.\\c[Ales] You're exaggerating.\\c[Di] Nope. Now I'm sure of it. All right, let's get right to it...\\c[Ales] No, right now... I'm a little busy.\\c[Di] Huh? Come to think of it... what's that great big rock you're luggin' around?\\c[Ales] I'm helping haul stones.\\c[Di] Haulin' STONES?\\c[Ales] ...\\c[Di] Hey, hey, are ya sure ya oughta be...\\c[Ales] Don't worry. I haven't forgotten.\\c[Di] Well, all right then... Sheesh. You always were an odd one, Ales. Can't say it surprises me now...\\c[Ales] ...\\c[Di] While I've got ya, I only just made it here myself. Have ya heard any talk of an old lady called \\b1Jiji\\b0 around these parts?\\c[Ales] Jiji? What is he, some old man?\\c[Di] An old LADY, name of Jiji. Confusin', I know.\\c[Ales] Never heard of her. I haven't been in Sea Arc that long myself.\\c[Di] That so...? Dang.\\c[Ales] What about her?\\c[Di] Well, that old lady Jiji is what they call a \\b1living dictionary\\b0, seems like.\\c[Ales] The one who knows everything, who's supposed to live somewhere near Sea Arc?\\c[Di] That's the one. Have ya seen that desert?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -468,9 +468,9 @@
    3096
   ],
   "jp": "【アーレス】ああ。ものすごい砂嵐だった‥‥。\\c【ディー】そのとおりよ。\\c",
-  "en": "",
+  "en": "[Ales] Yeah. There was an incredible sandstorm...\\c[Di] Ya got it.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -481,9 +481,9 @@
    3118
   ],
   "jp": "【アーレス】いや、見てないが‥‥。\\c【ディー】そうか。ものすごい砂嵐が吹き荒れててな、とても中へは入れねぇ。\\c",
-  "en": "",
+  "en": "[Ales] No, I haven't...\\c[Di] I see. There's an incredible sandstorm blowin' out there, and there ain't no gettin' in.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -494,9 +494,9 @@
    3122
   ],
   "jp": "【アーレス】‥‥‥‥。\\c【ディー】その砂漠へ入る方法を、そのジジって婆さんが知ってるってわけよ。\\c【アーレス】なるほど。\\c【ディー】いよいよ、砂の神殿へ乗り込むわけだな。今度はおれが先だぜ。それはそうと、これからどうするんだ？\\c【アーレス】とりあえず、おれはこの石を墓地に運ぶ。ディーもどうだ？\\c【ディー】バカ言うなよ、そんな作業。\\c【アーレス】そんな作業とはなんだ。これはこれで、意外に気持ちがいい。\\c【ディー】はあ？\\c【アーレス】ディーも一度、やってみろ。\\c【ディー】考えとくよ‥‥しかし、アーレス。\\c【アーレス】ん。\\c【ディー】ずいぶん、さばけた顔をしてるな。\\c【アーレス】‥‥‥‥。\\c【ディー】汗水たらしてるが、なんか、つきものが落ちたみてぇだ。\\c【アーレス】そうか‥‥。\\c【ディー】前はこう、もっと獣のような目をしていたが。\\c【アーレス】‥‥‥‥。\\c【アーレス】（そうか‥‥。）\\c【アーレス】（マーサと別れたときが、もう１００年も前のようだ‥‥。）\\c【アーレス】（あれから、色々なことがあった‥‥おれの考えも、少しずつ変わっていったということか。）\\c【アーレス】（それに‥‥意外に気持ちのいい、この作業か。）\\c【アーレス】（そういえば、こんな体力勝負の単純作業、最近はしていなかった‥‥。）\\c【アーレス】（剣の修行にあけくれていたからな‥‥。）\\c【アーレス】（あのクエイクという男の言うことも、あながちまちがいではないということか‥‥。）\\c【ディー】どうしたんだよ、急に黙り込んで。\\c【アーレス】色々とあったからな‥‥たぶん、そのためだろう。\\c【ディー】そうかい。\\c【アーレス】そういえば、ウルの人たちを道案内したと聞いた。\\c【ディー】おう。といっても、こう進めば大丈夫なはずだって指示しかしてねぇ。無事ついてたかい？\\c【アーレス】ああ。彼らにかわって、礼を言う。\\c【ディー】よせやい。ま、あとからもう数人、シーへ来る予定だ。\\c【アーレス】ああ。\\c【ディー】へへっ、今のおめぇの顔、けっこうイケてるぜ。じゃ、おれはジジって婆さんを探すことにする。\\c【アーレス】ああ。何かあったら知らせよう。ディーは‥‥。\\c",
-  "en": "",
+  "en": "[Ales] ...\\c[Di] And the way into that desert is somethin' old lady Jiji knows, see?\\c[Ales] I see.\\c[Di] So it's finally time to storm the sand temple. I'm goin' first this time. By the way, what are ya gonna do now?\\c[Ales] For now, I'm taking this stone to the cemetery. How about you, Di? Want to join me?\\c[Di] Don't be daft. Me, do a job like that?\\c[Ales] What do you mean, \"a job like that\"? It feels surprisingly good, in its own way.\\c[Di] Huh?\\c[Ales] You should try it once, Di.\\c[Di] I'll think about it... But say, Ales.\\c[Ales] Hm?\\c[Di] That's a mighty easy look ya got on your face.\\c[Ales] ...\\c[Di] You're drippin' with sweat, but it's like some demon that was ridin' ya has up and let go.\\c[Ales] Is it...?\\c[Di] Before, ya had eyes more like a wild beast's.\\c[Ales] ...\\c[Ales] (I see...)\\c[Ales] (It feels like a hundred years since I parted from Masa...)\\c[Ales] (A lot has happened since then... I guess the way I think has been changing, too, little by little.)\\c[Ales] (And then... there's this work, which feels surprisingly good.)\\c[Ales] (Come to think of it, I haven't done simple work like this, all muscle, in a long time...)\\c[Ales] (I was always busy training with the sword...)\\c[Ales] (Maybe that man Quake isn't entirely wrong in what he says...)\\c[Di] What's the matter? Ya went all quiet on me.\\c[Ales] A lot has happened... That's probably why.\\c[Di] That so?\\c[Ales] By the way, I heard you showed the people of Ul the way.\\c[Di] Yep. Though all I did was tell 'em, \"Go this way and ya oughta be fine.\" Did they make it all right?\\c[Ales] Yeah. I thank you on their behalf.\\c[Di] Aw, cut it out. Anyway, there's a few more comin' to Sea Arc later on.\\c[Ales] All right.\\c[Di] Heh heh, that face you've got now suits ya pretty well. Right, I'm off to look for that old lady Jiji.\\c[Ales] Yeah. I'll let you know if anything comes up. Where will you...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -507,9 +507,9 @@
    3130
   ],
   "jp": "【ディー】このあたりで、野宿でもしてるぜ‥‥じゃな。\\c",
-  "en": "",
+  "en": "[Di] I'll be campin' out somewhere around here... See ya.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -520,9 +520,9 @@
    3138
   ],
   "jp": "【アーレス】つきものが落ちたような顔、か‥‥。\\c",
-  "en": "",
+  "en": "[Ales] Like a demon let go of me, huh...?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -533,9 +533,9 @@
    3234
   ],
   "jp": "【アーレス】海だ‥‥集落が見える。\\c【アーレス】あれが、シー・アークか‥‥。\\c【声】アーレスじゃないか‥‥。\\c",
-  "en": "",
+  "en": "[Ales] The sea... I can see a village.\\c[Ales] So that's Sea Arc...\\c[Voice] If it isn't Ales...\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -546,9 +546,9 @@
    3246
   ],
   "jp": "【男】きぐうだな。ふぅ‥‥ふぅ。\\c【男】さすがに、この歳になると、しんどいなぁ。ふぅ‥‥。\\c【男】すまんな、いま仕事中で‥‥体力勝負の男の仕事をしてる最中じゃよ。\\c【男】わしも数日前、ここへ到着したばかりでな‥‥ディーの道案内で、無事に来ることができたというわけじゃ。\\c【男】素晴らしいところじゃ、シー・アークは‥‥。\\c【男】海はわしらに生きる糧をあたえ、貧困もなく、自立した民が暮らしておる。\\c【男】神官の猛威にさらされておったウルとは、大違いじゃな‥‥。\\c【男】災害にさらされぬ理由は、砂の神官にあるらしいぞ。\\c【男】砂漠には行ってみたか？\\c",
-  "en": "",
+  "en": "[Man] What a coincidence. Whew... Whew.\\c[Man] It really does take it out of you, at my age. Whew...\\c[Man] Sorry, I'm on the job just now... Right in the middle of a real man's job, all muscle.\\c[Man] I only got here a few days ago myself... Di showed us the way, and thanks to him we made it safe and sound.\\c[Man] It's a wonderful place, Sea Arc...\\c[Man] The sea gives us what we need to live, there's no poverty, and the people stand on their own two feet.\\c[Man] It's a far cry from Ul, where we were at the mercy of the priests' fury...\\c[Man] They say the sand priest is the reason no disaster ever strikes here.\\c[Man] Have you been to the desert yet?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -559,9 +559,9 @@
    3264
   ],
   "jp": "【男】なに‥‥行ってはみたが、砂嵐がひどかったか。\\c",
-  "en": "",
+  "en": "[Man] Oh...? You went, but the sandstorm was too fierce?\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -572,9 +572,9 @@
    3286
   ],
   "jp": "【男】ふむ、その顔ではまだ行ってみたことがないらしい。\\c【男】１つまえのわかれ道、そこを左に行ってみたらいい。多分、中には入れんがな。\\c",
-  "en": "",
+  "en": "[Man] Hm, by the look on your face, you haven't been there yet.\\c[Man] Go back to the last fork in the road and take the left. Though I doubt you'll be able to get in.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -585,9 +585,9 @@
    3290
   ],
   "jp": "【男】まれに、砂の神官が、神殿からでてくることがある。\\c【男】そのときに、結界がとかれるという話じゃな‥‥。\\c【男】わしは、なぜこのシー・アークが平穏無事でいられるのか‥‥神の謎をとく鍵が、ここにあるような気がするのだ。\\c【男】当分は、ここシー・アークで働いて暮らすつもりだがな‥‥。\\c【男】えっ、何をして働いているのかって？\\c【男】石切りと、それを運ぶ仕事じゃよ‥‥体力勝負の男の仕事じゃ。\\c【男】集落に、割のいい仕事をさせてくれる男がいての。そやつに仕事をもらっておる。\\c【男】ところが、体力勝負の男の仕事じゃろ‥‥ふぅ、ふぅ。\\c【男】ここを右にまがると、\\b1聖者の墓地\\b0と呼ばれる墓地がある。そこにシー・アークから石を運ぶんじゃよ‥‥。\\c【男】しんどいがな‥‥わしはしょせんよそ者。こうして働き、日々の糧と民たちの信頼を得ねばならんからな。\\c【男】じゃあな、アーレス。マーサのかたきをきっとうて。\\c",
-  "en": "",
+  "en": "[Man] Once in a while, the sand priest comes out of the temple.\\c[Man] They say that's when the barrier comes down...\\c[Man] Why is it that Sea Arc can live in peace and quiet...? I've a feeling the key to the riddle of God is right here.\\c[Man] For now, I mean to work and make my living here in Sea Arc...\\c[Man] Eh? What sort of work do I do?\\c[Man] I cut stone and haul it... It's a real man's job, all muscle.\\c[Man] There's a man in the village who hands out well-paid work. He's the one I get my jobs from.\\c[Man] But, you know, it's a real man's job, all muscle... Whew, whew.\\c[Man] Turn right here, and there's a graveyard called the \\b1Cemetery of the Saints\\b0. I haul the stones there from Sea Arc...\\c[Man] It's hard on me, though... I'm only an outsider here. I have to work like this to earn my daily bread, and the people's trust.\\c[Man] So long, Ales. Be sure to avenge Masa.\\c",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]
