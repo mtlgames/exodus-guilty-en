@@ -1,6 +1,8 @@
 ; Movie captions (data laid out by tools/movie.py). Included by patches.asm.
-; The movie player uploads each decoded frame as 16-pixel-wide vertical strips (24-bit pixels, 48 bytes a row);
-; draw writes the caption into a strip just before its LoadImage.
+; The movie player uploads each decoded frame as 16-pixel-wide vertical strips (24-bit pixels, 48 bytes a row), from
+; the interrupt that also feeds the decoder. Time spent here costs movie frames (tools/probes/movie_frames.lua), so
+; the caption is drawn into a strip only once for each of the two frame buffers. After that the strip is uploaded
+; in two parts, above and below the panel, and the caption stays on the screen.
 
 ; after the player builds "\MOVxx\MOVxx.STR;1": remember the movie number
 .org 0x800399D0
@@ -43,19 +45,21 @@ cap_name:
 @@none:
     li      t1, 0
 @@store:
-    lui     t3, 0x8000 + ((MOVNUM >> 16) & 0x7FFF) + ((MOVNUM >> 15) & 1)
-    sw      t1, ((MOVNUM & 0xFFFF) - ((MOVNUM & 0x8000) << 1))(t3)
+    li      t3, CAPSTATE
+    sw      t1, 0(t3)
+    sw      zero, 4(t3)
     lw      ra, 16(sp)
     nop
     jr      ra
     addiu   sp, sp, 24
 
 ; t3 = caption entry: u8 movie, 0, u16 first, last, x0, x1, u8 y0, y1, u32 rows
+; CAPSTATE: movie number, caption on the screen, the strips (one bit each) that show it in either frame buffer
 cap_draw:
+    li      t9, CAPSTATE
     lw      t0, 0xCA4(gp)           ; 24-bit movie
-    lui     t1, 0x8000 + ((MOVNUM >> 16) & 0x7FFF) + ((MOVNUM >> 15) & 1)
+    lw      t1, 0(t9)
     beqz    t0, @@tail
-    lw      t1, ((MOVNUM & 0xFFFF) - ((MOVNUM & 0x8000) << 1))(t1)
     lw      t2, 0xCE8(gp)           ; frame number from the stream
     beqz    t1, @@tail
     nop
@@ -64,7 +68,7 @@ cap_draw:
     lbu     t4, 0(t3)
     lhu     t5, 2(t3)
     lhu     t6, 4(t3)
-    beqz    t4, @@tail
+    beqz    t4, @@nocap
     nop
     bne     t4, t1, @@next
     sltu    t7, t2, t5
@@ -75,21 +79,99 @@ cap_draw:
 @@next:
     b       @@find
     addiu   t3, t3, 16
+@@nocap:
+    b       @@tail
+    sw      zero, 4(t9)
 
 @@found:
-    addiu   sp, sp, -16
-    sw      s0, 0(sp)
-    sw      s1, 4(sp)
-    sw      s2, 8(sp)
+    lw      t0, 4(t9)
+    nop
+    beq     t0, t3, @@known
+    nop
+    sw      t3, 4(t9)
+    sw      zero, 8(t9)
+    sw      zero, 12(t9)
+@@known:
     lhu     t0, 0(a0)               ; strip x in the frame buffer, 3 halfwords per 2 pixels
     li      t1, 3
     sll     t0, t0, 1
     divu    zero, t0, t1
-    mflo    s0                      ; s0 = first pixel column of the strip
+    mflo    t8                      ; t8 = first pixel column of the strip
+    lhu     t4, 6(t3)               ; x0
+    lhu     t5, 8(t3)               ; x1
+    addiu   t0, t8, 16
+    slt     t1, t4, t0
+    beqz    t1, @@tail              ; strip left of the panel
+    slt     t1, t8, t5
+    beqz    t1, @@tail              ; right of it
+    slt     t1, t8, t4
+    bnez    t1, @@draw              ; the panel's edge is inside the strip: draw it every time
+    slt     t1, t5, t0
+    bnez    t1, @@draw
+    lhu     t1, 2(a0)               ; y: 0 or 240, the frame buffer
+    srl     t0, t8, 4
+    sltu    t1, zero, t1
+    sll     t1, t1, 2
+    addu    t9, t9, t1
+    li      t1, 1
+    sllv    t1, t1, t0
+    lw      t2, 8(t9)
+    nop
+    and     t0, t2, t1
+    beqz    t0, @@draw
+    or      t2, t2, t1
+
+    ; the caption is on the screen: upload what is above and below it
+    addiu   sp, sp, -40
+    sw      ra, 36(sp)
+    sw      s0, 32(sp)
+    sw      s1, 28(sp)
+    sw      a1, 24(sp)
+    lw      t0, 0(a0)               ; x, y
+    lhu     t1, 4(a0)               ; w
+    lhu     s1, 6(a0)               ; h
+    lbu     t2, 10(t3)              ; y0
+    lbu     s0, 11(t3)              ; y1
+    sw      t0, 16(sp)
+    sh      t1, 20(sp)
+    sh      t2, 22(sp)
+    jal     0x8004BC64              ; LoadImage copies the rectangle into its queue
+    addiu   a0, sp, 16
+    lhu     t0, 18(sp)
+    lw      a1, 24(sp)
+    addu    t0, t0, s0
+    sh      t0, 18(sp)
+    subu    t1, s1, s0
+    sh      t1, 22(sp)
+    sll     t0, s0, 5
+    sll     t1, s0, 4
+    addu    t0, t0, t1
+    addu    a1, a1, t0
+    jal     0x8004BC64
+    addiu   a0, sp, 16
+    lw      ra, 36(sp)
+    lw      s0, 32(sp)
+    lw      s1, 28(sp)
+    jr      ra
+    addiu   sp, sp, 40
+
+@@draw:
+    ; t2 is only written back for a strip the panel covers in full (the edge strips come here before 8(t9) is read)
+    slt     t0, t8, t4
+    bnez    t0, @@edge
+    addiu   t1, t8, 16
+    slt     t0, t5, t1
+    bnez    t0, @@edge
+    nop
+    sw      t2, 8(t9)
+@@edge:
+    addiu   sp, sp, -16
+    sw      s0, 0(sp)
+    sw      s1, 4(sp)
+    sw      s2, 8(sp)
+    move    s0, t8
 
     ; fill the panel: columns max(x0, s0) .. min(x1, s0 + 16), rows y0 .. y1
-    lhu     t4, 6(t3)
-    lhu     t5, 8(t3)
     lbu     t6, 10(t3)
     lbu     t7, 11(t3)
     addiu   t8, s0, 16
@@ -103,8 +185,6 @@ cap_draw:
     move    t5, t8
 @@right:
     subu    t5, t5, t4              ; columns
-    blez    t5, @@text
-    nop
     subu    t4, t4, s0
     sll     t0, t4, 1
     addu    t4, t0, t4              ; first byte in a row
@@ -127,7 +207,6 @@ cap_draw:
     bne     t6, t7, @@panelrow
     addiu   t0, t0, 48
 
-@@text:
     lw      s1, 12(t3)              ; rows: x (2 bytes), y, characters, 0; y = 0 ends
     li      t9, 0xE8
 @@line:
@@ -198,18 +277,6 @@ cap_draw:
 @@tail:
     j       0x8004BC64              ; LoadImage, returns to the caller of cap_draw
     nop
-
-; a0 = half-width letter, a1 = font record. A space only moves the cursor: it took one of the 280 sprites, and a
-; full message log ran out of them and lost its last lines.
-print_letter:
-    li      v0, ' '
-    beq     a0, v0, @@space
-    nop
-    j       0x80029928              ; the original printer
-    nop
-@@space:
-    j       0x80029AFC              ; advance half a cell, wrap at the box's width
-    move    a0, a1
 
 ; a0 = bytes typed (2 a letter), t0 = 16 * a0. Returns a0 = the cursor's x on the password screen, 26 pixels a letter.
 password_cursor:

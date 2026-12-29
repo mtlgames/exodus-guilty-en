@@ -1,25 +1,25 @@
 movie	start	end	Japanese	English	speaker	box
-MOV03	0.2	2.5	天上に燃えさかる炎の精霊よ、	Flame spirits ablaze in heaven,	red-robed caster?	70,192,262,208
-MOV03	2.5	4.5	コズミック・フレイム!	Cosmic Flame!	red-robed caster?	78,190,244,209
-MOV08	0.5	2.3	大地よ　裂けよ、	Earth, split asunder!	brown-haired caster?	106,192,219,210
-MOV08	2.3	3.8	嵐よ　吼えよ!	Roar for me, storm!	brown-haired caster?	115,192,212,208
-MOV08	3.8	5.7	ジャイアント・クエイク!!	Giant Quake!!	brown-haired caster?	68,189,258,209
-MOV14	0.1	3.9	舞い上がれ、天の翼、	Soar high, wings of heaven,	green-cloaked wind caster?	86,192,232,207
-MOV14	4.1	8.0	その風をかの者に分け与えん・・・	and grant your wind unto this man...	green-cloaked wind caster?	51,192,282,207
-MOV14	8.1	10.8	風神暗極破!	Wind God's Dark Ruin!	green-cloaked wind caster?	106,190,208,208
-MOV14	13.8	14.9	覇王!	Overlord's...	Zazan?	131,190,180,208
-MOV14	14.9	17.5	妖裂斬!	Rending Slash!	Zazan?	123,187,193,211
-MOV18	7.5	8.9	リリーヌか・・・	Lilean... is it...?	Zazan	110,191,218,209
-MOV18	9.1	12.7	ザザン様、スィーとその一味の|いどころが判明しました	Zazan-sama, we have found|where Sui and her band hide.	Lilean	20,177,297,209
-MOV18	12.9	14.6	わかった、いまいく	Got it. I'm coming.	Zazan	96,192,220,209
-MOV18	14.7	15.8	はっ	Yes, my lord.	Lilean	148,192,180,208
-MOV36	0.5	9.8	《神》の審判がくだされた日・・・・|世界は40日間、大規模な地殻変動による地震と、|酸性豪雨にみまわれ、6つの大陸はくだけ散り、|海にしずんでいった。	The day <God> passed judgment...|For forty days, quakes and torrents of acid rain|racked the world. The six continents shattered|and sank into the sea.	narration	13,147,310,210
-MOV36	10.3	19.8	かつて存在した科学文明は消滅した。|しかしわずかに生き残った人類は、その不屈の|意志で立ち上がった。ふたたび同じ悲劇が|繰り返されぬよう《旧世界》の知識は封印され、|科学の探究は罪悪とされた。	The age of science was over.|The few survivors rose again, unbowed.|Lest the tragedy repeat, <old world> lore|was sealed away, and science made a sin.	narration	17,131,305,209
-MOV36	20.3	30.5	《旧世界》の知識は新たな社会のもとで厳重に|管理され、一握りの者がこれを|運営することとなった。|それは現世界を支配する王侯貴族であった。	In the new society, <old world> knowledge|was kept under strict guard, in the hands|of a chosen few:|the royals and nobles who rule the world today.	narration	14,147,302,209
-MOV36	30.9	36.5	やがて《旧世界》の知識は神聖視され、|その技術手順は儀式となって残った。	In time that knowledge came to be held sacred,|and its procedures lived on as rituals.	narration	38,178,280,209
-MOV36	36.9	47.3	野に作物がみのることはなく、海が生命|としての役割を終えてしまった現在、|人々は王侯貴族から支給される、わずかばかりの|食料を糧としていた。それでも人々は、|石を切り出し、衣服をつむぎ、物を加工し、|商をいとなみ、日々の生活をいとなんでいる。	Now no crops grow, and the sea is dead.|People live on meager rations|handed out by royals and nobles.|Still they quarry stone, weave cloth,|make goods and trade, living day to day.	narration	13,115,311,209
-MOV36	47.9	60.9	人類が、その卓越した文明の幕を、|みずからひいてから300余年・・・・。|ときに人類歴505年、西暦1万3800年頃・・・・。|ここは《ジーナ＝イー》城下の町『シティ・ギルド』・・。	Over 300 years have passed since mankind|brought the curtain down on its great age...|Human Era 505, around 13800 A.D...|This is City Guild, below <Gina Ii> Castle.	narration	10,147,311,209
-MOV43	0.6	4.1	大地の精霊たちよ・・・	O spirits... of the earth...	Zazan?	93,195,242,209
-MOV43	4.2	8.4	このエクソシズムの魔剣に、力をあたえたまえ!	Lend your power...|to Exorcism, this demon blade!	Zazan?	20,194,301,209
-MOV43	13.3	14.3	覇王!	Overlord's...	Zazan?	135,191,185,209
-MOV43	14.4	17.3	妖裂斬!	Rending Slash!	Zazan?	124,190,192,208
+MOV03	0.20	2.47	天上に燃えさかる炎の精霊よ、	Flame spirits ablaze in heaven,	red-robed caster?	70,192,262,208
+MOV03	2.47	4.60	コズミック・フレイム!	Cosmic Flame!	red-robed caster?	78,190,244,209
+MOV08	0.40	2.27	大地よ　裂けよ、	Earth, split asunder!	brown-haired caster?	106,192,219,210
+MOV08	2.27	3.80	嵐よ　吼えよ!	Roar for me, storm!	brown-haired caster?	115,192,212,208
+MOV08	3.80	5.73	ジャイアント・クエイク!!	Giant Quake!!	brown-haired caster?	68,189,258,209
+MOV14	0.07	3.87	舞い上がれ、天の翼、	Soar high, wings of heaven,	green-cloaked wind caster?	86,192,232,207
+MOV14	4.07	8.00	その風をかの者に分け与えん・・・	and grant your wind unto this man...	green-cloaked wind caster?	51,192,282,207
+MOV14	8.07	10.87	風神暗極破!	Wind God's Dark Ruin!	green-cloaked wind caster?	106,190,208,208
+MOV14	13.80	14.87	覇王!	Overlord's...	Zazan?	131,190,180,208
+MOV14	14.93	17.60	妖裂斬!	Rending Slash!	Zazan?	123,187,193,211
+MOV18	7.53	8.93	リリーヌか・・・	Lilean... is it...?	Zazan	110,191,218,209
+MOV18	9.13	12.73	ザザン様、スィーとその一味の|いどころが判明しました	Zazan-sama, we have found|where Sui and her band hide.	Lilean	20,177,297,209
+MOV18	12.93	14.60	わかった、いまいく	Got it. I'm coming.	Zazan	96,192,220,209
+MOV18	14.73	15.87	はっ	Yes, my lord.	Lilean	148,192,180,208
+MOV36	0.07	10.00	《神》の審判がくだされた日・・・・|世界は40日間、大規模な地殻変動による地震と、|酸性豪雨にみまわれ、6つの大陸はくだけ散り、|海にしずんでいった。	The day <God> passed judgment...|For forty days, quakes and torrents of acid rain|racked the world. The six continents shattered|and sank into the sea.	narration	13,147,310,210
+MOV36	10.07	20.00	かつて存在した科学文明は消滅した。|しかしわずかに生き残った人類は、その不屈の|意志で立ち上がった。ふたたび同じ悲劇が|繰り返されぬよう《旧世界》の知識は封印され、|科学の探究は罪悪とされた。	The age of science was over.|The few survivors rose again, unbowed.|Lest the tragedy repeat, <old world> lore|was sealed away, and science made a sin.	narration	17,131,305,209
+MOV36	20.07	30.67	《旧世界》の知識は新たな社会のもとで厳重に|管理され、一握りの者がこれを|運営することとなった。|それは現世界を支配する王侯貴族であった。	In the new society, <old world> knowledge|was kept under strict guard, in the hands|of a chosen few:|the royals and nobles who rule the world today.	narration	14,147,302,209
+MOV36	30.67	36.53	やがて《旧世界》の知識は神聖視され、|その技術手順は儀式となって残った。	In time that knowledge came to be held sacred,|and its procedures lived on as rituals.	narration	38,178,280,209
+MOV36	36.67	47.60	野に作物がみのることはなく、海が生命|としての役割を終えてしまった現在、|人々は王侯貴族から支給される、わずかばかりの|食料を糧としていた。それでも人々は、|石を切り出し、衣服をつむぎ、物を加工し、|商をいとなみ、日々の生活をいとなんでいる。	Now no crops grow, and the sea is dead.|People live on meager rations|handed out by royals and nobles.|Still they quarry stone, weave cloth,|make goods and trade, living day to day.	narration	13,115,311,209
+MOV36	47.60	61.60	人類が、その卓越した文明の幕を、|みずからひいてから300余年・・・・。|ときに人類歴505年、西暦1万3800年頃・・・・。|ここは《ジーナ＝イー》城下の町『シティ・ギルド』・・。	Over 300 years have passed since mankind|brought the curtain down on its great age...|Human Era 505, around 13800 A.D...|This is City Guild, below <Gina Ii> Castle.	narration	10,147,311,209
+MOV43	0.47	4.13	大地の精霊たちよ・・・	O spirits... of the earth...	Zazan?	93,195,242,209
+MOV43	4.20	8.40	このエクソシズムの魔剣に、力をあたえたまえ!	Lend your power...|to Exorcism, this demon blade!	Zazan?	20,194,301,209
+MOV43	13.20	14.33	覇王!	Overlord's...	Zazan?	135,191,185,209
+MOV43	14.40	17.27	妖裂斬!	Rending Slash!	Zazan?	124,190,192,208

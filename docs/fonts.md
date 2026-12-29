@@ -9,5 +9,7 @@ per file; a font with no known licence doesn't go into a release.
 | fonts/LiberationSans-Bold.ttf | https://github.com/liberationfonts/liberation-fonts (2.1.5) | OFL 1.1 (`fonts/LICENSE-Liberation.txt`) | yes | Redrawn graphics text (`tools/gfx.py`) | none; drawn into images |
 | fonts/LiberationSans-BoldItalic.ttf | same | OFL 1.1 | yes | same | none |
 | fonts/LiberationSerif-Bold.ttf | same | OFL 1.1 | yes | same | none |
+| fonts/LiberationSans-Regular.ttf | same | OFL 1.1 | yes | Source of `fonts/dialogue.txt`; not in the patch itself | none |
+| fonts/dialogue.txt | drawn from the file above by `tools/font.py --bake` (24x13, black and white) | OFL 1.1 | yes | All text the game prints: dialogue, books, choices, menus, items, place names, log | `a`, `f`, `i`, `t` and `*` touched up by hand |
 
-Dialogue and menus use the Latin glyphs of the game's own font in place.
+`fonts/dialogue.txt` replaces the game's own 8x15 Latin letters (D19). Edit a letter there by hand, then build.

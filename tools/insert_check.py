@@ -24,12 +24,14 @@ import cdimg
 import english_boxes
 import exe_text
 import fit
+import font
 import gfx
 import insert
 import markers
 import movie
 import scjm
 import sdlz
+import wrap
 from skill import SKILL
 
 ROOT = build.ROOT
@@ -50,8 +52,8 @@ def allowed_exe(original):
     index = cdimg.entries(original)
     spans.append((index[0][0], index[-1][0] + cdimg.REC))
     spans.append((insert.KEYBOARD, insert.KEYBOARD + 2 * insert.KEY_CELLS))
-    hooks = [(address, len(bytes.fromhex(code))) for address, code in audit.HOOKS.items()]
-    spans += [(a - movie.EXE_BASE, a - movie.EXE_BASE + n) for a, n in (movie.CODE, *movie.DEAD, *hooks)]
+    spans += [(a - movie.EXE_BASE, a - movie.EXE_BASE + n) for a, n in (movie.CODE, *movie.DEAD, font.OLD_FONT)]
+    spans += audit.hook_ranges()
     allowed = bytearray(len(original))
     for start, end in spans:
         allowed[start:end] = b"\1" * (end - start)
@@ -89,7 +91,8 @@ def script_problems(name, original, built, english):
     else:
         found = fit.walk(y, [text.decode("cp932") for text in got])
         # SELECT, the developers' test menu, never clears its pages: the Japanese runs out of the box at the same records
-        original_too = {i for i, bad in fit.walk(x, [half_cells(t.decode("cp932")) for _, t in x.texts()]).items()
+        japanese = [half_cells(t.decode("cp932")) for _, t in x.texts()] if found else []
+        original_too = {i for i, bad in fit.walk(x, japanese, lambda _: wrap.OLD_CELL).items()
                         if "below the box" in bad} if found else set()
         for index in sorted(found.keys() - original_too):
             problems.append(f"{name[:-4]}_{index:04d}: {', '.join(sorted(found[index]))}")
@@ -239,7 +242,7 @@ def main():
     run("tools/skillrun.py", "emu.py", "build/exodus_en.cue", "--out", "work/qa/smoke", "--route",
         "tools/routes/boot.txt", "--smoke")
     run("tools/screens.py", "save", "confirm", "retry", "status", "place")
-    run("tools/skillrun.py", "boxes.py", str(english_boxes.OUT), "docs/boxes.tsv")
+    run("tools/skillrun.py", "boxes.py", str(english_boxes.OUT), "docs/boxes_en.tsv")
     print("phase 7 check: OK")
 
 

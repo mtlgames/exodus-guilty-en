@@ -1,10 +1,9 @@
 """Measure the white text of every centred box in the tour's shots (part of tools/qa_check.py).
 
 Usage (repo root, after tools/qa_tour.py): python -X utf8 tools/centred.py [-v]
-Centred text sits around x 320. A row moves by whole 10-pixel letter cells, and a letter leaves up to 4 blank pixels
-at its side, so a row passes when its left and right margins differ by 10 or less; no text fails. The selected row
-(dark on a coloured bar) is not measured. Width is boxes.py's job: a full 48-letter description touches the frame,
-as the Japanese disc's own 48-cell ones do.
+Centred text sits around x 320. A menu's rows are centred with 7-pixel spaces, and a letter leaves some blank pixels at
+its side, so a row passes when its left and right margins differ by 10 or less; no text fails. The selected row
+(dark on a coloured bar) is not measured. Width is the job of tools/english_boxes.py.
 """
 import sys
 
@@ -17,10 +16,10 @@ from sheet import read_png  # noqa: E402
 
 SHOTS, MENUS = cdimg.ROOT / "work/qa/cover", cdimg.ROOT / "work/qa/screens"
 WHITE, CENTRE, TOLERANCE = (248, 248, 248), 320, 10
-ITEM_WIDTH, ITEM_ROWS = 478, {"name": 181, "description": 199}
+ITEM_WIDTH, ITEM_ROWS = 566,{"name": 181, "description": 199}
 NO_TEXT = {("a", 7),("b", 18)}  # "Dummy No. 6" and "Book of Exodus" have no description on either disc
 # menu shot: the width inside its frame and the y of each unselected row
-BOXES = {"save/f002990.png": (160, [121]), "save/f006960.png": (130, [75, 112, 130, 148]), "save/f007350.png": (196, [121])}
+BOXES = {"save/f002990.png": (160, [121]), "save/f006960.png": (156, [75, 112, 130, 148]), "save/f007350.png": (222, [121])}
 
 
 def rows():

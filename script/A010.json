@@ -483,7 +483,7 @@
    2544
   ],
   "jp": "なんと、アクアマリンの近くにおるぞ。\\c",
-  "en": "why, near Aquamarine, of all places!\\c",
+  "en": "why, near Aquamarine, of all\\nplaces!\\c",
   "max": null,
   "status": "done",
   "notes": ""
@@ -497,7 +497,7 @@
    2566
   ],
   "jp": "砂漠の入口近くの、わかれ道におる。\\c",
-  "en": "at the fork by the desert entrance.\\c",
+  "en": "at the fork by the desert\\nentrance.\\c",
   "max": null,
   "status": "done",
   "notes": ""

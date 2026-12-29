@@ -1,0 +1,24 @@
+#group	wrap	line_max	shot	note
+dialogue	px	499	work/qa/sheets/text/a020_dialogue_01.png	3 rows of 500 px at x66. The printer wraps by itself on reaching 500.
+book	px	499	work/qa/sheets/text/b010_book_01.png	10 rows of 500 px at x66. 240 letters a page.
+choice	px	540	work/qa/sheets/pic/menu_system_01.png	Box at x64, as wide as its longest answer (text_width) plus 6.
+gear	px	540	work/qa/screens/gear/final.png	Same list as choice.
+parent	px	540	work/qa/sheets/text/b050_menu_01.png	Same list as choice.
+submenu	px	510	work/qa/screens/submenu/final.png	Second list, at x96.
+location	px	500	work/qa/sheets/pic/labels_01.png	Right-aligned at x560; the box grows to the left with the name.
+era_status	px	500	work/qa/sheets/pic/labels_01.png	Same label.
+option	px	499	work/qa/sheets/pic/option_01.png	3 rows of 500 px at x66.
+inventory	px	499	work/qa/sheets/pic/messages_01.png	Same area.
+map	px	499	work/qa/sheets/pic/messages_01.png	Same area.
+item	px	564	work/qa/sheets/pic/items0b_01.png	Centred in the item window, widened to x36-604 (tools/asm/font.asm).
+description	px	564	work/qa/sheets/pic/items0b_01.png	Second row of the item window.
+card	px	499	work/qa/sheets/pic/messages_01.png	3 rows of 500 px at x66.
+slot	px	500	work/qa/screens/save/f007350.png	Centred list, as wide as its longest row plus 22.
+system_menu	px	500	work/qa/screens/save/f006960.png	Same list. Rows are centred with spaces (tools/wrap.py, centre).
+era_menu	px	500	work/qa/screens/save/f002990.png	Same list.
+confirm	px	500	work/qa/screens/confirm/final.png	Same list.
+retry	px	500	work/qa/screens/retry/final.png	Same list.
+save_format	none	58	work/qa/screens/save/f008370.png	Card metadata of an empty slot, bytes. Never in the text box.
+card_title	none	64	work/qa/screens/save/f008370.png	English card title, full-width: the 64-byte card field. Longest: Present, Kasumi, 99:59, 52 bytes.
+card_name	none	12	work/qa/screens/save/f008370.png	English name inside the card title: full-width. Longest Kasumi.
+card_era	none	14	work/qa/screens/save/f008370.png	English era inside the card title: full-width. Longest Present.

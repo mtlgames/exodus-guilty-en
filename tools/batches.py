@@ -139,27 +139,21 @@ def entry_key(entry):
 
 
 LABEL = re.compile(r"\[([^\]\\]*)\]")
-MENUS = {"EXE_02844": 22, "EXE_030BC": 12, "EXE_03138": 10, "EXE_0314C": 16, "EXE_03198": 16}  # {lf} lists
-LIMITS = {"choice": 34, "location": 22, "era_status": 24, "item": 20, "description": 48, "save_name": 8, "save_era": 8,
-          "save_format": 58}  # docs/boxes.tsv. save_era: phase 7 fits the card title (6 bytes in the original)
+PIXELS = {"choice": 510, "location": 500, "era_status": 500, "item": 564, "description": 564, "slot": 500,
+          "system_menu": 500, "password_menu": 500, "era_menu": 500}  # docs/boxes_en.tsv; choice: also fits the submenu
+LETTERS = {"location": 22, "save_name": 8, "save_era": 8, "save_format": 58}  # fields of a fixed number of bytes
+COPIED = {"EXE_00C14": 14, "EXE_031D4": 14}  # fixed 15-byte copies
 _speakers = None
 
 
-def limit(entry):
-    """Cells of a box that never wraps (docs/boxes.tsv), else None: wrap.py makes the lines and extra pages."""
-    key = entry["id"]
-    if key in MENUS:
-        return MENUS[key]
-    if key in ("EXE_00C14", "EXE_031D4"):  # fixed 15-byte copies
-        return 14
-    if key.startswith("B050_") and entry["box"] == "choice":
-        i = int(key[-4:])
-        return 24 if 105 <= i <= 120 else 18 if 149 <= i <= 151 else 22 if 152 <= i <= 167 else 34
-    return LIMITS.get(entry["box"])
+def limits(entry):
+    """(pixels, letters) of a box that never wraps, None for no limit: wrap.py makes the lines and extra pages."""
+    return PIXELS.get(entry["box"]), COPIED.get(entry["id"]) or LETTERS.get(entry["box"])
 
 
 def limit_label(entry):
-    return str(limit(entry) or "")
+    pixels, letters = limits(entry)
+    return ", ".join([f"{pixels} px"] * bool(pixels) + [f"{letters} letters"] * bool(letters))
 
 
 def lines(en):
@@ -168,7 +162,7 @@ def lines(en):
 
 
 def width(line, entry):
-    return len(line)
+    return wrap.width(line)
 
 
 def speakers():
@@ -187,8 +181,9 @@ def width_problems(entry, en):
         return [] if re.fullmatch(r"[A-Z]{1,8}", en) else ["an answer is 1-8 capital letters"]
     if "\\" in TOKEN.sub("", en):
         out.append("unknown backslash code")
-    if (n := limit(entry)) and max(width(line, entry) for line in lines(en)) > n:
-        out.append(f"over the {n} limit")
+    pixels, letters = limits(entry)
+    if pixels and max(width(line, entry) for line in lines(en)) > pixels or letters and max(map(len, lines(en))) > letters:
+        out.append(f"over the {limit_label(entry)} limit")
     if box not in wrap.ROWS:
         return out
     try:
@@ -212,7 +207,7 @@ def width_problems(entry, en):
         boxes = len(wrap.split_page(page.strip(" "), box))
         if box not in ("dialogue", "book"):
             if boxes > 1:
-                out.append("over 3 rows of 49")
+                out.append(f"over 3 rows of {wrap.WIDTH} px")
         elif boxes > 1 + len(jp) // (30 if box == "dialogue" else 60):
             out.append(f"page {n}: {boxes} boxes for {len(jp)} JP characters, tighten it")
     return out

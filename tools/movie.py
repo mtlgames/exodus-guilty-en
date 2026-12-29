@@ -11,6 +11,7 @@ import struct
 
 from PIL import Image, ImageDraw, ImageFont
 
+import font
 import gfx
 
 ROOT = gfx.ROOT
@@ -45,7 +46,8 @@ def glyph(char):
     image = Image.new("1", (16, ROWS), 0)
     draw = ImageDraw.Draw(image)
     draw.fontmode = "1"
-    draw.text((0, 0), char, font=font, fill=1)
+    left = max(0, -font.getbbox(char)[0])  # j starts left of its origin: move it in, or its hook is cut off
+    draw.text((left, 0), char, font=font, fill=1)
     width = max(width, (image.getbbox() or (0, 0, 0, 0))[2])
     return width, [sum(1 << x for x in range(16) if image.getpixel((x, y))) for y in range(ROWS)]
 
@@ -95,7 +97,7 @@ def problems():
 
 
 def patch(log):
-    """Write the caption data through log (audit.Log). Returns the armips equates."""
+    """Write the caption data and the text font (tools/font.py) through log (audit.Log). Returns the armips equates."""
     if bad := problems():
         raise ValueError("\n".join(bad))
     free = [[address, size] for address, size in DEAD]
@@ -136,10 +138,17 @@ def patch(log):
     fill(table_at, table)
     fill(glyphs_at, struct.pack("<95I", *glyphs))
     equates = {"CAPCODE": CODE[0], "CAPEND": CODE[0] + CODE[1], "CAPS": table_at, "GLYPHS": glyphs_at,
-               "MOVNUM": put(bytes(4))}
+               "CAPSTATE": put(bytes(16))}
+    covered = bytearray(len(log.exe))
+
+    def taken(size):
+        at = reserve(size)
+        covered[at - EXE_BASE:at - EXE_BASE + size] = b"\1" * size
+        return at
+
+    equates |= font.patch(log, EXE_BASE, taken)
     # The rest of the dead functions becomes break instructions: a call into one would stop the game in QA, not
     # misbehave quietly. CODE is the assembler's (tools/asm/captions.asm fills all of it).
-    covered = bytearray(len(log.exe))
     for at, data in pieces:
         covered[at:at + len(data)] = b"\1" * len(data)
         log.put(at, data, "caption data")

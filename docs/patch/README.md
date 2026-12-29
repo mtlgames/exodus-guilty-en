@@ -48,6 +48,6 @@ Unofficial fan translation for PlayStation. You need your own dump of the Japane
 
 ## Credits and feedback
 
-Original game by Abel, published by Imadio. Independent English patch by the [translation project](https://github.com/mtlgames/exodus-guilty-en) with extensive AI assistance, including Codex. The Hirameki English DVD editions informed the spelling of names. Graphics use Liberation fonts. This project has no affiliation with the rights holders.
+Original game by Abel, published by Imadio. Independent English patch by the [translation project](https://github.com/mtlgames/exodus-guilty-en) with extensive AI assistance, including Codex. The Hirameki English DVD editions informed the spelling of names. Text and graphics use the Liberation fonts (SIL Open Font License 1.1). This project has no affiliation with the rights holders.
 
 [Report a problem](https://github.com/mtlgames/exodus-guilty-en/issues) with the version, era, location and steps to reproduce it. A screenshot or save helps.

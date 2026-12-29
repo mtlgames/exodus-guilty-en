@@ -96,9 +96,8 @@ def log_rows():
         rows = []
         for r in insert.read(f.stem):
             if r.get("box") == "dialogue" and r.get("en"):
-                text = re.sub(r"\\i\d+", "X" * 14, wrap.fit(r["en"], "dialogue"))
-                text = re.sub(r"\\c|\\n", "\n", text)
-                rows += [x for x in re.sub(r"\\[a-z]\d*|\\\$\d+", "", text).split("\n") if x.strip()]
+                text = re.sub(r"\\c|\\n", "\n", wrap.fit(r["en"], "dialogue"))
+                rows += [x for x in wrap.shown(text).split("\n") if x.strip()]
         for i in range(len(rows) - LOG + 1):
             best = max(best, (sum(len(x.replace(" ", "")) for x in rows[i:i + LOG]), rows[i:i + LOG]))
     print(f"fullest log screen: {best[0]} letters")
@@ -194,7 +193,7 @@ def report(name, folder, rows, want):
     for p in shots:
         if p.exists() and name != "boot" and numpy.asarray(Image.open(p).convert("L")).std() < 4:
             problems.append(f"{p.name} is blank")
-    if "sprite pool exhausted" in text:
+    if "sprite pool exhausted" in text or "glyph slots exhausted" in text:
         problems.append("the sprites ran out: letters are missing")
     if name == "password" and not re.search(r"^\d+ answer 1$", text, re.M):
         problems.append("MOUNTAIN was not accepted")
@@ -207,7 +206,7 @@ def report(name, folder, rows, want):
     pictures = [p for p in shots if p.exists()]
     for old in SHEETS.glob(f"{name}_*.png"):
         old.unlink()
-    crop = {"labels": (300, 0, 640, 120), "messages": (0, 140, 640, 240)}.get(name)
+    crop = {"labels": (280, 0, 640, 120), "messages": (0, 140, 640, 240)}.get(name)
     per = {"labels": 32, "messages": 16}.get(name, 8)
     for page in range(0, len(pictures), per):
         sheet(pictures[page:page + per], crop, SHEETS / f"{name}_{page // per + 1:02d}.png", 4 if name == "labels" else 2)

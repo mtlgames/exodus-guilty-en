@@ -1,8 +1,9 @@
-"""Fit authored English to the game's text boxes (docs/re/text-renderer.md, docs/boxes.tsv).
+"""Fit authored English to the game's text boxes (docs/re/text-renderer.md, docs/boxes_en.tsv).
 
 script/*.json holds paragraphs: pages separated by \\c exactly as in the Japanese, no line breaks except before a second
 speaker on the same page. fit() makes the lines the printer needs, and splits a page that is too long into several,
-repeating the [Speaker] label and the highlight state. The build calls encode() on the result.
+repeating the [Speaker] label and the highlight state. The build calls encode() on the result. Widths are pixels of the
+text font (tools/font.py).
 
     python -X utf8 tools/wrap.py "[Ales] text\\c"      show the boxes a line makes
 """
@@ -11,22 +12,26 @@ import re
 import sys
 from pathlib import Path
 
+import font
+
 ROOT = Path(__file__).resolve().parents[1]
 CODE = r"\\(?:b[01]|i\d{1,2}|w\d{2}|\$\d{1,3}|[cnsh])"
 TOKEN = re.compile(CODE + r"|\{lf\}")
 LABEL = re.compile(r"((?:\\b[01])*)\[([^\]\\]+)\] ?")
-COLUMNS = 49  # the printer wraps by itself after column 50, so a line break there would skip a row
+WIDTH = 500  # pixels in a row; the printer wraps by itself on reaching it, so a line break there would skip a row
 ROWS = {"dialogue": 3, "book": 10, "option": 3, "card": 3, "inventory": 3, "map": 3}
-BOOK_GLYPHS = 240  # sprites the book screen has left; spaces count
-VARIABLE = 4  # \$N draws full-width digits, two cells each
+BOOK_GLYPHS = 240  # letters on a book page (the scene leaves this many sprites); spaces count, though they take none
+VARIABLE = "000"  # \$N at its widest
+OLD_CELL = 10  # the pixels a leading space stood for when the text was written
 ITEM_TABLE = 0x63438  # EXE offset, 8 bytes per item number: translated name, official English name
 SPLIT_MIN = 60  # don't end a page early at a sentence shorter than this
+REST_MIN = 20  # nor leave less than this on the last page when it starts in the middle of a sentence
 
 _items = None
 
 
-def item_widths():
-    """{item number: cells of the longer of its two names}: the option screen picks the column."""
+def widest_items():
+    """{item number: the wider of its two names}: the option screen picks the column."""
     global _items
     if _items is None:
         rows = {r["id"]: r for r in json.loads((ROOT / "script/EXE.json").read_text(encoding="utf-8"))}
@@ -34,38 +39,63 @@ def item_widths():
         for r in rows.values():
             if r["box"] == "item":
                 slot = next(int(p, 16) for p in r["ptr"] if "+" not in p and int(p, 16) >= ITEM_TABLE)
-                _items[(slot - ITEM_TABLE) // 8] = max(len(r.get("en") or "") or 20, len(rows[r["pair"]]["jp"]))
+                _items[(slot - ITEM_TABLE) // 8] = max(r.get("en") or "M" * 13, rows[r["pair"]]["jp"], key=font.width)
         if sorted(_items) != list(range(40)):
             raise ValueError("item name table")
     return _items
 
 
 def shown(text):
-    """text as cells on screen: item names and numbers as M, other codes gone."""
-    def cells(m):
+    """text as on screen: item names and numbers at their widest, other codes gone."""
+    def value(m):
         code = m[0]
         if code.startswith("\\i"):
-            return "M" * item_widths().get(int(code[2:]), 20)
-        return "M" * VARIABLE if code.startswith("\\$") else ""
-    return TOKEN.sub(cells, text)
+            return widest_items().get(int(code[2:]), "M" * 13)
+        return VARIABLE if code.startswith("\\$") else ""
+    return TOKEN.sub(value, text)
 
 
-def rows_of(text, columns=COLUMNS):
+def width(text):
+    return font.width(shown(text))
+
+
+def pad(pixels):
+    """The spaces nearest to this many pixels."""
+    return " " * round(max(0, pixels) / font.advance(" "))
+
+
+def indent(line):
+    """A book line that starts with spaces: a title is centred, a longer line keeps its indent."""
+    body = line.lstrip(" ")
+    spaces = len(line) - len(body)
+    if spaces < 2:
+        return line
+    return pad((WIDTH - width(body)) / 2 if width(body) < WIDTH else spaces * OLD_CELL) + body
+
+
+def centre(text):
+    """A list with stored rows ("a{lf}b{lf}"): every row centred on the longest."""
+    rows = [r.strip(" ") for r in text.split("{lf}")]
+    longest = max(map(width, rows))
+    return "{lf}".join(pad((longest - width(r)) / 2) + r if r else r for r in rows)
+
+
+def rows_of(text):
     """One hard line of text as wrapped rows."""
     rows, cur = [], ""
     words = text.lstrip(" ").split(" ")
     words[0] = " " * (len(text) - len(text.lstrip(" "))) + words[0]  # leading spaces centre a book title: keep them
     for word in words:
         new = f"{cur} {word}" if cur else word
-        if cur and len(shown(new)) > columns:
+        if cur and width(new) >= WIDTH:
             rows.append(cur)
             new = word
         cur = new
     return rows + [cur]
 
 
-def layout(text, columns=COLUMNS):
-    return [r for line in text.split("\\n") for r in rows_of(line, columns)]
+def layout(text):
+    return [r for line in text.split("\\n") for r in rows_of(line)]
 
 
 def fits(text, box):
@@ -86,6 +116,9 @@ def cut(words, box, head):
             if (tail[-1:] in ends if tail else False) and len(shown(" ".join(words[:k]))) >= SPLIT_MIN \
                     and pages_needed(words[k:], box, head) <= pages_needed(words[n:], box, head):
                 return k
+    # no good end: at least do not leave the last page a stray word ("...hamburgers for" / "life.")
+    while n > 1 and len(shown(" ".join(words[n:]))) < REST_MIN and pages_needed(words[n - 1:], box, head) == 1:
+        n -= 1
     return n
 
 
@@ -133,12 +166,14 @@ def split_page(page, box):
 
 def fit(text, box):
     """The authored paragraph text as the printer needs it: \\n at each row end, \\c at each page end."""
+    if "{lf}" in text:
+        return centre(text)
     if box not in ROWS:
         return text
     parts = text.split("\\c")
     out = []
     for part in parts:
-        page = part.rstrip(" ") if box == "book" else part.strip(" ")
+        page = "\\n".join(map(indent, part.rstrip(" ").split("\\n"))) if box == "book" else part.strip(" ")
         split = split_page(page, box) if part else [""]
         out.append("\\c".join("\\n".join(layout(p)) for p in split))
     # A string without a page end shares its page with the next one: a space at either end of an entry separates them.
@@ -168,4 +203,4 @@ if __name__ == "__main__":
     for number, page in enumerate(pages(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else "dialogue"), 1):
         print(f"--- page {number}")
         for row in page:
-            print(f"{len(shown(row)):3} {row}")
+            print(f"{width(row):3} {row}")

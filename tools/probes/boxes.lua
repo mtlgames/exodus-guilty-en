@@ -107,7 +107,11 @@ end)
 L.on_exec(0x80029e1c,function()
   if glyphs then log("page %d %s", #glyphs, glyphs) glyphs="" end
 end)
-L.on_exec(0x80029048,function() log("glyph slots exhausted") end)
+L.on_exec(0x80029048,function() log("glyph slots exhausted") end)  -- the original allocator (marker build)
+L.on_exec(0x80021ad0,function()  -- tools/asm/font.asm: alloc_full; other code on the original disc
+  local ram=PCSX.getMemPtr()
+  if ram[0x21ad0]==0x08 and ram[0x21ad3]==0x03 then log("glyph slots exhausted") end  -- jr ra
+end)
 if ITEMS then L.on_exec(0x80041b94,function() put(0x801f0f30,255) put(0x801f0f31,255) end) end
 if SECOND then
   local pressed=false

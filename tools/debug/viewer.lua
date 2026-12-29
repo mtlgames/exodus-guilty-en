@@ -81,6 +81,7 @@ L.on_exec(LOOKUP_DONE, function()
   end
 end)
 L.on_exec(0x80017E4C, function() if code then L.log("SPRITES exhausted at " .. at) end end)  -- letters go missing
+L.on_exec(0x80021AD0, function() if code then L.log("SPRITES exhausted at " .. at) end end)  -- no glyph slot (font.asm)
 L.on_exec(TYPING, function() if code then gpr().v0 = 0 end end)
 L.on_exec(PAGE_WAIT, function()
   pressed_at = nil

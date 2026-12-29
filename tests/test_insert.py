@@ -20,8 +20,8 @@ def walk(code, *strings):
 
 
 def test_cursor_carries_between_records_until_a_clear():
-    first, second = b"a" * 30 + b" ", b"b" * 30 + rb"\c"
-    assert walk("3b02 0000 3b02 0100", first, second) == {1: {"split word"}}
+    first, second = b"a" * 30 + b" ", b"b" * 30 + rb"\c"  # 360 pixels each, in rows of 500
+    assert walk("3b02 0000 3b02 0100", first, second) == {1: {"split word", "past the edge"}}
     assert walk("3b02 0000 3b02 0100", first + rb"\c", second) == {}
     assert walk("3b02 0000 3b02 0100", first + rb"\n", second) == {}
 
@@ -42,8 +42,10 @@ def test_every_branch_is_carried():
 
 
 def test_book_title_keeps_its_indent():
-    title = " " * 17 + "- Book of Flames -"
-    assert wrap.fit(title + r"\nFor endless ages.\c", "book") == title + r"\nFor endless ages.\c"
+    title, rest = wrap.fit(" " * 17 + r"- Book of Flames -\nFor endless ages.\c", "book").split(r"\n")
+    assert rest == r"For endless ages.\c"
+    left = wrap.width(title) - wrap.width(title.strip())
+    assert abs(2 * left + wrap.width(title.strip()) - wrap.WIDTH) <= 7  # centred, whatever the spaces in the script
     assert wrap.rows_of(" " * 40 + "- Book of Flames -")[0].startswith(" " * 40)  # counted against the row
 
 

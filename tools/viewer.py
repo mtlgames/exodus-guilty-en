@@ -20,7 +20,9 @@ import numpy
 from PIL import Image
 
 import cdimg
+import exe_text
 import fit
+import font
 import insert
 import scjm
 import wrap
@@ -34,8 +36,9 @@ LOGS = ROOT / "work/qa/viewer-logs"
 MARGIN = 6
 STRAY = 12  # changed pixels outside every glyph that a page may have
 SHEETS = ROOT / "work/qa/sheets/text"
-CODE = ["tools/debug/viewer.lua", "tools/debug/warp.lua", "tools/viewer.py", "tools/wrap.py", "tools/fit.py"]
-FONT_AT, LEFT, TOP, PITCH, CELL = 0x63AB8, 66, {"dialogue": 162, "book": 32}, 18, 10
+CODE = ["tools/debug/viewer.lua", "tools/debug/warp.lua", "tools/viewer.py", "tools/wrap.py", "tools/fit.py",
+        "tools/font.py", "fonts/dialogue.txt"]
+LEFT, TOP, PITCH = 66, {"dialogue": 162, "book": 32}, 18
 CROP = {"dialogue": (44, 150, 592, 224), "book": (44, 24, 592, 224), "menu": (0, 0, 640, 240)}
 COLUMNS, SHEET_ROWS = 3, {"dialogue": 13, "book": 4, "menu": 4}
 JUMP, CHOICE, LABEL = 1, 0x67, 0x6E
@@ -50,22 +53,22 @@ def numbers():
 
 
 class Pages:
-    """The printer's screen, for the expected pages. A cell is (character, highlighted)."""
+    """The printer's screen, for the expected pages. cells: {(row, x in pixels): (character, highlighted)}."""
 
     def __init__(self):
         self.done = []
         self.clear()
 
     def clear(self):
-        self.cells, self.row, self.col, self.light, self.wrapped, self.unknown = {}, 0, 0, False, False, False
+        self.cells, self.row, self.x, self.light, self.unknown = {}, 0, 0, False, False
 
     def put(self, text):
         for c in text:
             if c != " ":
-                self.cells[self.row, self.col] = c, self.light
-            self.col, self.wrapped = self.col + 1, False
-            if self.col == fit.WIDTH:
-                self.row, self.col = self.row + 1, 0
+                self.cells[self.row, self.x] = c, self.light
+            self.x += font.advance(c)
+            if self.x >= wrap.WIDTH:
+                self.row, self.x = self.row + 1, 0
 
     def print(self, text, items):
         for m in TOKEN.finditer(text):
@@ -73,7 +76,7 @@ class Pages:
             if code is None:
                 self.put(m[2])
             elif code == "n":
-                self.row, self.col = self.row + 1, 0
+                self.row, self.x = self.row + 1, 0
             elif code in "cs":
                 self.done.append((dict(self.cells), self.unknown))
                 if code == "c":
@@ -169,7 +172,7 @@ class Scene:
     def closed(self, index):
         page = Pages()
         page.print(self.text[index], [""] * 40)
-        return not page.cells and (page.row, page.col) == (0, 0)
+        return not page.cells and (page.row, page.x) == (0, 0)
 
 
 def menu_passes(raw):
@@ -213,15 +216,33 @@ def menu_passes(raw):
     return out
 
 
-def font(exe):
-    raw = numpy.frombuffer(exe, numpy.uint8, 96 * 16, FONT_AT).reshape(96, 16)
-    return numpy.unpackbits(raw, axis=1).reshape(96, 16, 8)[:, :15].astype(bool)
+def letters(exe):
+    """{character: ink mask}, read back from the built program's own font table and data (tools/font.py)."""
+    out = {}
+    for i, char in enumerate(map(chr, range(font.FIRST, font.LAST + 1))):
+        entry, = struct.unpack_from("<I", exe, font.OLD_FONT[0] - exe_text.BASE + 4 * i)
+        at = (entry & 0xFFFFFF | 0x80000000) - exe_text.BASE
+        if entry >> 24 != font.advance(char) or exe[at:at + len(font.data(char))] != font.data(char):
+            raise SystemExit(f"the disc's {char!r} is not the one in {font.FILE.name}: build again")
+        out[char] = numpy.array(font.bitmap(char), bool)
+    return out
 
 
 def area(box):
     """The part of the screen that holds this box's text, as crop bounds. Text starts MARGIN pixels inside it."""
-    return (LEFT - MARGIN, TOP[box] - MARGIN, LEFT + CELL * fit.WIDTH + MARGIN,
+    return (LEFT - MARGIN, TOP[box] - MARGIN, LEFT + wrap.WIDTH + MARGIN,
             min(240, TOP[box] + PITCH * wrap.ROWS[box] + MARGIN))
+
+
+@functools.lru_cache(None)
+def halo(raw, shape):
+    """The pixels a letter explains: its ink and one pixel around it, in a mask one pixel larger on every side."""
+    ink = numpy.frombuffer(raw, bool).reshape(shape)
+    out = numpy.zeros((shape[0] + 2, shape[1] + 2), bool)
+    for dy in range(3):
+        for dx in range(3):
+            out[dy:dy + shape[0], dx:dx + shape[1]] |= ink
+    return out
 
 
 def difference(shot, empty, cells, glyphs):
@@ -231,12 +252,13 @@ def difference(shot, empty, cells, glyphs):
     inked = changed | (shot > 150)
     near = numpy.zeros(changed.shape, bool)
     bad = []
-    for (row, col), (char, _) in cells.items():
-        x, y = MARGIN + CELL * col, MARGIN + PITCH * row
-        spot = inked[y:y + 15, x:x + 8]
-        if spot.shape != (15, 8) or not spot[glyphs[ord(char) - 32]].all():
-            bad.append((row, col, char))
-        near[y - 1:y + 17, x - 1:x + 11] = True
+    for (row, left), (char, _) in cells.items():
+        x, y, glyph = MARGIN + left, MARGIN + PITCH * row, glyphs[char]
+        spot = inked[y:y + glyph.shape[0], x:x + glyph.shape[1]]
+        if spot.shape != glyph.shape or not spot[glyph].all():
+            bad.append((row, left, char))
+        around = near[y - 1:y + glyph.shape[0] + 1, x - 1:x + glyph.shape[1] + 1]
+        around |= halo(glyph.tobytes(), glyph.shape)[:around.shape[0], :around.shape[1]]
     return bad, int((changed & ~near).sum())
 
 
@@ -245,8 +267,13 @@ def label_drawn(path, text, glyphs):
     if not path.exists() or not text:
         return False
     ink = numpy.asarray(Image.open(path).convert("L")) > 150
-    left = 560 - CELL * len(text)
-    return all(ink[20:35, left + CELL * i:left + CELL * i + 8][glyphs[ord(c) - 32]].all() for i, c in enumerate(text))
+    x = 560 - font.width(text)
+    for char in text:
+        glyph = glyphs[char]
+        if not ink[20:35, x:x + glyph.shape[1]][glyph].all():
+            return False
+        x += font.advance(char)
+    return True
 
 
 def key(scene, programs):
@@ -341,7 +368,7 @@ def run(name, recheck):
     folder = COVER / f"view-{scene.name}"
     if not recheck and (code := play(scene, programs, folder)):
         return code
-    return report(scene, programs, folder, item_names(), font(exe))
+    return report(scene, programs, folder, item_names(), letters(exe))
 
 
 def play(scene, programs, folder):

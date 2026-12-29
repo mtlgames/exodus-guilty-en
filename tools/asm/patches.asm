@@ -89,12 +89,8 @@ PASSX equ 0xD6  ; password screen: x of the first typed letter
     addiu   v0, zero, 0x2C
     sh      a0, 8(v1)
 
-; Half-width letters: spaces take no sprite (print_letter is in captions.asm, where there is room).
-.org 0x8002A034
-    jal     print_letter
-
-; Message log: 6 rows instead of 8. The fullest 6 rows of the script take 249 sprites; the scene leaves 271 of the 280,
-; fewer with a long place label (tools/pictures.py, case "log").
+; Message log: 6 rows instead of 8. The scene leaves 271 of the 280 sprites, fewer with a long place label;
+; tools/pictures.py, case "log", shows the fullest 6 rows of the script.
 .org 0x8002B938
     slti    v0, a3, 7
 .org 0x8002B94C
@@ -106,6 +102,7 @@ PASSX equ 0xD6  ; password screen: x of the first typed letter
 .org 0x8002BA4C
     addiu   s1, s1, -6
 
+.include "font.asm"
 .include "captions.asm"
 
 .close

@@ -3,7 +3,7 @@
 Unofficial English fan translation of **Exodus Guilty** (エクソダスギルティー; PlayStation, developed by Abel, published by
 Imadio, 1998, SLPS-01721): the source text and tools that build the patch.
 
-**English patch v1.0** for the Japanese PlayStation disc. See the [patching instructions](docs/patch/README.md) in the ZIP for the xdelta3 command and CUE sheet. Cold boot the new CUE instead of resuming an old emulator state.
+**[Download the English patch v1.0](../../releases/latest)** for the Japanese PlayStation disc. See the [patching instructions](docs/patch/README.md) in the ZIP for the xdelta3 command and CUE sheet. Cold boot the new CUE instead of resuming an old emulator state.
 
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a savestate
 helps most.
@@ -32,7 +32,7 @@ Use a single-track dump of [Exodus Guilty (Japan), SLPS-01721](http://redump.org
 | BIN | Bytes | CRC32 | MD5 | SHA-1 |
 |---|---:|---|---|---|
 | Original | 469,983,696 | `69A0DC1F` | `2af3d5706f9f9deb12397e66148af7a2` | `93d4b0eae39a00540c2f70967dbc8271a6961abd` |
-| English v1.0 | 470,686,944 | `0680495F` | `279c4928065bc8dfed0a718b1360a19f` | `7a4e00aec975cf07ca54604f25aee7f222d40215` |
+| English v1.0 | 470,708,112 | `4999FAF3` | `6e171e237e97871dda8e2b6acfba187b` | `cee140f444534213c8e3822cbe3f88f08cc5ddc5` |
 
 ## What's here
 

@@ -9,17 +9,18 @@ from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 pytest.importorskip("skill")
+import font  # noqa: E402
 import viewer  # noqa: E402
 
-GLYPHS = numpy.random.default_rng(1).random((96, 15, 8)) > 0.6
+GLYPHS = {c: numpy.array(font.bitmap(c), bool) for c in map(chr, range(font.FIRST, font.LAST + 1))}
 EMPTY = numpy.full((66, 512), 30, numpy.int16)
 
 
 def draw(cells):
     shot = EMPTY.copy()
-    for (row, col), (char, _) in cells.items():
-        y, x = viewer.MARGIN + viewer.PITCH * row, viewer.MARGIN + viewer.CELL * col
-        shot[y:y + 15, x:x + 8][GLYPHS[ord(char) - 32]] = 240
+    for (row, left), (char, _) in cells.items():
+        y, x, glyph = viewer.MARGIN + viewer.PITCH * row, viewer.MARGIN + left, GLYPHS[char]
+        shot[y:y + glyph.shape[0], x:x + glyph.shape[1]][glyph] = 240
     return shot
 
 
@@ -52,13 +53,16 @@ def test_place_label(tmp_path, shown, ok):
     path = tmp_path / "label.png"
     if shown is not None:
         shot = numpy.zeros((240, 640), numpy.uint8)
-        for i, char in enumerate(shown):
-            shot[20:35, 560 - 10 * len(shown) + 10 * i:][:, :8][GLYPHS[ord(char) - 32]] = 240
+        x = 560 - font.width(shown)
+        for char in shown:
+            glyph = GLYPHS[char]
+            shot[20:35, x:x + glyph.shape[1]][glyph] = 240
+            x += font.advance(char)
         Image.fromarray(shot).save(path)
     assert viewer.label_drawn(path, "Ul Arc", GLYPHS) == ok
 
 
-@pytest.mark.parametrize("shown, ok", [("Hello there", True),("Hallo there", False), ("Hello there.", False),
+@pytest.mark.parametrize("shown, ok", [("Hello there", True),("Hallo there", False), ("Hello there!", False),
                                        ("Hello ther", False), ("Hello  there", False)])
 def test_wrong_text_is_caught(shown, ok):
     (want,), (got,) = pages(r"Hello there\c"), pages(shown + r"\c")

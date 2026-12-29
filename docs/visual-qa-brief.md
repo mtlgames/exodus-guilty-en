@@ -33,10 +33,11 @@ Standing non-bugs, `ok`:
   sentence is longer than three rows;
 - the same line shown twice in a row on a `text/` sheet: the page waits for a button and then more text joins it, or two
   versions of a string follow each other;
-- a last row of one word: the box is 49 letters wide and nothing is hyphenated;
+- a last row of one word: the box is 500 pixels wide and nothing is hyphenated;
 - the speaker label in square brackets at the start of each page; "..." as a whole page; thoughts in round brackets;
 - dialect: Kasumi, Quake and other rough speakers drop letters ("doin'", "ya", "ain't"); Ii drags vowels;
-- the tall, narrow Latin font (it is the game's own);
+- capital I and small l look alike (a sans-serif font without smoothing);
+- a book page whose first row is indented ("      You have drawn near to the truth."): so in the Japanese;
 - white text over a picture seen through the box: the box is translucent in the original too;
 - place label and compass box visible over the credits or a title card: the debug warp leaves them there;
 - `pic/items1`: the disc's own English item names, kept unchanged ("Trough Found", "Water GRIDER", "Truth of EMBLEM").

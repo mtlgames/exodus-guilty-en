@@ -22,14 +22,14 @@ neighbouring entries can be other visits or branches of the same place.
 `id<TAB>English`, every input id once, same order. Plain ASCII: straight quotes, `...`, `--`.
 - Keep the page structure: every `\c` of the Japanese, in the same place; page N translates page N. Each 【X】 becomes `[X] ` with the
   English label (`tbl/speakers.tsv`; `check` compares them page by page).
-- **No line breaks.** The build wraps at 49 letters x 3 rows and splits a long page into extra boxes by itself, at a sentence end. A page
+- **No line breaks.** The build wraps at 500 pixels (about 47 letters) x 3 rows and splits a long page into extra boxes by itself, at a sentence end. A page
   reads best at up to ~140 letters. Never drop content to fit. Write `\n` only where the Japanese has a second 【speaker】 on the same page after
   `\n`, or in rank and total-time screens.
 - Codes: `\b1`..`\b0` highlight: put them round the same words. `\s` waits for a key at that point. `\w60` pause, `\h`, `\$N` a number, `\iN`
   prints an item name: copy every one. `\iN` prints the bare name ("Titanium Wire"), so write your own "the" and never add a plural s.
   No digit directly after `\b0`/`\b1`: put a space before the code (`the numbers \b11, 2\b0` is fine, the build moves the space; a page starting `\b11` is not).
 - An entry that does not end in `\c` goes on in the next entry (or in one of several alternatives), on the same row. Put the space
-  between them at the end of the first piece (`[Tatsuta] Hey, ` + `Lalaila!`) and keep the pieces together under 49 letters, or end the
+  between them at the end of the first piece (`[Tatsuta] Hey, ` + `Lalaila!`) and keep the pieces together under 500 pixels (`python -X utf8 tools/font.py "text"`), or end the
   first piece with `\n` to start a new row. Sentences built from alternatives must read right with each one.
 - "obtained" lines: `Ales obtained the \b1\i11\b0.\w60\s\h` and `Kasumi lost the \b1\i20\b0.`: no quotation marks round an item name in
   highlight. No "the" before 0 Abrahm's Diary.

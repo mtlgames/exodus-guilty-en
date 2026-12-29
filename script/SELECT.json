@@ -133,7 +133,7 @@
    332
   ],
   "jp": "現代編本編は終了　",
-  "en": "Present main: finished. ",
+  "en": "Present 1: finished. ",
   "max": null,
   "status": "done",
   "notes": ""
@@ -146,7 +146,7 @@
    354
   ],
   "jp": "本編２は終了\\n",
-  "en": "Main 2: finished\\n",
+  "en": "Present 2: finished\\n",
   "max": null,
   "status": "done",
   "notes": ""
@@ -159,7 +159,7 @@
    366
   ],
   "jp": "本編２は未終了\\n",
-  "en": "Main 2: not finished\\n",
+  "en": "Present 2: not finished\\n",
   "max": null,
   "status": "done",
   "notes": ""
@@ -172,7 +172,7 @@
    400
   ],
   "jp": "現代編本編は未終了　",
-  "en": "Present main: not finished. ",
+  "en": "Present 1: not finished. ",
   "max": null,
   "status": "done",
   "notes": ""
@@ -185,7 +185,7 @@
    422
   ],
   "jp": "未来編本編は終了\\n",
-  "en": "The Future main story: finished\\n",
+  "en": "Future main: finished\\n",
   "max": null,
   "status": "done",
   "notes": ""
@@ -198,7 +198,7 @@
    434
   ],
   "jp": "未来編本編は未終了\\n",
-  "en": "The Future main story: not finished\\n",
+  "en": "Future main: not finished\\n",
   "max": null,
   "status": "done",
   "notes": ""

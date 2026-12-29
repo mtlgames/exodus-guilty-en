@@ -23,7 +23,9 @@ def test_codes_text_and_width():
     assert any("unencodable" in p for p in problems("はい。\\c", "Caf\u00e9.\\c"))
     assert any("backslash" in p for p in problems("はい。\\c", "Yes.\\q\\c"))
     assert any("digit right after" in p for p in problems("\\b1１\\b0\\c", "\\b11\\b0\\c"))
-    assert any("limit" in p for p in problems("はい", "x" * 35, "choice"))
+    assert any("limit" in p for p in problems("はい", "x" * 60, "choice"))
+    assert not any("limit" in p for p in problems("はい", "x" * 35, "choice"))
+    assert any("22 letters limit" in p for p in problems("はい", "i" * 23, "location"))
     assert any("tighten" in p for p in problems("【アイ】はい。\\c", "[Ai] " + "word " * 80 + "\\c"))
 
 

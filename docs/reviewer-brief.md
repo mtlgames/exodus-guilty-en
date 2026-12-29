@@ -13,7 +13,7 @@ translation quality. Return the report as your final message; the controller sav
 
 ## Not issues (by design)
 - `\c` ends a page, `\s` waits, `\b1..\b0` highlights, `\iN` prints an item name, `\w60` pauses. English has no line breaks: the build wraps
-  to 49 letters x 3 rows and splits a long page into extra boxes.
+  to 500 pixels (about 47 letters) x 3 rows and splits a long page into extra boxes.
 - "Toned lines" (docs/translator-brief.md): suggestive jokes by, about or to under-age characters (Tatsuta 12, Lily, Sui 17, Kasumi in
   flashbacks) and child-like Aqua are replaced with harmless ones on purpose. Do not ask for the original joke. DO report as Important
   any line that is still suggestive about them.

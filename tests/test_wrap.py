@@ -7,7 +7,7 @@ def check(text, box="dialogue"):
     out = wrap.pages(text, box)
     for page in out:
         assert len(page) <= wrap.ROWS[box]
-        assert all(len(wrap.shown(row)) <= wrap.COLUMNS for row in page)
+        assert all(wrap.width(row) < wrap.WIDTH for row in page)
     return out
 
 
@@ -34,12 +34,30 @@ def test_highlight_survives_a_split():
 def test_two_speakers_on_one_page_stay_on_rows():
     assert wrap.fit(r"[Titi] No.\n[Sui] No!\c", "dialogue") == r"[Titi] No.\n[Sui] No!\c"
     out = check(r"[Titi] " + "word " * 25 + r"end.\n[Sui] " + "other " * 20 + r"end.\c")
-    assert out[1][0].startswith("[Sui] ")
+    assert next(p for p in out if "[Sui]" in "".join(p))[0].startswith("[Sui] ")
+
+
+def test_the_last_page_is_not_a_stray_word():
+    out = check("[Kasumi] It teaches us a valuable lesson. Any hunter who can't find it before the academics move in "
+                "can stick to eating hamburgers for life.\\c")
+    assert out[-1] == ["[Kasumi] hamburgers for life."]
 
 
 def test_item_names_count_at_full_width():
     assert len(wrap.shown(r"\i24")) >= 12
-    assert wrap.shown(r"\b1\$109\b0") == "MMMM"
+    assert wrap.shown(r"\b1\$109\b0") == wrap.VARIABLE
+
+
+def test_rows_are_measured_in_pixels():
+    assert len(wrap.rows_of("i" * 60 + " " + "i" * 30)) == 1  # 90 narrow letters fit
+    assert len(wrap.rows_of("M" * 13 + " " + "M" * 13)) == 2  # 27 wide ones do not
+
+
+def test_stored_lists_are_centred_on_the_longest_row():
+    rows = wrap.fit("   Cancel{lf}Change Hero{lf}    Save{lf}", "system_menu").split("{lf}")
+    middles = [wrap.width(r) - wrap.width(r.strip()) / 2 for r in rows[:3]]
+    assert rows[1] == "Change Hero" and rows[3] == ""
+    assert max(middles) - min(middles) <= 4
 
 
 def test_digits_never_join_a_code():
